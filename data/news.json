@@ -1,6 +1,375 @@
 {
   "articles": [
     {
+      "title": "계룡시 연말 기부 이벤트... \"답례품에 네이버페이 2만원까지\"",
+      "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418635",
+      "originallink": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418635",
+      "description": "세액공제와 답례품에 더해 네이버페이 2만 원 상당의 추가 혜택까지 제공하면서 지역 기부문화 확산에 나선다. 시는 오는 12월 1일부터 20일까지 '2026 연말, 계룡愛 기부할 계룡!' 이벤트를 진행한다고 밝혔다. 이번...",
+      "pubDate": "2026-11-30T04:04:00+00:00",
+      "category": "네이버페이",
+      "source": "충청뉴스"
+    },
+    {
+      "title": "11월 30일 카카오페이 퀴즈타임 정답…플레이스테이션 문항",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=413832",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=413832",
+      "description": "페이래플 상품명 빈칸에 들어갈 말 30일 카카오페이 퀴즈타임에 페이래플의 플레이스테이션 5 프로 상품명을 묻는 문제가 출제됐다. ◆ 페이래플 상품명 빈칸 문제는 플레이스테이션 5 프로 2TB 디지털형 상품명에서 빠진...",
+      "pubDate": "2026-11-30T04:04:00+00:00",
+      "category": "카카오페이",
+      "source": "vegannews"
+    },
+    {
+      "title": "토스플레이스, '토스포스 AI' 출시",
+      "link": "https://n.news.naver.com/mnews/article/030/0003491336?sid=101",
+      "originallink": "https://www.etnews.com/20261130000274",
+      "description": "토스플레이스가 소상공인의 AI 전환(AX)을 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다. 토스포스 AI는 그동안 자영업자가 직접 발품을 팔거나 유료 서비스를 이용해야만 알 수 있던 지역별 인기 메뉴와 메뉴별...",
+      "pubDate": "2026-11-30T04:01:00+00:00",
+      "category": "토스페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "계룡시, 10만원 기부하면 '네이버페이 2만원' 추가 혜택",
+      "link": "https://www.bzeronews.com/news/articleView.html?idxno=826024",
+      "originallink": "https://www.bzeronews.com/news/articleView.html?idxno=826024",
+      "description": "이벤트 참여자에게는 네이버페이 2만원권을 추가 지급한다. 추가 혜택은 2027년 1월 중 참여자에게 문자메시지로 개별 발송할 예정이다. 세액공제액은 개인별 납부세액에 따라 달라질 수 있다. 강세진 시 자치행정과...",
+      "pubDate": "2026-11-30T03:00:00+00:00",
+      "category": "네이버페이",
+      "source": "공뉴스"
+    },
+    {
+      "title": "\"옆 가게 매출은?\"…토스플레이스, AI 매장분석 '토스포스 AI' 무료 출시",
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=218981",
+      "originallink": "http://www.srtimes.kr/news/articleView.html?idxno=218981",
+      "description": "비바리퍼블리카(토스)의 결제 단말기·포스(POS) 자회사 토스플레이스는 소상공인의 AI 전환(AX)을 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다고 30일 밝혔다. 토스포스 AI는 두 달간의 시범운영을 거쳐 정식...",
+      "pubDate": "2026-11-30T02:00:00+00:00",
+      "category": "토스페이",
+      "source": "SR타임스"
+    },
+    {
+      "title": "가맹점 밖으로 나가는 멕시카나…마트·편의점·핀테크로 사업 영역 확...",
+      "link": "https://theviewers.co.kr/View.aspx?No=4335218",
+      "originallink": "https://theviewers.co.kr/View.aspx?No=4335218",
+      "description": "멕시카나가 '카카오페이 굿딜' 입점을 통해 모바일 기반 구매 편의성을 높였다. (사진=멕시카나) 핀테크 기업과의 협업도 확대하고 있다. 모바일 쇼핑 서비스인 ‘카카오페이 굿딜’에 입점한 데 이어 토스의 얼굴인식...",
+      "pubDate": "2026-11-30T01:56:00+00:00",
+      "category": "간편결제",
+      "source": "뷰어스"
+    },
+    {
+      "title": "토스플레이스, '토스포스 AI' 출시…소상공인 데이터 기반 매장 운영 지...",
+      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=140996",
+      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=140996",
+      "description": "| 이코노미사이언스 박성현 기자 | 토스플레이스가 인공지능(AI)과 결제 데이터를 활용해 소상공인의 매장 운영을 지원한다. 지역별 메뉴와 가격, 주변 매장 매출 등 상권 분석 정보를 무료로 제공해 소상공인의 경영...",
+      "pubDate": "2026-11-30T01:34:00+00:00",
+      "category": "토스페이",
+      "source": "이코노미사이언스"
+    },
+    {
+      "title": "토스플레이스, '토스포스 AI' 출시...소상공인 매출 분석",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719065",
+      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719065",
+      "description": "30일 토스플레이스가 두 달간의 시범운영을 거쳐 '토스포스 AI'를 출시했다. [사진: 토스플레이스]  토스의 결제 단말기 및 포스(POS) 솔루션 자회사 토스플레이스가 소상공인의 매장 운영을 지원하는 AI 기반 데이터 분석...",
+      "pubDate": "2026-11-30T01:10:00+00:00",
+      "category": "토스페이",
+      "source": "디지털투데이"
+    },
+    {
+      "title": "\"옆 가게는 장사 얼마나 잘될까?\"… 토스, AI 상권분석 무료 제공",
+      "link": "https://n.news.naver.com/mnews/article/008/0005448130?sid=101",
+      "originallink": "https://www.mt.co.kr/finance/2026/11/30/2026113009410229259",
+      "description": "비바리퍼블리카(토스)의 결제 단말기 자회사 토스플레이스는 소상공인 AI 전환(AX)을 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다고 30일 밝혔다. 토스포스 AI는 두 달간 시범운영을 거쳐 선보인다. 토스포스를...",
+      "pubDate": "2026-11-30T01:08:00+00:00",
+      "category": "토스페이",
+      "source": "머니투데이"
+    },
+    {
+      "title": "토스플레이스, 매장 데이터 분석 서비스 출시…소상공인 AX 지원",
+      "link": "https://www.hellot.net/news/article.html?no=116735",
+      "originallink": "https://www.hellot.net/news/article.html?no=116735",
+      "description": "‘토스포스 AI’ 무료 제공…12월 매장 운영 전략 제안 기능 도입 토스플레이스가 인공지능(AI)을 활용해 소상공인의 매출 분석과 메뉴·가격 결정 등 매장 운영을 지원하는 서비스를 출시했다. 비바리퍼블리카(토스)의...",
+      "pubDate": "2026-11-30T01:06:00+00:00",
+      "category": "토스페이",
+      "source": "hellot"
+    },
+    {
+      "title": "토스플레이스, 매장 데이터 분석 서비스 ‘토스포스 AI’ 출시",
+      "link": "https://n.news.naver.com/mnews/article/020/0003766141?sid=101",
+      "originallink": "https://www.donga.com/news/Economy/article/all/20261130/135113169/1",
+      "description": "금융 플랫폼 토스(비바리퍼블리카) 자회사 토스플레이스가 매장 데이터 분석 서비스 ‘토스포스 AI’를 출시했다고 30일 밝혔다. 토스포스 AI는 자영업자에게 지역별 인기 메뉴, 메뉴별 가격 비교 정보 등을 무료로...",
+      "pubDate": "2026-11-30T00:51:00+00:00",
+      "category": "토스페이",
+      "source": "동아일보"
+    },
+    {
+      "title": "토스플레이스, 매장 매출·상권 분석하는 '토스포스 AI' 출시",
+      "link": "https://www.thepowernews.co.kr/view.php?ud=20261130094350174de3f0aa1be_7",
+      "originallink": "https://www.thepowernews.co.kr/view.php?ud=20261130094350174de3f0aa1be_7",
+      "description": "토스플레이스가 소상공인이 자신의 매장 매출과 주변 상권의 영업 현황을 인공지능(AI)으로 분석할 수 있는 서비스를 내놨다. 매출 변화와 인근 매장의 판매 실적을 비교하고 인기 메뉴와 가격 정보를 제공해 자영업자의...",
+      "pubDate": "2026-11-30T00:46:00+00:00",
+      "category": "토스페이",
+      "source": "더파워"
+    },
+    {
+      "title": "토스플레이스, '토스포스 AI' 선봬...내달 'AI 운영 인사이트' 추가",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327962",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327962",
+      "description": "토스플레이스가 소상공인을 위한 AI 기반 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다. 사진=토스플레이스  토스플레이스가 인공지능(AI)을 활용한 매장 데이터 분석 서비스를 선보였다. 토스플레이스는 소상공인을...",
+      "pubDate": "2026-11-30T00:46:00+00:00",
+      "category": "토스페이",
+      "source": "포인트데일리"
+    },
+    {
+      "title": "토스플레이스, 매장 데이터 분석 '토스포스 AI' 출시",
+      "link": "https://n.news.naver.com/mnews/article/001/0016470418?sid=105",
+      "originallink": "https://www.yna.co.kr/view/AKR20261130036600017?input=1195m",
+      "description": "'오늘 장사 브리핑'·'동네 매출 비교' 기능…내달 타사 매장으로 확대 비바리퍼블리카의 결제 단말기·포스(POS) 설루션 자회사 토스플레이스는 소상공인의 인공지능 전환(AX)을 돕는 매장 데이터 분석 서비스 '토스포스 AI...",
+      "pubDate": "2026-11-30T00:46:00+00:00",
+      "category": "토스페이",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "토스플레이스, AI로 소상공인 매장 운영 전략 지원",
+      "link": "https://www.viva100.com/article/20261130500138",
+      "originallink": "https://www.viva100.com/article/20261130500138",
+      "description": "토스플레이스가 소상공인 인공지능 전환을 지원한다. 매출 변화는 물론 유사 매장 데이터도 분석해 제공한다. 결제 단말기 설치 가맹점이 50만곳을 넘어선 가운데, 결제 입프라 공급에서 데이터 기반 매장 운영...",
+      "pubDate": "2026-11-30T00:30:00+00:00",
+      "category": "토스페이",
+      "source": "브릿지경제"
+    },
+    {
+      "title": "토스플레이스, 가맹점에 주변 매장 매출 비교 AI 무료 제공",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=567398",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=567398",
+      "description": "|중앙이코노미뉴스 정재혁 기자|토스플레이스는 30일 토스 포스 결제 데이터를 AI로 분석해 매장 운영을 돕는 '토스포스 AI'를 정식 출시했다고 밝혔다. [사진=토스플레이스] 토스플레이스는 30일 토스 포스 결제 데이터를...",
+      "pubDate": "2026-11-30T00:20:00+00:00",
+      "category": "토스페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "'우리 가게 매출 분석해주는 AI'…토스플레이스, '토스포스 AI' 출시",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=303883",
+      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=303883",
+      "description": "토스플레이스는 소상공인의 인공지능(AI) 전환을 지원하기 위한 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다고 30일 밝혔다. 토스포스 AI는 두 달간의 시범운영을 거쳐 정식 출시된 서비스로 토스 포스(POS)를...",
+      "pubDate": "2026-11-30T00:16:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜포스트"
+    },
+    {
+      "title": "\"지역별 인기 메뉴·가격을 한눈에\"…토스플레이스, '토스포스 AI' 출시",
+      "link": "https://n.news.naver.com/mnews/article/421/0009316782?sid=101",
+      "originallink": "https://www.news1.kr/finance/bank/6369912",
+      "description": "비바리퍼블리카(토스)의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스는 소상공인의 인공지능(AI) 전환(AX)을 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다고 30일 밝혔다. 토스포스 AI는 두 달간의...",
+      "pubDate": "2026-11-30T00:14:00+00:00",
+      "category": "토스페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "증평군, 고향사랑기부 연말 이벤트…100명 추첨 네이버페이 2만 원 증정",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3766834",
+      "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3766834",
+      "description": "이 기간 증평군에 10만 원 이상을 기부하면 추첨을 거쳐 100명에게 2만 원 상당의 네이버페이를 제공한다. 기부하면 별도로 신청하지 않아도 자동으로 응모된다. 당첨자는 무작위 추첨으로 정하며, 12월 16일 이후...",
+      "pubDate": "2026-11-30T00:02:00+00:00",
+      "category": "네이버페이",
+      "source": "국제뉴스"
+    },
+    {
+      "title": "토스플레이스, '토스포스 AI' 출시…소상공인 AX 지원",
+      "link": "https://www.ajunews.com/view/20261130084231691",
+      "originallink": "https://www.ajunews.com/view/20261130084231691",
+      "description": "카페·음식점 점주에 매출 분석 무료 제공 매출 비교…지역 인기 메뉴·가격도 확인 아주경제=김윤섭 기자 angks678@ajunews.com 토스플레이스 토스포스 AI. [사진=토스플레이스] 토스의 결제 솔루션 자회사 토스플레이스가...",
+      "pubDate": "2026-11-30T00:02:00+00:00",
+      "category": "토스페이",
+      "source": "아주경제"
+    },
+    {
+      "title": "토스플레이스, 소상공인 매장 분석 '토스포스 AI' 출시",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370813",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=370813",
+      "description": "토스플레이스가 소상공인의 AI 전환(AX)을 돕는 매장 데이터 분석 서비스를 내놨다. 비바리퍼블리카의 결제 단말기·포스(POS) 솔루션 자회사 토스플레이스는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다고 30일...",
+      "pubDate": "2026-11-30T00:00:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "카카오페이 '2026 LONG RUN' 성료…소상공인에 20억원 전달",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888398",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888398",
+      "description": "지난 28일 경기 하남시 하남미사경정공원에서 진행된 '2026 LONG RUN' 오프라인 대회에서 션(가운데 왼쪽)과 카카오페이 신원근 대표(가운데 오른쪽)가 참가자들과 기념촬영을 진행하고 있다.카카오페이 제공. | 서울...",
+      "pubDate": "2026-11-29T23:20:00+00:00",
+      "category": "카카오페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "감으로 버티던 동네 장사에 데이터 나침반 달았다…토스플레이스, 매장...",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95906",
+      "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95906",
+      "description": "비바리퍼블리카의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스는 소상공인의 AI 전환(AX)을 뒷받침하는 매장 데이터 분석 서비스 '토스포스 AI'를 정식 출시했다고 30일 밝혔다. 두 달간의 시범운영을 거쳐...",
+      "pubDate": "2026-11-29T23:10:00+00:00",
+      "category": "토스페이",
+      "source": "더페어"
+    },
+    {
+      "title": "결제액 26조 네이버페이, 대출 심사로 금융 영토 확장",
+      "link": "https://www.cstimes.com/news/articleView.html?idxno=729787",
+      "originallink": "https://www.cstimes.com/news/articleView.html?idxno=729787",
+      "description": "컨슈머타임스=김하은 기자 | 네이버페이가 3분기 결제액 26조원을 넘어선 데 이어 대출 심사 시장으로 사업 영역을 넓혔다. 케이뱅크·웰컴저축은행과 손잡고 결제·쇼핑 이력과 소상공인 매출 등 플랫폼 데이터를...",
+      "pubDate": "2026-11-29T22:52:00+00:00",
+      "category": "네이버페이",
+      "source": "컨슈머타임스(Consumertimes)"
+    },
+    {
+      "title": "네이버페이, 케이뱅크·웰컴저축은행과 'Npay 스코어' 대출 출시",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=153472",
+      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=153472",
+      "description": "네이버페이가 케이뱅크, 웰컴저축은행과 'Npay 스코어'를 이용한 신용대출 상품을 출시했다. 사진=네이버페이  네이버페이(이하 Npay)가 대안신용평가모형 'Npay 스코어'를 활용한 신용대출 상품을 케이뱅크...",
+      "pubDate": "2026-11-29T22:26:00+00:00",
+      "category": "네이버페이",
+      "source": "비즈월드뉴스"
+    },
+    {
+      "title": "18년 만에 풀리는 '페이머니' 규제…고액결제 시장 넘본다",
+      "link": "https://n.news.naver.com/mnews/article/119/0003160707?sid=101",
+      "originallink": "https://www.dailian.co.kr/news/view/1720599/?sc=Naver",
+      "description": "네이버페이 머니와 카카오페이머니, 토스머니 등 이용자가 미리 돈을 충전해 결제나 송금에 사용하는 지급수단이 대상이다. 업계에서는 모바일 결제가 활성화되기 이전인 2008년에 마련된 한도 규제가 물가 상승과 소비...",
+      "pubDate": "2026-11-29T22:03:00+00:00",
+      "category": "간편결제",
+      "source": "데일리안"
+    },
+    {
+      "title": "[종목 브리핑] 케이뱅크, Npay 스코어 사업자대출 출시",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=413546",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=413546",
+      "description": "케이뱅크(279570)가 지난 27일 네이버페이의 대안신용평가모형 ‘Npay 스코어’를 적용한 개인사업자 신용대출 ‘Npay 사장님 신용대출’을 출시했다. 상품 한도는 최대 3억원이다. 네이버파이낸셜의 발표에 따르면...",
+      "pubDate": "2026-11-29T17:04:00+00:00",
+      "category": "네이버페이",
+      "source": "vegannews"
+    },
+    {
+      "title": "카카오페이, 35만여명 참여 기부 마라톤…소상공인에 20억원 지원",
+      "link": "https://www.businessplus.kr/news/articleView.html?idxno=120676",
+      "originallink": "https://www.businessplus.kr/news/articleView.html?idxno=120676",
+      "description": "/ 사진=카카오페이 카카오페이가 온·오프라인 기부 마라톤을 통해 조성한 20억원을 소상공인 지원을 위해 기부했다. 올해 대회에는 지난해보다 약 9만명 많은 35만여명이 참여했다. 카카오페이는 지난 28일 경기...",
+      "pubDate": "2026-11-29T14:06:00+00:00",
+      "category": "카카오페이",
+      "source": "비즈니스플러스"
+    },
+    {
+      "title": "카카오페이, '2026 LONG RUN' 성료… 35만명 참여·20억원 기부",
+      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45770",
+      "originallink": "https://www.s-journal.co.kr/news/articleView.html?idxno=45770",
+      "description": "카카오페이(대표 신원근)는 가수 션의 유튜브 채널 '션과 함께'와 공동 개최한 온·오프라인 기부 마라톤 캠페인 '2026 LONG RUN'을 성황리에 마무리했다고 밝혔다. 이번 행사에는 총 35만5249명이 참여해 단일 러닝...",
+      "pubDate": "2026-11-29T10:08:00+00:00",
+      "category": "카카오페이",
+      "source": "S저널"
+    },
+    {
+      "title": "카카오페이, 기부 마라톤 세계 신기록...소상공인에 20억 기부",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370799",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=370799",
+      "description": "카카오페이가 일상 속 걷기와 달리기를 통해 조성한 기부금 20억원을 소상공인 지원에 활용한다. 카카오페이는 가수 션의 유튜브 채널 '션과 함께'와 진행한 기부 마라톤 캠페인 '2026 롱런'을 마무리하고...",
+      "pubDate": "2026-11-29T08:14:00+00:00",
+      "category": "카카오페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "[기업ESG] NH농협금융, 치매·고령자 안전망 강화…카카오페이, 기부 마...",
+      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2395857",
+      "originallink": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2395857",
+      "description": "29일 관련 업계에 따르면 NH농협금융은 치매·고령 고객을 위한 금융·돌봄 서비스를 강화하고 카카오페이는 기부 마라톤을 통해 소상공인 지원금 20억 원을 마련했다. 하나금융그룹은 지역사회 봉사활동 공로로...",
+      "pubDate": "2026-11-29T08:02:00+00:00",
+      "category": "카카오페이",
+      "source": "웹이코노미"
+    },
+    {
+      "title": "카카오페이, '롱런' 세계 기록 경신…526억 걸음 모아 20억 기부",
+      "link": "https://n.news.naver.com/mnews/article/003/0014351767?sid=101",
+      "originallink": "https://www.newsis.com/view/NISX20261129_0003887719",
+      "description": "카카오페이가 가수 션과 공동으로 진행한 기부 마라톤 캠페인 '2026 롱런(LONG RUN)'을 통해 소상공인 지원 기금 20억원을 조성했다. 온·오프라인 행사에 총 35만여명이 참여하면서 단일 러닝 이벤트 최다 참가자 세계...",
+      "pubDate": "2026-11-29T07:20:00+00:00",
+      "category": "카카오페이",
+      "source": "뉴시스"
+    },
+    {
+      "title": "11월 29일 카카오페이 퀴즈타임 정답…메디힐 토너 패드 몇 년 연속 1위...",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=413300",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=413300",
+      "description": "올리브영 어워즈 패드 부문 빈칸 문항 29일 카카오페이 퀴즈타임은 메디힐 토너 패드가 올리브영 어워즈 패드 부문에서 몇 년 연속 1위를 했는지 물었다. 빈칸에 들어갈 정답은 ‘3년’이다. ◆ 올리브영 행사 안내에도...",
+      "pubDate": "2026-11-29T07:06:00+00:00",
+      "category": "카카오페이",
+      "source": "vegannews"
+    },
+    {
+      "title": "[금융레이더] 카카오페이",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611291546319380103",
+      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611291546319380103",
+      "description": "◆카카오페이 ‘2026 LONG RUN’ 35만명 참여…소상공인 기부금 20억원 전달 카카오페이는 29일 가수 션의 유튜브 채널 ‘션과 함께’와 진행한 온·오프라인 연계 기부 마라톤 ‘2026 LONG RUN’을 마무리하고...",
+      "pubDate": "2026-11-29T07:00:00+00:00",
+      "category": "카카오페이",
+      "source": "대한경제"
+    },
+    {
+      "title": "카카오페이, 기부 마라톤 ‘롱런’ 성료…526억 걸음 모아 20억원 기부",
+      "link": "https://n.news.naver.com/mnews/article/119/0003160661?sid=101",
+      "originallink": "https://www.dailian.co.kr/news/view/1720976/?sc=Naver",
+      "description": "카카오페이가 일상 속 걷기와 달리기를 통해 조성한 기부금 20억원을 소상공인 지원에 투입한다. 카카오페이는 가수 션의 유튜브 채널 ‘션과 함께’와 진행한 기부 마라톤 캠페인 ‘2026 LONG RUN’을 마무리하고...",
+      "pubDate": "2026-11-29T06:45:00+00:00",
+      "category": "카카오페이",
+      "source": "데일리안"
+    },
+    {
+      "title": "카카오페이, 기부 마라톤 세계 최다 참가…소상공인에 20억 기부",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=567353",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=567353",
+      "description": "|중앙이코노미뉴스 정재혁 기자|지난 28일 경기 하남 미사경정공원에서 열린 '2026 LONG RUN' 오프라인 대회에서 신원근 카카오페이 대표(왼쪽)와 가수 션(가운데)이 이원태 함께일하는재단 사무국장에게 소상공인 기부금...",
+      "pubDate": "2026-11-29T05:38:00+00:00",
+      "category": "카카오페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "카카오페이, 마라톤 캠페인후 소상공인에 20억 원 전달…10월 '기부' 관...",
+      "link": "https://www.thebigdata.co.kr/view.php?ud=202611291408201951d0a8833aad_23",
+      "originallink": "https://www.thebigdata.co.kr/view.php?ud=202611291408201951d0a8833aad_23",
+      "description": "카카오페이가 가수 션과 함께 진행한 소상공인 지원 기부 마라톤 캠페인에 35만명 이상이 참여하면서 총 20억원의 기부금이 조성됐다. 카카오페이는 가수 션의 유튜브 채널 ‘션과 함께’와 공동으로 개최한 온...",
+      "pubDate": "2026-11-29T05:14:00+00:00",
+      "category": "카카오페이",
+      "source": "빅데이터뉴스"
+    },
+    {
+      "title": "35만명 뛴 카카오페이 ‘롱런’ 세계 최다 신기록…20억 기부",
+      "link": "https://n.news.naver.com/mnews/article/011/0004687271?sid=101",
+      "originallink": "https://www.sedaily.com/article/20120244?ref=naver",
+      "description": "카카오페이의 기부 마라톤에 35만여 명이 참여하며 세계 최다 참가자 기록을 세웠다. 세계 기록 달성과 연계한 기부금 등 총 20억 원이 소상공인 지원에 활용될 예정이다. 카카오페이는 가수 션의 유튜브 채널 ‘션과...",
+      "pubDate": "2026-11-29T04:48:00+00:00",
+      "category": "카카오페이",
+      "source": "서울경제"
+    },
+    {
+      "title": "카카오페이, 526억 걸음에 담은 상생···소상공인에 20억 기부",
+      "link": "https://n.news.naver.com/mnews/article/014/0005611180?sid=101",
+      "originallink": "https://www.fnnews.com/news/202611291013368656",
+      "description": "카카오페이가 한달 간 진행한 온라인 마라톤 캠페인과 마지막 오프라인 대회를 통해 기부금 20억원을 마련해 소상공인들에게 전달했다. 29일 카카오페이에 따르면 지난 28일 오프라인 마라톤 대회를 끝으로 앞서 한달...",
+      "pubDate": "2026-11-29T04:36:00+00:00",
+      "category": "카카오페이",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "title": "카카오페이, 35만명 달리자 기부금도 늘었다…소상공인에 20억원",
+      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088882",
+      "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088882",
+      "description": "카카오페이는 가수 션과 진행한 기부 마라톤 캠페인 참가자가 역대 최다를 기록하면서 소상공인 지원 규모를 확대했다. 당초 최대 15억원을 기부할 계획이었지만 참가자 증가에 따라 세계 신기록 경신을 추가 기부...",
+      "pubDate": "2026-11-29T03:56:00+00:00",
+      "category": "카카오페이",
+      "source": "신아일보"
+    },
+    {
+      "title": "카카오페이 신사업 속도 늦춰지자 다날·헥토파이낸셜 결제 인프라 주목",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509282",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509282",
+      "description": "카카오페이의 차세대 성장동력으로 기대를 모았던 스테이블코인 사업이 본격적인 실적 기여까지 상당한 시간이 걸릴 것으로 전망되면서 투자자들의 기대치 조정이 불가피해졌다. 신한투자증권은 최근 보고서에서 사업화...",
+      "pubDate": "2026-11-29T03:56:00+00:00",
+      "category": "카카오페이",
+      "source": "핀포인트뉴스"
+    },
+    {
       "title": "\"한일 입국심사 줄이고 간편결제 장벽 낮추자\" 경제계, 양국 국회에 첫...",
       "link": "https://n.news.naver.com/mnews/article/014/0005611150?sid=104",
       "originallink": "https://www.fnnews.com/news/202611291231470468",
@@ -2131,7 +2500,7 @@
       "description": "관람객은 토스플레이스의 올인원 결제 단말기 '토스 프론트'에 설치된 '토스철학관'에서 얼굴을 비춰 간단한 관상과 돈과의 궁합을 볼 수 있다. 인식한 얼굴 정보는 저장하지 않으며, 참여자에게는 기념품과 함께...",
       "pubDate": "2026-11-25T02:24:00+00:00",
       "category": "토스페이",
-      "source": "더밸류뉴스"
+      "source": "thevaluenews"
     },
     {
       "title": "토스, '코리아 핀테크 위크 2026' 참가…생활금융 서비스 선보여",
@@ -3175,7 +3544,7 @@
       "description": "네이버페이가 단국대학교 죽전·천안캠퍼스 도서관 출입 게이트에 얼굴 인증 서비스 페이스사인(Facesign)을 적용했다. 카카오페이가 ‘굿딜’에 스타벅스를 입점시켜 조건 없이 매일 3% 상시 할인을 제공한다. 또 DSRV가...",
       "pubDate": "2026-11-24T02:00:00+00:00",
       "category": "네이버페이",
-      "source": "더밸류뉴스"
+      "source": "thevaluenews"
     },
     {
       "title": "담양군, 고향사랑기부 10만 원에 네이버페이 2만 원 더 준다",
@@ -4525,7 +4894,7 @@
       "description": "또 네이버페이가 대한안경사협회와 업무협약을 체결하고 기업 전용 복지몰 ‘N페이 복지마켓’을 열었다. ◆ 삼성생명, ‘청년희망터’ 5기 성과공유회 개최…5주년 성과 결산 삼성생명(대표이사 사장 홍원학)이 서울...",
       "pubDate": "2026-11-20T07:44:00+00:00",
       "category": "네이버페이",
-      "source": "더밸류뉴스"
+      "source": "thevaluenews"
     },
     {
       "title": "[진단] 애플페이 확산에 해외 수수료 부담… 한국형 결제 규격 논의 필...",
@@ -6001,7 +6370,7 @@
       "description": "토스플레이스가 식자재·마케팅 비용을 덜어주는 ‘사장님 쿠폰팩’을 선보였고, 또 JT저축은행은 JT친애저축은행과 함께 지역 아동센터 2곳의 학습환경 개선을 위한 인테리어를 후원했다. ◆ NH농협금융, 스포츠단...",
       "pubDate": "2026-11-18T07:44:00+00:00",
       "category": "토스페이",
-      "source": "더밸류뉴스"
+      "source": "thevaluenews"
     },
     {
       "title": "'애플페이' 결제 편의성 뒤 '1조원 수수료 부메랑'…카드사·영세 가맹점...",
@@ -7117,7 +7486,7 @@
       "description": "또 네이버페이는 ‘K-베이커리 페스티벌’ 공식 스폰서로 참여해 ‘페이스사인’ 기반 입장과 결제 서비스를 제공한다. ◆ 두나무, 금융 AI 학술대회 ‘ICAIF 2026’ 논문 3편 채택 두나무(대표 오경석)가 세계적인 금융...",
       "pubDate": "2026-11-17T04:44:00+00:00",
       "category": "네이버페이",
-      "source": "더밸류뉴스"
+      "source": "thevaluenews"
     },
     {
       "title": "[초점] 카카오뱅크, 은행권 최초 애플페이 도입…삼성페이 유료화로 번...",
@@ -7810,7 +8179,7 @@
       "description": "카카오페이가 기부 마라톤 캠페인 ‘2026 롱런(2026 LONG RUN)’에서 누적 300억 걸음을 돌파해 기부금 10억 원을 확정했다. 또 NHN KCP는 스테이블코인 토론회에서 가맹점 결제·정산 인프라 활용 방향을 제시했다. ◆ 두나무...",
       "pubDate": "2026-11-16T08:04:00+00:00",
       "category": "카카오페이",
-      "source": "더밸류뉴스"
+      "source": "thevaluenews"
     },
     {
       "title": "애플페이, 카카오뱅크 합류로 국내 시장 확대...삼성페이와 경쟁 본격화",
@@ -10546,7 +10915,7 @@
       "description": "박 대표는 캠페인 다음 참여자로 조창현 현대카드 대표와 신원근 카카오페이 대표를 지목했다. ◆ 티머니, ‘모두의카드’ 편의점 판매 개시…구매 접근성 확대 티머니(대표이사 최문근)가 ‘모두의카드(기후동행패스)...",
       "pubDate": "2026-11-09T07:54:00+00:00",
       "category": "네이버페이",
-      "source": "더밸류뉴스"
+      "source": "thevaluenews"
     },
     {
       "title": "[더밸류 브리핑] 오늘의 금융계 소식…하나은행·토스",
@@ -10555,7 +10924,7 @@
       "description": "발표에는 토스·토스뱅크·토스증권·토스플레이스·토스인컴·토스모바일 등 6개 계열사의 보안 전문가가 참여했다. 3개 트랙에서 총 21개 세션이 열렸으며 AI 기반 보안관제와 위협 탐지, 제로트러스트 기반 접근 통제...",
       "pubDate": "2026-11-09T07:54:00+00:00",
       "category": "토스페이",
-      "source": "더밸류뉴스"
+      "source": "thevaluenews"
     },
     {
       "title": "애플페이 도입 확산 조짐…카드사 수수료 부담 커질까",
@@ -11113,7 +11482,7 @@
       "description": "네이버페이는 제주 서귀포중심상가의 디지털 전환을 지원하며 지역 상권 활성화에 나선다. 신용보증기금은 성장 잠재력이 높은 혁신스타트업 4개사를 선정하고 금융·비금융 지원을 제공한다. ◆ KB국민카드, ‘KB...",
       "pubDate": "2026-11-06T02:20:00+00:00",
       "category": "네이버페이",
-      "source": "더밸류뉴스"
+      "source": "thevaluenews"
     },
     {
       "title": "인피니소프트, QR코드 기반 캐디피 카드결제 서비스 출시",
@@ -11437,7 +11806,7 @@
       "description": "카카오페이가 소상공인의 날을 맞아 소상공인 브랜드의 온라인 판로 확대를 위한 특별 기획전을 개최한다. 신용보증기금은 청년창업 기업의 금융비용 부담을 낮추기 위한 우대보증을 공급하고, 5개 공공기관과 내부통제...",
       "pubDate": "2026-11-05T05:44:00+00:00",
       "category": "카카오페이",
-      "source": "더밸류뉴스"
+      "source": "thevaluenews"
     },
     {
       "title": "교촌치킨, 앱에서 삼성월렛 결제 고객에 최대 6.5% 적립",
@@ -12445,7 +12814,7 @@
       "description": "토스플레이스는 서울 성수동 빵 축제에서 얼굴 인식 결제 서비스 페이스페이를 선보이고 인근 가맹점까지 할인 행사를 확대했다. 또 두나무의 투자 정보 플랫폼 증권플러스는 증권가 실적 전망과 주가 움직임을...",
       "pubDate": "2026-11-03T07:54:00+00:00",
       "category": "토스페이",
-      "source": "더밸류뉴스"
+      "source": "thevaluenews"
     },
     {
       "title": "토스플레이스, 네이버 공정위 신고…“포스 연동 배제는 부당한 차별”",
@@ -13021,7 +13390,7 @@
       "description": "교보SBI저축은행이 사명 변경을 통해 새로운 출발을 알리고, 카카오페이는 인터넷전문은행의 개인사업자 대출 상품을 추가해 대출비교 서비스 범위를 확대한다. 신용보증기금은 한국개발연구원(KDI)과 협력해 교육·홍보...",
       "pubDate": "2026-11-02T08:04:00+00:00",
       "category": "카카오페이",
-      "source": "더밸류뉴스"
+      "source": "thevaluenews"
     },
     {
       "title": "카카오페이, 인터넷은행 3사 개인사업자 대출 한눈에 비교 가능해진다",
@@ -13346,133 +13715,7 @@
       "pubDate": "2026-10-31T09:28:00+00:00",
       "category": "간편결제",
       "source": "에너지경제"
-    },
-    {
-      "title": "“카드로 결제하면 하수, 고수는 얼굴로” 토스 vs. 네이버 뭐가 더 이득...",
-      "link": "https://n.news.naver.com/mnews/article/016/0002716970?sid=101",
-      "originallink": "https://biz.heraldcorp.com/article/10920824?ref=naver",
-      "description": "그런데 여기저기 홍보 포스터가 붙어 있고 주변에서도 적립 혜택이 좋다고 하니 한번 써봤죠.” 김미영(58) 씨는 최근 네이버페이의 얼굴결제 서비스 ‘페이스사인’에 등록했다. 결제금액의 10%나 포인트로 돌려받고...",
-      "pubDate": "2026-10-31T03:10:00+00:00",
-      "category": "토스페이",
-      "source": "헤럴드경제"
-    },
-    {
-      "title": "[돈MORE]머니 전쟁 붙은 간편결제…어떤 '페이' 쓸까",
-      "link": "https://n.news.naver.com/mnews/article/648/0000052141?sid=101",
-      "originallink": "https://news.bizwatch.co.kr/article/finance/2026/10/30/0042",
-      "description": "네이버페이가 얼굴 결제에 10% 적립을 내걸자 토스는 20%로 응수했습니다. 삼성월렛머니 기자간담회에서는 직접 경쟁사와 적립률을 비교한 표를 내걸기도 했습니다. 한 업계 관계자는 \"다들 전쟁 중\"이라고 합니다....",
-      "pubDate": "2026-10-31T03:00:00+00:00",
-      "category": "간편결제",
-      "source": "bizwatch"
-    },
-    {
-      "title": "“얼굴만 대면 10%·20% 적립”…네이버페이·토스 ‘쩐의 전쟁’",
-      "link": "https://n.news.naver.com/mnews/article/119/0003149634?sid=101",
-      "originallink": "https://www.dailian.co.kr/news/view/1708842/?sc=Naver",
-      "description": "네이버페이와 토스가 얼굴인식 결제에 10~20%의 파격적인 적립 혜택을 내걸고 오프라인 결제시장 공략에 속도를 내고 있다. 후발주자인 네이버페이가 모든 페이스사인 이용자에게 10%를 돌려주고 광고 캠페인까지...",
-      "pubDate": "2026-10-30T22:01:00+00:00",
-      "category": "네이버페이",
-      "source": "데일리안"
-    },
-    {
-      "title": "日 페이페이 부정송금 '의혹'…韓 간편결제는 안전한가",
-      "link": "https://www.kpinews.kr/newsView/1065575576977661",
-      "originallink": "https://www.kpinews.kr/newsView/1065575576977661",
-      "description": "네이버페이와 카카오·토스페이 등 한국 간편결제 서비스는 안전할까. 일본 IT미디어뉴스는 지난 8월 무렵부터 페이페이에서 부정송금 피해 의혹이 여럿 나왔다고 지난 29일 보도했다. ▲ 의심스러운 사이트나 링크를...",
-      "pubDate": "2026-10-30T08:25:00+00:00",
-      "category": "간편결제",
-      "source": "kpinews"
-    },
-    {
-      "title": "얼굴로 결제하고 리뷰까지…식당 계산대 바꾼 ‘네이버페이 커넥트’",
-      "link": "https://www.kukinews.com/article/view/kuk202610300142",
-      "originallink": "https://www.kukinews.com/article/view/kuk202610300142",
-      "description": "30일 서울 성수동 규엔당 성수본점에서 네이버페이의 오프라인 통합 단말기 ‘Npay 커넥트’를 이용해 페이스사인 결제를 체험했다. 얼굴을 인식하는 데 걸린 시간은 약 3초 남짓이었다. Npay 커넥트는 QR결제와 삼성페이...",
-      "pubDate": "2026-10-30T08:18:00+00:00",
-      "category": "네이버페이",
-      "source": "kukinews"
-    },
-    {
-      "title": "성영수 하나카드 대표, AI·스테이블코인 앞세워 미래결제 시장 공략 [카...",
-      "link": "https://www.fntimes.com/html/view.php?ud=2026103015552524859efc5ce4ae_18",
-      "originallink": "https://www.fntimes.com/html/view.php?ud=2026103015552524859efc5ce4ae_18",
-      "description": "소비자가 카드 앱을 실행하거나 비밀번호, 간편결제 인증번호 등을 직접 입력해야 했다면, AI 에이전트 결제는 대화형 인터페이스나 AI 추천을 통해 이러한 절차를 줄일 수 있다. 결제 시점에 적용 가능한 혜택을 자동으로...",
-      "pubDate": "2026-10-30T08:18:00+00:00",
-      "category": "간편결제",
-      "source": "한국금융신문"
-    },
-    {
-      "title": "정태영 현대카드 대표, 코스트코·애플페이 등 'Lock-in' 전략 통했다",
-      "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=257715",
-      "originallink": "https://www.insightkorea.co.kr/news/articleView.html?idxno=257715",
-      "description": "코스트코 등 PLCC로 고객을 확보하고 프리미엄 카드로 고액 이용 고객을 공략하는 한편, 애플페이로 결제... 대한항공과 네이버 등 다른 PLCC도 고객의 소비 목적이 뚜렷한 브랜드와 결제를 연결한다는 점에서 같은...",
-      "pubDate": "2026-10-30T08:10:00+00:00",
-      "category": "애플페이",
-      "source": "인사이트코리아"
-    },
-    {
-      "title": "케이크가 100원…뚜레쥬르, 토스페이 도입 기념",
-      "link": "https://www.g-enews.com/view.php?ud=202610301628156454740eacf404_1",
-      "originallink": "https://www.g-enews.com/view.php?ud=202610301628156454740eacf404_1",
-      "description": "뚜레쥬르는 지난 20일 토스의 간편결제 서비스 토스페이를 도입했다고 30일 밝혔다. ​ 이를 기념해 다음 달 2일 ‘토스페이 케이크’를 선보인다. ​ 신제품은 마스카포네 생크림에 초코볼과 쿠키앤크림 샌드를 더한...",
-      "pubDate": "2026-10-30T07:30:00+00:00",
-      "category": "토스페이",
-      "source": "글로벌이코노믹"
-    },
-    {
-      "title": "[더밸류 브리핑] 오늘의 보험계 소식…삼성생명·교보생명·카카오페이...",
-      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=202840",
-      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=202840",
-      "description": "또 카카오페이손해보험은 반려견 동반 행사에서 펫보험 체험과 상담 프로그램을 운영한다. ◆ 삼성생명, 11월 다이렉트 보험 이벤트…3회차 납입·정상 유지 시 경품 삼성생명은 11월 1일부터 30일까지 삼성생명...",
-      "pubDate": "2026-10-30T06:50:00+00:00",
-      "category": "카카오페이",
-      "source": "더밸류뉴스"
-    },
-    {
-      "title": "뚜레쥬르, 토스페이 도입 기념 케이크 출시…100원 구매 이벤트 진행",
-      "link": "https://www.news2day.co.kr/article/20261030500218",
-      "originallink": "https://www.news2day.co.kr/article/20261030500218",
-      "description": "30일 CJ푸드빌에 따르면 뚜레쥬르는 지난 20일 비바리퍼블리카가 운영하는 간편결제 서비스 토스페이를 도입했다. 이를 기념해 다음 달 2일 신제품 '토스페이 케이크'를 선보인다. 토스페이 케이크는 초코볼이 들어간...",
-      "pubDate": "2026-10-30T05:08:00+00:00",
-      "category": "토스페이",
-      "source": "뉴스투데이"
-    },
-    {
-      "title": "결제 '국경' 사라진다…여행객 간편결제 확장",
-      "link": "https://www.asiatime.co.kr/article/20261029500283",
-      "originallink": "https://www.asiatime.co.kr/article/20261029500283",
-      "description": "카드사들이 간편결제 서비스를 확대해 환전이나 별도의 카드 발급 없이도 결제가 가능해지면서다. 카드사들이 간편결제 서비스를 확대하면서 국내외 여행객들의 결제 편의성이 개선되고 있다. (사진=챗GPT) 30일...",
-      "pubDate": "2026-10-30T05:02:00+00:00",
-      "category": "간편결제",
-      "source": "아시아타임즈"
-    },
-    {
-      "title": "뚜레쥬르, 토스페이 도입…\"앱 선착순 '토스페이 케이크' 100원 판매\"",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=500059",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=500059",
-      "description": "CJ푸드빌이 운영하는 뚜레쥬르는 지난 20일 비바리퍼블리카가 운영하는 토스의 간편결제 서비스 토스페이를 도입하고 이를 기념한 신제품과 할인 행사를 마련했다고 30일 밝혔다. 사측에 따르면 먼저 선보이는 제품은...",
-      "pubDate": "2026-10-30T04:58:00+00:00",
-      "category": "토스페이",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "뚜레쥬르, '토스페이 케이크' 출시·할인 행사",
-      "link": "http://www.breaknews.com/1247146",
-      "originallink": "http://www.breaknews.com/1247146",
-      "description": "CJ푸드빌이 운영하는 뚜레쥬르가 지난 20일 토스의 간편결제 서비스 토스페이를 도입한 것을 기념해 신제품 출시와 프로모션을 진행한다고 30일 밝혔다. 뚜레쥬르는...",
-      "pubDate": "2026-10-30T04:28:00+00:00",
-      "category": "토스페이",
-      "source": "브레이크뉴스"
-    },
-    {
-      "title": "삼성생명, 11월 다이렉트 보험 가입 이벤트…네이버페이·모니머니 지급",
-      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=44946",
-      "originallink": "https://www.s-journal.co.kr/news/articleView.html?idxno=44946",
-      "description": "이벤트 페이지에서 확인할 수 있다. 보험 가입 전에는 상품설명서와 약관, 이벤트 유의사항을 확인해야 하며, 상담은 삼성생명 다이렉트 고객센터와 카카오톡 상담을 통해 이용할 수 있다. 한편 삼성생명은 퇴직연금...",
-      "pubDate": "2026-10-30T04:20:00+00:00",
-      "category": "네이버페이",
-      "source": "S저널"
     }
   ],
-  "lastFetch": "2026-11-29T03:42:30.364113+00:00"
+  "lastFetch": "2026-11-30T04:11:36.525375+00:00"
 }
