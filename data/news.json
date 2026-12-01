@@ -1,6 +1,726 @@
 {
   "articles": [
     {
+      "title": "넷마블, 카카오그룹과 맞손…스테이블코인 게임 결제 서비스 개발 추진",
+      "link": "https://www.sentv.co.kr/article/view/sentv202612010289",
+      "originallink": "https://www.sentv.co.kr/article/view/sentv202612010289",
+      "description": "넷마블은 카카오·카카오뱅크·카카오페이와 원화 스테이블코인 기반 게임 결제 생태계 조성을 위한 전략적 업무협약(MOU)을 체결했다고 1일 밝혔다. 이번 협약에 따라 양측은 원화 스테이블코인 발행·유통 체계 마련, 게임...",
+      "pubDate": "2026-12-01T11:08:00+00:00",
+      "category": "간편결제",
+      "source": "서울경제TV"
+    },
+    {
+      "title": "부산은행·토스플레이스, 사장님에게 크리스마스 선물...최대 8만원 캐시...",
+      "link": "https://www.ppss.kr/news/articleView.html?idxno=324155",
+      "originallink": "https://www.ppss.kr/news/articleView.html?idxno=324155",
+      "description": "BNK부산은행이 토스플레이스와 함께 개인사업자 대상 크리스마스 캐시백 이벤트를 진행한다고 1일 밝혔다. 이번 이벤트는 연말을 맞아 개인사업자의 금융거래 부담을 줄이고 가맹점 매출 대금 입금 계좌 신규 이용...",
+      "pubDate": "2026-12-01T10:09:00+00:00",
+      "category": "토스페이",
+      "source": "ㅍㅍㅅㅅ PPSS"
+    },
+    {
+      "title": "토스플레이스, '토스포스 AI' 서비스 선봬…소상공인 AX 지원",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=153826",
+      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=153826",
+      "description": "토스플레이스가 소상공인의 AX를 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다. 사진=토스플레이스  토스플레이스가 지난 11월 30일 소상공인의 AX(AI Transformation, 인공지능 전환)를 돕는 매장 데이터 분석...",
+      "pubDate": "2026-12-01T09:18:00+00:00",
+      "category": "토스페이",
+      "source": "비즈월드뉴스"
+    },
+    {
+      "title": "토스플레이스, '토스 키오스크' 출시",
+      "link": "https://www.betanews.net/article/view/beta202612010075",
+      "originallink": "https://www.betanews.net/article/view/beta202612010075",
+      "description": "토스의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스(대표 최재호)가 첫 자체 브랜드 키오스크인 ‘토스 키오스크’를 출시했다고 1일 밝혔다. 이로써 토스플레이스는 결제 단말기 ‘토스 프론트’, 포스...",
+      "pubDate": "2026-12-01T09:10:00+00:00",
+      "category": "토스페이",
+      "source": "베타뉴스"
+    },
+    {
+      "title": "토스플레이스, 자체 브랜드 키오스크 출시… 별도 장비 없이 얼굴결제 ...",
+      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180216.html",
+      "originallink": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180216.html",
+      "description": "송정현 기자 | 토스의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스는 첫 자체 브랜드 키오스크인 ‘토스 키오스크’를 출시했다고 1일 밝혔다. 토스 키오스크는 하드웨어 설계부터 소프트웨어까지...",
+      "pubDate": "2026-12-01T08:52:00+00:00",
+      "category": "토스페이",
+      "source": "dizzo"
+    },
+    {
+      "title": "금융권, 애플페이 도입 놓고 눈치게임 ‘치열’",
+      "link": "https://n.news.naver.com/mnews/article/011/0004688251?sid=101",
+      "originallink": "https://www.sedaily.com/article/20121414?ref=naver",
+      "description": "네이버페이도 6월 말 현재 단말기 설치 가맹점이 8만 곳을 넘은 것으로 집계됐다. 앞서 현대카드는 애플페이 출시를 전후한 2022~2023년 NFC 단말기 설치 지원에 약 43억 2500만 원을 투입했다. 카드사 입장에서는 애플페이...",
+      "pubDate": "2026-12-01T08:48:00+00:00",
+      "category": "애플페이",
+      "source": "서울경제"
+    },
+    {
+      "title": "토스플레이스, '토스 키오스크' 출시",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888925",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888925",
+      "description": "| 서울=한스경제 김종효 기자 | 토스의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스(대표 최재호)가 첫 자체 브랜드 키오스크 '토스 키오스크'를 출시했다고 12월 1일 밝혔다. 결제 단말기 '토스 프론트'와 포스...",
+      "pubDate": "2026-12-01T08:42:00+00:00",
+      "category": "토스페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "은행 과반에 핀테크 최대주주 허용…원화 스테이블코인 '51% 룰' 뜯어보니",
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=219191",
+      "originallink": "http://www.srtimes.kr/news/articleView.html?idxno=219191",
+      "description": "금융권에 따르면 KB금융은 토스와 NH농협은행·IBK기업은행·BNK금융·iM뱅크 등과, 신한금융은 네이버파이낸셜·삼성카드 등과 협력 방안을 논의하고 있는 것으로 전해졌다. 우리금융은 컨소시엄 참여를 통한 발행인 자격...",
+      "pubDate": "2026-12-01T08:38:00+00:00",
+      "category": "간편결제",
+      "source": "SR타임스"
+    },
+    {
+      "title": "'생태계' 네이버 vs '네트워크' 토스…박상진·이승건, 신용평가 영토 전...",
+      "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260202",
+      "originallink": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260202",
+      "description": "한국핀테크산업협회의 대환대출 중개수수료율 공시에 따르면 지난해 말 기준 저축은행이 네이버페이와 토스에 지급하는 평균 중개수수료율은 각각 0.82%, 1.30%로 시중은행(0.07~0.08%)보다 최대 19배가량 높았다. 저축은행의...",
+      "pubDate": "2026-12-01T08:08:00+00:00",
+      "category": "토스페이",
+      "source": "인사이트코리아"
+    },
+    {
+      "title": "BNK부산은행·토스플레이스, 개인사업자 대상 '크리스마스 캐시백 이벤...",
+      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028254",
+      "originallink": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028254",
+      "description": "| 내외경제TV=김민호 기자 | BNK부산은행은 토스플레이스와 함께 오는 24일까지 개인사업자를 대상으로 '사장님을 위한 크리스마스 캐시백 이벤트'를 실시한다고 1일 밝혔다. 이번 이벤트는 연말을 맞아 개인사업자...",
+      "pubDate": "2026-12-01T07:56:00+00:00",
+      "category": "토스페이",
+      "source": "내외경제TV"
+    },
+    {
+      "title": "BNK부산은행, 토스플레이스와 개인사업자 캐시백 이벤트",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304373",
+      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=304373",
+      "description": "BNK부산은행은 오는 24일까지 토스플레이스와 함께 개인사업자 고객을 대상으로 최대 8만원의 캐시백을 제공하는 '사장님을 위한 크리스마스 캐시백 이벤트'를 진행한다고 1일 밝혔다. 이벤트는 연말을 맞아 개인사업자의...",
+      "pubDate": "2026-12-01T07:56:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜포스트"
+    },
+    {
+      "title": "[부산소식]부산은행·토스플레이스, 캐시백 이벤트 등",
+      "link": "https://n.news.naver.com/mnews/article/003/0014356878?sid=102",
+      "originallink": "https://www.newsis.com/view/NISX20261201_0003891179",
+      "description": "BNK부산은행은 토스플레이스와 함께 오는 24일까지 '사장님을 위한 크리스마스 캐시백 이벤트'를 진행한다고 1일 밝혔다. 대상은 이 기간 토스플레이스의 결제 단말기인 '토스 프론트'를 최초로 구입·설치하고, 가맹점...",
+      "pubDate": "2026-12-01T07:51:00+00:00",
+      "category": "토스페이",
+      "source": "뉴시스"
+    },
+    {
+      "title": "BNK부산은행·토스플레이스, 개인사업자 대상 크리스마스 캐시백 이벤트",
+      "link": "https://www.pennmike.com/news/articleView.html?idxno=133262",
+      "originallink": "https://www.pennmike.com/news/articleView.html?idxno=133262",
+      "description": "BNK부산은행은 토스플레이스와 함께 개인사업자 고객을 대상으로 '사장님을 위한 크리스마스 캐시백 이벤트'를 오는 24일까지 실시한다고 1일 밝혔다. 이벤트 대상은 행사 기간 중 토스플레이스의 결제 단말기 '토스...",
+      "pubDate": "2026-12-01T07:50:00+00:00",
+      "category": "토스페이",
+      "source": "펜앤마이크"
+    },
+    {
+      "title": "BNK부산은행, 토스플레이스와 '사업자 캐시백 이벤트' 실시",
+      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026092",
+      "originallink": "https://www.cnbnews.com/news/articleView.html?idxno=1026092",
+      "description": "부산은행은 토스플레이스와 함께 '사장님을 위한 크리스마스 캐시백 이벤트'를 오는 24일까지 실시한다고 1일 밝혔다. 이번 이벤트는 연말을 맞아 개인사업자 고객의 금융거래 부담을 덜고, 가맹점 매출대금 입금계좌 신규...",
+      "pubDate": "2026-12-01T07:48:00+00:00",
+      "category": "토스페이",
+      "source": "CNB뉴스"
+    },
+    {
+      "title": "토스플레이스, 자체 브랜드 키오스크 출시",
+      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026103",
+      "originallink": "https://www.cnbnews.com/news/articleView.html?idxno=1026103",
+      "description": "토스의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스가 첫 자체 브랜드 키오스크인 '토스 키오스크'를 내놓았다고 1일 밝혔다. 이에 따라 토스플레이스는 결제 단말기 '토스 프론트', 포스 솔루션...",
+      "pubDate": "2026-12-01T07:46:00+00:00",
+      "category": "토스페이",
+      "source": "CNB뉴스"
+    },
+    {
+      "title": "토스플레이스, 첫 자체 브랜드 '토스 키오스크' 출시",
+      "link": "https://n.news.naver.com/mnews/article/119/0003161623?sid=101",
+      "originallink": "https://www.dailian.co.kr/news/view/1721896/?sc=Naver",
+      "description": "토스플레이스가 첫 자체 브랜드 키오스크를 선보인다. 카드결제, 간편결제부터 페이스페이까지 한 번에 이용할 수 있다. 1일 토스의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스는 첫 자체 브랜드 '토스...",
+      "pubDate": "2026-12-01T07:40:00+00:00",
+      "category": "토스페이",
+      "source": "데일리안"
+    },
+    {
+      "title": "토스플레이스, ‘토스 키오스크’로 페이스페이까지 한 번에",
+      "link": "http://www.segyebiz.com/newsView/20261201516031?OutUrl=naver",
+      "originallink": "http://www.segyebiz.com/newsView/20261201516031?OutUrl=naver",
+      "description": "토스플레이스 제공 토스플레이스가 첫 자체 브랜드 키오스크인 ‘토스 키오스크’를 출시했다고 1일 밝혔다. 이로써 토스플레이스는 카운터용 결제 단말기 ‘토스 프론트’, 포스 솔루션 ‘토스 포스’에 이어...",
+      "pubDate": "2026-12-01T07:38:00+00:00",
+      "category": "토스페이",
+      "source": "토스플레이스, ‘토스 키오스크’로 페이스페이까지 한 번에"
+    },
+    {
+      "title": "카카오페이, 3분기 웃었지만…'스테이블코인·증권' 두 가지 숙제 남았...",
+      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45856",
+      "originallink": "https://www.s-journal.co.kr/news/articleView.html?idxno=45856",
+      "description": "카카오페이가 결제 본업을 중심으로 성장세를 이어가고 있지만, 스테이블코인 사업 기대감과 증권 부문 수익성에 대한 불확실성이 주가 상승의 제한 요인으로 작용할 수 있다는 분석이 나왔다. 신한투자증권은 1일...",
+      "pubDate": "2026-12-01T07:36:00+00:00",
+      "category": "카카오페이",
+      "source": "S저널"
+    },
+    {
+      "title": "BNK부산은행, 토스플레이스와 손잡고 소상공인 연말 캐시백 지원",
+      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92962",
+      "originallink": "http://www.worktoday.co.kr/news/articleView.html?idxno=92962",
+      "description": "BNK부산은행이 토스플레이스와 함께 개인사업자 고객을 대상으로 '사장님을 위한 크리스마스 캐시백 이벤트'를 오는 24일까지 실시한다. 이미지=BNK부산은행 제공 BNK부산은행이 토스플레이스와 협력해 개인사업자의 금융...",
+      "pubDate": "2026-12-01T07:36:00+00:00",
+      "category": "토스페이",
+      "source": "워크투데이"
+    },
+    {
+      "title": "부산은행, 토스 결제 단말기 설치 개인사업자에 최대 8만 원 캐시백",
+      "link": "https://n.news.naver.com/mnews/article/421/0009320725?sid=102",
+      "originallink": "https://www.news1.kr/local/busan-gyeongnam/6372272",
+      "description": "BNK부산은행은 토스플레이스와 함께 개인사업자 고객을 대상으로 최대 8만 원의 캐시백을 제공하는 '사장님을 위한 크리스마스 캐시백 이벤트'를 오는 24일까지 진행한다고 1일 밝혔다. 이번 이벤트는 연말을 맞아...",
+      "pubDate": "2026-12-01T07:34:00+00:00",
+      "category": "토스페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "[더밸류 브리핑] 오늘의 금융계 소식...토스플레이스·토스증권·대산농...",
+      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203890",
+      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=203890",
+      "description": "토스플레이스가 첫 자체 브랜드 키오스크인 ‘토스 키오스크’를 출시했다. 토스증권이 서울시 교육복지 플랫폼 ‘서울런’과 함께 청소년 금융교육 프로그램을 진행했다. 또 대산농촌재단이 오는 12월 19일 서울 광화문...",
+      "pubDate": "2026-12-01T07:30:00+00:00",
+      "category": "토스페이",
+      "source": "더밸류뉴스"
+    },
+    {
+      "title": "토스플레이스, ‘토스 키오스크’ 출시…오프라인 결제 영토 확장",
+      "link": "https://www.ekn.kr/web/view.php?key=20261201026487233",
+      "originallink": "https://www.ekn.kr/web/view.php?key=20261201026487233",
+      "description": "토스의 결제 단말기·포스(POS) 솔루션 공급 자회사 토스플레이스가 첫 자체 브랜드 키오스크인 '토스 키오스크'를 출시했다고 1일 밝혔다. 이에 따라 토스플레이스는 결제 단말기 '토스 프론트', 포스 솔루션 '토스 포스'에...",
+      "pubDate": "2026-12-01T07:12:00+00:00",
+      "category": "토스페이",
+      "source": "에너지경제"
+    },
+    {
+      "title": "부산은행, 토스플레이스와 소상공인 캐시백 행사",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371018",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=371018",
+      "description": "BNK부산은행이 토스플레이스와 손잡고 결제 단말기를 새로 설치하는 개인사업자에게 최대 8만원의 혜택을 제공한다. 매출대금 입금계좌를 부산은행으로 바꾸는 신규 고객을 대상으로 연말 가맹점 유치에 나섰다....",
+      "pubDate": "2026-12-01T07:12:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "BNK부산은행, 토스플레이스와 소상공인 연말 지원",
+      "link": "http://www.finomy.com/news/articleView.html?idxno=268507",
+      "originallink": "http://www.finomy.com/news/articleView.html?idxno=268507",
+      "description": "현대경제신문 정준기 기자 | BNK부산은행이 토스플레이스와 협력해 개인사업자 고객의 결제 단말기 도입과 금융거래를 지원한다. 토스플레이스 결제 단말기를 처음 설치하고 부산은행을 가맹점 매출대금 입금계좌로...",
+      "pubDate": "2026-12-01T07:02:00+00:00",
+      "category": "토스페이",
+      "source": "현대경제신문"
+    },
+    {
+      "title": "토스플레이스, '토스 키오스크' 출시…페이스페이까지 한 번에",
+      "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92101",
+      "originallink": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92101",
+      "description": "나이스경제 = 홍준기 기자 토스 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스가 첫 자체 브랜드 키오스크인 '토스 키오스크'를 출시했다고 1일 밝혔다. 토스 키오스크는 하드웨어부터 소프트웨어까지 자체...",
+      "pubDate": "2026-12-01T06:54:00+00:00",
+      "category": "토스페이",
+      "source": "나이스경제"
+    },
+    {
+      "title": "BNK부산은행, 토스플레이스와 '사장님을 위한 크리스마스 캐시백' 이벤...",
+      "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6086",
+      "originallink": "https://www.newsmap.co.kr/news/articleView.html?idxno=6086",
+      "description": "BNK부산은행이 토스플레이스와 손잡고 연말을 맞은 개인사업자의 금융 부담을 덜어주기 위해 결제 단말기 신규 설치 및 매출대금 입금 고객에게 최대 8만원의 캐시백을 지급한다. BNK부산은행은 토스플레이스와 함께...",
+      "pubDate": "2026-12-01T06:50:00+00:00",
+      "category": "토스페이",
+      "source": "뉴스맵"
+    },
+    {
+      "title": "BNK부산은행, 토스 결제 단말기 신규 고객에 최대 8만원 캐시백",
+      "link": "https://n.news.naver.com/mnews/article/123/0002395221?sid=101",
+      "originallink": "http://www.joseilbo.com/news/news_read.php?uid=580845&class=51&grp=",
+      "description": "BNK부산은행(은행장 김성주)이 토스플레이스와 함께 개인사업자 고객에게 최대 8만원의 캐시백을 제공하는 '사장님을 위한 크리스마스 캐시백 이벤트'를 실시한다. 부산은행은 1일 연말을 맞아 개인사업자의 금융거래...",
+      "pubDate": "2026-12-01T06:47:00+00:00",
+      "category": "토스페이",
+      "source": "조세일보"
+    },
+    {
+      "title": "토스플레이스, 자체 키오스크 출시…매장 운영 지원 확대",
+      "link": "https://n.news.naver.com/mnews/article/003/0014356550?sid=101",
+      "originallink": "https://www.newsis.com/view/NISX20261201_0003890910",
+      "description": "토스플레이스가 얼굴인식 결제 기능을 내장한 키오스크를 선보이며 오프라인 결제 시장 공략에 나섰다. 결제 단말기와 포스(POS)에 이어 키오스크까지 자체 제품군을 확대하는 한편 인공지능(AI)을 활용한 소상공인 매장...",
+      "pubDate": "2026-12-01T06:41:00+00:00",
+      "category": "토스페이",
+      "source": "뉴시스"
+    },
+    {
+      "title": "﻿CJ올리브네트웍스, 자체 간편결제 'CJ페이' 단계적 종료…출시 3년 만",
+      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628683",
+      "originallink": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628683",
+      "description": "네이버페이와 카카오페이 등 대형 플랫폼을 중심으로 간편결제 시장 경쟁이 치열해지는 가운데 자체 결제서비스 운영을 정리하기로 했다. 1일 유통업계에 따르면 CJ올리브네트웍스는 오는 31일부터 일부 제휴처를...",
+      "pubDate": "2026-12-01T06:34:00+00:00",
+      "category": "간편결제",
+      "source": "메디컬투데이"
+    },
+    {
+      "title": "BNK부산은행·토스플레이스, 소상공인에 최대 8만원 캐시백",
+      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90577",
+      "originallink": "https://www.industrynews.co.kr/news/articleView.html?idxno=90577",
+      "description": "인더스트리뉴스 하용성 기자 BNK부산은행이 토스플레이스와 손잡고 개인사업자의 결제 단말기 도입 부담을 덜어주기 위해 최대 8만원의 캐시백을 제공한다. 부산은행은 오는 24일까지 개인사업자를 대상으로 '크리스마스...",
+      "pubDate": "2026-12-01T05:56:00+00:00",
+      "category": "토스페이",
+      "source": "인더스트리뉴스"
+    },
+    {
+      "title": "BNK부산은행, 토스플레이스와 개인사업자 최대 8만원 캐시백 행사",
+      "link": "https://www.inthenews.co.kr/news/article.html?no=95265",
+      "originallink": "https://www.inthenews.co.kr/news/article.html?no=95265",
+      "description": "오는 24일까지 결제 단말기 신규 설치 고객 대상 매출대금 입금계좌 신규 등록·선착순 200명 인더뉴스 제해영 기자ㅣBNK부산은행은 토스플레이스와 공동으로 개인사업자를 대상으로 한 ‘사장님을 위한 크리스마스...",
+      "pubDate": "2026-12-01T05:54:00+00:00",
+      "category": "토스페이",
+      "source": "inthenews"
+    },
+    {
+      "title": "CJ그룹, 간편결제 'CJ페이' 3년 만에 운영 종료",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304319",
+      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=304319",
+      "description": "업계에서는 네이버페이와 카카오페이 등 주요 사업자가 폭넓은 가맹점과 제휴 혜택을 앞세워 시장 영향력을 확대하면서 CJ페이의 경쟁력이 제한됐다는 평가가 나온다. 결제처 확대와 시스템 유지에 필요한 비용도...",
+      "pubDate": "2026-12-01T05:50:00+00:00",
+      "category": "간편결제",
+      "source": "파이낸셜포스트"
+    },
+    {
+      "title": "토스플레이스, 키오스크에 얼굴결제 기술 내장…별도 장비 없이 페이스...",
+      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141191",
+      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=141191",
+      "description": "| 이코노미사이언스 정연재 기자 | 토스플레이스가 별도의 외장 카메라나 추가 연동 개발 없이 얼굴인식 결제 서비스 '페이스페이'를 이용할 수 있는 자체 브랜드 키오스크를 1일 출시했다. 기존 결제 단말기 '토스 프론트...",
+      "pubDate": "2026-12-01T05:44:00+00:00",
+      "category": "토스페이",
+      "source": "이코노미사이언스"
+    },
+    {
+      "title": "[뉴스 TOP5] SK하이닉스·CJCGV·애플페이",
+      "link": "https://news.dealsitetv.com/articles/179457",
+      "originallink": "https://news.dealsitetv.com/articles/179457",
+      "description": "◇카카오뱅크 도입까지 4년…애플페이 '수수료 딜레마' 카카오뱅크가 현대카드에 이어 두 번째로 애플페이를 도입하기까지 4년 가까이 걸린 배경에는 결제수수료를 둘러싼 카드업계의 복잡한 이해관계가 있다는...",
+      "pubDate": "2026-12-01T05:42:00+00:00",
+      "category": "애플페이",
+      "source": "DealSite경제TV"
+    },
+    {
+      "title": "CJ ONE, 자체 간편결제 ‘CJ페이’ 출시 3년 만에 운영 종료",
+      "link": "https://n.news.naver.com/mnews/article/366/0001208551?sid=101",
+      "originallink": "https://biz.chosun.com/distribution/food/2026/12/01/BIL4LHNUV5C2FOXRX4UBQQB5F4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "description": "네이버페이와 카카오페이 등 대형 플랫폼이 간편 결제 시장에서 영향력을 확대하는 가운데, 자체 결제 시스템을 유지하는 대신 관련 사업을 정리하기로 한 것으로 풀이된다. 1일 유통업계에 따르면...",
+      "pubDate": "2026-12-01T05:33:00+00:00",
+      "category": "간편결제",
+      "source": "조선비즈"
+    },
+    {
+      "title": "부산은행, 토스플레이스와 개인사업자 '크리스마스 캐시백 이벤트'",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768761",
+      "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3768761",
+      "description": "BNK부산은행이 토스플레이스와 손잡고, 개인사업자 고객에게 최대 8만원의 캐시백 혜택을 제공한다. 크리스마스 캐시백 이벤트 홍보 이미지 BNK부산은행은 개인사업자의 금융거래 부담을 덜고, 가맹점 매출대금 입금계좌...",
+      "pubDate": "2026-12-01T05:20:00+00:00",
+      "category": "토스페이",
+      "source": "국제뉴스"
+    },
+    {
+      "title": "BNK부산은행, 토스플레이스와 손잡고 소상공인에 최대 8만원 캐시백",
+      "link": "https://www.thepowernews.co.kr/view.php?ud=202612011416088478de3f0aa1be_7",
+      "originallink": "https://www.thepowernews.co.kr/view.php?ud=202612011416088478de3f0aa1be_7",
+      "description": "BNK부산은행이 토스플레이스와 협력해 결제 단말기를 새로 설치하고 부산은행 계좌로 가맹점 매출대금을 받는 개인사업자에게 최대 8만원의 캐시백을 제공한다. 신규 매출대금 입금계좌 이용 고객을 대상으로 선착순...",
+      "pubDate": "2026-12-01T05:18:00+00:00",
+      "category": "토스페이",
+      "source": "더파워"
+    },
+    {
+      "title": "부산은행, 토스플레이스와 사장님 캐시백…최대 8만원",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=567858",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=567858",
+      "description": "|중앙이코노미뉴스 정재혁 기자|BNK부산은행은 토스플레이스와 함께 개인사업자 고객을 대상으로 '사장님을 위한 크리스마스 캐시백 이벤트'를 이달 24일까지 진행한다고 1일 밝혔다. [사진=BNK부산은행] BNK부산은행은...",
+      "pubDate": "2026-12-01T05:10:00+00:00",
+      "category": "토스페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "BNK부산은행·토스플레이스, 개인사업자 대상 크리스마스 캐시백 이벤트...",
+      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141173",
+      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=141173",
+      "description": "| 이코노미사이언스 박성현 기자 | BNK부산은행이 토스플레이스와 협력해 개인사업자의 결제 단말기 도입과 금융거래 부담을 줄이기 위한 캐시백 혜택을 제공한다. BNK부산은행은 개인사업자 고객을 대상으로 '사장님을...",
+      "pubDate": "2026-12-01T05:02:00+00:00",
+      "category": "토스페이",
+      "source": "이코노미사이언스"
+    },
+    {
+      "title": "BNK부산은행-토스플레이스, 개인사업자 캐시백 이벤트 진행",
+      "link": "http://www.popcornnews.net/news/articleView.html?idxno=142295",
+      "originallink": "http://www.popcornnews.net/news/articleView.html?idxno=142295",
+      "description": "BNK부산은행이 토스플레이스와 협력해 개인사업자 고객의 결제 단말기 도입과 가맹점 매출대금 입금계좌 신규 이용을 지원한다. 1일 BNK부산은행에 따르면 은행은 오는 24일까지 개인사업자를 대상으로 '사장님을 위한...",
+      "pubDate": "2026-12-01T05:00:00+00:00",
+      "category": "토스페이",
+      "source": "팝콘뉴스"
+    },
+    {
+      "title": "연말 소상공인 결제·정산 부담 덜어준다…BNK부산은행·토스플레이스,...",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96153",
+      "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96153",
+      "description": "BNK부산은행은 토스플레이스와 협업해 개인사업자 고객의 원활한 가맹점 결제 환경 구축과 금융거래 편의를 지원하는 공동 프로그램을 오는 24일까지 운영한다고 1일 밝혔다. 이번 협력 프로그램은 연말 시즌을 맞아...",
+      "pubDate": "2026-12-01T05:00:00+00:00",
+      "category": "토스페이",
+      "source": "더페어"
+    },
+    {
+      "title": "넷마블, 카카오그룹과 원화 스테이블코인 기반 게임 결제 서비스 개발",
+      "link": "https://www.ziksir.com/news/articleView.html?idxno=155316",
+      "originallink": "https://www.ziksir.com/news/articleView.html?idxno=155316",
+      "description": "넷마블은 카카오·카카오뱅크·카카오페이와 원화 스테이블코인 기반 게임 결제 생태계 구축을 위한 전략적 업무협약(MOU)을 체결했다고 1일 밝혔다. 협약에 따라 넷마블과 카카오그룹은 원화 스테이블코인 발행·유통 체계...",
+      "pubDate": "2026-12-01T04:58:00+00:00",
+      "category": "간편결제",
+      "source": "직썰"
+    },
+    {
+      "title": "부산은행, 토스플레이스와 개인사업자 대상 최대 8만원 캐시백",
+      "link": "https://www.newspost.kr/news/articleView.html?idxno=227982",
+      "originallink": "https://www.newspost.kr/news/articleView.html?idxno=227982",
+      "description": "BNK부산은행이 토스플레이스와 손잡고 개인사업자를 대상으로 연말 캐시백 이벤트를 진행한다. 부산은행은 24일까지 토스플레이스와 함께 '사장님을 위한 크리스마스 캐시백 이벤트'를 실시한다고 1일 전했다. 이번...",
+      "pubDate": "2026-12-01T04:48:00+00:00",
+      "category": "토스페이",
+      "source": "뉴스포스트"
+    },
+    {
+      "title": "토스플레이스, 키오스크 시장 진출",
+      "link": "https://n.news.naver.com/mnews/article/030/0003491823?sid=101",
+      "originallink": "https://www.etnews.com/20261201000238",
+      "description": "토스플레이스가 '토스 키오스크'를 출시했다. 토스플레이스는 결제 단말기 '토스 프론트', 포스 솔루션 '토스 포스'에 이어 키오스크까지 선보이며 오프라인 결제 라인업을 구축했다. 토스 키오스크는 토스플레이스가...",
+      "pubDate": "2026-12-01T04:39:00+00:00",
+      "category": "토스페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "[뉴스락 특별기획｜War of Darkmarket : 추격자 대 도망자 ㉘] 애플페이 ...",
+      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141415",
+      "originallink": "http://www.newslock.co.kr/news/articleView.html?idxno=141415",
+      "description": "토스플레이스의 결제 단말기 '토스프론트' 설치 가맹점은 지난 9월 50만곳을 넘어섰다. 네이버페이도 지난 6월 오프라인 통합 단말기 'Npay 커넥트'의 가맹점이 10만곳을 돌파했다. 사업자 간 시장점유율을 직접 비교하기는...",
+      "pubDate": "2026-12-01T04:28:00+00:00",
+      "category": "애플페이",
+      "source": "뉴스락"
+    },
+    {
+      "title": "카카오뱅크 11월 소비자 관심도 60.5% 상승...애플페이 연동 개시에 유튜...",
+      "link": "https://www.thebigdata.co.kr/view.php?ud=20261201121213951d0a8833aad_23",
+      "originallink": "https://www.thebigdata.co.kr/view.php?ud=20261201121213951d0a8833aad_23",
+      "description": "16일은 카카오뱅크 체크카드와 미니(mini)카드를 애플페이에 등록해 쓸 수 있게 된 날이다. 작성자 유형별로는 소비자가 3만6162건(82.2%)으로 전년 동월(1만9643건)보다 84.1% 늘었고, 언론은 7142건(16.2%)이었다....",
+      "pubDate": "2026-12-01T03:48:00+00:00",
+      "category": "애플페이",
+      "source": "빅데이터뉴스"
+    },
+    {
+      "title": "[단독] CJ ONE, 자체 간편결제 접는다…'CJ페이' 출시 3년 만에 종료",
+      "link": "https://n.news.naver.com/mnews/article/421/0009319896?sid=101",
+      "originallink": "https://www.news1.kr/industry/distribution/6371815",
+      "description": "CJ그룹이 자체 간편결제 서비스인 'CJ페이'(CJ PAY)를 출시 약 3년 만에 종료한다. 네이버페이와 카카오페이 등 대형 플랫폼을 중심으로 간편결제 시장 경쟁이 치열해지는 가운데 자체 결제서비스 운영을 정리하기로 한...",
+      "pubDate": "2026-12-01T03:48:00+00:00",
+      "category": "간편결제",
+      "source": "뉴스1"
+    },
+    {
+      "title": "얼굴만 비추면 결제 끝…토스플레이스, '토스 키오스크' 출시",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370962",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=370962",
+      "description": "토스플레이스가 첫 자체 브랜드 키오스크를 내놓고 오프라인 결제 라인업을 완성했다. 토스의 결제 단말기·포스(POS) 솔루션 공급 자회사 토스플레이스는 '토스 키오스크'를 출시했다고 1일 밝혔다. 이로써 결제 단말기...",
+      "pubDate": "2026-12-01T03:42:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "토스플레이스, 자체 '키오스크' 공개···오프라인 결제 영토 확장",
+      "link": "https://n.news.naver.com/mnews/article/014/0005612332?sid=101",
+      "originallink": "https://www.fnnews.com/news/202612010845263595",
+      "description": "토스플레이스가 첫 자체 브랜드 키오스크를 선보였다. 1일 토스에 따르면 토스플레이스는 이날 '토스 키오스크'를 출시했다. 이로써 토스플레이스는 결제 단말기 '토스 프론트', 포스(POS) 솔루션 '토스 포스'와 함께...",
+      "pubDate": "2026-12-01T03:04:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "title": "넷마블·카카오, 원화 스테이블코인 동맹…게임 결제 시장 공략",
+      "link": "https://www.fntimes.com/html/view.php?ud=2026120111115862037492587736_18",
+      "originallink": "https://www.fntimes.com/html/view.php?ud=2026120111115862037492587736_18",
+      "description": "카카오톡을 비롯한 생활 밀착형 플랫폼과 카카오뱅크의 은행 서비스, 카카오페이의 간편결제 인프라를 활용할 수 있다는 점이 카카오그룹의 경쟁력이다. 카카오그룹은 스테이블코인 발행뿐 아니라 소비자가 실제로...",
+      "pubDate": "2026-12-01T02:16:00+00:00",
+      "category": "간편결제",
+      "source": "한국금융신문"
+    },
+    {
+      "title": "연동 안 해주면 직접 한다 … 토스, 네이버와 '사장님 데이터' 새 전선",
+      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150134.html",
+      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150134.html",
+      "description": "뉴데일리 홍지아 기자 = 네이버와 포스(POS·판매시점정보관리시스템) 연동을 놓고 갈등을 빚어온 토스플레이스가 자체 결제 데이터를 활용한 매장 분석 서비스를 선보였다. 앞서 네이버페이도 매출과 상권 흐름을...",
+      "pubDate": "2026-12-01T02:14:00+00:00",
+      "category": "토스페이",
+      "source": "뉴데일리경제"
+    },
+    {
+      "title": "[증권가 NOW!] 한화투자·KB증권 토큰증권 협력…토스·우리투자·대신·...",
+      "link": "http://www.kdfnews.com/news/articleView.html?idxno=191646",
+      "originallink": "http://www.kdfnews.com/news/articleView.html?idxno=191646",
+      "description": "토스증권 소비자보호팀 직원이 진행하는 금융사고 예방교육에서 서울런 청소년들이 퀴즈에 참여하고... 신한투자증권은 지난달 30일 조선팰리스 서울 강남에서 '신한 Premier 워크플레이스 WM 커넥트포럼 – Insight 2027'을...",
+      "pubDate": "2026-12-01T01:50:00+00:00",
+      "category": "토스페이",
+      "source": "한국면세뉴스"
+    },
+    {
+      "title": "\"지갑도 휴대전화도 필요 없다\"...토스, 얼굴로 결제하는 키오스크 출시",
+      "link": "https://www.ppss.kr/news/articleView.html?idxno=323980",
+      "originallink": "https://www.ppss.kr/news/articleView.html?idxno=323980",
+      "description": "토스플레이스가 1일 얼굴인식 결제 기능을 탑재한 첫 자체 브랜드 키오스크 '토스 키오스크'를 출시했다. 토스의 결제 단말기·포스(POS) 솔루션 자회사인 토스플레이스는 하드웨어 설계부터 소프트웨어까지 자체 개발했다....",
+      "pubDate": "2026-12-01T01:49:00+00:00",
+      "category": "토스페이",
+      "source": "ㅍㅍㅅㅅ PPSS"
+    },
+    {
+      "title": "토스플레이스, 자체 키오스크 출시…페이스페이까지 한 번에",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888923",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888923",
+      "description": "토스플레이스가 첫 자체 브랜드 키오스크인 '토스 키오스크'를 출시하며, 오프라인 결제 라인업을 확대했다. 토스 제공. | 서울=한스경제 유은주 기자 | 토스플레이스가 자체 브랜드 키오스크를 출시하며 오프라인 결제...",
+      "pubDate": "2026-12-01T01:26:00+00:00",
+      "category": "토스페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "토스플레이스, 얼굴결제 내장한 첫 자체 키오스크 출시",
+      "link": "https://www.thepowernews.co.kr/view.php?ud=202612011023109354de3f0aa1be_7",
+      "originallink": "https://www.thepowernews.co.kr/view.php?ud=202612011023109354de3f0aa1be_7",
+      "description": "토스플레이스가 별도 카메라 설치 없이 얼굴인식 결제를 이용할 수 있는 일체형 키오스크를 출시했다. 카드와 간편결제는 물론 지갑이나 스마트폰 없이 얼굴만으로 결제하는 '페이스페이'까지 지원하며, 장애인과 고령자의...",
+      "pubDate": "2026-12-01T01:24:00+00:00",
+      "category": "토스페이",
+      "source": "더파워"
+    },
+    {
+      "title": "토스플레이스, 자체 키오스크 출시…페이스페이 기본 탑재로 무인결제...",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328151",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328151",
+      "description": "토스플레이스가 자체 브랜드 제품인 '토스 키오스크'를 출시했다. 사진=토스플레이스  토스플레이스가 자체 개발한 키오스크를 선보이며 오프라인 결제 플랫폼 경쟁력을 강화했다. 토스플레이스는 자체 브랜드 제품인...",
+      "pubDate": "2026-12-01T01:24:00+00:00",
+      "category": "토스페이",
+      "source": "포인트데일리"
+    },
+    {
+      "title": "토스플레이스 '토스 키오스크' 출시…오프라인 결제 라인업 확대",
+      "link": "https://n.news.naver.com/mnews/article/421/0009319278?sid=101",
+      "originallink": "https://www.news1.kr/finance/bank/6371513",
+      "description": "토스의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스는 첫 자체 브랜드 키오스크인 '토스 키오스크'를 출시했다고 1일 밝혔다. 이로써 토스플레이스는 결제 단말기 '토스 프론트', 포스 솔루션 '토스 포스'에...",
+      "pubDate": "2026-12-01T01:09:00+00:00",
+      "category": "토스페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "토스플레이스, ‘토스 키오스크’ 출시…“페이스페이 바로 사용”",
+      "link": "https://n.news.naver.com/mnews/article/020/0003766470?sid=101",
+      "originallink": "https://www.donga.com/news/Economy/article/all/20261201/135120376/1",
+      "description": "금융 플랫폼 토스(비바리퍼블리카) 자회사 토스플레이스가 ‘토스 키오스크’를 출시했다고 1일 밝혔다. 토스플레이스는 이번 출시로 얼굴 인식 결제 서비스인 ‘페이스페이’의 오프라인 매장 도입 문턱이 낮아질 것으로...",
+      "pubDate": "2026-12-01T01:06:00+00:00",
+      "category": "토스페이",
+      "source": "동아일보"
+    },
+    {
+      "title": "토스플레이스, 페이스페이 일체형 탑재 '토스 키오스크' 출시",
+      "link": "https://n.news.naver.com/mnews/article/277/0005850091?sid=101",
+      "originallink": "https://view.asiae.co.kr/article/2026120110030365662",
+      "description": "토스의 결제 단말기·포스(POS) 솔루션 자회사 토스플레이스는 첫 자체 브랜드 키오스크인 '토스 키오스크'를 출시했다고 1일 밝혔다. 토스플레이스가 하드웨어 설계부터 소프트웨어까지 자체 개발한 토스 키오스크는...",
+      "pubDate": "2026-12-01T01:03:00+00:00",
+      "category": "토스페이",
+      "source": "아시아경제"
+    },
+    {
+      "title": "토스플레이스, 자체 키오스크 출시…페이스페이까지 결제 인프라 확장",
+      "link": "https://www.viva100.com/article/20261201500384",
+      "originallink": "https://www.viva100.com/article/20261201500384",
+      "description": "토스플레이스가 자체 개발한 키오스크를 출시하며 오프라인 결제 인프라 확장에 나섰다. 결제 단말기와 포스(POS)에 이어 주문·결제까지 연결하는 하드웨어 라인업을 갖추면서 매장 내 결제 접점 전반을 확보하겠다는...",
+      "pubDate": "2026-12-01T00:48:00+00:00",
+      "category": "토스페이",
+      "source": "브릿지경제"
+    },
+    {
+      "title": "토스플레이스, '토스 키오스크' 출시…페이스페이 탑재",
+      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005973918",
+      "originallink": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005973918",
+      "description": "토스의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스가 첫 자체 브랜드 키오스크인 '토스 키오스크'를 출시했다고 오늘(1일) 밝혔습니다. 이로써 토스플레이스는 결제 단말기 '토스 프론트', 포스 솔루션 '토스...",
+      "pubDate": "2026-12-01T00:46:00+00:00",
+      "category": "토스페이",
+      "source": "mbnmoney.mbn.co.kr"
+    },
+    {
+      "title": "토스플레이스, 자체 개발 키오스크 출시…오프라인 결제 사업 확대",
+      "link": "http://www.kdfnews.com/news/articleView.html?idxno=191636",
+      "originallink": "http://www.kdfnews.com/news/articleView.html?idxno=191636",
+      "description": "토스플레이스가 자체 개발한 키오스크를 출시하며 오프라인 결제 인프라 확대에 나선다. 기존 결제 단말기와 판매시점관리(POS) 솔루션에 이어 무인 주문·결제 영역까지 사업 범위를 넓혔다. 1일 토스의 결제 솔루션 공급...",
+      "pubDate": "2026-12-01T00:44:00+00:00",
+      "category": "토스페이",
+      "source": "한국면세뉴스"
+    },
+    {
+      "title": "토스플레이스, 키오스크 시장 진출…결제 생태계 확장",
+      "link": "https://www.ajunews.com/view/20261201093017102",
+      "originallink": "https://www.ajunews.com/view/20261201093017102",
+      "description": "하드웨어부터 소프트웨어까지 자체 개발 카드 및 간편결제, 페이스페이 이용 가능 아주경제=김윤섭 기자 angks678@ajunews.com [사진=토스플레이스] 토스의 결제 솔루션 자회사 토스플레이스가 자체 브랜드 키오스크를...",
+      "pubDate": "2026-12-01T00:42:00+00:00",
+      "category": "토스페이",
+      "source": "아주경제"
+    },
+    {
+      "title": "토스플레이스, 자체 개발 '토스 키오스크' 출시",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304159",
+      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=304159",
+      "description": "토스플레이스는 별도의 외장 장비나 추가 시스템 연동 없이 얼굴인식 결제가 가능한 첫 자체 브랜드 키오스크 '토스 키오스크'를 출시했다고 1일 밝혔다. 토스 키오스크는 하드웨어 설계부터 소프트웨어까지...",
+      "pubDate": "2026-12-01T00:06:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜포스트"
+    },
+    {
+      "title": "별도 장비 없이 페이스페이까지···‘토스 키오스크’ 출시",
+      "link": "https://n.news.naver.com/mnews/article/018/0006417977?sid=105",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=02033606645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "description": "토스플레이스가 결제 단말기 ‘토스 프론트’, 포스 솔루션 ‘토스 포스’에 이어 키오스크까지 아우르는 오프라인 결제 라인업을 구축했다. 토스는 결제 단말기·포스(POS) 솔루션 공급 자회사 토스플레이스가 첫 자체...",
+      "pubDate": "2026-12-01T00:02:00+00:00",
+      "category": "토스페이",
+      "source": "이데일리"
+    },
+    {
+      "title": "토스플레이스, 얼굴결제 지원하는 '토스 키오스크' 출시",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719457",
+      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719457",
+      "description": "토스플레이스가 페이스페이까지 가능한 자체 토스 키오스크를 출시했다. [사진: 토스플레이스] 토스의 결제 단말기 및 포스 솔루션 자회사 토스플레이스가 별도 장비 없이 얼굴결제 서비스 '페이스페이'를 이용할 수 있는...",
+      "pubDate": "2026-11-30T23:56:00+00:00",
+      "category": "토스페이",
+      "source": "디지털투데이"
+    },
+    {
+      "title": "토스플레이스, 토스 키오스크 출시…페이스페이 일체형 탑재",
+      "link": "https://n.news.naver.com/mnews/article/001/0016472795?sid=101",
+      "originallink": "https://www.yna.co.kr/view/AKR20261201031100017?input=1195m",
+      "description": "토스의 결제 단말기·포스(POS) 설루션 자회사 토스플레이스는 첫 자체 브랜드 키오스크인 '토스 키오스크'를 출시했다고 1일 밝혔다. 토스플레이스가 하드웨어 설계부터 소프트웨어까지 자체 개발한 토스 키오스크는...",
+      "pubDate": "2026-11-30T23:55:00+00:00",
+      "category": "토스페이",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "토스플레이스, 카메라 내장 키오스크 출시…페이스페이 바로 사용",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=567711",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=567711",
+      "description": "|중앙이코노미뉴스 정재혁 기자|토스플레이스는 첫 자체 브랜드 키오스크 '토스 키오스크'를 출시했다고 1일 밝혔다. [사진=토스플레이스] 토스플레이스는 첫 자체 브랜드 키오스크 '토스 키오스크'를 출시했다고 1일...",
+      "pubDate": "2026-11-30T23:38:00+00:00",
+      "category": "토스페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "외장 장비 없이 '얼굴 결제' 한번에…토스플레이스, 첫 자체 키오스크 ...",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96058",
+      "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96058",
+      "description": "오프라인 매장의 무인화 흐름 속에서 결제 단말기와 포스(POS) 솔루션 시장을 빠르게 파고든 토스플레이스가 하드웨어와 소프트웨어를 자체 기술로 결합한 첫 키오스크 제품을 선보이며 오프라인 매장 결제 인프라의...",
+      "pubDate": "2026-11-30T23:16:00+00:00",
+      "category": "토스페이",
+      "source": "더페어"
+    },
+    {
+      "title": "[애플페이 지각변동] 애플페이 2호…4년 걸린 '수수료 역학'",
+      "link": "https://news.dealsitetv.com/articles/179185",
+      "originallink": "https://news.dealsitetv.com/articles/179185",
+      "description": "애플페이 도입에 따른 삼성페이(현 삼성월렛)의 수수료 유료화 가능성과 소비자 및 가맹점 부담 전가를 금지한 금융당국의 방침이 맞물리면서 카드사들이 도입을 쉽사리 결정하기 어려웠다는 것이 업계의 전언이다. 국내...",
+      "pubDate": "2026-11-30T23:04:00+00:00",
+      "category": "애플페이",
+      "source": "DealSite경제TV"
+    },
+    {
+      "title": "[애플페이 지각변동] 현대카드 독점 건재?…신용과 체크 '교집합' 변수",
+      "link": "https://news.dealsitetv.com/articles/179312",
+      "originallink": "https://news.dealsitetv.com/articles/179312",
+      "description": "카드 간 ‘고객 대이동’ 가능...결국 '혜택 차이'로 승부 날 전망 카카오뱅크가 애플페이를 도입하면서 3년 8개월 간 이어진 현대카드의 단독 체제가 깨졌다. 하지만 현대카드는 차분한 분위기를 유지 중이다. 이미...",
+      "pubDate": "2026-11-30T23:04:00+00:00",
+      "category": "애플페이",
+      "source": "DealSite경제TV"
+    },
+    {
+      "title": "[핀테크핫이슈] 은행 중심 디지털자산법 윤곽...증안펀드 가동할까",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719230",
+      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719230",
+      "description": "시연했으며 네이버페이는 손바닥 정맥을 활용한 결제 기술 '핸드사인'을 처음 공개했다. 카카오페이는 AI... 헥토파이낸셜은 글로벌 결제 네트워크 기업 튠즈와 협력을 확대하며 140개국 지급망 연계를 추진하고 비자는...",
+      "pubDate": "2026-11-30T22:30:00+00:00",
+      "category": "간편결제",
+      "source": "디지털투데이"
+    },
+    {
+      "title": "토스플레이스 ‘토스포스 AI’로 매장 매출·상권 인기 메뉴 분석한다",
+      "link": "http://www.segyebiz.com/newsView/20261130516754?OutUrl=naver",
+      "originallink": "http://www.segyebiz.com/newsView/20261130516754?OutUrl=naver",
+      "description": "토스 제공 토스플레이스가 매장 매출 흐름과 주변 상권의 인기 메뉴를 확인할 수 있는 인공지능(AI) 서비스 ‘토스포스 AI’를 출시했다고 30일 밝혔다. 토스플레이스는 비바리퍼블리카(토스)의 결제 단말기...",
+      "pubDate": "2026-11-30T08:14:00+00:00",
+      "category": "토스페이",
+      "source": "토스플레이스, ‘토스 키오스크’로 페이스페이까지 한 번에"
+    },
+    {
+      "title": "[더밸류 브리핑] 오늘의 금융계 소식...NH농협금융지주·토스플레이스·...",
+      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203834",
+      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=203834",
+      "description": "토스플레이스가 소상공인의 AX를 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다. 또 NHN KCP가 창업 지원 플랫폼 '비벗'의 누적 앱 설치 12만 건을 돌파했다. ◆ NH농협금융지주, 전남광주 'NH금융허브' 출범…은행...",
+      "pubDate": "2026-11-30T08:10:00+00:00",
+      "category": "토스페이",
+      "source": "더밸류뉴스"
+    },
+    {
+      "title": "“우리 가게 매출, 동네에서 몇 등?” 토스플레이스, 무료 AI 분석 서비...",
+      "link": "https://n.news.naver.com/mnews/article/016/0002730532?sid=101",
+      "originallink": "https://biz.heraldcorp.com/article/10954291?ref=naver",
+      "description": "토스플레이스는 결제 데이터를 기반으로 소상공인의 매장 운영을 지원하며 AI 서비스 영역을 확대한다. 토스의 결제 단말기 및 판매시점관리시스템(POS) 공급 자회사 토스플레이스는 매장 데이터 분석 서비스 ‘토스포스...",
+      "pubDate": "2026-11-30T07:41:00+00:00",
+      "category": "토스페이",
+      "source": "헤럴드경제"
+    },
+    {
+      "title": "사장님 AX 돕는다…토스플레이스, ‘토스포스 AI’ 출시",
+      "link": "https://www.ekn.kr/web/view.php?key=20261130028326715",
+      "originallink": "https://www.ekn.kr/web/view.php?key=20261130028326715",
+      "description": "토스의 결제 단말기·포스(POS) 솔루션 공급 자회사 토스플레이스는 소상공인 인공지능(AI) 전환(AX)을 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다고 30일 밝혔다. 토스포스 AI는 두 달간의 시범 운영을 거쳐...",
+      "pubDate": "2026-11-30T07:22:00+00:00",
+      "category": "토스페이",
+      "source": "에너지경제"
+    },
+    {
+      "title": "토스플레이스, '토스포스 AI' 출시",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888576",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888576",
+      "description": "| 서울=한스경제 김종효 기자 | 비바리퍼블리카(토스)의 결제 단말기·포스(POS) 솔루션 공급 자회사 토스플레이스(대표 최재호)가 11월 30일 소상공인의 AI 전환(AX)을 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 정식...",
+      "pubDate": "2026-11-30T06:52:00+00:00",
+      "category": "토스페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "[애플페이 지각변동] 롯데카드 외면한 카카오뱅크, 셈법은?",
+      "link": "https://news.dealsitetv.com/articles/179099",
+      "originallink": "https://news.dealsitetv.com/articles/179099",
+      "description": "애플페이 수수료 감수하고, 미래세대 '장기 포석' 국내 최대 인터넷 전문은행 카카오뱅크가 롯데카드 인수 대신 국내 2번째로 애플페이를 도입하는 강수를 뒀다. 당장의 수익성보다는 청소년과 대학생 등 젊은 고객층을...",
+      "pubDate": "2026-11-30T05:44:00+00:00",
+      "category": "애플페이",
+      "source": "DealSite경제TV"
+    },
+    {
+      "title": "[보험·카드24시] 토스플레이스, 소상공인 매장분석 AI 출시 外",
+      "link": "https://news.dealsitetv.com/articles/179385",
+      "originallink": "https://news.dealsitetv.com/articles/179385",
+      "description": "◆토스플레이스, 매장 분석 서비스 '토스포스 AI' 출시 비바리퍼블리카(토스)의 결제 단말기·포스(POS) 자회사 토스플레이스가 소상공인의 AI 전환(AX)을 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다고 30일...",
+      "pubDate": "2026-11-30T05:22:00+00:00",
+      "category": "토스페이",
+      "source": "DealSite경제TV"
+    },
+    {
+      "title": "토스플레이스, 소상공인 대상 AI 매장 분석 서비스 '토스포스 AI' 선봬",
+      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=273622",
+      "originallink": "https://www.asiaa.co.kr/news/articleView.html?idxno=273622",
+      "description": "토스플레이스는 30일 '토스포스 AI' 서비스를 공식 출시했다고 밝혔다. 이 서비스는 토스 포스 사용자라면 누구나 '토스비즈니스' 앱에서 무료로 이용 가능하며, 약 두 달간의 시범운영 기간 동안 방문한 가맹점주의 73%가...",
+      "pubDate": "2026-11-30T04:54:00+00:00",
+      "category": "토스페이",
+      "source": "아시아A"
+    },
+    {
       "title": "계룡시 연말 기부 이벤트... \"답례품에 네이버페이 2만원까지\"",
       "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418635",
       "originallink": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418635",
@@ -2284,7 +3004,7 @@
       "description": "빗썸이 NHN페이코와 손잡고 페이코 포인트 결제 실적에 따라 비트코인(BTC) 리워드를 제공하는 ‘PAYCO X 빗썸... 헥토파이낸셜은 간편현금결제, 가상계좌, PG, 펌뱅킹 등 결제 인프라 전반을 갖춘 전자금융 기업으로...",
       "pubDate": "2026-11-25T04:42:00+00:00",
       "category": "페이코",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "네이버페이 손바닥, 카카오페이 코인, 뱅크샐러드·토스 AI…양재 달군 ...",
@@ -2500,7 +3220,7 @@
       "description": "관람객은 토스플레이스의 올인원 결제 단말기 '토스 프론트'에 설치된 '토스철학관'에서 얼굴을 비춰 간단한 관상과 돈과의 궁합을 볼 수 있다. 인식한 얼굴 정보는 저장하지 않으며, 참여자에게는 기념품과 함께...",
       "pubDate": "2026-11-25T02:24:00+00:00",
       "category": "토스페이",
-      "source": "thevaluenews"
+      "source": "더밸류뉴스"
     },
     {
       "title": "토스, '코리아 핀테크 위크 2026' 참가…생활금융 서비스 선보여",
@@ -3544,7 +4264,7 @@
       "description": "네이버페이가 단국대학교 죽전·천안캠퍼스 도서관 출입 게이트에 얼굴 인증 서비스 페이스사인(Facesign)을 적용했다. 카카오페이가 ‘굿딜’에 스타벅스를 입점시켜 조건 없이 매일 3% 상시 할인을 제공한다. 또 DSRV가...",
       "pubDate": "2026-11-24T02:00:00+00:00",
       "category": "네이버페이",
-      "source": "thevaluenews"
+      "source": "더밸류뉴스"
     },
     {
       "title": "담양군, 고향사랑기부 10만 원에 네이버페이 2만 원 더 준다",
@@ -4894,7 +5614,7 @@
       "description": "또 네이버페이가 대한안경사협회와 업무협약을 체결하고 기업 전용 복지몰 ‘N페이 복지마켓’을 열었다. ◆ 삼성생명, ‘청년희망터’ 5기 성과공유회 개최…5주년 성과 결산 삼성생명(대표이사 사장 홍원학)이 서울...",
       "pubDate": "2026-11-20T07:44:00+00:00",
       "category": "네이버페이",
-      "source": "thevaluenews"
+      "source": "더밸류뉴스"
     },
     {
       "title": "[진단] 애플페이 확산에 해외 수수료 부담… 한국형 결제 규격 논의 필...",
@@ -6370,7 +7090,7 @@
       "description": "토스플레이스가 식자재·마케팅 비용을 덜어주는 ‘사장님 쿠폰팩’을 선보였고, 또 JT저축은행은 JT친애저축은행과 함께 지역 아동센터 2곳의 학습환경 개선을 위한 인테리어를 후원했다. ◆ NH농협금융, 스포츠단...",
       "pubDate": "2026-11-18T07:44:00+00:00",
       "category": "토스페이",
-      "source": "thevaluenews"
+      "source": "더밸류뉴스"
     },
     {
       "title": "'애플페이' 결제 편의성 뒤 '1조원 수수료 부메랑'…카드사·영세 가맹점...",
@@ -7486,7 +8206,7 @@
       "description": "또 네이버페이는 ‘K-베이커리 페스티벌’ 공식 스폰서로 참여해 ‘페이스사인’ 기반 입장과 결제 서비스를 제공한다. ◆ 두나무, 금융 AI 학술대회 ‘ICAIF 2026’ 논문 3편 채택 두나무(대표 오경석)가 세계적인 금융...",
       "pubDate": "2026-11-17T04:44:00+00:00",
       "category": "네이버페이",
-      "source": "thevaluenews"
+      "source": "더밸류뉴스"
     },
     {
       "title": "[초점] 카카오뱅크, 은행권 최초 애플페이 도입…삼성페이 유료화로 번...",
@@ -8179,7 +8899,7 @@
       "description": "카카오페이가 기부 마라톤 캠페인 ‘2026 롱런(2026 LONG RUN)’에서 누적 300억 걸음을 돌파해 기부금 10억 원을 확정했다. 또 NHN KCP는 스테이블코인 토론회에서 가맹점 결제·정산 인프라 활용 방향을 제시했다. ◆ 두나무...",
       "pubDate": "2026-11-16T08:04:00+00:00",
       "category": "카카오페이",
-      "source": "thevaluenews"
+      "source": "더밸류뉴스"
     },
     {
       "title": "애플페이, 카카오뱅크 합류로 국내 시장 확대...삼성페이와 경쟁 본격화",
@@ -10915,7 +11635,7 @@
       "description": "박 대표는 캠페인 다음 참여자로 조창현 현대카드 대표와 신원근 카카오페이 대표를 지목했다. ◆ 티머니, ‘모두의카드’ 편의점 판매 개시…구매 접근성 확대 티머니(대표이사 최문근)가 ‘모두의카드(기후동행패스)...",
       "pubDate": "2026-11-09T07:54:00+00:00",
       "category": "네이버페이",
-      "source": "thevaluenews"
+      "source": "더밸류뉴스"
     },
     {
       "title": "[더밸류 브리핑] 오늘의 금융계 소식…하나은행·토스",
@@ -10924,7 +11644,7 @@
       "description": "발표에는 토스·토스뱅크·토스증권·토스플레이스·토스인컴·토스모바일 등 6개 계열사의 보안 전문가가 참여했다. 3개 트랙에서 총 21개 세션이 열렸으며 AI 기반 보안관제와 위협 탐지, 제로트러스트 기반 접근 통제...",
       "pubDate": "2026-11-09T07:54:00+00:00",
       "category": "토스페이",
-      "source": "thevaluenews"
+      "source": "더밸류뉴스"
     },
     {
       "title": "애플페이 도입 확산 조짐…카드사 수수료 부담 커질까",
@@ -11482,7 +12202,7 @@
       "description": "네이버페이는 제주 서귀포중심상가의 디지털 전환을 지원하며 지역 상권 활성화에 나선다. 신용보증기금은 성장 잠재력이 높은 혁신스타트업 4개사를 선정하고 금융·비금융 지원을 제공한다. ◆ KB국민카드, ‘KB...",
       "pubDate": "2026-11-06T02:20:00+00:00",
       "category": "네이버페이",
-      "source": "thevaluenews"
+      "source": "더밸류뉴스"
     },
     {
       "title": "인피니소프트, QR코드 기반 캐디피 카드결제 서비스 출시",
@@ -11806,7 +12526,7 @@
       "description": "카카오페이가 소상공인의 날을 맞아 소상공인 브랜드의 온라인 판로 확대를 위한 특별 기획전을 개최한다. 신용보증기금은 청년창업 기업의 금융비용 부담을 낮추기 위한 우대보증을 공급하고, 5개 공공기관과 내부통제...",
       "pubDate": "2026-11-05T05:44:00+00:00",
       "category": "카카오페이",
-      "source": "thevaluenews"
+      "source": "더밸류뉴스"
     },
     {
       "title": "교촌치킨, 앱에서 삼성월렛 결제 고객에 최대 6.5% 적립",
@@ -12814,7 +13534,7 @@
       "description": "토스플레이스는 서울 성수동 빵 축제에서 얼굴 인식 결제 서비스 페이스페이를 선보이고 인근 가맹점까지 할인 행사를 확대했다. 또 두나무의 투자 정보 플랫폼 증권플러스는 증권가 실적 전망과 주가 움직임을...",
       "pubDate": "2026-11-03T07:54:00+00:00",
       "category": "토스페이",
-      "source": "thevaluenews"
+      "source": "더밸류뉴스"
     },
     {
       "title": "토스플레이스, 네이버 공정위 신고…“포스 연동 배제는 부당한 차별”",
@@ -13390,7 +14110,7 @@
       "description": "교보SBI저축은행이 사명 변경을 통해 새로운 출발을 알리고, 카카오페이는 인터넷전문은행의 개인사업자 대출 상품을 추가해 대출비교 서비스 범위를 확대한다. 신용보증기금은 한국개발연구원(KDI)과 협력해 교육·홍보...",
       "pubDate": "2026-11-02T08:04:00+00:00",
       "category": "카카오페이",
-      "source": "thevaluenews"
+      "source": "더밸류뉴스"
     },
     {
       "title": "카카오페이, 인터넷은행 3사 개인사업자 대출 한눈에 비교 가능해진다",
@@ -13688,34 +14408,7 @@
       "pubDate": "2026-11-01T21:10:00+00:00",
       "category": "토스페이",
       "source": "뉴스1"
-    },
-    {
-      "title": "더현대 앱에 KB계좌 연결…간편결제 서비스 도입",
-      "link": "https://n.news.naver.com/mnews/article/011/0004677454?sid=101",
-      "originallink": "https://www.sedaily.com/article/20108755?ref=naver",
-      "description": "1일 금융계에 따르면 국민은행은 현대백화점그룹과 손잡고 ‘더현대’ 앱에서 국민은행 계좌로 상품 대금을 결제할 수 있는 간편결제 서비스를 준비하고 있다. 고객이 별도로 은행 앱을 실행하지 않고도 더현대 앱에서...",
-      "pubDate": "2026-11-01T08:23:00+00:00",
-      "category": "간편결제",
-      "source": "서울경제"
-    },
-    {
-      "title": "카카오페이 퀴즈타임 11월 1일 정답…메디힐 문항 확인",
-      "link": "https://www.vegannews.co.kr/news/article.html?no=399061",
-      "originallink": "https://www.vegannews.co.kr/news/article.html?no=399061",
-      "description": "‘로제PDRN OO세럼마스크’ 빈칸 정답은 ‘버블’ 11월 1일 카카오페이 퀴즈타임에 공개된 메디힐 관련 문항의 정답은 ‘버블’이다. ◆ 메디힐 마스크팩 이름 묻는 문항 이번 문항은 메디힐 마스크팩의 이름 ‘로제PDRN...",
-      "pubDate": "2026-11-01T07:20:00+00:00",
-      "category": "카카오페이",
-      "source": "vegannews"
-    },
-    {
-      "title": "해외 간편결제 경쟁 불붙었다…시중은행, 결제망 넓히기 총력",
-      "link": "https://www.ekn.kr/web/view.php?key=20261031028533449",
-      "originallink": "https://www.ekn.kr/web/view.php?key=20261031028533449",
-      "description": "국내 결제 편의성에 해외 사용처를 더해 카카오페이·네이버페이 등 간편결제 서비스와 차별화를 꾀한다는 전략이다. 하나금융그룹의 자회사 GLN인터내셔널도 현지 결제 플랫폼과의 제휴를 확대하고 있다. 지난 5월...",
-      "pubDate": "2026-10-31T09:28:00+00:00",
-      "category": "간편결제",
-      "source": "에너지경제"
     }
   ],
-  "lastFetch": "2026-11-30T04:11:36.525375+00:00"
+  "lastFetch": "2026-12-01T11:45:06.903506+00:00"
 }
