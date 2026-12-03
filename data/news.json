@@ -1,6 +1,987 @@
 {
   "articles": [
     {
+      "title": "지역화폐 40조 시장 열리나…핀테크株 급등한 이유는[코주부]",
+      "link": "https://n.news.naver.com/mnews/article/011/0004689304?sid=101",
+      "originallink": "https://www.sedaily.com/article/20122573?ref=naver",
+      "description": "쿠콘(294570)도 19.76% 상승한 2만 4850원, 카카오페이(377300)는 4.30% 오른 3만 6400원에 장을 마쳤다. 핀테크주에 매수세가 몰린 배경에는 내년도 지역화폐 예산의 대폭 증액이 있다. 국회는 이달 2일 지역사랑상품권 발행...",
+      "pubDate": "2026-12-03T22:01:00+00:00",
+      "category": "간편결제",
+      "source": "서울경제"
+    },
+    {
+      "title": "두나무-네이버파이낸셜, 합병 무산될까…김형년 부회장 사임",
+      "link": "https://byline.network/?p=9004111222630486",
+      "originallink": "https://byline.network/?p=9004111222630486",
+      "description": "김 부회장이 말한 “이 딜”은 네이버파이낸셜과 두나무의 기업결합으로 해석된다. 김 부회장이 “더 이상 완주할 수 없다”고 밝히면서 결합이 무산되는 것 아니냐는 관측이 나온다. 그는 같은 글에서 “위대한 결합은...",
+      "pubDate": "2026-12-03T14:04:00+00:00",
+      "category": "네이버페이",
+      "source": "byline"
+    },
+    {
+      "title": "토스뱅크, 체크카드에 애플페이 도입",
+      "link": "http://www.paxetv.com/news/articleView.html?idxno=288626",
+      "originallink": "http://www.paxetv.com/news/articleView.html?idxno=288626",
+      "description": "토스뱅크는 체크카드에 애플페이(Apple Pay)를 도입했다고 3일 밝혔습니다. 고객은 아이폰과 애플워치 등 애플 기기에 체크카드를 등록해 국내외 비접촉 결제 가맹점과 온라인에서 사용할 수 있습니다. 토스뱅크 앱이나...",
+      "pubDate": "2026-12-03T12:22:00+00:00",
+      "category": "애플페이",
+      "source": "팍스경제TV"
+    },
+    {
+      "title": "토스뱅크 체크카드서도 ‘애플페이’…현대카드·카뱅 이어 국내 3번째",
+      "link": "https://n.news.naver.com/mnews/article/032/0003486915?sid=101",
+      "originallink": "https://www.khan.co.kr/article/202612032016015",
+      "description": "인터넷은행을 중심으로 애플페이의 저변이 넓어지고 있다. 카카오뱅크도 지난달 16일 애플페이를 도입한 바 있다. 결제 수수료 부담 등 문제로 속도를 내지 못했던 카드사들이 향후 애플페이 도입에 나설지 관심이 쏠린다.",
+      "pubDate": "2026-12-03T11:16:00+00:00",
+      "category": "애플페이",
+      "source": "경향신문"
+    },
+    {
+      "title": "토스뱅크 체크카드, 애플페이 도입…국내외 비접촉 결제 지원",
+      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212542",
+      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=212542",
+      "description": "라이센스뉴스 = 김상미 기자 | 토스뱅크가 체크카드에 애플페이를 도입한다. 토스뱅크 체크카드 고객은 국내외 비접촉식 결제 단말기가 설치된 가맹점에서 아이폰과 애플워치 등을 이용해 결제할 수 있다. 기존 체크카드...",
+      "pubDate": "2026-12-03T10:28:00+00:00",
+      "category": "애플페이",
+      "source": "라이센스뉴스"
+    },
+    {
+      "title": "모바일 결제의 플랫폼 경쟁…은행도 애플페이 합류",
+      "link": "http://www.4th.kr/news/articleView.html?idxno=2123375",
+      "originallink": "http://www.4th.kr/news/articleView.html?idxno=2123375",
+      "description": "삼성월렛과 네이버페이, 카카오페이 등이 경쟁하는 국내 간편결제 시장의 판도에도 변화가 예상된다. 국내 간편결제 시장은 빠르게 성장하고 있다. 자본시장연구원에 따르면 올해 상반기 국내 간편결제 일평균...",
+      "pubDate": "2026-12-03T09:16:00+00:00",
+      "category": "애플페이",
+      "source": "포쓰저널"
+    },
+    {
+      "title": "부산도시철도, 전국 최초 '라인페이 대만' 간편결제 서비스 제공",
+      "link": "https://n.news.naver.com/mnews/article/421/0009326039?sid=102",
+      "originallink": "https://www.news1.kr/local/busan-gyeongnam/6375574",
+      "description": "부산교통공사는 3일 대만 대표 모바일 간편결제 기업인 '라인페이 대만'(LINE Pay Taiwan Limited)과 업무협약(MOU)을 체결하고, 이날부터 부산도시철도 1~4호선 전 역사 승차권 발매기에서 전국 최초로 '라인페이 대만' 간편결제...",
+      "pubDate": "2026-12-03T09:10:00+00:00",
+      "category": "간편결제",
+      "source": "뉴스1"
+    },
+    {
+      "title": "토스뱅크, 애플페이 서비스 개시…인뱅 연동 확대 '주도권'",
+      "link": "https://www.asiatime.co.kr/article/20261203500406",
+      "originallink": "https://www.asiatime.co.kr/article/20261203500406",
+      "description": "토스와 네이버페이가 오프라인 결제 시장을 잡으려고 근거리무선통신(NFC) 단말기를 앞다퉈 깔았기 때문이다. 토스 결제 단말기 '토스프론트' 설치 가맹점은 올해 3월 30만곳에서 9월 50만곳으로 늘었다. 네이버페이...",
+      "pubDate": "2026-12-03T08:52:00+00:00",
+      "category": "애플페이",
+      "source": "아시아타임즈"
+    },
+    {
+      "title": "토스뱅크 애플페이 도입, 체크카드 기존 혜택 '스위치 캐시백' 그대로 ...",
+      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453647",
+      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=453647",
+      "description": "토스뱅크 관계자는 \"애플페이 도입으로 한층 간편한 결제 경험을 선보이고 선택권도 넓히게 됐다\"며 \"앞으로도 고객이 바쁘게 움직이는 일상에 맞춰 최상의 결제 경험을 누릴 수 있도록 금융 혁신을 이어가겠다\"고 말했다.",
+      "pubDate": "2026-12-03T08:36:00+00:00",
+      "category": "애플페이",
+      "source": "비즈니스포스트"
+    },
+    {
+      "title": "두나무 13년 이끈 김형년 부회장 사의…네이버파이낸셜과 빅딜 흔들리나",
+      "link": "https://n.news.naver.com/mnews/article/293/0000094250?sid=101",
+      "originallink": "https://www.bloter.net/news/articleView.html?idxno=680422",
+      "description": "두나무 초기 투자자이자 2대 주주인 김형년 부회장이 네이버파이낸셜과의 기업결합을 추진하던 중 돌연 사의를 표명했다. 김 부회장은 \"더 이상 이 딜을 완주할 수 없다\"며 공정거래위원회의 기업결합 심사 지연과...",
+      "pubDate": "2026-12-03T08:35:00+00:00",
+      "category": "네이버페이",
+      "source": "블로터"
+    },
+    {
+      "title": "토스뱅크도 애플페이 시작…'환전 수수료 0원' 앞세워 해외결제 공략",
+      "link": "https://n.news.naver.com/mnews/article/015/0005361663?sid=101",
+      "originallink": "https://www.hankyung.com/article/202612037759i",
+      "description": "네이버페이와 토스 등 핀테크 업체들이 근거리무선통신(NFC) 결제를 지원하는 단말기를 보급하면서 오프라인 결제처도 늘고 있다. 토스뱅크 관계자는 “이번 애플페이 도입으로 간편한 결제 경험을 선보이고 고객...",
+      "pubDate": "2026-12-03T08:27:00+00:00",
+      "category": "애플페이",
+      "source": "한국경제"
+    },
+    {
+      "title": "토스뱅크도 애플페이 합류…3일 오후 서비스 출시 예정",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=759412",
+      "originallink": "https://www.econovill.com/news/articleView.html?idxno=759412",
+      "description": "지난달 카카오뱅크가 애플페이를 출시한 데 이어 토스뱅크까지 합류하면서 인터넷전문은행을 중심으로 간편결제 서비스 경쟁이 확대되는 모습이다. 3일 금융권에 따르면 토스뱅크는 이날 오후 중 애플페이 결제 서비스를...",
+      "pubDate": "2026-12-03T08:20:00+00:00",
+      "category": "애플페이",
+      "source": "이코노믹리뷰"
+    },
+    {
+      "title": "토스뱅크, 체크카드 애플페이 도입…카드번호 노출 없는 디지털 결제",
+      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141474",
+      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=141474",
+      "description": "지난 11월 카카오뱅크에 이어 토스뱅크도 애플페이를 도입하면서 인터넷전문은행을 중심으로 국내 디지털 결제 환경이 확대되고 있다. 교통카드와 자동차 디지털 키 등으로 활용 범위를 넓혀온 디지털 지갑에...",
+      "pubDate": "2026-12-03T08:16:00+00:00",
+      "category": "애플페이",
+      "source": "이코노미사이언스"
+    },
+    {
+      "title": "쿠팡페이·11번가·배민, 영세 가맹점 선불결제 수수료 우대 '사각지대...",
+      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629338",
+      "originallink": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629338",
+      "description": "쿠팡페이, 11번가, 우아한형제들 등 주요 쇼핑 및 배달 플랫폼형 전자금융업자들이 영세 및 중소 가맹점을 대상으로 일반 가맹점과 동일한 선불 결제수수료율을 부과한 것으로 나타났다. 카드 결제와 달리 영세...",
+      "pubDate": "2026-12-03T08:10:00+00:00",
+      "category": "쿠팡페이",
+      "source": "메디컬투데이"
+    },
+    {
+      "title": "[특징주] 지역화폐 예산 2배 이상 확대…코나아이 상한가, 핀테크주 강...",
+      "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9189",
+      "originallink": "https://www.moneystorm.kr/news/articleView.html?idxno=9189",
+      "description": "쿠콘은 19.76% 급등했으며 갤럭시아머니트리와 카카오페이도 각각 11.04%, 4.30% 상승 마감했다. 투자심리를 자극한 것은 내년도 지역화폐 관련 예산 확대다. 전날 국회를 통과한 2027년도 예산안에 따르면 내년...",
+      "pubDate": "2026-12-03T08:04:00+00:00",
+      "category": "간편결제",
+      "source": "머니스톰"
+    },
+    {
+      "title": "토스뱅크, 체크카드에 애플페이 도입…해외 결제 수수료 면제 제공",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328633",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328633",
+      "description": "이에 토스뱅크 체크카드 보유 고객은 국내외 컨택리스 결제 단말기를 갖춘 가맹점에서 아이폰과 애플워치 등을 이용해 간편 결제를 할 수 있게 됐다. 오프라인 매장부터 온라인 쇼핑몰과 모바일 애플리케이션에서...",
+      "pubDate": "2026-12-03T07:52:00+00:00",
+      "category": "애플페이",
+      "source": "포인트데일리"
+    },
+    {
+      "title": "토스뱅크, 카뱅 이어 '애플페이' 도입…카드사는 수수료에 '고심'",
+      "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944692",
+      "originallink": "https://sports.hankooki.com/news/articleView.html?idxno=6944692",
+      "description": "ⓒ토스뱅크  토스뱅크가 카카오뱅크에 이어 애플페이(Apple Pay)를 도입했다. 전업 카드사들이 수수료 부담을 따지며 출시 시점을 저울질하는 사이 두 인터넷전문은행은 한 달도 안 되는 간격으로 서비스를 시작했다....",
+      "pubDate": "2026-12-03T07:48:00+00:00",
+      "category": "애플페이",
+      "source": "스포츠한국"
+    },
+    {
+      "title": "토스뱅크도 애플페이 합류…다른 카드사는 언제쯤",
+      "link": "https://www.kukinews.com/article/view/kuk202612030205",
+      "originallink": "https://www.kukinews.com/article/view/kuk202612030205",
+      "description": "이번 도입으로 국내 애플페이 지원 금융회사는 현대카드와 카카오뱅크, 토스뱅크 등 세 곳으로 늘었다. 현대카드가 2023년 3월 국내에 처음 서비스를 선보였고, 카카오뱅크는 지난달 16일 체크카드와 미니카드에...",
+      "pubDate": "2026-12-03T07:44:00+00:00",
+      "category": "애플페이",
+      "source": "kukinews"
+    },
+    {
+      "title": "간편결제 선불 수수료율 1.68%…직전 공시 대비 0.06%p ↓",
+      "link": "https://www.mediapen.com/news/view/1142174",
+      "originallink": "https://www.mediapen.com/news/view/1142174",
+      "description": "쿠팡페이와 11번가, 배달의민족 등 주요 쇼핑·배달 플랫폼형 전자금융업자는 영세·중소가맹점에도 일반 가맹점과 동일한 선불 결제수수료율을 적용했다. 쿠팡페이는 2.39%, 11번가는 2.00%의 선불 결제수수료율을 연...",
+      "pubDate": "2026-12-03T07:36:00+00:00",
+      "category": "간편결제",
+      "source": "미디어펜"
+    },
+    {
+      "title": "선불 결제수수료 살펴보니…쿠팡페이·11번가·배민 평균 웃돌아, 우대...",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=329798",
+      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=329798",
+      "description": "3일 금융권 및 금융감독원에 따르면, 쇼핑몰형 전자금융업자인 쿠팡페이와 11번가의 선불 결제수수료율은 각각 2.39%, 2.00%로 공시됐다. 공시상 연 매출 3억원 이하 영세 가맹점부터 30억원 초과 일반 가맹점까지 동일한...",
+      "pubDate": "2026-12-03T07:30:00+00:00",
+      "category": "쿠팡페이",
+      "source": "더퍼블릭"
+    },
+    {
+      "title": "토스뱅크, 애플페이 도입…해외결제 수수료 무료 혜택 그대로",
+      "link": "http://www.segyebiz.com/newsView/20261203516026?OutUrl=naver",
+      "originallink": "http://www.segyebiz.com/newsView/20261203516026?OutUrl=naver",
+      "description": "토스뱅크는 자사 체크카드에 애플페이를 도입한다고 3일 밝혔다. 체크카드 고객이라면 누구나 국내외 컨택리스 가맹점에서 애플페이를 이용할 수 있다. 매장에서는 기기 측면 버튼을 두 번 눌러 생체 인증을 거친 뒤 결제...",
+      "pubDate": "2026-12-03T07:26:00+00:00",
+      "category": "애플페이",
+      "source": "토스플레이스, ‘토스 키오스크’로 페이스페이까지 한 번에"
+    },
+    {
+      "title": "토스뱅크, 체크카드 애플페이 도입…간편결제 편의성 강화",
+      "link": "https://www.viva100.com/article/20261203501251",
+      "originallink": "https://www.viva100.com/article/20261203501251",
+      "description": "해외 결제 혜택도 유지된다. 토스뱅크 외화통장을 체크카드와 연결하면 환전과 해외 결제 과정에서 발생하는 수수료를 부담하지 않아도 된다. 고객이 원하는 환율에 미리 환전한 외화를 애플페이로 결제하는 것도...",
+      "pubDate": "2026-12-03T07:20:00+00:00",
+      "category": "애플페이",
+      "source": "브릿지경제"
+    },
+    {
+      "title": "토스뱅크, 체크카드 애플페이 도입...국내외 컨택리스 결제 간편화",
+      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=274364",
+      "originallink": "https://www.asiaa.co.kr/news/articleView.html?idxno=274364",
+      "description": "토스뱅크 관계자는 \"이번 애플페이 도입은 토스뱅크 체크카드 고객에게 애플페이를 제공함으로써 한층 간편한 결제 경험을 선보이고, 고객이 평소 즐겨 쓰는 애플 기기로 결제할 수 있는 선택권을 넓히게 됐다\"고 말했다....",
+      "pubDate": "2026-12-03T07:02:00+00:00",
+      "category": "애플페이",
+      "source": "아시아A"
+    },
+    {
+      "title": "토스뱅크도 애플페이 합류···체크카드 '스위치 캐시백' 그대로",
+      "link": "http://www.koreastocknews.com/news/articleView.html?idxno=122651",
+      "originallink": "http://www.koreastocknews.com/news/articleView.html?idxno=122651",
+      "description": "고객 일상에 맞춘 최상의 결제 경험을 위해 금융혁신을 이어가겠다\"고 말했다. 한편 국내 애플페이는 지난 2023년 현대카드를 통해 처음 도입됐으며, 지난 11월 카카오뱅크에 이어 토스뱅크까지 서비스를 확대했다.",
+      "pubDate": "2026-12-03T06:56:00+00:00",
+      "category": "애플페이",
+      "source": "증권경제신문"
+    },
+    {
+      "title": "토스뱅크 체크카드, 애플페이 도입…해외 결제 수수료 면제 혜택 유지",
+      "link": "https://www.g-enews.com/view.php?ud=202612031439102859bb91c46fcd_1",
+      "originallink": "https://www.g-enews.com/view.php?ud=202612031439102859bb91c46fcd_1",
+      "description": "토스뱅크가 체크카드에 애플페이(Apple Pay)를 도입하며 고객의 간편결제 선택권을 확대한다. 토스뱅크는 3일 자사 체크카드 고객을 대상으로 애플페이 서비스를 도입했다고 밝혔다. 이에 따라 토스뱅크 체크카드 고객은...",
+      "pubDate": "2026-12-03T06:54:00+00:00",
+      "category": "애플페이",
+      "source": "글로벌이코노믹"
+    },
+    {
+      "title": "카뱅 이어 토뱅도 애플페이 합류…인뱅 간 간편결제 경쟁 '본격화'",
+      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102574",
+      "originallink": "https://www.newsian.co.kr/news/articleView.html?idxno=102574",
+      "description": "현대카드 독점 깨고 인터넷은행으로 확산 앞서 카카오뱅크는 지난달 16일부터 체크카드와 청소년용 선불전자지급수단인 '카카오뱅크 미니'에 애플페이를 도입했다. 2023년 국내에 애플페이가 출시된 이후 현대카드만...",
+      "pubDate": "2026-12-03T06:52:00+00:00",
+      "category": "애플페이",
+      "source": "뉴시안"
+    },
+    {
+      "title": "횡성군, 10만원 고향사랑기부에 한우·네이버페이 혜택",
+      "link": "https://www.sentv.co.kr/article/view/sentv202612030209",
+      "originallink": "https://www.sentv.co.kr/article/view/sentv202612030209",
+      "description": "강원 횡성군이 고향사랑기부자에게 답례품과 네이버페이를 제공하는 ‘횡성한우×네이버페이’ 연말 이벤트를 진행한다고 3일 밝혔다. 지난 1일 시작한 이번 행사는 선착순 5000명을 대상으로 예산 소진 시까지 운영된다....",
+      "pubDate": "2026-12-03T06:48:00+00:00",
+      "category": "네이버페이",
+      "source": "서울경제TV"
+    },
+    {
+      "title": "토스뱅크, 애플페이 서비스 도입···간편결제 시장 경쟁 본격화",
+      "link": "https://www.smartbizn.com/news/articleView.html?idxno=161422",
+      "originallink": "https://www.smartbizn.com/news/articleView.html?idxno=161422",
+      "description": "| 스마트비즈 = 기하늘 기자 | 토스뱅크가 현대카드·카카오뱅크에 이어 국내에서 세 번째로 애플페이를 도입했다. 토스뱅크 체크카드 고객은 국내외 애플페이 가맹점에서 실물 카드 없이 애플페이로 결제가 가능해졌다....",
+      "pubDate": "2026-12-03T06:46:00+00:00",
+      "category": "애플페이",
+      "source": "스마트비즈"
+    },
+    {
+      "title": "[특징주] 핀테크주, 지역화폐 예산 확대에 급등(종합)",
+      "link": "https://n.news.naver.com/mnews/article/001/0016479368?sid=101",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203044851008?input=1195m",
+      "description": "또 쿠콘(19.76%)과 카카오페이(4.30%) 등도 올랐다. 앞서 기획예산처와 국회는 2027년도 정부 예산안에 지역화폐 예산을 기존보다 1조1천억원 증액한 2조5천600억원으로 편성했다고 전날 발표했다. 이에 대해 유창근...",
+      "pubDate": "2026-12-03T06:41:00+00:00",
+      "category": "간편결제",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "토스뱅크도 애플페이 도입…현대카드·카카오뱅크 이어 세 번째",
+      "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269431",
+      "originallink": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269431",
+      "description": "선보이고, 고객이 평소 즐겨 쓰는 Apple 기기로 결제할 수 있는 선택권을 넓히게 됐다\"고 말했다. 애플페이는 2023년 3월 현대카드가 국내에서 처음 도입했다. 지난달에는 카카오뱅크가 두 번째로 서비스를 시작했다.",
+      "pubDate": "2026-12-03T06:24:00+00:00",
+      "category": "애플페이",
+      "source": "화이트페이퍼"
+    },
+    {
+      "title": "토스뱅크에서도 애플페이 쓸 수 있다",
+      "link": "https://n.news.naver.com/mnews/article/032/0003486812?sid=101",
+      "originallink": "https://www.khan.co.kr/article/202612031523001",
+      "description": "인터넷은행을 중심으로 애플페이의 저변이 넓어지고 있다. 카카오뱅크도 지난달 16일 애플페이를 도입한 바 있다. 결제 수수료 부담 등 문제로 속도를 내지 못했던 카드사들이 향후 애플페이 도입에 나설지 관심이 쏠린다.",
+      "pubDate": "2026-12-03T06:23:00+00:00",
+      "category": "애플페이",
+      "source": "경향신문"
+    },
+    {
+      "title": "애플페이 도입, 인뱅이 치고 나간다···카드사 머뭇하는 새 토스뱅크...",
+      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261879",
+      "originallink": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261879",
+      "description": "3일 금융권에 따르면 토스뱅크는 이날 오후부터 자사 체크카드를 아이폰과 애플워치에 등록해 온·오프라인에서 사용할 수 있는 애플페이 결제 서비스를 개시한다. 지난달 16일 카카오뱅크가 체크카드와 청소년용 미니...",
+      "pubDate": "2026-12-03T06:22:00+00:00",
+      "category": "애플페이",
+      "source": "여성경제신문"
+    },
+    {
+      "title": "[금융권 이모저모]토스뱅크, 체크카드 애플페이 결제 지원 外",
+      "link": "https://www.businessplus.kr/news/articleView.html?idxno=120916",
+      "originallink": "https://www.businessplus.kr/news/articleView.html?idxno=120916",
+      "description": "그래픽=토스뱅크 ◇토스뱅크, 체크카드 애플페이 도입…기존 캐시백·해외 결제 혜택 유지 토스뱅크는 자사 체크카드에 애플의 간편결제 서비스인 '애플페이(Apple Pay)'를 도입한다고 3일 밝혔다. 고객은 국내외 비접촉식...",
+      "pubDate": "2026-12-03T06:06:00+00:00",
+      "category": "애플페이",
+      "source": "비즈니스플러스"
+    },
+    {
+      "title": "토스뱅크도 애플페이 도입···현대카드·카뱅 이어 세 번째",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=644811",
+      "originallink": "https://www.seoulfn.com/news/articleView.html?idxno=644811",
+      "description": "그동안 현대카드에서만 쓸 수 있었던 애플페이 서비스를 지난달 카카오뱅크에 이어 토스뱅크까지 시작하면서 인터넷전문은행의 애플페이 시장 영향력이 확대되고 있다. 토스뱅크는 3일 자사 체크카드에 애플페이를...",
+      "pubDate": "2026-12-03T06:02:00+00:00",
+      "category": "애플페이",
+      "source": "서울파이낸스"
+    },
+    {
+      "title": "토스뱅크, 애플페이 도입…캐시백·해외 수수료 혜택 그대로",
+      "link": "https://www.cstimes.com/news/articleView.html?idxno=730567",
+      "originallink": "https://www.cstimes.com/news/articleView.html?idxno=730567",
+      "description": "컨슈머타임스=김하은 기자 | 토스뱅크가 자사 체크카드에 애플페이를 도입한다고 3일 밝혔다. 고객은 아이폰과 애플워치로 비접촉 결제를 지원하는 매장에서 결제할 수 있다. 애플페이를 지원하는 앱과 웹사이트에서도...",
+      "pubDate": "2026-12-03T06:02:00+00:00",
+      "category": "애플페이",
+      "source": "컨슈머타임스(Consumertimes)"
+    },
+    {
+      "title": "토스뱅크 체크카드, 애플페이 품었다… 해외 결제까지 혜택 확대",
+      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45930",
+      "originallink": "https://www.s-journal.co.kr/news/articleView.html?idxno=45930",
+      "description": "Apple Pay는 오프라인 가맹점과 앱, 온라인에서 쉽고 안전하게 결제할 수 있는 간편결제 서비스다. 고객은 iPhone, Apple Watch, iPad 또는 Mac에 토스뱅크 체크카드를 등록하면 바로 Apple Pay를 이용할 수 있다. 매장에서는...",
+      "pubDate": "2026-12-03T06:00:00+00:00",
+      "category": "애플페이",
+      "source": "S저널"
+    },
+    {
+      "title": "토스뱅크, 체크카드에 애플페이 도입…해외 결제 수수료 면제 혜택도",
+      "link": "https://n.news.naver.com/mnews/article/629/0000558144?sid=101",
+      "originallink": "https://news.tf.co.kr/read/economy/2396607.htm",
+      "description": "아이폰·애플워치로 국내외 간편결제…기존 캐시백 혜택 유지 외화통장 연계 시 환전·해외 결제 수수료 무료 적용 토스뱅크가 체크카드에 애플의 간편결제 서비스 '애플페이(Apple Pay)'를 도입했다. 국내외 비접촉식 결제...",
+      "pubDate": "2026-12-03T05:57:00+00:00",
+      "category": "애플페이",
+      "source": "더팩트"
+    },
+    {
+      "title": "토스뱅크, 체크카드 애플페이 도입···국내외 간편결제 확대",
+      "link": "http://www.finomy.com/news/articleView.html?idxno=268788",
+      "originallink": "http://www.finomy.com/news/articleView.html?idxno=268788",
+      "description": "토스뱅크 관계자는 \"이번 Apple Pay 도입은 토스뱅크 체크카드 고객에게 Apple Pay를 제공함으로써 한층 간편한 결제 경험을 선보이고, 고객이 평소 즐겨 쓰는 Apple 기기로 결제할 수 있는 선택권을 넓히게 됐다\"며 \"앞으로도...",
+      "pubDate": "2026-12-03T05:52:00+00:00",
+      "category": "애플페이",
+      "source": "현대경제신문"
+    },
+    {
+      "title": "토뱅, 애플페이 서비스 개시",
+      "link": "https://n.news.naver.com/mnews/article/011/0004689045?sid=101",
+      "originallink": "https://www.sedaily.com/article/20122337?ref=naver",
+      "description": "토스뱅크가 애플페이 서비스를 시작했다. 카카오뱅크에 이어 인터넷전문은행이 잇따라 합류하면서 아이폰 이용자들의 간편결제 선택지가 넓어지고 있다. 토스뱅크는 3일부터 자사 체크카드에 애플페이를 도입했다고...",
+      "pubDate": "2026-12-03T05:49:00+00:00",
+      "category": "애플페이",
+      "source": "서울경제"
+    },
+    {
+      "title": "토스뱅크, 체크카드 애플페이 도입…국내외 비접촉 결제 지원",
+      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431923",
+      "originallink": "https://daily.hankooki.com/news/articleView.html?idxno=1431923",
+      "description": "사진=토스뱅크  토스뱅크가 체크카드에 애플페이(Apple Pay)를 도입하며 모바일 간편결제 서비스를 확대한다. 국내외 비접촉 결제 가맹점에서 아이폰과 애플워치 등을 이용해 결제할 수 있으며, 기존 체크카드의 캐시백과...",
+      "pubDate": "2026-12-03T05:48:00+00:00",
+      "category": "애플페이",
+      "source": "데일리한국"
+    },
+    {
+      "title": "애플페이 선택지 세 곳으로…토스뱅크 체크카드도 아이폰 결제 지원",
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=219391",
+      "originallink": "http://www.srtimes.kr/news/articleView.html?idxno=219391",
+      "description": "업계에서는 인터넷은행 가운데 처음으로 애플페이를 도입할 것으로 점쳐졌지만, 실제 출시는 카카오뱅크가 한발 앞섰다. 애플페이는 2023년 3월 국내 출시 이후 3년 8개월 동안 현대카드만 지원해 왔다. 지난달 16일...",
+      "pubDate": "2026-12-03T05:46:00+00:00",
+      "category": "애플페이",
+      "source": "SR타임스"
+    },
+    {
+      "title": "토스뱅크 체크카드, 애플페이 도입…국내외 간편결제 지원",
+      "link": "https://www.ziksir.com/news/articleView.html?idxno=155657",
+      "originallink": "https://www.ziksir.com/news/articleView.html?idxno=155657",
+      "description": "토스뱅크 관계자는 \"이번 Apple Pay 도입은 토스뱅크 체크카드 고객에게 Apple Pay를 제공함으로써 한층 간편한 결제 경험을 선보이고, 고객이 평소 즐겨 쓰는 Apple 기기로 결제할 수 있는 선택권을 넓히게 됐다\"며 \"앞으로도...",
+      "pubDate": "2026-12-03T05:46:00+00:00",
+      "category": "애플페이",
+      "source": "직썰"
+    },
+    {
+      "title": "[핫이슈] 토스뱅크, 애플페이 도입…캐시백·해외결제 혜택 그대로",
+      "link": "http://www.newswatch.kr/news/articleView.html?idxno=82208",
+      "originallink": "http://www.newswatch.kr/news/articleView.html?idxno=82208",
+      "description": "애플페이는 2023년 현대카드를 통해 국내에 처음 도입됐다. 지난 11월 카카오뱅크가 서비스를 선보이면서 약 3년8개월간 이어진 현대카드의 독점 구도가 깨졌다. 이번 토스뱅크까지 합류하면서 국내에서 애플페이를...",
+      "pubDate": "2026-12-03T05:44:00+00:00",
+      "category": "애플페이",
+      "source": "뉴스워치"
+    },
+    {
+      "title": "토스뱅크도 ‘애플페이’ 된다…해외선 수수료 ‘0원’",
+      "link": "https://www.ekn.kr/web/view.php?key=20261203024428371",
+      "originallink": "https://www.ekn.kr/web/view.php?key=20261203024428371",
+      "description": "토스뱅크가 체크카드에 애플페이(Apple Pay)를 도입한다. 3일 토스뱅크에 따르면 아이폰(iPhone), 애플워치(Apple Watch), 아이패드(iPad) 또는 맥(Mac)에 토스뱅크 체크카드를 추가하면 즉시 애플페이를 사용할 수 있다. 앱이나...",
+      "pubDate": "2026-12-03T05:40:00+00:00",
+      "category": "애플페이",
+      "source": "에너지경제"
+    },
+    {
+      "title": "토스뱅크, 애플페이 도입…현대카드·카카오뱅크 이어 세번째",
+      "link": "https://n.news.naver.com/mnews/article/277/0005851583?sid=101",
+      "originallink": "https://view.asiae.co.kr/article/2026120314384319277",
+      "description": "현대카드, 카카오뱅크에 이어 토스뱅크가 세 번째로 도입하면서 국내 애플페이 시장이 인터넷전문은행으로 확대되고 있다. 애플페이는 2023년 3월 현대카드가 국내 처음 도입한 후 3년간 현대카드 단독서비스를...",
+      "pubDate": "2026-12-03T05:38:00+00:00",
+      "category": "애플페이",
+      "source": "아시아경제"
+    },
+    {
+      "title": "카뱅 이어 토스뱅크도 '애플페이' 도입…인뱅, 카드사 머뭇거린 틈 타 ...",
+      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197062",
+      "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7197062",
+      "description": "사진=토스뱅크 카카오뱅크에 이어 토스뱅크도 '애플페이'를 도입했다. 인터넷전문은행 3사(카카오뱅크·케이뱅크·토스뱅크) 중 두 곳이 애플페이 도입을 마친 셈이다. 신한카드와 KB국민카드를 비롯한 대형 카드사들이...",
+      "pubDate": "2026-12-03T05:36:00+00:00",
+      "category": "애플페이",
+      "source": "주간한국"
+    },
+    {
+      "title": "토스뱅크, 오늘부터 애플페이 지원…국내 세 번째",
+      "link": "https://n.news.naver.com/mnews/article/014/0005613890?sid=101",
+      "originallink": "https://www.fnnews.com/news/202612031110448485",
+      "description": "국내에 처음으로 애플페이를 도입한 이후 카드사들의 추가 도입이 지지부진한 가운데 인터넷전문은행을 중심으로 애플페이 서비스가 확대되는 모습이다. 앞서 카카오뱅크는 지난 11월 16일부터 애플페이 서비스를 시작했다.",
+      "pubDate": "2026-12-03T05:36:00+00:00",
+      "category": "애플페이",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "title": "현대카드·카뱅에 이어 토뱅까지 '애플페이' 도입",
+      "link": "https://n.news.naver.com/mnews/article/215/0001274874?sid=101",
+      "originallink": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030123&t=NN",
+      "description": "현대카드, 카카오뱅크에 이어 토스뱅크에서도 애플페이를 사용할 수 있게 됐다. 토스뱅크는 3일 \"자사 체크카드에 애플페이를 도입한다\"고 밝혔다. 애플페이는 아이폰이나 애플워치 등에 카드를 등록해 근거리 무선...",
+      "pubDate": "2026-12-03T05:33:00+00:00",
+      "category": "애플페이",
+      "source": "owtv"
+    },
+    {
+      "title": "현대카드 독점 깬 인뱅…카카오뱅크 이어 토스뱅크도 '애플페이' 합류",
+      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889404",
+      "originallink": "https://www.getnews.co.kr/news/articleView.html?idxno=889404",
+      "description": "카카오뱅크에 이어 토스뱅크도 애플페이 서비스를 시작했다. 3년 이상 현대카드가 독점해 온 애플페이 시장에 인터넷전문은행들이 잇따라 진입하면서 국내 간편결제 경쟁 구도에도 변화가 일어날지 주목된다....",
+      "pubDate": "2026-12-03T05:32:00+00:00",
+      "category": "애플페이",
+      "source": "글로벌경제신문"
+    },
+    {
+      "title": "토스뱅크도 애플페이 도입…인터넷은행 잇단 합류",
+      "link": "https://n.news.naver.com/mnews/article/079/0004216618?sid=101",
+      "originallink": "https://www.nocutnews.co.kr/news/6616565?utm_source=naver&utm_medium=article&utm_campaign=20261203142850",
+      "description": "지난달 카카오뱅크에 이어 토스뱅크도 애플페이 도입에 나섰다. 토스뱅크는 3일 자사 체크카드에 애플페이 결제 서비스를 도입한다고 밝혔다. 국내에서 애플페이를 지원하는 금융회사는 현대카드와 카카오뱅크...",
+      "pubDate": "2026-12-03T05:29:00+00:00",
+      "category": "애플페이",
+      "source": "노컷뉴스"
+    },
+    {
+      "title": "토스뱅크, 체크카드에 애플페이 도입…국내외 간편결제 지원",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720355",
+      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720355",
+      "description": "토스뱅크는 자사 체크카드 고객을 대상으로 애플페이 서비스를 제공한다고 3일 밝혔다. 애플페이는 아이폰과 애플워치 등 애플 기기에서 이용할 수 있는 간편결제 서비스다. 국내외 비접촉 결제(컨택리스)를 지원하는...",
+      "pubDate": "2026-12-03T05:28:00+00:00",
+      "category": "애플페이",
+      "source": "디지털투데이"
+    },
+    {
+      "title": "토스뱅크도 애플페이 도입…국내 금융사 세 번째",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890049",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890049",
+      "description": "지난달 16일 카카오뱅크가 국내 은행권 최초로 애플페이를 도입한 데 이어 토스뱅크까지 합류하면서 국내 애플페이 지원 금융사는 3곳으로 늘어났다. 토스뱅크 체크카드 고객은 아이폰과 애플워치 등 애플 기기를...",
+      "pubDate": "2026-12-03T05:26:00+00:00",
+      "category": "애플페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "카뱅 이어 토뱅도 애플페이… 현대카드 독점 깨져",
+      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002525",
+      "originallink": "https://it.chosun.com/news/articleView.html?idxno=3000000002525",
+      "description": "토스뱅크가 애플페이 서비스를 시작했다. 카카오뱅크에 이어 인터넷전문은행 두 곳이 잇따라 애플페이에 들어오면서 현대카드가 홀로 운영해 온 국내 애플페이 시장 판도가 바뀌고 있다는 평가다. 3일 토스뱅크는 자사...",
+      "pubDate": "2026-12-03T05:26:00+00:00",
+      "category": "애플페이",
+      "source": "IT조선"
+    },
+    {
+      "title": "토스뱅크도 애플페이…현대카드·카카오뱅크와 경합, 승부처는 주거래...",
+      "link": "https://n.news.naver.com/mnews/article/293/0000094221?sid=101",
+      "originallink": "https://www.bloter.net/news/articleView.html?idxno=680358",
+      "description": "토스뱅크는 외화통장을 연결한 체크카드의 환전·해외결제 수수료 면제를 애플페이에도 적용했다. 권태훈 카카오뱅크 최고재무책임자(CFO)는 11월4일 실적발표 콘퍼런스콜에서 \"3분기 수수료·플랫폼 수익은 결제와...",
+      "pubDate": "2026-12-03T05:26:00+00:00",
+      "category": "애플페이",
+      "source": "블로터"
+    },
+    {
+      "title": "토스뱅크 체크카드, 애플페이 도입…아이폰으로 국내외 결제",
+      "link": "https://n.news.naver.com/mnews/article/016/0002732197?sid=101",
+      "originallink": "https://biz.heraldcorp.com/article/10958221?ref=naver",
+      "description": "토스뱅크는 체크카드 고객이 애플 지갑에 카드를 등록해 애플페이를 이용할 수 있게 됐다고 3일 밝혔다. 카카오뱅크에 이어 토스뱅크도 합류하면서 인터넷전문은행 고객의 애플페이 이용 선택지가 넓어졌다. 고객은 최신...",
+      "pubDate": "2026-12-03T05:25:00+00:00",
+      "category": "애플페이",
+      "source": "헤럴드경제"
+    },
+    {
+      "title": "토스뱅크, 체크카드 애플페이 도입…국내외 간편결제 지원",
+      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=242818",
+      "originallink": "https://www.job-post.co.kr/news/articleView.html?idxno=242818",
+      "description": "3일 연합뉴스에 따르면 토스뱅크는 이날부터 자사 체크카드를 애플페이에 등록해 아이폰과 애플워치 등 애플 기기를 통한 간편결제 서비스를 이용할 수 있다고 밝혔다. 기존 토스뱅크 체크카드 고객은 별도의 카드 재발급...",
+      "pubDate": "2026-12-03T05:24:00+00:00",
+      "category": "애플페이",
+      "source": "잡포스트(JOBPOST)"
+    },
+    {
+      "title": "토스뱅크도 애플페이 도입…인뱅 간 간편결제 경쟁 본격화",
+      "link": "https://www.newsway.co.kr/news/view?ud=2026120313033868258",
+      "originallink": "https://www.newsway.co.kr/news/view?ud=2026120313033868258",
+      "description": "토스뱅크가 애플페이(Apple Pay)를 도입한다. 카카오뱅크에 이어 토스뱅크까지 인터넷전문은행들이 잇따라 애플페이 결제를 지원하면서 아이폰 이용자를 확보하기 위한 간편결제 시장 경쟁도 한층 치열해질 전망이다....",
+      "pubDate": "2026-12-03T05:22:00+00:00",
+      "category": "애플페이",
+      "source": "뉴스웨이"
+    },
+    {
+      "title": "토스뱅크도 '애플페이' 도입…현카·카뱅·토뱅 '3파전'",
+      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005976179",
+      "originallink": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005976179",
+      "description": "지난달 16일 카카오뱅크가 애플페이 서비스를 시작하며 현대카드의 단독 서비스 체제를 깬 지 약 보름 만입니다. 이로써 국내에서 애플페이 서비스를 제공하는 금융회사는 현대카드와 카카오뱅크, 토스뱅크 세 곳으로...",
+      "pubDate": "2026-12-03T05:20:00+00:00",
+      "category": "애플페이",
+      "source": "mbnmoney.mbn.co.kr"
+    },
+    {
+      "title": "\"8번 실패 끝에 토스 탄생\"…이승건 대표 계정, 알고 보니 '가짜'",
+      "link": "https://n.news.naver.com/mnews/article/421/0009325234?sid=101",
+      "originallink": "https://www.news1.kr/finance/bank/6374995",
+      "description": "금융감독원 공식 계정 아이디인 'fsskorea'와 유사한 'fsdkorea' 계정은 이찬진 금융감독원장을 사칭해 \"지방 이전 비용을 모금하고 있다\"며 카카오페이를 통한 송금을 요구했다. 금융권에서는 사칭 계정이 명성을 이용해...",
+      "pubDate": "2026-12-03T05:16:00+00:00",
+      "category": "토스페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "12월 3일 카카오페이 퀴즈타임 정답…500P 도넛 문항",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=415574",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=415574",
+      "description": "3일 오전 10시 카카오페이 퀴즈타임에 도넛 모으기 이벤트를 소재로 한 빈칸 문제가 나왔다. ◆ 도넛 이름 앞에 들어갈 두 글자 문제는 도넛을 모으면 500포인트를 받을 수 있다는 안내에서 도넛 이름 앞 두 글자를...",
+      "pubDate": "2026-12-03T05:14:00+00:00",
+      "category": "카카오페이",
+      "source": "vegannews"
+    },
+    {
+      "title": "카카오뱅크 이어 토스뱅크도 '애플페이' 도입",
+      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367017",
+      "originallink": "http://www.smedaily.co.kr/news/articleView.html?idxno=367017",
+      "description": "사진/토스뱅크 인터넷전문은행 토스뱅크가 자사 체크카드에 애플페이를 도입한다. 카카오뱅크에 이어 세 번째로 애플페이를 도입하는 금융사다. 3일 토스뱅크에 따르면 아이폰, 애플워치, 아이패드 또는 맥(Mac)에 카드를...",
+      "pubDate": "2026-12-03T05:06:00+00:00",
+      "category": "애플페이",
+      "source": "중소기업신문"
+    },
+    {
+      "title": "토스뱅크 체크카드, 애플페이로 쓴다…국내외 결제 지원",
+      "link": "https://n.news.naver.com/mnews/article/001/0016478870?sid=101",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203115700002?input=1195m",
+      "description": "아이폰·애플워치로 간편결제…월 최대 3만5천원 캐시백 유지 토스뱅크는 자사 체크카드에 간편결제 서비스 '애플 페이(Apple Pay)'를 도입한다고 3일 밝혔다. 토스뱅크 체크카드를 이용하는 고객은 누구나 아이폰과...",
+      "pubDate": "2026-12-03T05:06:00+00:00",
+      "category": "애플페이",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "[포커스] 외화통장 속 달러, 아이폰으로 쓴다…토스뱅크, 애플페이 합류",
+      "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820860",
+      "originallink": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820860",
+      "description": "카카오뱅크가 애플페이를 도입한 지 17일 만이다. 3일 토스뱅크는 자사 체크카드를 아이폰과 애플워치 등에서 사용할 수 있도록 애플페이를 도입한다고 밝혔다. ■ 해외 결제 계좌는 외화통장…카드 수수료도 면제...",
+      "pubDate": "2026-12-03T05:04:00+00:00",
+      "category": "애플페이",
+      "source": "오늘경제"
+    },
+    {
+      "title": "쿠팡페이·11번가·배민, 가맹점 수수료율 전자금융업자 전체 평균 웃돌...",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2026769",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2026769",
+      "description": "매일일보 = 성승환 기자   |  주요 쇼핑·배달플랫폼형 전자금융업자인 쿠팡페이, 11번가, 배달의민족 등이 영세·중소 가맹점에도 일반 가맹점과 동일한 선불 결제수수료율을 적용한 것으로 나타났다. 3일...",
+      "pubDate": "2026-12-03T05:04:00+00:00",
+      "category": "쿠팡페이",
+      "source": "매일일보"
+    },
+    {
+      "title": "토스뱅크, 애플페이 정식 도입... 현대카드·카뱅 이어 세 번째",
+      "link": "https://www.news2day.co.kr/article/20261203500178",
+      "originallink": "https://www.news2day.co.kr/article/20261203500178",
+      "description": "현대카드와 카카오뱅크에 이어 세 번째 애플페이 도입에 은행권 간편결제 경쟁이 본격화되는 모양새다. 토스뱅크는 3일 자사 체크카드에 애플페이를 도입한다고 밝혔다. 애플페이는 아이폰·아이패드·맥 등 애플...",
+      "pubDate": "2026-12-03T05:02:00+00:00",
+      "category": "애플페이",
+      "source": "뉴스투데이"
+    },
+    {
+      "title": "쿠팡페이·11번가·배민, 영세가맹점도 수수료 '똑같이'",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328495",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328495",
+      "description": "사진=연합뉴스  쿠팡페이와 11번가, 배달의민족 등 주요 플랫폼 사업자들이 영세·중소 가맹점에 별도의 선불 결제수수료 우대 혜택을 제공하지 않은 것으로 나타났다. 금융감독원은 3일 올해 3월부터 8월까지 공시...",
+      "pubDate": "2026-12-03T05:02:00+00:00",
+      "category": "쿠팡페이",
+      "source": "포인트데일리"
+    },
+    {
+      "title": "토스뱅크까지 품은 애플페이…국내 결제시장 저변 넓힌다",
+      "link": "https://n.news.naver.com/mnews/article/030/0003492900?sid=101",
+      "originallink": "https://www.etnews.com/20261203000273",
+      "description": "대중교통과 온라인 쇼핑으로 사용처가 확대되고 토스와 네이버페이의 오프라인 결제 단말기 보급까지 맞물리면서 애플페이 이용 환경이 개선되고 있다. 토스뱅크는 3일 체크카드에 애플페이를 도입했다. 지난달 16일...",
+      "pubDate": "2026-12-03T05:00:00+00:00",
+      "category": "애플페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "토스뱅크, 체크카드에 Apple Pay 도입…현대카드·카카오뱅크 이어 세 번...",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=568551",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=568551",
+      "description": "애플페이는 오프라인 가맹점과 앱, 온라인에서 쓸 수 있는 결제 방식이다. 국내에서는 2023년 3월 현대카드가 처음 도입했고, 지난달 16일 카카오뱅크가 체크카드와 청소년용 mini카드에 적용한 데 이어 토스뱅크가 세...",
+      "pubDate": "2026-12-03T04:58:00+00:00",
+      "category": "애플페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "토스뱅크도 애플페이 합류 … 인터넷은행 결제시장 공략 확대",
+      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350222.html",
+      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350222.html",
+      "description": "현대카드가 국내에 애플페이를 처음 선보인 이후 카카오뱅크에 이어 토스뱅크까지 서비스를 도입하면서 애플페이 이용 금융사도 확대되고 있다. 토스뱅크는 3일 자사 체크카드에 애플페이를 도입한다고 밝혔다. 이에...",
+      "pubDate": "2026-12-03T04:56:00+00:00",
+      "category": "애플페이",
+      "source": "뉴데일리경제"
+    },
+    {
+      "title": "토스뱅크, 체크카드에 애플페이 도입…현대카드·카카오뱅크 이어 합류",
+      "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769672",
+      "originallink": "http://www.consumernews.co.kr/news/articleView.html?idxno=769672",
+      "description": "▲ 사진 = 토스뱅크 제공 국내에서는 2023년 3월 현대카드가 처음 애플페이를 들여왔고, 카카오뱅크가 지난달 16일 체크카드와 미니카드에 애플페이를 붙였다. 신한·KB국민카드 등 주요 카드사는 아직 도입하지 않았다....",
+      "pubDate": "2026-12-03T04:52:00+00:00",
+      "category": "애플페이",
+      "source": "소비자가 만드는 신문"
+    },
+    {
+      "title": "토스뱅크, 카뱅 이어 '애플페이' 도입",
+      "link": "https://n.news.naver.com/mnews/article/374/0000547461?sid=101",
+      "originallink": "https://biz.sbs.co.kr/article_hub/20000350608?division=NAVER",
+      "description": "토스뱅크가 자사 체크카드에 애플페이(Apple Pay)를 도입한다고 오늘(3일) 밝혔습니다. 토스뱅크는 이날부터 아이폰과 애플워치 등을 통해 국내외 비접촉식(컨택리스) 결제를 지원하는 가맹점에서 결제할 수 있다고...",
+      "pubDate": "2026-12-03T04:52:00+00:00",
+      "category": "애플페이",
+      "source": "SBS Biz"
+    },
+    {
+      "title": "토스뱅크, 체크카드 애플페이 도입⋯국내외 결제 지원",
+      "link": "https://www.etoday.co.kr/news/view/2656444",
+      "originallink": "https://www.etoday.co.kr/news/view/2656444",
+      "description": "이투데이=연희진 기자 | 토스뱅크는 자사 체크카드에 애플페이를 도입한다고 3일 밝혔다. 토스뱅크 체크카드 고객은 아이폰, 애플워치 등 애플 기기를 통해 국내외 비접촉식(컨택리스) 결제 가맹점과 애플페이를...",
+      "pubDate": "2026-12-03T04:50:00+00:00",
+      "category": "애플페이",
+      "source": "이투데이"
+    },
+    {
+      "title": "토스뱅크, 현대카드·카카오뱅크 이어 애플페이 도입… \"간편결제 경쟁...",
+      "link": "https://n.news.naver.com/mnews/article/029/0003062626?sid=101",
+      "originallink": "https://www.dt.co.kr/article/12098736?ref=naver",
+      "description": "토스뱅크가 현대카드와 카카오뱅크에 이어 애플페이 서비스를 시작하며 간편결제 시장에서의 경쟁력 강화에 나섰다. 토스뱅크가 자사 체크카드에 애플페이를 도입한다고 3일 밝혔다. 애플페이는 오프라인 가맹점, 앱과...",
+      "pubDate": "2026-12-03T04:48:00+00:00",
+      "category": "애플페이",
+      "source": "디지털타임스"
+    },
+    {
+      "title": "토스뱅크, 자사 체크카드에 애플페이 결제 기능 도입",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304790",
+      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=304790",
+      "description": "토스뱅크는 자사 체크카드에 애플페이 결제 기능을 도입했다고 3일 밝혔다. 토스뱅크 체크카드 고객은 토스뱅크 앱 최신 버전이나 애플 지갑 앱을 통해 카드를 등록하면 즉시 애플페이를 이용할 수 있다. 아이폰과...",
+      "pubDate": "2026-12-03T04:48:00+00:00",
+      "category": "애플페이",
+      "source": "파이낸셜포스트"
+    },
+    {
+      "title": "토스뱅크도 애플페이 합류…해외서 수수료 없이 긁는다",
+      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905466",
+      "originallink": "https://www.newsworks.co.kr/news/articleView.html?idxno=905466",
+      "description": "토스뱅크가 카카오뱅크에 이어 애플페이에 합류하면서 인터넷전문은행의 애플페이 지원 범위가 넓어지고 있다. 토스뱅크는 체크카드 고객을 대상으로 애플페이 결제 서비스를 제공한다고 3일 발표했다. 토스뱅크...",
+      "pubDate": "2026-12-03T04:46:00+00:00",
+      "category": "애플페이",
+      "source": "뉴스웍스"
+    },
+    {
+      "title": "카카오뱅크 이어 토스뱅크도 애플페이 도입…인뱅 결제 경쟁 본격화",
+      "link": "https://n.news.naver.com/mnews/article/018/0006419665?sid=101",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=03050406645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "description": "지난달 16일 카카오뱅크가 은행권 최초로 애플페이를 도입한 지 17일 만이다. 지난 2023년 3월 현대카드가 국내에 애플페이 서비스를 처음 선보인 이후 세 번째 금융회사다. 토스뱅크 체크카드 고객은 토스뱅크...",
+      "pubDate": "2026-12-03T04:39:00+00:00",
+      "category": "애플페이",
+      "source": "이데일리"
+    },
+    {
+      "title": "카뱅 이어 토뱅도 애플페이 문 열었다",
+      "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732720",
+      "originallink": "http://www.the-biz.co.kr/news/articleView.html?idxno=732720",
+      "description": "현대카드가 2022~2023년 단말기 보급에 약 43억2500만원을 투입한 데 이어 토스(9월 말 기준 50만곳 이상)와 네이버페이(6월 말 기준 8만곳 이상)도 애플페이 결제가 가능한 단말기를 빠르게 늘렸다. 올해 1~10월 현대카드 개인...",
+      "pubDate": "2026-12-03T04:38:00+00:00",
+      "category": "애플페이",
+      "source": "THE Biz(더비즈)"
+    },
+    {
+      "title": "토스뱅크, 애플페이 도입…결제 편의성 확대",
+      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669290",
+      "originallink": "https://www.kfenews.co.kr/news/articleView.html?idxno=669290",
+      "description": "사진=토스뱅크 한국금융경제신문=김선재 기자 | 토스뱅크가 고객의 결제수단 선택권 확대와 국내외 결제 편의성 제고를 위해 자사 체크카드에 애플페이(Apple Pay)를 도입한다. 기존 체크카드의 캐시백과 외화통장 연계...",
+      "pubDate": "2026-12-03T04:38:00+00:00",
+      "category": "애플페이",
+      "source": "한국금융경제신문"
+    },
+    {
+      "title": "토스뱅크, 애플페이 결제 대열 합류",
+      "link": "http://www.press9.kr/news/articleView.html?idxno=87580",
+      "originallink": "http://www.press9.kr/news/articleView.html?idxno=87580",
+      "description": "토스뱅크가 체크카드 고객을 대상으로 애플페이(Apple Pay) 결제 서비스를 도입했다. 고객은 토스뱅크 앱 최신 버전이나 아이폰의 지갑 앱에서 체크카드를 등록할 수 있다. 국내외 비접촉식 결제 지원 가맹점과 애플페이를...",
+      "pubDate": "2026-12-03T04:30:00+00:00",
+      "category": "애플페이",
+      "source": "PRESS9"
+    },
+    {
+      "title": "토스뱅크, 체크카드에 '애플 페이' 간편결제 도입",
+      "link": "https://n.news.naver.com/mnews/article/003/0014361605?sid=101",
+      "originallink": "https://www.newsis.com/view/NISX20261203_0003894289",
+      "description": "유리한 환율에 수수료 없이 미리 환전해놓고, 애플페이로 결제 수수료 없이 해외 결제가 가능하다. 토스뱅크 체크카드 보유 고객은 3분기 말 기준 1063만명으로 집계됐다. 연령별로는 7~18세 어린이와 청소년 5명 중 1명이...",
+      "pubDate": "2026-12-03T04:29:00+00:00",
+      "category": "애플페이",
+      "source": "뉴시스"
+    },
+    {
+      "title": "토스뱅크, 애플페이 도입…\"해외 결제·환전 수수료 무료 유지\"",
+      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447884",
+      "originallink": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447884",
+      "description": "토스뱅크가 자사 체크카드에 애플페이(Apple Pay)를 도입한다고 3일 밝혔다. 토스뱅크는 이날부터 아이폰과 애플워치 등을 통해 국내외 비접촉식(컨택리스) 결제를 지원하는 가맹점에서 결제할 수 있다고 설명했다....",
+      "pubDate": "2026-12-03T04:28:00+00:00",
+      "category": "애플페이",
+      "source": "연합인포맥스"
+    },
+    {
+      "title": "토스뱅크, 카뱅 이어 '애플페이' 도입…\"고객 선택권 넓힌다\"",
+      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321450",
+      "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=321450",
+      "description": "토스뱅크가 애플 페이를 도입해 고객 선택권을 넓힌다. 카카오뱅크에 이은 국내 은행권 두 번째 애플 페이 도입이다. 토스뱅크가 자사 체크카드에 애플 페이를 도입한다고 3일 밝혔다. 애플 페이는 오프라인 가맹점, 앱...",
+      "pubDate": "2026-12-03T04:24:00+00:00",
+      "category": "애플페이",
+      "source": "월요신문"
+    },
+    {
+      "title": "카드사는 머뭇, 인뱅은 속도…토스뱅크 애플페이 합류",
+      "link": "https://n.news.naver.com/mnews/article/586/0000143535?sid=101",
+      "originallink": "https://www.sisajournal.com/news/articleView.html?idxno=396185",
+      "description": "카카오뱅크 이어 토스뱅크도 3일 애플페이 서비스 출시 예정 현대카드 단독 체제 끝나…체크카드 기반으로 이용 고객층 확대 현대카드가 독주해 온 국내 애플페이 시장에 인터넷전문은행이 잇따라 뛰어들고 있다. 주요...",
+      "pubDate": "2026-12-03T04:23:00+00:00",
+      "category": "애플페이",
+      "source": "시사저널"
+    },
+    {
+      "title": "카뱅 이어 토뱅도 합류…애플페이 서비스 확장",
+      "link": "https://n.news.naver.com/mnews/article/008/0005450250?sid=101",
+      "originallink": "https://www.mt.co.kr/finance/2026/12/04/2026120312362543474",
+      "description": "그러나 11월 카카오뱅크가 애플페이를 도입한데 이어 토스뱅크도 합류하는 등 국내 금융사들이 속속 진입하고 있다. 아이폰, 애플워치, 아이패드, 맥 등 기기에 토스뱅크 카드를 추가하면 즉시 사용할 수 있다. 토스뱅크...",
+      "pubDate": "2026-12-03T04:23:00+00:00",
+      "category": "애플페이",
+      "source": "머니투데이"
+    },
+    {
+      "title": "토스뱅크도 애플페이 합류…간편결제 경쟁 확대",
+      "link": "https://www.sentv.co.kr/article/view/sentv202612030128",
+      "originallink": "https://www.sentv.co.kr/article/view/sentv202612030128",
+      "description": "토스뱅크 관계자는 “이번 Apple Pay 도입은 토스뱅크 체크카드 고객에게 Apple Pay를 제공함으로써 한층 간편한 결제 경험을 선보이고, 고객이 평소 즐겨 쓰는 Apple 기기로 결제할 수 있는 선택권을 넓히게 됐다”며...",
+      "pubDate": "2026-12-03T04:22:00+00:00",
+      "category": "애플페이",
+      "source": "서울경제TV"
+    },
+    {
+      "title": "토스뱅크, 애플페이 도입…‘수수료 0원’ 해외결제 시너지",
+      "link": "https://n.news.naver.com/mnews/article/138/0002250837?sid=101",
+      "originallink": "https://www.ddaily.co.kr/page/view/2026120313183561346",
+      "description": "카카오뱅크에 이어 토스뱅크까지 애플페이를 도입하며 해외 결제 경쟁력 강화에 나섰다. 외화통장과 연계하면 환전 수수료뿐 아니라 해외 결제 수수료까지 면제받을 수 있어 애플페이와의 시너지 효과가 기대된다....",
+      "pubDate": "2026-12-03T04:19:00+00:00",
+      "category": "애플페이",
+      "source": "디지털데일리"
+    },
+    {
+      "title": "토스뱅크, 애플페이 도입했다",
+      "link": "https://www.smarttoday.co.kr/ko-kr/articles/114291",
+      "originallink": "https://www.smarttoday.co.kr/ko-kr/articles/114291",
+      "description": "앞서 현대카드가 2023년 3월 국내 최초로 서비스를 선보였으며, 지난달 카카오뱅크가 은행권 최초로 애플페이를 도입했다. 토스뱅크 고객은 토스뱅크 앱이나 애플 지갑 앱에 체크카드를 등록한 뒤 서비스를 이용할 수...",
+      "pubDate": "2026-12-03T04:18:00+00:00",
+      "category": "애플페이",
+      "source": "스마트투데이"
+    },
+    {
+      "title": "현대카드·카카오뱅크 이어 토스뱅크도 애플페이 도입",
+      "link": "https://n.news.naver.com/mnews/article/366/0001209150?sid=101",
+      "originallink": "https://biz.chosun.com/stock/finance/2026/12/03/RJENVKP5SVAK3D66EIIDGTRGEI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "description": "애플페이는 그동안 현대카드만 쓸 수 있었으나 카카오뱅크도 지난달 애플페이를 도입한 바 있다. 애플페이는 아이폰이나 애플워치 등에 카드를 등록해 근거리 무선 통신(NFC·Near Field Communication) 단말기에 대는...",
+      "pubDate": "2026-12-03T04:17:00+00:00",
+      "category": "애플페이",
+      "source": "조선비즈"
+    },
+    {
+      "title": "횡성군, 10만원 기부 '연말 이벤트'…한우·네이버페이 '제공'",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771251",
+      "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3771251",
+      "description": "횡성군(군수 장신상)이 고향사랑기부제 참여를 확대하기 위해 '횡성한우×네이버페이' 연말 이벤트를 진행한다. 자료제공=홍성군청. 이번 이벤트는 12월 1일부터 예산 소진 시까지 선착순 5000명을 대상으로 한다. 참여자는...",
+      "pubDate": "2026-12-03T04:14:00+00:00",
+      "category": "네이버페이",
+      "source": "국제뉴스"
+    },
+    {
+      "title": "토스뱅크, '애플페이' 합류...간편결제 시장 판 흔들어",
+      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=141675",
+      "originallink": "http://www.newslock.co.kr/news/articleView.html?idxno=141675",
+      "description": "토스뱅크는 현대카드와 카카오뱅크에 이어 애플페이 도입을 추진하며 국내 간편결제 시장 내 서비스 경쟁력 강화에 나섰다. 토스뱅크(대표 이은미)가 자사 체크카드에 Apple Pay를 도입한다고 3일 밝혔다. Apple Pay는...",
+      "pubDate": "2026-12-03T04:14:00+00:00",
+      "category": "애플페이",
+      "source": "뉴스락"
+    },
+    {
+      "title": "인뱅 파고드는 애플페이…토스뱅크 합류",
+      "link": "https://n.news.naver.com/mnews/article/417/0001166590?sid=101",
+      "originallink": "https://www.sidae.com/article/2026120313072698209",
+      "description": "한편, 지난 2023년 3월 현대카드가 국내에 애플페이를 처음 도입한 이후 인터넷전문은행들의 합류도 잇따르고 있다. 앞서 카카오뱅크는 지난달 16일 체크카드와 미니(mini)카드를 대상으로 애플페이 서비스를 시작했다.",
+      "pubDate": "2026-12-03T04:11:00+00:00",
+      "category": "애플페이",
+      "source": "시대신문"
+    },
+    {
+      "title": "애플페이 품은 토스뱅크..캐시백에 해외 결제 수수료 면제까지",
+      "link": "https://kpenews.com/View.aspx?No=4341856",
+      "originallink": "https://kpenews.com/View.aspx?No=4341856",
+      "description": "이후 상당 기간 현대카드만 애플페이를 이용하다 지난달 16일 카카오뱅크가 체크카드와 미니카드에 애플페이를 적용하면서 이용 가능한 금융사가 확대됐다. 토스뱅크의 이번 합류로 인터넷은행 간 애플페이 도입...",
+      "pubDate": "2026-12-03T04:08:00+00:00",
+      "category": "애플페이",
+      "source": "한국정경신문"
+    },
+    {
+      "title": "토스뱅크 체크카드, 애플페이 도입…캐시백·해외 결제 혜택 그대로",
+      "link": "https://n.news.naver.com/mnews/article/119/0003162496?sid=101",
+      "originallink": "https://www.dailian.co.kr/news/view/1723037/?sc=Naver",
+      "description": "토스뱅크 체크카드 이용자들이 애플페이(Apple Pay)를 통해 국내외 매장과 온라인에서 결제할 수 있게 됐다. 기존 체크카드의 캐시백과 해외 결제 수수료 면제 혜택도 그대로 유지된다. 토스뱅크는 3일 체크카드에...",
+      "pubDate": "2026-12-03T04:06:00+00:00",
+      "category": "애플페이",
+      "source": "데일리안"
+    },
+    {
+      "title": "토스뱅크, 카뱅 이어 '애플페이' 대열 합류",
+      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316873",
+      "originallink": "https://www.straightnews.co.kr/news/articleView.html?idxno=316873",
+      "description": "◇ 토스뱅크 체크카드, 아이폰에 담아 해외에서도 결제 토스뱅크는 3일 자사 체크카드에 애플페이를 도입했다고 밝혔다. 지난달 16일 카카오뱅크가 체크카드와 청소년용 미니카드에 애플페이를 적용한 데 이어...",
+      "pubDate": "2026-12-03T03:58:00+00:00",
+      "category": "애플페이",
+      "source": "스트레이트뉴스"
+    },
+    {
+      "title": "토스뱅크, 애플페이 도입…현대카드·카카오뱅크 이어 세 번째",
+      "link": "https://www.ajunews.com/view/20261203123715345",
+      "originallink": "https://www.ajunews.com/view/20261203123715345",
+      "description": "지난 2023년 3월 현대카드를 통해 국내에 처음 도입된 애플페이는 이후 카카오뱅크에 이어 토스뱅크까지 합류하면서 서비스 저변을 넓히고 있다. 토스뱅크는 이번 애플페이 도입을 통해 애플 기기 이용 고객의 결제...",
+      "pubDate": "2026-12-03T03:48:00+00:00",
+      "category": "애플페이",
+      "source": "아주경제"
+    },
+    {
+      "title": "온·오프라인 간편결제에 해외 수수료 면제까지…토스뱅크 체크카드, A...",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96419",
+      "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96419",
+      "description": "이에 따라 이용자는 원하는 시점에 외화를 미리 환전해 두고 해외 현지 컨택리스 매장에서 실물 카드 분실 우려 없이 수수료 부담 없는 간편 결제를 이용할 수 있다. 토스뱅크 관계자는 이번 Apple Pay 도입은 토스뱅크...",
+      "pubDate": "2026-12-03T03:40:00+00:00",
+      "category": "간편결제",
+      "source": "더페어"
+    },
+    {
+      "title": "토스뱅크, 체크카드 결제수단 확대…애플페이 지원",
+      "link": "http://www.popcornnews.net/news/articleView.html?idxno=142640",
+      "originallink": "http://www.popcornnews.net/news/articleView.html?idxno=142640",
+      "description": "토스뱅크가 체크카드 고객의 결제수단 선택권을 확대하고 기존 캐시백과 해외 결제 수수료 면제 혜택을 간편결제 서비스까지 연계한다. 3일 토스뱅크에 따르면 은행은 자사 체크카드에 애플페이(Apple Pay)를 도입했다....",
+      "pubDate": "2026-12-03T03:38:00+00:00",
+      "category": "애플페이",
+      "source": "팝콘뉴스"
+    },
+    {
+      "title": "현대카드가 열고 인뱅이 키운다…토스뱅크도 애플페이 가세",
+      "link": "https://n.news.naver.com/mnews/article/421/0009324670?sid=101",
+      "originallink": "https://www.news1.kr/finance/bank/6374617",
+      "description": "환전 수수료 부담 없이 해외 결제를 할 수 있는 기존 체크카드의 강점에 애플페이의 결제 편의성이 더해지는 것이다. 카카오뱅크와 토스뱅크의 잇따른 합류가 기존 카드사들의 애플페이 도입 논의에도 영향을 미칠지...",
+      "pubDate": "2026-12-03T02:26:00+00:00",
+      "category": "애플페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "쿠팡페이·11번가·배민, 영세가맹점 선불수수료 우대 없어(종합)",
+      "link": "https://n.news.naver.com/mnews/article/001/0016478176?sid=101",
+      "originallink": "https://www.yna.co.kr/view/AKR20261202179051002?input=1195m",
+      "description": "매출 규모와 무관하게 동일 수수료율…전체 평균도 웃돌아 쿠팡 \"쿠팡페이는 쿠팡 내에서만 쓰여…그외 가맹점 수수료 수취 안해\" 금감원, 전자금융업자 17곳 공시…수수료 구분 고지 지속 점검 (서울=연합뉴스)...",
+      "pubDate": "2026-12-03T01:50:00+00:00",
+      "category": "쿠팡페이",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "'카카오페이 퀴즈타임' 정답 바로 공개 (12월 3일)",
+      "link": "https://www.wikitree.co.kr/articles/1180009",
+      "originallink": "https://www.wikitree.co.kr/articles/1180009",
+      "description": "카카오페이 퀴즈타임에도 매일 이용자들의 관심이 이어지고 있다.카카오페이 퀴즈타임은 카카오페이가 매일 오전 10시에 새 문제를 공개하는 참여형 이벤트다. 주로 카카오페이 서비스와 제휴 브랜드의 혜택과...",
+      "pubDate": "2026-12-03T01:32:00+00:00",
+      "category": "카카오페이",
+      "source": "위키트리"
+    },
+    {
+      "title": "쿠팡페이·11번가·배민, 카드결제땐 우대 · 선불결제땐 '無'…금융제도...",
+      "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82277",
+      "originallink": "http://www.issuenbiz.com/news/articleView.html?idxno=82277",
+      "description": "쿠팡페이와 11번가, 배달의민족이 카드 결제와 달리 선불 결제에서는 영세·중소 가맹점에 우대수수료율을 적용하지 않아 소비자의 결제수단에 따라 소상공인이 부담하는 수수료가 3배 이상 차이가 났다.  쿠팡페이와...",
+      "pubDate": "2026-12-03T01:18:00+00:00",
+      "category": "쿠팡페이",
+      "source": "이슈앤비즈"
+    },
+    {
+      "title": "‘얼굴 결제’ 경쟁 네이버페이·토스, 키오스크로 전장 확대",
+      "link": "https://n.news.naver.com/mnews/article/366/0001209081?sid=101",
+      "originallink": "https://biz.chosun.com/stock/finance/2026/12/03/SBTVDM7TFVGURD56SPOECXVG4E/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "description": "토스 자회사인 토스플레이스는 자체 키오스크인 ‘토스 키오스크’를 출시했다. 키오스크 내부에 자사의 얼굴 결제 서비스인 ‘페이스페이’를 위한 카메라를 설치해 도입 문턱을 낮췄다는 설명이다. 토스는 지난해 9월...",
+      "pubDate": "2026-12-03T01:01:00+00:00",
+      "category": "네이버페이",
+      "source": "조선비즈"
+    },
+    {
+      "title": "[특징주] 핀테크주, 지역화폐 예산 확대에 '급등'",
+      "link": "https://www.cstimes.com/news/articleView.html?idxno=730494",
+      "originallink": "https://www.cstimes.com/news/articleView.html?idxno=730494",
+      "description": "같은 시각 쿠콘(22.17%), 카카오페이(3.15%) 등도 강세를 나타내고 있다. 앞서 기획예산처와 국회는 2027년도 정부 예산안에 지역화폐 예산을 기존보다 1조1000억원 증액한 2조5600억원으로 편성했다고 전날...",
+      "pubDate": "2026-12-03T00:48:00+00:00",
+      "category": "간편결제",
+      "source": "컨슈머타임스(Consumertimes)"
+    },
+    {
+      "title": "[단독]토스뱅크, 애플페이 오늘 시작",
+      "link": "https://n.news.naver.com/mnews/article/030/0003492704?sid=101",
+      "originallink": "https://www.etnews.com/20261203000065",
+      "description": "지난 11월 카카오뱅크가 애플페이를 시작한 데 이어 토스뱅크까지 서비스 도입에 합류하며 인터넷전문은행이 주도적으로 서비스 연동에 나서고 있다. 3일 본지 취재를 종합하면, 토스뱅크는 이날 오후 1시 애플페이 결제...",
+      "pubDate": "2026-12-03T00:45:00+00:00",
+      "category": "애플페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "간편결제 선불 수수료 1.68%로 하락… 배민·11번가는 영세 가맹점도 같...",
+      "link": "https://n.news.naver.com/mnews/article/023/0004013197?sid=101",
+      "originallink": "https://www.chosun.com/economy/stock-finance/2026/12/03/F42E4M25OZGK5IHLTJYZPHYF2E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "description": "토스페이먼츠처럼 전자지급 결제대행(PG)을 전문으로 하는 업체는 평균 0.26%, 네이버파이낸셜·카카오페이처럼 결제 대행과 선불 결제를 함께 취급하는 범용 결제 업체는 1.56%였다. 쿠팡페이·11번가 등 쇼핑몰형...",
+      "pubDate": "2026-12-02T23:36:00+00:00",
+      "category": "간편결제",
+      "source": "조선일보"
+    },
+    {
+      "title": "[애플페이 지각변동] 4호 카드에 쏠린 이목…신한일까, 국민일까",
+      "link": "https://news.dealsitetv.com/articles/179271",
+      "originallink": "https://news.dealsitetv.com/articles/179271",
+      "description": "다만 신한카드와 KB국민카드의 경우 CEO 인사를 앞두고 있는 데다 삼성월렛(옛 삼성페이) 수수료 유료화 부담 때문에 토스뱅크가 먼저 애플페이 서비스를 출시할 것이란 전망에 힘이 실린다. 실제 전업카드사들이...",
+      "pubDate": "2026-12-02T23:32:00+00:00",
+      "category": "애플페이",
+      "source": "DealSite경제TV"
+    },
+    {
+      "title": "쿠팡페이·11번가·배민, 영세가맹점 선불수수료 우대 없어",
+      "link": "https://n.news.naver.com/mnews/article/001/0016477672?sid=101",
+      "originallink": "https://www.yna.co.kr/view/AKR20261202179000002?input=1195m",
+      "description": "매출 규모와 무관하게 동일 수수료율…전체 평균도 웃돌아 금감원, 전자금융업자 17곳 공시…수수료 구분 고지 지속 점검 쿠팡페이와 11번가, 배달의민족 등 주요 쇼핑·배달 플랫폼형 전자금융업자가 영세·중소...",
+      "pubDate": "2026-12-02T22:30:00+00:00",
+      "category": "쿠팡페이",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "간편결제 수수료 찔끔 내렸지만...배달앱.쇼핑몰 '수수료 깎아주기' 외...",
+      "link": "https://n.news.naver.com/mnews/article/661/0000087427?sid=101",
+      "originallink": "https://www.jibs.co.kr/news/articles/articlesDetail/68187?feed=na",
+      "description": "토스페이먼츠 등 결제대행 전업 업체는 평균 0.26%였습니다. 네이버파이낸셜과 카카오페이처럼 결제대행과 선불 결제를 함께 하는 업체는 1.56%였습니다. 쿠팡페이와 SSG페이먼츠 같은 쇼핑몰형은 2.40%였고...",
+      "pubDate": "2026-12-02T22:04:00+00:00",
+      "category": "간편결제",
+      "source": "jibs"
+    },
+    {
+      "title": "간편결제 선불수수료 1.68%...반년 전 대비 0.06%p 내려",
+      "link": "https://n.news.naver.com/mnews/article/366/0001209016?sid=101",
+      "originallink": "https://biz.chosun.com/stock/finance/2026/12/03/772WBZKNM5CSBOKGADE5TXQAXM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "description": "토스페이먼츠 등 전업 PG사는 평균 0.26%, 네이버파이낸셜·카카오페이 등 PG·선불 겸업형은 1.56%였다. 쿠팡페이·SSG페이먼츠 등 쇼핑몰형은 2.40%, 배달의민족 운영사 우아한형제들은 3.00%로 더 높았다....",
+      "pubDate": "2026-12-02T21:02:00+00:00",
+      "category": "간편결제",
+      "source": "조선비즈"
+    },
+    {
       "title": "[핀테크 NOW] 네이버페이·카카오페이·토스",
       "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195655",
       "originallink": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195655",
@@ -2032,7 +3013,7 @@
       "description": "네이버페이(Npay)가 케이뱅크·웰컴저축은행과 함께 대안신용평가모형 'Npay 스코어'를 기반으로 직접 대출심사를 하는 신용대출 상품을 출시한다고 27일 밝혔다. Npay는...",
       "pubDate": "2026-11-27T02:28:00+00:00",
       "category": "네이버페이",
-      "source": "브레이크뉴스"
+      "source": "breaknews"
     },
     {
       "title": "케이뱅크, 네이버페이와 손잡고 '사장님 신용대출' 출시",
@@ -4507,7 +5488,7 @@
       "description": "시는 추첨을 통해 총 500명에게 네이버페이 쿠폰을 제공할 예정이다. 경품은 5만 원권 10명, 3만 원권 30명, 1만 원권 460명에게 각각 돌아간다. 당첨자에게는 12월 24일 이후...",
       "pubDate": "2026-11-24T04:24:00+00:00",
       "category": "네이버페이",
-      "source": "브레이크뉴스"
+      "source": "breaknews"
     },
     {
       "title": "학생증 없이 얼굴로 도서관 출입…단국대, 대학 최초 Npay 연동",
@@ -7666,7 +8647,7 @@
       "description": "국내 주요 카드사들이 수수료 부담을 이유로 도입을 꺼려온 애플페이를 카카오뱅크가 도입하고 나섰다. 하지만 삼성페이와 달리 애플페이는 카드사에 별도 수수료를 부과하는 만큼 서비스 확산에 따른 비용 부담이 결국...",
       "pubDate": "2026-11-18T03:49:00+00:00",
       "category": "삼성페이",
-      "source": "부산일보"
+      "source": "busan"
     },
     {
       "title": "\"단말기 넘어 가게 운영까지\"…토스플레이스, 소상공인 지원 강화",
@@ -7783,7 +8764,7 @@
       "description": "기술보증기금(이사장 권형택, 이하 ‘기보’)은 17일(화) 경기 성남시에 위치한 ‘네이버 1784’에서 네이버페이(대표이사 박상진, 이하 ‘Npay’), 코드박스(대표이사 서광열)와 ‘엔페이(Npay) 스타트업 플랫폼 활성화 및...",
       "pubDate": "2026-11-18T01:45:00+00:00",
       "category": "네이버페이",
-      "source": "부산일보"
+      "source": "busan"
     },
     {
       "title": "기보, 네이버페이·코드박스와 맞손…'혁신기업 민간투자 유치 지원'",
@@ -11842,7 +12823,7 @@
       "description": "네이버페이는 11일부터 14일까지 서울 강남구 코엑스에서 열리는 '제25회 서울카페쇼'에 공식 스폰서로 참가한다고 10일 밝혔다. 서울카페쇼는 매년 10만명 이상이...",
       "pubDate": "2026-11-10T01:40:00+00:00",
       "category": "네이버페이",
-      "source": "브레이크뉴스"
+      "source": "breaknews"
     },
     {
       "title": "네이버페이 서울카페쇼 공식 스폰서로 첫선 \"Npay 커넥트 앞세워 사장님...",
@@ -12121,7 +13102,7 @@
       "description": "네이버페이가 서민금융진흥원이 주관하는 '사람 살리는 금융' 캠페인에 동참했다고 9일 밝혔다. '사람 살리는 금융'은 불법사금융으로부터 금융 취약계층을 보호하고...",
       "pubDate": "2026-11-09T01:54:00+00:00",
       "category": "네이버페이",
-      "source": "브레이크뉴스"
+      "source": "breaknews"
     },
     {
       "title": "카카오페이, 소상공인 온라인 기획전…결제 시 20% 할인",
@@ -12742,7 +13723,7 @@
       "description": "토스의 오프라인 결제 자회사 토스플레이스가 11월 2일 네이버를 시장지배적 지위 남용 및 불공정거래행위 혐의로 공정거래위원회에 신고했다. 네이버가 자사 ‘플레이스플러스’ 서비스에 토스 판매관리스시템(POS)을...",
       "pubDate": "2026-11-05T22:02:00+00:00",
       "category": "토스페이",
-      "source": "주간동아"
+      "source": "donga"
     },
     {
       "title": "결제 접점 쥐는 토스·네이버…\"종속될라\" 카드사들 바짝 긴장",
@@ -13282,7 +14263,7 @@
       "description": "삼성월렛 머니는 중국 전역의 위챗페이 가맹점에서 QR 결제를 지원한다. 식당 테이블 오더 결제도 가능하다. 중국 외 북미·유럽·일본 등 마스터카드 결제망이 연결된 210개국에서는 근거리무선통신(NFC) 방식으로 1억5000만...",
       "pubDate": "2026-11-04T09:15:00+00:00",
       "category": "삼성페이",
-      "source": "스포츠동아"
+      "source": "donga"
     },
     {
       "title": "카카오페이證·쿠팡플레이, 스포츠 패스 1개월 이용권 증정 이벤트 진행",
@@ -13408,7 +14389,7 @@
       "description": "네이버페이는 생체인식 정보보호 국제표준 'ISO 24745' 인증을 취득했다고 4일 밝혔다. 'ISO/IEC 24745:2022'는 국제표준화기구(ISO)와 국제전기기술위원회(IEC)가 함께 제정한...",
       "pubDate": "2026-11-04T01:54:00+00:00",
       "category": "네이버페이",
-      "source": "브레이크뉴스"
+      "source": "breaknews"
     },
     {
       "title": "신원근의 '체력 경영' 통했다…카카오페이, 변동장서도 3분기 이익 두 배...",
@@ -13661,799 +14642,7 @@
       "pubDate": "2026-11-03T22:20:00+00:00",
       "category": "카카오페이",
       "source": "이코노미톡뉴스"
-    },
-    {
-      "title": "'증시 위축' 직격탄 카카오페이, 영업익 반토막…결제 성장에도 수익성...",
-      "link": "https://www.socialvalue.kr/news/view/1065599136553572",
-      "originallink": "https://www.socialvalue.kr/news/view/1065599136553572",
-      "description": "카카오페이의 올해 3분기 연결 영업이익이 전분기보다 44.6% 감소했다. 결제사업은 성장하고 본체 실적은 비교적 견조했지만, 주식 거래대금이 줄면서 증권 자회사 영업이익이 60.4% 급감한 영향이 컸다. 4일...",
-      "pubDate": "2026-11-03T22:06:00+00:00",
-      "category": "카카오페이",
-      "source": "socialvalue"
-    },
-    {
-      "title": "카카오페이 실적, 증시따라 '출렁'·금융서비스 부진…수익구조 개선 과...",
-      "link": "https://www.news2day.co.kr/article/20261103500256",
-      "originallink": "https://www.news2day.co.kr/article/20261103500256",
-      "description": "구성비 9%p↑, 절반은 분모 효과 영업비용 69억↓·매출 330억↓ 증권 거래액 139%↑·영업익 보합 [사진=카카오페이] [뉴스투데이=김태규 기자] 카카오페이의 올해 3분기 영업이익이 전분기보다 44.6% 줄어든 325억원을...",
-      "pubDate": "2026-11-03T21:50:00+00:00",
-      "category": "카카오페이",
-      "source": "뉴스투데이"
-    },
-    {
-      "title": "카카오페이, 3분기 영업익 325억원…분기 최대 실적",
-      "link": "http://www.kjdaily.com/article.php?aid=1793720915691198276",
-      "originallink": "http://www.kjdaily.com/article.php?aid=1793720915691198276",
-      "description": "이미지=아이클릭아트-전년比 105% 증가…매출 3021억원·순이익 329억원 -전체 거래액 53조7000억원…결제 서비스 25% 성장 -일간 이용자 첫 700만명 돌파…금융 매출 41% 증가 -카카오페이증권 영업익 157억원…주식...",
-      "pubDate": "2026-11-03T15:50:00+00:00",
-      "category": "카카오페이",
-      "source": "kjdaily"
-    },
-    {
-      "title": "카카오페이, 3분기 거래액 53.7조 매출 3,021억",
-      "link": "http://www.technoa.co.kr/news/articleView.html?idxno=101602",
-      "originallink": "http://www.technoa.co.kr/news/articleView.html?idxno=101602",
-      "description": "카카오페이가 2026년 3분기 실적에서 거래액과 매출 모두 두 자릿수 성장을 기록하며 시장 변동성 속에서도 견조한 성장세와 이익 구조를 입증하였다. 결제와 금융 서비스를 양 축으로 외형과 수익성을 동시에 키운...",
-      "pubDate": "2026-11-03T14:52:00+00:00",
-      "category": "카카오페이",
-      "source": "technoa"
-    },
-    {
-      "title": "[금융소식] 비씨카드·하나카드·현대카드·토스플레이스·케이뱅크",
-      "link": "https://www.newscj.com/news/articleView.html?idxno=3445676",
-      "originallink": "https://www.newscj.com/news/articleView.html?idxno=3445676",
-      "description": "토스플레이스는 빵 축제 '빵력장터'를 성황리에 마쳤고, 케이뱅크는 '사장님 유급휴가 보내기2' 캠페인 휴가 신청 사연을 접수한다. 천지일보는 이외에도 3일 주요 금융소식을 모아봤다. 비씨카드가 '잇플(eat.pl)'을...",
-      "pubDate": "2026-11-03T14:48:00+00:00",
-      "category": "토스페이",
-      "source": "여론조사에 강한 신문- 천지일보"
-    },
-    {
-      "title": "신원근 카카오페이 대표, 오프라인 거래액 44% 증가 성과…AI 서비스 고...",
-      "link": "https://www.fntimes.com/html/view.php?ud=2026110319051458508a55064dd1_18",
-      "originallink": "https://www.fntimes.com/html/view.php?ud=2026110319051458508a55064dd1_18",
-      "description": "신원근 카카오페이 대표가 오프라인 결제액 44% 증가하는 등 3분기에도 결제 거래액 성장세를 이어갔다. 지난 8월 베타 서비스를 오픈만 AI 코치가 좋은 반응을 얻은 만큼, 공식 출시 하기 까지 서비스 고도화에...",
-      "pubDate": "2026-11-03T13:50:00+00:00",
-      "category": "카카오페이",
-      "source": "한국금융신문"
-    },
-    {
-      "title": "토스, 공정위에 네이버 제소… \"토스 포스 차별행위\"",
-      "link": "https://www.newscj.com/news/articleView.html?idxno=3445653",
-      "originallink": "https://www.newscj.com/news/articleView.html?idxno=3445653",
-      "description": "토스 자회사 토스플레이스가 공정거래위원회(공정위)에 네이버를 제소했다. 네이버가 매장 정보 서비스에 토스 포스(POS·판매시점정보관리시스템)를 연동해주지 않는 등 차별행위를 했다는 이유에서다. 3일 관계 당국과...",
-      "pubDate": "2026-11-03T12:54:00+00:00",
-      "category": "토스페이",
-      "source": "여론조사에 강한 신문- 천지일보"
-    },
-    {
-      "title": "카카오페이, 3분기 연결 영업익 325억원…전년比 105.4% 증가",
-      "link": "https://www.vegannews.co.kr/news/article.html?no=400007",
-      "originallink": "https://www.vegannews.co.kr/news/article.html?no=400007",
-      "description": "카카오페이(377300)의 2026년 3분기 연결 기준 영업이익이 324억5900만원으로 잠정 집계됐다. 전년 같은 기간보다 105.4% 증가했지만 직전 분기보다는 44.6% 감소했다. 카카오페이가 3일 금융감독원...",
-      "pubDate": "2026-11-03T11:56:00+00:00",
-      "category": "카카오페이",
-      "source": "vegannews"
-    },
-    {
-      "title": "토스 “네이버, 가맹점 차별” 공정위에 제소",
-      "link": "https://n.news.naver.com/mnews/article/022/0004172247?sid=101",
-      "originallink": "https://www.segye.com/newsView/20261103516728?OutUrl=naver",
-      "description": "자사 포스 연동 안돼 “불공정” 네이버 “특정 업체 배제 없어” 토스의 오프라인 결제 자회사 토스플레이스가 네이버의 매장 정보 서비스에 자사 포스(POS·판매시점정보관리시스템)를 연동해 주지 않는 것이...",
-      "pubDate": "2026-11-03T11:52:00+00:00",
-      "category": "토스페이",
-      "source": "세계일보"
-    },
-    {
-      "title": "토스, 공정위에 네이버 제소…‘포스 연동’ 놓고 또 충돌",
-      "link": "https://n.news.naver.com/mnews/article/032/0003480463?sid=101",
-      "originallink": "https://www.khan.co.kr/article/202611032048005",
-      "description": "토스의 결제 단말기 자회사 토스플레이스가 네이버의 매장 정보 서비스에 자사 포스(POS·카드결제 및 매장관리 시스템)를 연동해주지 않는 것은 부당하다며 네이버를 공정거래위원회에 제소했다. 3일 업계에 따르면...",
-      "pubDate": "2026-11-03T11:48:00+00:00",
-      "category": "토스페이",
-      "source": "경향신문"
-    },
-    {
-      "title": "카카오페이 “내년 영업이익률 두 자릿수”…스테이블코인·AI 키운다",
-      "link": "https://www.ekn.kr/web/view.php?key=20261103022075002",
-      "originallink": "https://www.ekn.kr/web/view.php?key=20261103022075002",
-      "description": "카카오페이가 내년에도 두 자릿수 영업이익률을 유지할 수 있을 것으로 전망했다. 기존의 결제·금융·플랫폼 사업의 성장세를 이어가는 동시에 스테이블코인과 인공지능(AI) 등 신규 사업을 성장시켜 수익성을 높인다는...",
-      "pubDate": "2026-11-03T10:42:00+00:00",
-      "category": "카카오페이",
-      "source": "에너지경제"
-    },
-    {
-      "title": "토스, 네이버 공정위 제소… '토스포스' 연동 차별 이유",
-      "link": "https://n.news.naver.com/mnews/article/008/0005436105?sid=101",
-      "originallink": "https://www.mt.co.kr/finance/2026/11/03/2026110318184563670",
-      "description": "네이버는 오케이포스와 페이히어 등 15개 포스 사업자와 연동하고 있지만 토스플레이스의 토스포스는 대상에서 제외했다. 토스플레이스는 2024년 7월부터 네이버에 연동을 요청했으나 받아들여지지 않았다고 주장한다....",
-      "pubDate": "2026-11-03T10:36:00+00:00",
-      "category": "토스페이",
-      "source": "머니투데이"
-    },
-    {
-      "title": "[컨콜] 카카오페이, 외형 성장세 지속…증시發 자산 이탈 제한적",
-      "link": "https://www.tleaves.co.kr/news/articleView.html?idxno=10099",
-      "originallink": "https://www.tleaves.co.kr/news/articleView.html?idxno=10099",
-      "description": "카카오페이. [그래픽=황민우 기자] 카카오페이가 결제·보험 등 고른 자회사 성장에 힘입어 외형 성장세를 이어가고 있다. 하반기 위축된 증시 상황에도 자산 감소세는 전분기 대비 크지 않았다. 3일 카카오페이에...",
-      "pubDate": "2026-11-03T10:26:00+00:00",
-      "category": "카카오페이",
-      "source": "더리브스"
-    },
-    {
-      "title": "토스, POS 연동 문제로 네이버 공정위 제소…네이버 \"특정 업체 배제 안...",
-      "link": "https://n.news.naver.com/mnews/article/277/0005837574?sid=105",
-      "originallink": "https://view.asiae.co.kr/article/2026110319071863058",
-      "description": "토스의 자회사 토스플레이스는 네이버가 매장 정보 서비스에 자사 결제단말기(POS)를 연동하지 않는 것은 부당하다며 공정거래위원회에 제소했다. 네이버는 POS사와 순차적으로 연동을 확대해오는 단계며, 특정 업체를...",
-      "pubDate": "2026-11-03T10:07:00+00:00",
-      "category": "토스페이",
-      "source": "아시아경제"
-    },
-    {
-      "title": "카카오페이 \"이달 스테이블코인 입법안 나오면 2028년 사업화 가능성 높...",
-      "link": "https://n.news.naver.com/mnews/article/031/0001071917?sid=101",
-      "originallink": "http://www.inews24.com/view/2022228",
-      "description": "카카오페이가 이달 스테이블코인 관련 입법안이 나오면 2028년 사업화 가능성이 높다고 밝혔다. 신원근 카카오페이 대표는 3일 열린 컨퍼런스콜에서 \"스테이블코인 관련 입법에 대해서는 다양한 변수가 있어 특정 시점을...",
-      "pubDate": "2026-11-03T09:58:00+00:00",
-      "category": "카카오페이",
-      "source": "아이뉴스24"
-    },
-    {
-      "title": "카카오페이, 3분기 영업익 325억원로 2배 껑충…결제·금융 쌍끌이",
-      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=885891",
-      "originallink": "https://www.getnews.co.kr/news/articleView.html?idxno=885891",
-      "description": "카카오페이가 올해 3분기 결제·금융 서비스 성장에 힘입어 영업이익이 전년 동기 대비 2배 이상 늘어나는 성과를 거뒀다. 카카오페이는 3분기 연결 기준 영업이익은 325억원, 당기순이익은 329억원으로 집계됐다고...",
-      "pubDate": "2026-11-03T09:56:00+00:00",
-      "category": "카카오페이",
-      "source": "글로벌경제신문"
-    },
-    {
-      "title": "카카오페이, 본체 매출 첫 2000억 돌파...결제 성장에 영업익 160% 늘었다",
-      "link": "https://www.insight.co.kr/news/580495",
-      "originallink": "https://www.insight.co.kr/news/580495",
-      "description": "카카오페이의 별도 기준 분기 매출이 처음으로 2000억원을 넘어섰다. 온라인뿐 아니라 매장과 해외에서도 결제가 늘었다. 별도 영업이익은 지난해 같은 기간의 2.6배로 증가했다.카카오페이는 3일 올해 3분기 별도...",
-      "pubDate": "2026-11-03T09:40:00+00:00",
-      "category": "카카오페이",
-      "source": "인사이트"
-    },
-    {
-      "title": "토스플레이스, 네이버 공정위 신고…포스 연동 놓고 차별 공방",
-      "link": "https://byline.network/?p=9004111222625935",
-      "originallink": "https://byline.network/?p=9004111222625935",
-      "description": "네이버는 지난해 6월부터 플레이스 플러스 베타 서비스를 시작했다. OKPOS, 페이히어 등을 시작으로 올해 8월 기준 15개 포스와 연동했으나 토스 포스는 포함되지 않았다. 이번 신고의 쟁점은 네이버가 토스 포스를 연동...",
-      "pubDate": "2026-11-03T09:08:00+00:00",
-      "category": "토스페이",
-      "source": "byline"
-    },
-    {
-      "title": "토스, 공정위에 네이버 제소…플랫폼 갈등 '점입가경'",
-      "link": "https://n.news.naver.com/mnews/article/015/0005349871?sid=101",
-      "originallink": "https://www.hankyung.com/article/2026110337291",
-      "description": "토스는 자회사 토스플레이스가 공정위에 네이버를 시장지배적 지위 남용 및 불공정거래행위 혐의로 신고했다고 3일 밝혔다. 공정위는 접수된 신고 내용을 검토 중인 것으로 전해졌다. 네이버는 매장 포스에 기록된 주문...",
-      "pubDate": "2026-11-03T09:04:00+00:00",
-      "category": "토스페이",
-      "source": "한국경제"
-    },
-    {
-      "title": "카카오페이 탄탄한 본업에 이익 증가세 지속, 신원근 스테이블코인으로...",
-      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=451070",
-      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=451070",
-      "description": "카카오페이는 이미 국내 간편결제시장에서 대규모 이용자와 가맹점 네트워크를 확보하고 있다. 올해 3분기 카카오페이 플랫폼의 일간 활성 이용자 수(DAU)는 처음으로 700만 명을 넘어섰다. 이용자당 평균 거래건수는...",
-      "pubDate": "2026-11-03T08:48:00+00:00",
-      "category": "카카오페이",
-      "source": "비즈니스포스트"
-    },
-    {
-      "title": "실적 우려 딛고 성장한 카카오페이···AI·디지털자산 등 준비 박차(종...",
-      "link": "https://n.news.naver.com/mnews/article/018/0006403011?sid=105",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=05280806645642112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "description": "제공한다”며 “삼성페이·제로페이 등 타 간편결제와의 연계와 금융서비스 전환도 가능하다”고... 카카오페이는 슈퍼월렛 중심의 차세대 디지털자산 생태계 구축을 위해 편리한 지갑 사용성, 글로벌 표준 정산망...",
-      "pubDate": "2026-11-03T08:46:00+00:00",
-      "category": "카카오페이",
-      "source": "이데일리"
-    },
-    {
-      "title": "카카오페이, 3분기 영업이익 325억원…전년 동기比 105% 증가",
-      "link": "http://www.efnews.co.kr/news/articleView.html?idxno=133703",
-      "originallink": "http://www.efnews.co.kr/news/articleView.html?idxno=133703",
-      "description": "카카오페이가 국내 간편결제 중 처음으로 '서울Pay+' 결제를 지원한다. 서울시 내 27만 서울페이 가맹점에서 카카오페이로 결제할 수 있다. (이미지=카카오페이) 플랫폼 서비스 매출은 139억원으로 집계됐다. 광고...",
-      "pubDate": "2026-11-03T08:22:00+00:00",
-      "category": "카카오페이",
-      "source": "파이낸셜신문"
-    },
-    {
-      "title": "토스플레이스, 공정위에 네이버 제소…포스 연동 놓고 갈등",
-      "link": "https://n.news.naver.com/mnews/article/056/0012286383?sid=105",
-      "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8702701&ref=A",
-      "description": "토스의 오프라인 결제 자회사 토스플레이스가 네이버의 매장 정보 서비스에 자사 포스(POS·판매시점정보관리시스템)를 연동해 주지 않는 것은 부당하다며 공정거래위원회에 제소한 것으로 확인됐습니다. 오늘(3일)...",
-      "pubDate": "2026-11-03T08:19:00+00:00",
-      "category": "토스페이",
-      "source": "KBS 뉴스"
-    },
-    {
-      "title": "토스플레이스 공정위에 네이버 제소, 판매시스템 연동 제외 '부당 차별...",
-      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=451061",
-      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=451061",
-      "description": "토스의 오프라인 결제 자회사 토스플레이스가 매장 정보 서비스 연동 문제로 네이버를 공정거래위원회에 제소했다. 3일 금융권에 따르면 토스플레이스는 전날 오후 네이버의 시장지배적 지위 남용 및 불공정거래행위...",
-      "pubDate": "2026-11-03T08:10:00+00:00",
-      "category": "토스페이",
-      "source": "비즈니스포스트"
-    },
-    {
-      "title": "[증권 소식] NH투자증권·교보증권·금융투자협회·토스",
-      "link": "https://sateconomy.co.kr/news/view/1065599947843561",
-      "originallink": "https://sateconomy.co.kr/news/view/1065599947843561",
-      "description": "◆토스플레이스, 성수 빵 축제서 얼굴인식 결제 7000건 돌파 토스의 오프라인 결제 자회사 토스플레이스는 지난달 30일부터 이달 1일까지 서울 성수동에서 열린 빵 축제 '빵력장터'에서 얼굴인식 결제 서비스...",
-      "pubDate": "2026-11-03T08:06:00+00:00",
-      "category": "토스페이",
-      "source": "위성경제신문"
-    },
-    {
-      "title": "성수 ‘빵력장터’ 결제 56%가 ‘얼굴’…토스 페이스페이 7000건 돌파",
-      "link": "https://n.news.naver.com/mnews/article/119/0003150827?sid=101",
-      "originallink": "https://www.dailian.co.kr/news/view/1710262/?sc=Naver",
-      "description": "토스플레이스가 성수동 빵 축제에서 얼굴 인식 결제 서비스 ‘페이스페이’를 앞세워 오프라인 결제 접점 확대에 나섰다. 행사 기간 전체 결제의 절반 이상이 페이스페이로 이뤄진 가운데 첫 이용자도 30%를 넘었다....",
-      "pubDate": "2026-11-03T08:04:00+00:00",
-      "category": "토스페이",
-      "source": "데일리안"
-    },
-    {
-      "title": "KG이니시스, 9개 카드사 포인트 통합 조회·결제 서비스 출시",
-      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=236279",
-      "originallink": "https://www.job-post.co.kr/news/articleView.html?idxno=236279",
-      "description": "KG이니시스는 카드통합포인트 서비스를 통해 기존 신용카드와 간편결제 등 결제수단에 포인트 활용 기능을 추가함으로써 소비자의 결제 선택권을 넓힐 수 있을 것으로 보고 있다. 특히 소비자가 보유한 포인트를 실제...",
-      "pubDate": "2026-11-03T08:04:00+00:00",
-      "category": "간편결제",
-      "source": "잡포스트(JOBPOST)"
-    },
-    {
-      "title": "포스 연동 두고 차별 논란...토스-네이버 공정위 심판대",
-      "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=82207",
-      "originallink": "http://www.newsfc.co.kr/news/articleView.html?idxno=82207",
-      "description": "3일 관계 당국과 정보기술(IT) 업계에 따르면 토스의 오프라인 결제 자회사 토스플레이스는 네이버의 매장 정보 서비스에 자사 포스(POS·판매시점정보관리시스템)를 연동해주지 않는 것은 부당하다며 전날 오후 네이버의...",
-      "pubDate": "2026-11-03T08:02:00+00:00",
-      "category": "토스페이",
-      "source": "금융소비자뉴스"
-    },
-    {
-      "title": "“왜 토스 포스만 빼나”…토스플레이스, 네이버 공정위 신고",
-      "link": "https://www.g-enews.com/view.php?ud=202611031649215589e30fcb1ba8_1",
-      "originallink": "https://www.g-enews.com/view.php?ud=202611031649215589e30fcb1ba8_1",
-      "description": "토스플레이스가 네이버의 매장 정보 서비스에 자사 포스(POS)가 연동되지 않는 것은 부당한 차별이라며 공정거래위원회에 신고했다. 네이버는 특정 업체를 배제한 사실이 없다고 반박했다. 3일 관계 당국과 IT업계에 따르면...",
-      "pubDate": "2026-11-03T07:56:00+00:00",
-      "category": "토스페이",
-      "source": "글로벌이코노믹"
-    },
-    {
-      "title": "[더밸류 브리핑] 오늘의 금융계 소식…은행연합회·토스플레이스·두나...",
-      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=202943",
-      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=202943",
-      "description": "토스플레이스는 서울 성수동 빵 축제에서 얼굴 인식 결제 서비스 페이스페이를 선보이고 인근 가맹점까지 할인 행사를 확대했다. 또 두나무의 투자 정보 플랫폼 증권플러스는 증권가 실적 전망과 주가 움직임을...",
-      "pubDate": "2026-11-03T07:54:00+00:00",
-      "category": "토스페이",
-      "source": "더밸류뉴스"
-    },
-    {
-      "title": "토스플레이스, 네이버 공정위 신고…“포스 연동 배제는 부당한 차별”",
-      "link": "https://n.news.naver.com/mnews/article/030/0003481726?sid=101",
-      "originallink": "https://www.etnews.com/20261103000402",
-      "description": "토스플레이스가 자사 포스(판매시점정보관리시스템)를 매장 정보 서비스와 연동해주지 않는다며 네이버를 공정거래위원회에 신고했다. 네이버는 객관적인 기준에 따라 연동 대상을 순차적으로 확대하고 있다며 차별...",
-      "pubDate": "2026-11-03T07:52:00+00:00",
-      "category": "토스페이",
-      "source": "전자신문"
-    },
-    {
-      "title": "토스플레이스, '네이버 포스 연동 배제 '공정위 신고… 매장 데이터 갈...",
-      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=284385",
-      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=284385",
-      "description": "토스의 오프라인 결제 자회사 토스플레이스가 자사 포스를 네이버의 매장 정보 서비스에 연동하지 않은 것은 부당하다며 공정거래위원회에 신고했다. 검색·지도에서 활용되는 매장 데이터를 둘러싼 양사 갈등이...",
-      "pubDate": "2026-11-03T07:48:00+00:00",
-      "category": "토스페이",
-      "source": "파이낸셜포스트"
-    },
-    {
-      "title": "카카오페이, 3분기 영업익 325억원...전년比 105% 증가해 '분기 최대 실...",
-      "link": "https://www.thepublic.kr/news/articleView.html?idxno=324949",
-      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=324949",
-      "description": "간편결제 플랫폼의 수익성은 거래 규모뿐 아니라 이용 빈도와 가맹점 범위에도 영향을 받는다. 결제 서비스를 통해 확보한 이용자를 투자와 보험 등 금융 서비스로 연결하면 사업 영역을 넓힐 수 있지만...",
-      "pubDate": "2026-11-03T07:42:00+00:00",
-      "category": "카카오페이",
-      "source": "더퍼블릭"
-    },
-    {
-      "title": "토스플레이스, 네이버 POS 연동 거부 공정위 신고…\"불공정 차별\" 주장",
-      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=124308",
-      "originallink": "https://www.delighti.co.kr/news/articleView.html?idxno=124308",
-      "description": "(자료사진=연합뉴스) 토스의 오프라인 결제 자회사 토스플레이스가 네이버의 매장 정보 서비스에 자사 포스(POS·판매시점정보관리시스템)를 연동해주지 않는 것은 부당한 차별이라며 공정거래위원회에 신고했다. 리워드...",
-      "pubDate": "2026-11-03T07:40:00+00:00",
-      "category": "토스페이",
-      "source": "딜라이트닷넷"
-    },
-    {
-      "title": "토스, 공정위에 네이버 제소…포스 연동 차별 공방",
-      "link": "https://n.news.naver.com/mnews/article/003/0014298667?sid=101",
-      "originallink": "https://www.newsis.com/view/NISX20261103_0003853224",
-      "description": "네이버는 오케이포스와 페이히어 등 15개 포스 사업자와 연동하고 있지만 토스플레이스의 토스포스는 대상에서 제외했다. 토스플레이스는 2024년 7월부터 네이버에 연동을 요청했으나 받아들여지지 않았다고 주장해왔다....",
-      "pubDate": "2026-11-03T07:34:00+00:00",
-      "category": "토스페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "토스, 네이버 공정위 제소…POS 연동 차별 놓고 정면충돌",
-      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=212636",
-      "originallink": "http://www.thefirstmedia.net/news/articleView.html?idxno=212636",
-      "description": "3일 정보기술(IT) 업계에 따르면 토스의 오프라인 결제 자회사 토스플레이스는 전날 네이버의 시장지배적 지위 남용 및 불공정거래행위 혐의에 관한 신고서를 공정위에 제출했다. 공정위는 접수된 신고 내용을 검토하고...",
-      "pubDate": "2026-11-03T07:34:00+00:00",
-      "category": "토스페이",
-      "source": "더퍼스트미디어"
-    },
-    {
-      "title": "네이버·토스 POS 갈등…공정위 판단 받는다",
-      "link": "https://www.newspim.com/news/view/20261103001190",
-      "originallink": "https://www.newspim.com/news/view/20261103001190",
-      "description": "초기 제휴 대상은 오케이포스와 페이히어였다. 네이버 측은 당시 오케이포스의 설치 대수는 수십만대였지만 토스포스는 1만대 미만으로, 연동 우선순위에 시장 규모 등을 고려했다고 밝혔다. 반면 토스는 시장 규모와...",
-      "pubDate": "2026-11-03T07:32:00+00:00",
-      "category": "토스페이",
-      "source": "뉴스핌"
-    },
-    {
-      "title": "토스플레이스, 공정위에 네이버 신고…POS 서비스 연동 갈등 격화",
-      "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=257953",
-      "originallink": "https://www.insightkorea.co.kr/news/articleView.html?idxno=257953",
-      "description": "토스플레이스와 네이버 POS 연동 갈등이 공정거래위원회 판단을 받게 됐다. 토스플레이스는 네이버가 다른 POS 사업자와 달리 자사 서비스를 연동하지 않는 것이 부당한 차별이라고 주장했다. 네이버는 특정 업체를...",
-      "pubDate": "2026-11-03T07:32:00+00:00",
-      "category": "토스페이",
-      "source": "인사이트코리아"
-    },
-    {
-      "title": "토스, 네이버 공정위 제소…포스 연동 두고 갈등",
-      "link": "https://n.news.naver.com/mnews/article/422/0000922465?sid=101",
-      "originallink": "http://www.yonhapnewstv.co.kr/news/AKR20261103162615eAZ",
-      "description": "토스의 오프라인 결제 자회사 토스플레이스가 네이버의 매장 정보 서비스에 자사 포스(POS·판매시점정보관리시스템)를 연동해주지 않는 것은 부당하다며 공정거래위원회에 제소한 것으로 확인됐습니다. 리워드 마케팅을...",
-      "pubDate": "2026-11-03T07:27:00+00:00",
-      "category": "토스페이",
-      "source": "연합뉴스TV"
-    },
-    {
-      "title": "네이버-토스 또 붙었다 … 리워드 전쟁 이어 이번엔 '포스' 공정위 제소",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/03/2026110300285.html",
-      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/11/03/2026110300285.html",
-      "description": "뉴데일리 홍지아 기자 = 토스의 오프라인 결제 자회사 토스플레이스가 네이버의 매장정보 서비스에서 자사 포스(POS·판매시점정보관리시스템)가 연동 대상에서 제외된 것이 부당하다며 공정거래위원회에 신고했다. 검색...",
-      "pubDate": "2026-11-03T07:18:00+00:00",
-      "category": "토스페이",
-      "source": "뉴데일리경제"
-    },
-    {
-      "title": "토스, 네이버 공정위 제소…'POS 연동 배제' 놓고 충돌",
-      "link": "https://n.news.naver.com/mnews/article/119/0003150805?sid=101",
-      "originallink": "https://www.dailian.co.kr/news/view/1710225/?sc=Naver",
-      "description": "토스플레이스가 자사 포스(POS·판매시점정보관리시스템)의 네이버 매장 정보 서비스 연동 제외와 관련해 공정거래위원회에 신고했다. 토스플레이스는 부당한 차별 여부를 따져달라는 입장인 반면, 네이버는 특정 업체를...",
-      "pubDate": "2026-11-03T07:17:00+00:00",
-      "category": "토스페이",
-      "source": "데일리안"
-    },
-    {
-      "title": "토스, 공정위에 네이버 제소...\"포스 연동 제외 불공정\"",
-      "link": "https://n.news.naver.com/mnews/article/215/0001271508?sid=101",
-      "originallink": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611030141&t=NN",
-      "description": "3일 금융권에 따르면 토스의 자회사 토스플레이스는 전날 오후 공정위에 네이버의 시장지배적 지위 남용 및 불공정거래행위 혐의에 관한 신고서를 제출했다. 현재 공정위는 지방 사무소를 통해 접수된 신고 내용을 검토...",
-      "pubDate": "2026-11-03T07:10:00+00:00",
-      "category": "토스페이",
-      "source": "owtv"
-    },
-    {
-      "title": "토스, 네이버 공정위 제소…\"포스 연동 안 해줘 부당 차별\"",
-      "link": "https://n.news.naver.com/mnews/article/055/0001400283?sid=101",
-      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008828664&plink=ORI&cooper=NAVER",
-      "description": "▲ 토스 토스의 오프라인 결제 자회사 토스플레이스가 네이버의 매장 정보 서비스에 자사 포스(POS·판매시점정보관리시스템)를 연동해 주지 않는 것은 부당하다며 공정거래위원회에 제소한 것으로 확인됐습니다. 리워드...",
-      "pubDate": "2026-11-03T07:05:00+00:00",
-      "category": "토스페이",
-      "source": "SBS"
-    },
-    {
-      "title": "토스플레이스, 성수 빵 축제서 페이스페이 결제 비중 56% 기록",
-      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=212589",
-      "originallink": "http://www.thefirstmedia.net/news/articleView.html?idxno=212589",
-      "description": "사진=토스 토스의 결제 단말기 및 포스(POS) 솔루션 자회사 토스플레이스가 서울 성수동에서 열린 빵 축제에서 얼굴 인식 결제 서비스 '페이스페이'의 이용 실적을 공개했다. 행사 기간 전체 결제의 절반 이상이...",
-      "pubDate": "2026-11-03T07:04:00+00:00",
-      "category": "토스페이",
-      "source": "더퍼스트미디어"
-    },
-    {
-      "title": "토스, 공정위에 네이버 제소…포스 연동 놓고 ‘2차전’",
-      "link": "https://n.news.naver.com/mnews/article/032/0003480388?sid=101",
-      "originallink": "https://www.khan.co.kr/article/202611031557011",
-      "description": "토스의 결제 단말기 자회사 토스플레이스가 네이버의 매장 정보 서비스에 자사 포스(POS·카드 결제 및 매장 관리 시스템)를 연동해주지 않는 것은 부당하다며 네이버를 공정거래위원회에 제소했다. 3일 업계에 따르면...",
-      "pubDate": "2026-11-03T06:57:00+00:00",
-      "category": "토스페이",
-      "source": "경향신문"
-    },
-    {
-      "title": "토스, 네이버 공정위 제소…15만 가맹점 ‘포스 연동’ 갈등",
-      "link": "https://n.news.naver.com/mnews/article/117/0004121449?sid=103",
-      "originallink": "https://www.mydaily.co.kr/page/view/2026110315452056312",
-      "description": "3일 금융권에 따르면 토스의 오프라인 결제 자회사 토스플레이스는 전날 네이버를 시장지배적 지위 남용 및 불공정거래행위 혐의로 공정위에 신고했다. 공정위는 접수된 신고 내용을 검토 중인 것으로 알려졌다. 이번...",
-      "pubDate": "2026-11-03T06:47:00+00:00",
-      "category": "토스페이",
-      "source": "마이데일리"
-    },
-    {
-      "title": "토스 vs 네이버 또 다시 정면충돌…이번엔 포스 연동 차별 쟁점화",
-      "link": "https://www.pointe.co.kr/news/articleView.html?idxno=87100",
-      "originallink": "https://www.pointe.co.kr/news/articleView.html?idxno=87100",
-      "description": "오프라인 결제 단말기 운영사인 토스플레이스가 자사 판매시점정보관리시스템(POS)을 매장 정보 서비스에 연동해주지 않는 네이버를 상대로 공정거래위원회에 조사를 요청했다. 3일 정보기술 업계에 따르면...",
-      "pubDate": "2026-11-03T06:40:00+00:00",
-      "category": "토스페이",
-      "source": "포인트경제"
-    },
-    {
-      "title": "토스, 네이버 공정위에 제소",
-      "link": "https://n.news.naver.com/mnews/article/011/0004678228?sid=101",
-      "originallink": "https://www.sedaily.com/article/20109672?ref=naver",
-      "description": "3일 금융계에 따르면 토스의 결제 자회사 토스플레이스는 전날 오후 공정위에 네이버의 시장지배적 지위 남용 및 불공정거래행위 혐의에 관한 신고서를 제출했다. 공정위는 지방사무소를 통해 접수된 신고 내용을 검토...",
-      "pubDate": "2026-11-03T06:33:00+00:00",
-      "category": "토스페이",
-      "source": "서울경제"
-    },
-    {
-      "title": "토스, \"가맹점 차별\" 공정위 신고⋯네이버 \"특정 업체 배제 없어\"",
-      "link": "https://n.news.naver.com/mnews/article/031/0001071805?sid=101",
-      "originallink": "http://www.inews24.com/view/2022117",
-      "description": "3일 금융권에 따르면 토스 자회사인 토스플레이스는 네이버의 시장지배적 지위 남용 및 불공정거래행위 혐의에 관한 신고서를 공정위에 제출했다. 신고 대상은 네이버의 매장 관리 서비스인 '플레이스 플러스'다. 플레이스...",
-      "pubDate": "2026-11-03T06:30:00+00:00",
-      "category": "토스페이",
-      "source": "아이뉴스24"
-    },
-    {
-      "title": "﻿토스, 네이버 공정위 제소…\"POS 연동 불공정 차별\"",
-      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=622692",
-      "originallink": "https://www.mdtoday.co.kr/news/articleView.html?idxno=622692",
-      "description": "토스 운영사인 비바리퍼블리카의 결제 단말기 자회사 토스플레이스가 네이버를 공정거래위원회에 제소했다. 네이버가 자사 판매관리시스템인 '토스포스'를 이용하는 가맹점을 제휴 대상에서 배제하는 등 차별 행위를...",
-      "pubDate": "2026-11-03T06:20:00+00:00",
-      "category": "토스페이",
-      "source": "메디컬투데이"
-    },
-    {
-      "title": "토스, 네이버 공정위 제소…포스 연동 두고 \"불공정\" \"차별없다\"(종합)",
-      "link": "https://n.news.naver.com/mnews/article/001/0016418892?sid=105",
-      "originallink": "https://www.yna.co.kr/view/AKR20261103071751017?input=1195m",
-      "description": "리워드 마케팅 이어 포스 연동 문제로 또다시 충돌 양상 토스플레이스 \"소상공인 선택권에 영향\"…네이버 \"위법 없고 절차 진행시 소명\" 한상용 김수현 기자 = 토스의 오프라인 결제 자회사 토스플레이스가 네이버의 매장...",
-      "pubDate": "2026-11-03T06:13:00+00:00",
-      "category": "토스페이",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "토스플레이스, 네이버 공정위 제소…'데이터 연동 차별' 분쟁",
-      "link": "https://www.news2day.co.kr/article/20261103500201",
-      "originallink": "https://www.news2day.co.kr/article/20261103500201",
-      "description": "시장지배력 남용·차별 혐의 적시 공정위, 국감 뒤 사실 확인 중 토스, 리워드 분쟁서는 한발 양보 [사진=토스] [뉴스투데이=김태규 기자] 토스의 매장 결제단말기 계열사 토스플레이스가 공정거래위원회에 네이버를...",
-      "pubDate": "2026-11-03T06:04:00+00:00",
-      "category": "토스페이",
-      "source": "뉴스투데이"
-    },
-    {
-      "title": "“지갑도 휴대폰도 필요 없다”…토스플레이스 빵력장터, 페이스페이 결...",
-      "link": "https://n.news.naver.com/mnews/article/468/0001277606?sid=101",
-      "originallink": "https://www.sportsseoul.com/news/read/1646423?ref=naver",
-      "description": "스의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스가 서울 성수동에서 열린 빵 축제에서 얼굴 인식 결제 서비스 ‘페이스페이’를 선보이며 오프라인 결제 경험 확대에 나섰다. 토스플레이스는 베이커리...",
-      "pubDate": "2026-11-03T06:00:00+00:00",
-      "category": "토스페이",
-      "source": "스포츠서울"
-    },
-    {
-      "title": "토스플레이스·네이버 POS 연동 갈등…공정위 판단 가를 '제휴 기준·경...",
-      "link": "https://sateconomy.co.kr/news/view/1065591160382600",
-      "originallink": "https://sateconomy.co.kr/news/view/1065591160382600",
-      "description": "네이버 15개 POS 연동하면서 토스포스 제외…매장 검색·추천 기능 이용에 차이 시장지배력 남용·부당한 차별 여부 쟁점…연동 제외의 합리적 사유 입증 관건 ▲토스 로고 [연합뉴스] 토스플레이스가 네이버의...",
-      "pubDate": "2026-11-03T05:50:00+00:00",
-      "category": "토스페이",
-      "source": "위성경제신문"
-    },
-    {
-      "title": "\"2년째 연동 제외\"...토스, 네이버 공정위 제소",
-      "link": "https://www.insight.co.kr/news/580432",
-      "originallink": "https://www.insight.co.kr/news/580432",
-      "description": "토스플레이스가 자사 판매관리시스템(POS) '토스포스'를 네이버 매장 정보 서비스와 연동해주지 않는 것은 부당한 차별이라며 네이버를 공정거래위원회에 제소했다. 네이버는 모든 포스 업체에 같은 기준을 적용하고...",
-      "pubDate": "2026-11-03T05:46:00+00:00",
-      "category": "토스페이",
-      "source": "인사이트"
-    },
-    {
-      "title": "토스플레이스, 공정위에 네이버 신고…포스 연동 제외 '부당 차별' 주장",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=712228",
-      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=712228",
-      "description": "토스플레이스가 2일 네이버를 시장지배적 지위 남용 및 불공정거래행위 혐의로 공정위에 신고했다. [사진: 토스] 토스 운영사 비바리퍼블리카의 오프라인 결제 자회사 토스플레이스가 네이버의 포스(POS...",
-      "pubDate": "2026-11-03T05:38:00+00:00",
-      "category": "토스페이",
-      "source": "디지털투데이"
-    },
-    {
-      "title": "토스, 공정위에 네이버 제소…\"토스 가맹점 차별했다\"",
-      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442771",
-      "originallink": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442771",
-      "description": "토스 측은 이번 신고와 관련해 \"토스플레이스는 특정 사업자의 연동 여부에 따라 소상공인의 서비스 선택권과 이용 편의에 차이가 발생할 수 있다는 점을 주요 문제로 보고 있다\"면서 \"토스플레이스는 이번 신고를 통해...",
-      "pubDate": "2026-11-03T05:34:00+00:00",
-      "category": "토스페이",
-      "source": "연합인포맥스"
-    },
-    {
-      "title": "토스, 네이버 공정위 제소...포스 연동 배제 놓고 갈등 재점화",
-      "link": "https://www.thepublic.kr/news/articleView.html?idxno=324916",
-      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=324916",
-      "description": "토스의 오프라인 결제 자회사 토스플레이스가 네이버의 매장 정보 서비스에서 자사 포스(POS·판매시점정보관리시스템)를 제외한 것은 부당한 차별이라며 공정거래위원회에 제소한 것으로 확인됐다. 다른 포스 업체와...",
-      "pubDate": "2026-11-03T05:32:00+00:00",
-      "category": "토스페이",
-      "source": "더퍼블릭"
-    },
-    {
-      "title": "토스, 네이버 공정위 제소…'플레이스플러스' POS 연동 두고 충돌",
-      "link": "http://www.srtimes.kr/news/articleView.html?idxno=216606",
-      "originallink": "http://www.srtimes.kr/news/articleView.html?idxno=216606",
-      "description": "토스플레이스가 네이버의 매장 정보 서비스 '플레이스플러스'에 자사 판매시점정보관리시스템(POS)을 연동하지 않은 것을 두고 부당한 차별이라며 공정위에 신고서를 제출하면서다. 3일 관계 당국과 정보기술(IT) 업계에...",
-      "pubDate": "2026-11-03T05:30:00+00:00",
-      "category": "토스페이",
-      "source": "SR타임스"
-    },
-    {
-      "title": "토스·네이버 또 충돌…이번엔 포스 연동 놓고 갈등",
-      "link": "https://n.news.naver.com/mnews/article/586/0000141487?sid=101",
-      "originallink": "https://www.sisajournal.com/news/articleView.html?idxno=392674",
-      "description": "토스플레이스 \"15개 포스 연동하면서 토스는 제외\" 네이버 \"객관적 기준 따라 순차 확대\" 토스와 네이버가 매장 결제 시스템 연동을 둘러싸고 또다시 갈등을 빚고 있다. 리워드 마케팅 문제로 2년 넘게 대립해 온 양측이...",
-      "pubDate": "2026-11-03T05:13:00+00:00",
-      "category": "토스페이",
-      "source": "시사저널"
-    },
-    {
-      "title": "토스플레이스, 성수 빵 축제 결제 56%가 '얼굴'…페이스페이 일상으로",
-      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=138824",
-      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=138824",
-      "description": "토스플레이스가 서울 성수동 빵 축제에서 운영한 얼굴인식 결제 서비스 '페이스페이'가 전체 결제의 약 56%를 차지하며 새로운 결제 방식의 활용 가능성을 보여줬다. 토스플레이스는 지난달 30일부터 이달 1일까지 사흘간...",
-      "pubDate": "2026-11-03T05:08:00+00:00",
-      "category": "토스페이",
-      "source": "이코노미사이언스"
-    },
-    {
-      "title": "토스플레이스 “네이버가 포스 연동 차별”…공정위 신고",
-      "link": "https://www.kukinews.com/article/view/kuk202611030090",
-      "originallink": "https://www.kukinews.com/article/view/kuk202611030090",
-      "description": "쿠키뉴스=김미현 기자 | 토스 자회사 토스플레이스가 네이버를 공정거래위원회에 신고했다. 네이버가 매장 정보 서비스 ‘플레이스플러스’에 다른 업체의 포스(POS·판매시점정보관리시스템)는 연결하면서 토스 포스는...",
-      "pubDate": "2026-11-03T05:08:00+00:00",
-      "category": "토스페이",
-      "source": "kukinews"
-    },
-    {
-      "title": "토스, 공정위에 네이버 제소…'POS 연동' 두고 충돌",
-      "link": "https://www.ajunews.com/view/20261103131114919",
-      "originallink": "https://www.ajunews.com/view/20261103131114919",
-      "description": "3일 금융권과 정보기술(IT) 업계에 따르면 토스의 자회사 토스플레이스는 전날 공정위에 네이버의 시장지배적 지위 남용 및 불공정거래행위 혐의에 관한 신고서를 제출했다. 공정위는 지방사무소를 통해 접수된 신고...",
-      "pubDate": "2026-11-03T04:36:00+00:00",
-      "category": "토스페이",
-      "source": "아주경제"
-    },
-    {
-      "title": "토스, 성수동 '빵 축제'서 얼굴결제 체험 확대",
-      "link": "https://n.news.naver.com/mnews/article/030/0003481542?sid=101",
-      "originallink": "https://www.etnews.com/20261103000224",
-      "description": "토스플레이스가 베이커리 큐레이션 미디어 '빵모닝'과 함께 연 빵 축제 '빵력장터'를 성황리에 마쳤다. 빵력장터는 전국의 빵 맛집이 한자리에 모이는 행사다. 지난 10월 30일부터 11월 1일까지 사흘간 서울 성수동...",
-      "pubDate": "2026-11-03T04:35:00+00:00",
-      "category": "토스페이",
-      "source": "전자신문"
-    },
-    {
-      "title": "토스플레이스·네이버, '포스 연동 배제 논란'...공정위로 번진 갈등",
-      "link": "https://www.cwn.kr/news/articleView.html?idxno=60865",
-      "originallink": "https://www.cwn.kr/news/articleView.html?idxno=60865",
-      "description": "토스의 오프라인 결제 자회사 토스플레이스가 네이버의 매장 정보 서비스에서 자사 포스(POS)가 연동 대상에서 제외된 것을 두고 공정거래위원회에 신고하면서 양사 간 갈등이 규제기관의 판단으로 이어질 전망이다. 3일...",
-      "pubDate": "2026-11-03T04:26:00+00:00",
-      "category": "토스페이",
-      "source": "CWN뉴스"
-    },
-    {
-      "title": "성수 핫플서 열린 토스 빵축제… 결제 절반은 얼굴로",
-      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000000120",
-      "originallink": "https://it.chosun.com/news/articleView.html?idxno=3000000000120",
-      "description": "3일 토스플레이스에 따르면 지난달 30일부터 이달 1일까지 성수동 어비스튜디오에서 열린 '빵력장터'에서 페이스페이 결제는 7000건을 넘었다. 전체 결제 건수의 약 56%다. 눈에 띄는 대목은 신규 이용자 비중이다. 행사에서...",
-      "pubDate": "2026-11-03T02:48:00+00:00",
-      "category": "토스페이",
-      "source": "IT조선"
-    },
-    {
-      "title": "토스, 공정위에 네이버 제소… “토스 가맹점 차별”",
-      "link": "https://n.news.naver.com/mnews/article/366/0001202197?sid=101",
-      "originallink": "https://biz.chosun.com/stock/finance/2026/11/03/2SY54IHDDJG3NJILPP7BTUWQEE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-      "description": "지난달 12일 국회 정무위원회 국정감사에 출석한 최재호 토스플레이스 대표는 “(네이버에서) 처음에는 다른 POS사와의 연동 우선순위가 있다는 답변만 들었을 뿐 2년째 명확한 기준이나 설명을 듣지 못했다”고 말했다....",
-      "pubDate": "2026-11-03T02:41:00+00:00",
-      "category": "토스페이",
-      "source": "조선비즈"
-    },
-    {
-      "title": "\"빵 살 때도 얼굴로 결제\" 토스플레이스, '빵력장터'서 페이스페이 결제...",
-      "link": "https://www.techm.kr/news/articleView.html?idxno=156804",
-      "originallink": "https://www.techm.kr/news/articleView.html?idxno=156804",
-      "description": "토스플레이스의 '토스 프론트' 활용 모습 / 사진=토스플레이스 제공 토스플레이스가 인기 베이커리 축제에 얼굴 인식 결제 서비스 '페이스페이'를 도입하며 오프라인 결제 경험 확대에 나서고 있다. 사람들이 모이는...",
-      "pubDate": "2026-11-03T02:32:00+00:00",
-      "category": "토스페이",
-      "source": "테크M"
-    },
-    {
-      "title": "토스플레이스, 성수 빵 축제 '빵력장터' 성료",
-      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=368793",
-      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=368793",
-      "description": "토스플레이스가 성수동에서 열린 빵 축제에 얼굴 인식 결제 서비스를 도입해 현장 결제 편의성을 높였다. 행사장 결제뿐 아니라 인근 상권 할인 혜택을 연계해 페이스페이 이용 경험을 지역 가맹점으로 확장했다....",
-      "pubDate": "2026-11-03T02:16:00+00:00",
-      "category": "토스페이",
-      "source": "파이낸셜투데이"
-    },
-    {
-      "title": "토스플레이스, ‘빵력장터’ 결제 56% 페이스페이…3일간 7000건",
-      "link": "https://www.thepowernews.co.kr/view.php?ud=202611031108546687de3f0aa1be_7",
-      "originallink": "https://www.thepowernews.co.kr/view.php?ud=202611031108546687de3f0aa1be_7",
-      "description": "토스플레이스의 얼굴 인식 결제 서비스 ‘페이스페이’가 서울 성수동에서 열린 베이커리 행사 ‘빵력장터’에서 전체 결제의 약 56%를 차지했다. 사흘간 페이스페이로 이뤄진 결제는 7000건을 넘어섰다. 토스플레이스는...",
-      "pubDate": "2026-11-03T02:10:00+00:00",
-      "category": "토스페이",
-      "source": "더파워"
-    },
-    {
-      "title": "토스플레이스, 빵력장터 성료… 성수동서 '페이스페이' 결제",
-      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=879117",
-      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=879117",
-      "description": "| 서울=한스경제 김종효 기자 | 비바리퍼블리카(토스)의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스가 베이커리 큐레이션 미디어 '빵모닝'과 함께 연 빵 축제 '빵력장터'를 마쳤다고 11월 3일 밝혔다....",
-      "pubDate": "2026-11-03T02:06:00+00:00",
-      "category": "토스페이",
-      "source": "한스경제"
-    },
-    {
-      "title": "'네이버-토스' 갈등 2차전…\"포스 연동 안해줬다\" 공정위 제소",
-      "link": "https://n.news.naver.com/mnews/article/015/0005349595?sid=101",
-      "originallink": "https://www.hankyung.com/article/202611032383i",
-      "description": "3일 정보기술(IT) 업계에 따르면 토스의 자회사 토스플레이스는 전날 오후 공정위에 네이버의 시장지배적 지위 남용 및 불공정거래행위 혐의에 관한 신고서를 제출했다. 공정위는 지방사무소를 통해 접수된 신고 내용을...",
-      "pubDate": "2026-11-03T02:04:00+00:00",
-      "category": "토스페이",
-      "source": "한국경제"
-    },
-    {
-      "title": "빵력장터 오픈런에…토스플레이스, ‘페이스페이’로 대기시간 줄여",
-      "link": "https://n.news.naver.com/mnews/article/020/0003759670?sid=101",
-      "originallink": "https://www.donga.com/news/Economy/article/all/20261103/134955976/1",
-      "description": "금융 플랫폼 토스(비바리퍼블리카) 자회사 토스플레이스가 빵 축제 빵력장터를 성황리에 마쳤다고 3일 밝혔다. 축제 과정에서 얼굴 인식 결제 서비스인 ‘페이스페이’로 방문자의 대기 시간을 줄였다. 앞으로도 축제나...",
-      "pubDate": "2026-11-03T01:45:00+00:00",
-      "category": "토스페이",
-      "source": "동아일보"
-    },
-    {
-      "title": "토스, 네이버 공정위 제소…포스 연동 놓고 다시 충돌",
-      "link": "https://n.news.naver.com/mnews/article/001/0016417791?sid=105",
-      "originallink": "https://www.yna.co.kr/view/AKR20261103071700017?input=1195m",
-      "description": "토스플레이스, 플레이스플러스 미연동에 부당한 차별 주장 네이버 \"차별 없어…객관적 기준 따라 순차 확대\" 한상용 김수현 기자 = 토스의 오프라인 결제 자회사 토스플레이스가 네이버의 매장 정보 서비스에 자사 포스...",
-      "pubDate": "2026-11-03T01:26:00+00:00",
-      "category": "토스페이",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "토스플레이스, 성수 빵 축제서 페이스페이 결제 비중 56% 기록",
-      "link": "https://www.g-enews.com/view.php?ud=202611030829056340bb91c46fcd_1",
-      "originallink": "https://www.g-enews.com/view.php?ud=202611030829056340bb91c46fcd_1",
-      "description": "토스플레이스가 서울 성수동에서 열린 빵 축제에서 얼굴인식 결제 서비스 '페이스페이'를 선보인 결과, 전체 결제 건수의 약 56%가 페이스페이로 이뤄진 것으로 나타났다. 3일 금융권에 따르면 비바리퍼블리카(토스)의...",
-      "pubDate": "2026-11-03T01:24:00+00:00",
-      "category": "토스페이",
-      "source": "글로벌이코노믹"
-    },
-    {
-      "title": "토스플레이스, 성수 빵 축제서 7000건 이상 페이스페이 결제",
-      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=324593",
-      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=324593",
-      "description": "토스플레이스는 베이커리 큐레이션 미디어 '빵모닝'과 개최한 빵 축제 빵력장터를 성료했다. 사진=토스플레이스  토스플레이스가 성수동에서 열린 빵 축제 '빵력장터'에서 얼굴인식 결제 서비스 '페이스페이'를 알렸다....",
-      "pubDate": "2026-11-03T01:12:00+00:00",
-      "category": "토스페이",
-      "source": "포인트데일리"
-    },
-    {
-      "title": "토스플레이스, 성수 빵 축제서 페이스페이 결제 비중 56%",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=560615",
-      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=560615",
-      "description": "|중앙이코노미뉴스 정재혁 기자|지난달 30일부터 이달 1일까지 열린 '빵력장터'에서 한 방문객이 토스플레이스 단말기 토스 프론트로 페이스페이 결제를 하고 있다. [사진=토스플레이스] 토스플레이스는 베이커리...",
-      "pubDate": "2026-11-03T01:10:00+00:00",
-      "category": "토스페이",
-      "source": "중앙이코노미뉴스"
-    },
-    {
-      "title": "카카오페이 '롱런', 열흘 만에 100억 걸음 돌파…5억 원 기부 확정",
-      "link": "https://n.news.naver.com/mnews/article/421/0009266288?sid=105",
-      "originallink": "https://www.news1.kr/it-science/internet-platform/6340940",
-      "description": "카카오페이(377300)가 진행하는 소상공인 기부 마라톤 '2026 LONG RUN(롱런)'이 대회 시작 약 열흘 만에 누적 100억 걸음을 돌파하며 기부금 5억 원을 확정했다. 카카오페이는 가수 션의 유튜브 채널 '션과 함께'와 진행...",
-      "pubDate": "2026-11-03T00:58:00+00:00",
-      "category": "카카오페이",
-      "source": "뉴스1"
-    },
-    {
-      "title": "토스플레이스, 성수 빵 축제서 결제 56% '페이스페이'",
-      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2487617",
-      "originallink": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2487617",
-      "description": "토스플레이스가 서울 성수동에서 열린 빵 축제에서 얼굴 인식 결제 서비스 '페이스페이'를 선보이며 오프라인 결제 확대에 나섰다. 행사 기간 전체 결제의 약 56%가 페이스페이로 이뤄졌으며, 이용자 3명 중 1명은 해당...",
-      "pubDate": "2026-11-03T00:26:00+00:00",
-      "category": "토스페이",
-      "source": "이뉴스투데이"
-    },
-    {
-      "title": "토스플레이스, 성수 빵 축제서 페이스페이 결제 7000건 돌파",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=712049",
-      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=712049",
-      "description": "토스플레이스가 베이커리 미디어 '빵모닝'과 함께 지난달 30일부터 1일까지 서울 성수동에서 연 빵 축제 '빵력장터'를 찾은 방문객들이 입장을 기다리고 있다. [사진: 토스플레이스] 토스의 결제 단말기 및 포스(POS) 솔루션...",
-      "pubDate": "2026-11-03T00:24:00+00:00",
-      "category": "토스페이",
-      "source": "디지털투데이"
-    },
-    {
-      "title": "카카오페이 대출비교에 카뱅·토뱅 추가…인뱅 3사 상품 한눈에",
-      "link": "http://www.bizwnews.com/news/articleView.html?idxno=150655",
-      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=150655",
-      "description": "카카오페이가 대출비교 서비스에 카카오뱅크와 토스뱅크의 개인사업자 대출 상품을 추가한다. 사진=카카오페이  카카오페이가 대출비교 서비스에 카카오뱅크와 토스뱅크의 개인사업자 대출 상품을 추가한다고 밝혔다....",
-      "pubDate": "2026-11-03T00:20:00+00:00",
-      "category": "카카오페이",
-      "source": "비즈월드뉴스"
-    },
-    {
-      "title": "[분석] 토스 보안팀에 AI 로봇 풀었다···고객의 계산·실행권한 어디...",
-      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=260587",
-      "originallink": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=260587",
-      "description": "토스플레이스의 보안 엔지니어 공고도 주목할 만하다. 클라우드 환경의 보안 로그를 수집하고 SIEM 기반 탐지 규칙을 설계하며 침해사고 대응 절차를 구축하는 업무가 명시돼 있다. 토스는...",
-      "pubDate": "2026-11-03T00:20:00+00:00",
-      "category": "토스페이",
-      "source": "여성경제신문"
-    },
-    {
-      "title": "토스플레이스, 성수 빵 축제서 페이스페이 결제 7000건 돌파",
-      "link": "https://www.ziksir.com/news/articleView.html?idxno=151768",
-      "originallink": "https://www.ziksir.com/news/articleView.html?idxno=151768",
-      "description": "토스플레이스가 베이커리 미디어 '빵모닝'과 공동 개최한 빵 축제 '빵력장터'에서 방문객들이 입장을 기다리고 있다. 행사는 지난 10월 30일부터 11월 1일까지 서울 성수동에서 열렸다. [토스플레이스]  토스플레이스가...",
-      "pubDate": "2026-11-02T23:56:00+00:00",
-      "category": "토스페이",
-      "source": "직썰"
-    },
-    {
-      "title": "토스플레이스, 성수 빵 축제 '빵력장터' 성료",
-      "link": "https://www.cstimes.com/news/articleView.html?idxno=726368",
-      "originallink": "https://www.cstimes.com/news/articleView.html?idxno=726368",
-      "description": "컨슈머타임스=김지훈 기자 | 토스플레이스(대표 최재호)가 베이커리 큐레이션 미디어 '빵모닝'과 함께 연 빵 축제 '빵력장터'를 성황리에 마쳤다고 3일 밝혔다. 빵력장터는 오픈런과 '빵켓팅' 열풍을 일으킨 전국의 빵...",
-      "pubDate": "2026-11-02T23:36:00+00:00",
-      "category": "토스페이",
-      "source": "컨슈머타임스(Consumertimes)"
-    },
-    {
-      "title": "토스플레이스 빵 축제서 얼굴 결제 56% 차지 \"성수 상권 108곳으로 번졌...",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=755772",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=755772",
-      "description": "비바리퍼블리카(토스)의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스(대표 최재호)가 베이커리 큐레이션 미디어 빵모닝과 함께 연 빵 축제 빵력장터를 성황리에 마쳤다고 3일 밝혔다. 빵력장터는 SNS...",
-      "pubDate": "2026-11-02T23:08:00+00:00",
-      "category": "토스페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "\"얼굴로 빵 사는 시대\"…토스플레이스, 성수 '빵력장터'서 페이스페이 ...",
-      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=92817",
-      "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=92817",
-      "description": "비바리퍼블리카의 결제 솔루션 계열사 토스플레이스가 오프라인 결제 패러다임 전환에 속도를 내고 있다. 토스플레이스는 베이커리 미디어 빵모닝과 협업해 서울 성수동 어비스튜디오에서 개최한 디저트 페어 '빵력장터...",
-      "pubDate": "2026-11-02T23:06:00+00:00",
-      "category": "토스페이",
-      "source": "더페어"
-    },
-    {
-      "title": "[핀테크핫이슈] 전 금융권 보안 '빨간불'...어닝시즌 승자는",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=711937",
-      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=711937",
-      "description": "우리은행은 지난달 26일부터 중국 위챗페이 가맹점과 글로벌 마스터카드 가맹점에서 해외 결제 서비스를... 네이버는 국내 상장사 85곳의 실적 설명회(어닝콜)를 검색 서비스에서 실시간 제공하기 시작했다. 이용자는...",
-      "pubDate": "2026-11-02T22:30:00+00:00",
-      "category": "간편결제",
-      "source": "디지털투데이"
-    },
-    {
-      "title": "[부산중구 하루]나눔하고...네이버페이 받아\"고향사랑기부제\"",
-      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=879059",
-      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=879059",
-      "description": "중구는 선착순 220명에게 네이버페이 2만원권을 지급한다. 선착순 당첨자를 제외한 참여자 중 20명을 추첨해 네이버페이 3만원권을 추가로 제공한다. 고향사랑기부제는 10만원까지 전액 세액공제 혜택과 기부액의 30% 상당...",
-      "pubDate": "2026-11-02T19:12:00+00:00",
-      "category": "네이버페이",
-      "source": "한스경제"
     }
   ],
-  "lastFetch": "2026-12-02T18:10:51.997781+00:00"
+  "lastFetch": "2026-12-03T22:08:06.244999+00:00"
 }
