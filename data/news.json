@@ -1,6 +1,1266 @@
 {
   "articles": [
     {
+      "title": "삼성 월렛 연간 결제액 100조 원 첫 돌파…가입자 2천만 명·시장 중심으...",
+      "link": "https://www.newstnt.com/news/articleView.html?idxno=732998",
+      "originallink": "https://www.newstnt.com/news/articleView.html?idxno=732998",
+      "description": "연간 결제액이 100조 원을 넘어선 것은 국내 간편결제 서비스 중 처음이다. 삼성 월렛의 올해 결제액은 이미 지난해 전체 규모(96조 원)를 넘어섰으며, 한국은행에 따르면 국내 간편결제 시장이 지난 2016년 약 23조 5천억...",
+      "pubDate": "2026-12-08T08:08:00+00:00",
+      "category": "삼성페이",
+      "source": "뉴스티앤티"
+    },
+    {
+      "title": "핀테크도 털렸다…NHN 페이코 570만 정보 유출",
+      "link": "https://n.news.naver.com/mnews/article/029/0003063453?sid=105",
+      "originallink": "https://www.dt.co.kr/article/12099571?ref=naver",
+      "description": "간편결제 서비스 페이코를 운영하는 NHN페이코에서 개인회원 570만명과 가맹점회원 36만명의 개인정보가 유출되는 사고가 발생했다. 최근 사이버 침해가 잇따르는 가운데 보안이 생명인 핀테크 사업마저 해킹 공격을...",
+      "pubDate": "2026-12-08T08:05:00+00:00",
+      "category": "페이코",
+      "source": "디지털타임스"
+    },
+    {
+      "title": "﻿NHN페이코, 해킹으로 개인·가맹점 정보 606만건 유출…\"카드·결제정...",
+      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630261",
+      "originallink": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630261",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코가 해킹 공격을 받아 대규모 개인정보가 유출되는 사고가 발생했다. 최근 NHN 계열사에서 보안 침해 사고가 잇따라 발생한 가운데, 개인회원과 가맹점회원을 합쳐 약...",
+      "pubDate": "2026-12-08T08:04:00+00:00",
+      "category": "페이코",
+      "source": "메디컬투데이"
+    },
+    {
+      "title": "iM뱅크, 환전 고객 대상 이벤트…네이버페이 포인트·이솝 키트 증정",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371561",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=371561",
+      "description": "네이버페이 포인트와 여행용 케어 제품 등 세대별 수요를 반영한 혜택을 마련했다. iM뱅크는 모바일 앱 환전 서비스 이용 고객을 대상으로 '여행 준비? iM이 도와줄게' 이벤트를 진행한다고 8일 밝혔다. 행사 기간은 내년...",
+      "pubDate": "2026-12-08T08:02:00+00:00",
+      "category": "네이버페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "[단독] 페이코 600만명 유출에 금감원 즉시 현장점검…금융권 해킹 최대...",
+      "link": "https://n.news.naver.com/mnews/article/079/0004218180?sid=101",
+      "originallink": "https://www.nocutnews.co.kr/news/6618863?utm_source=naver&utm_medium=article&utm_campaign=20261208170050",
+      "description": "대표 명의 사과문 공지공격 시작 일주일 만에 인지 \"로그인·결제 비밀번호, 카드 정보는 유출 안 돼\" 간편결제 서비스 페이코를 운영하는 NHN페이코에서 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가...",
+      "pubDate": "2026-12-08T08:01:00+00:00",
+      "category": "페이코",
+      "source": "노컷뉴스"
+    },
+    {
+      "title": "NHN페이코 개인회원 570만명 정보 유출",
+      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734211",
+      "originallink": "https://www.ebn.co.kr/news/articleView.html?idxno=1734211",
+      "description": "간편결제 서비스 페이코의 개인회원 약 570만명과 가맹점회원 약 36만명의 정보가 외부로 유출됐다. 유출 항목에는 계좌번호와 일부 회원의 주민등록번호, 신분증 사본도 포함됐다. NHN페이코는 지난 5일 외부인의 비인가...",
+      "pubDate": "2026-12-08T08:00:00+00:00",
+      "category": "페이코",
+      "source": "EBN"
+    },
+    {
+      "title": "NHN페이코, 해킹으로 회원 606만명 정보 일부 유출",
+      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321781",
+      "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=321781",
+      "description": "간편 결제 서비스 '페이코'가 해킹 피해를 받아 개인 고객 570만명, 가맹점 회원 36만명 도합 606만명의 개인정보가 유출됐다. 페이코 공식 사이트에는 8일 \"고객들의 개인정보가 유출된 사실을 12월 6일 확인했다\"며 \"고객...",
+      "pubDate": "2026-12-08T08:00:00+00:00",
+      "category": "페이코",
+      "source": "월요신문"
+    },
+    {
+      "title": "NHN페이코, 해킹으로 606만명 회원정보 유출… 계좌·주민번호 등 유출",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3455690",
+      "originallink": "https://www.newscj.com/news/articleView.html?idxno=3455690",
+      "description": "간편결제 서비스 '페이코'에서 해킹 사고가 발생해 개인회원과 가맹점회원 등 약 606만명의 개인정보가 유출됐다. 이름과 연락처, 계좌번호, 일부 회원 주민등록번호, 신분증 사본 이미지 등이 유출됐다. 8일 NHN페이코에...",
+      "pubDate": "2026-12-08T08:00:00+00:00",
+      "category": "페이코",
+      "source": "여론조사에 강한 신문- 천지일보"
+    },
+    {
+      "title": "NHN클라우드 데이터센터 해킹 후폭풍…페이코도 털렸다",
+      "link": "https://n.news.naver.com/mnews/article/277/0005853649?sid=105",
+      "originallink": "https://view.asiae.co.kr/article/2026120816461645201",
+      "description": "NHN의 간편결제 계열사 페이코에서 570만명 규모의 개인정보 유출 사고가 발생했다. 추가 피해가 나올 가능성이 있는 만큼 NHN클라우드는 이곳에 입주한 NHN 계열사와 고객사의 피해 상황을 살펴보고 있다. NHN페이코는...",
+      "pubDate": "2026-12-08T07:56:00+00:00",
+      "category": "페이코",
+      "source": "아시아경제"
+    },
+    {
+      "title": "삼성 월렛, 연간 결제액 100조 시대 열었다",
+      "link": "https://www.news2day.co.kr/article/20261208500269",
+      "originallink": "https://www.news2day.co.kr/article/20261208500269",
+      "description": "[사진 = 삼성전자] [뉴스투데이=전소영 기자] 삼성전자의 간편결제 서비스 삼성 월렛이 연간 결제액 100조원을 돌파했다. 출시 이후 결제 기능을 넘어 교통카드와 모바일 신분증, 디지털 키 등 다양한 생활 서비스를...",
+      "pubDate": "2026-12-08T07:56:00+00:00",
+      "category": "삼성페이",
+      "source": "뉴스투데이"
+    },
+    {
+      "title": "NHN페이코 개인정보 606만 건 유출…NHN클라우드 해킹 여파",
+      "link": "https://www.tjb.co.kr/news05/bodo/view/id/107039",
+      "originallink": "https://www.tjb.co.kr/news05/bodo/view/id/107039",
+      "description": "개인회원 570만·가맹점 36만…일부 주민번호·신분증 사본도 \"비밀번호·카드 정보는 유출 안 돼\"…NHN 계열사 보안 사고 잇따라 서울 구로구 NHN페이코 사옥 간편결제 서비스 '페이코'를 운영하는 NHN페이코가 해킹 공격을...",
+      "pubDate": "2026-12-08T07:52:00+00:00",
+      "category": "페이코",
+      "source": "tjb"
+    },
+    {
+      "title": "NHN페이코 606만 회원정보 유출...일본 NHN테코러스도 해킹",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66536",
+      "originallink": "https://www.thelec.kr/news/articleView.html?idxno=66536",
+      "description": "NHN페이코에서 606만명의 개인정보가 유출됐다. 일본 계열사 NHN테코러스에서도 보안사고가 발견됐다. 한... 지난달 12일부터 NHN그룹의 기업용 협업 서비스, 전자지급결제대행(PG), 클라우드, 간편결제, 일본 데이터센터...",
+      "pubDate": "2026-12-08T07:50:00+00:00",
+      "category": "페이코",
+      "source": "디일렉(THE ELEC)"
+    },
+    {
+      "title": "국내 모바일 결제 시장 생태계 견인한 '삼성 월렛'…연간 결제 금액 '10...",
+      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215204",
+      "originallink": "https://www.100ssd.co.kr/news/articleView.html?idxno=215204",
+      "description": "지난 2015년 8월 출시 이후 지속적인 투자를 통해 국내 간편결제 시장의 성장을 견인해 온 삼성전자가 제공하는 간편결제 기능 '삼성 월렛'의 연간 결제 금액이 100조원을 기록했다. 올들어 지난 7일까지 '삼성 월렛'의 누적...",
+      "pubDate": "2026-12-08T07:50:00+00:00",
+      "category": "삼성페이",
+      "source": "백세시대"
+    },
+    {
+      "title": "NHN페이코 개인정보 606만건 유출…NHN클라우드 해킹 여파",
+      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197867",
+      "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7197867",
+      "description": "사진=NHN  간편결제 서비스 '페이코'를 운영하는 NHN페이코가 해킹을 당해 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출됐다. 8일 NHN페이코에 따르면 외부 공격은 지난달 29일 회사가 사용하는 전산...",
+      "pubDate": "2026-12-08T07:48:00+00:00",
+      "category": "페이코",
+      "source": "주간한국"
+    },
+    {
+      "title": "NHN페이코 해킹으로 606만명 개인정보 유출…금감원 현장점검 착수(종합...",
+      "link": "https://n.news.naver.com/mnews/article/003/0014370911?sid=101",
+      "originallink": "https://www.newsis.com/view/NISX20261208_0003900749",
+      "description": "김민수 권안나 기자 = 간편결제 서비스 페이코에서 해킹 사고가 발생해 개인회원과 가맹점회원 등 약 606만명의 개인정보가 유출됐다. 금융감독원은 이날 오전 NHN페이코에 대한 현장점검에 착수했다. 8일 금융당국에...",
+      "pubDate": "2026-12-08T07:46:00+00:00",
+      "category": "페이코",
+      "source": "뉴시스"
+    },
+    {
+      "title": "NHN페이코 해킹으로 개인·가맹점 606만명 개인정보 유출",
+      "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269569",
+      "originallink": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269569",
+      "description": "(사진=NHN페이코)  간편결제 서비스 페이코에서 해킹 사고가 발생해 개인회원과 가맹점회원 등 약 606만 명의 개인정보가 유출됐다. 이름과 연락처, 계좌번호와 일부 회원의 주민등록번호, 신분증 사본 이미지 등이 유출...",
+      "pubDate": "2026-12-08T07:42:00+00:00",
+      "category": "페이코",
+      "source": "화이트페이퍼"
+    },
+    {
+      "title": "웰컴저축은행, 대안정보 심사에 Npay 스코어 더한 개인 신용대출…포용...",
+      "link": "https://www.fntimes.com/html/view.php?ud=2026120815180965957c96e79780_18",
+      "originallink": "https://www.fntimes.com/html/view.php?ud=2026120815180965957c96e79780_18",
+      "description": "웰컴저축은행이 네이버페이(Npay)의 비금융정보를 활용한 개인 신용대출 상품을 출시했다. 금융거래 이력이 부족한 고객도 결제·쇼핑으로 드러난 소비 패턴과 마이데이터 기반 금융자산 흐름으로 신용도를 평가받을 수...",
+      "pubDate": "2026-12-08T07:40:00+00:00",
+      "category": "네이버페이",
+      "source": "한국금융신문"
+    },
+    {
+      "title": "NHN클라우드 해킹 '일파만파'...페이코 회원 606만명 생년월일·성별·국...",
+      "link": "https://news.mtn.co.kr/article/2026120815593060637",
+      "originallink": "https://news.mtn.co.kr/article/2026120815593060637",
+      "description": "NHN 사옥 / 사진=NHNNHN클라우드 해킹 사고의 여파로 고객사인 간편결제 업체 NHN페이코의 개인회원 약 570만명과 가맹점회원 36만 여명의 개인정보가 유출됐다. NHN클라우드가 다른 고객사들의 피해 사실 여부를...",
+      "pubDate": "2026-12-08T07:40:00+00:00",
+      "category": "페이코",
+      "source": "MTN NEWS"
+    },
+    {
+      "title": "[금융 풍향계] 토스, 전국 10곳에 ‘안정식당’ 푸드트럭…7500인분 무료...",
+      "link": "https://www.ekn.kr/web/view.php?key=20261208021590408",
+      "originallink": "https://www.ekn.kr/web/view.php?key=20261208021590408",
+      "description": "토스가 8일부터 12일까지 5일간 전국 주요 지역을 찾아가는 푸드트럭 '토스 안정식당 전국점'을 운영한다.... 또 NH올원뱅크 10주년 기념 위글위글 기프트 박스를 400명에게 제공하며 투썸플레이스 스초생 케이크와...",
+      "pubDate": "2026-12-08T07:38:00+00:00",
+      "category": "토스페이",
+      "source": "에너지경제"
+    },
+    {
+      "title": "NHN페이코 해킹 개인정보 606만명분 유출…\"결제정보는 제외\"",
+      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126442",
+      "originallink": "https://www.delighti.co.kr/news/articleView.html?idxno=126442",
+      "description": "(NHN페이코 제공) 간편결제 서비스 페이코를 운영하는 NHN페이코에서 해킹으로 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 외부로 유출됐다. 이번 사고는 NHN클라우드 데이터센터 해킹에 따른 것으로 파악돼...",
+      "pubDate": "2026-12-08T07:38:00+00:00",
+      "category": "페이코",
+      "source": "딜라이트닷넷"
+    },
+    {
+      "title": "[단독] 600만명 개인정보 털린 페이코, NHN클라우드 통보후에 알았다",
+      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248359",
+      "originallink": "https://www.safetimes.co.kr/news/articleView.html?idxno=248359",
+      "description": "NHN페이코 이같은 사실을 인지 조차 못한 것으로 밝혀졌다. 인프라 운영사 NHN클라우드의 통보를 받고서야 뒤늦게 사태를 파악한 것으로 나타났다. 대규모 금융·결제 정보를 관리하는 간편결제 업체의 보안관제 역량은...",
+      "pubDate": "2026-12-08T07:36:00+00:00",
+      "category": "페이코",
+      "source": "세이프타임즈"
+    },
+    {
+      "title": "페이코, 회원 606만명 개인정보 유출…일부는 신분증 사본까지",
+      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91063",
+      "originallink": "https://www.industrynews.co.kr/news/articleView.html?idxno=91063",
+      "description": "인더스트리뉴스 한원석 기자  간편결제 서비스 페이코에서 개인회원 약 570만명과 가맹점 회원 약 36만명의 개인정보가 유출됐다. 일부 개인회원은 신분증 사본과 자금 출처까지, 가맹점 회원은 정산 계좌 관련 정보까지...",
+      "pubDate": "2026-12-08T07:34:00+00:00",
+      "category": "페이코",
+      "source": "인더스트리뉴스"
+    },
+    {
+      "title": "iM뱅크, 환전 고객 대상 네이버페이 포인트·이솝 키트 추첨 이벤트",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891653",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891653",
+      "description": "| 서울=한스경제 유은주 기자 | iM뱅크가 겨울방학과 연말연시 해외여행 수요를 겨냥해 환전 고객에게 네이버페이 포인트와 여행용 화장품 키트 등을 제공하는 이벤트를 진행한다. iM뱅크는 모바일 앱 환전 서비스 이용...",
+      "pubDate": "2026-12-08T07:30:00+00:00",
+      "category": "네이버페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "NHN페이코 개인정보 유출…개인회원 570만 명",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123427",
+      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123427",
+      "description": "간편결제 서비스 페이코에서 개인회원과 가맹점회원의 개인정보가 유출됐습니다. NHN페이코는 지난 5일 발생한 보안 침해 사고로 페이코 개인회원 약 570만 명과 가맹점회원 약 36만 명의 정보가 유출된 사실을...",
+      "pubDate": "2026-12-08T07:28:00+00:00",
+      "category": "페이코",
+      "source": "불교방송"
+    },
+    {
+      "title": "삼성 월렛, 연간 결제 100조원 돌파…가입자수 2천만명 '압도적'",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305690",
+      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=305690",
+      "description": "KB국민·신한·삼성·우리·BC카드·롯데·NH농협 등 주요 파트너사와 협력해 네이버 플러스 스토어·롯데온... 이번 협약에 따라 한국 갤럭시 이용자는 중국 전역의 위챗페이(WeChat Pay) 가맹점에서 별도 수단 등록 없이...",
+      "pubDate": "2026-12-08T07:18:00+00:00",
+      "category": "삼성페이",
+      "source": "파이낸셜포스트"
+    },
+    {
+      "title": "[분석] 개인정보 570만건 털린 NHN페이코···카드번호 없이도 돈 움직...",
+      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262077",
+      "originallink": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262077",
+      "description": "페이코의 오픈뱅킹공동업무 금융정보조회 약관에는 다른 이용기관에 페이코 포인트 식별정보와 가입 상태, 선불전자지급수단에 연결된 은행 계좌정보 등을 제공하는 기능이 명시돼 있다. 자체적으로도 간편결제와...",
+      "pubDate": "2026-12-08T07:18:00+00:00",
+      "category": "페이코",
+      "source": "여성경제신문"
+    },
+    {
+      "title": "606만명 정보 유출 NHN페이코…AI 해킹 도구 '아르텍스' 흔적 포착",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=569739",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=569739",
+      "description": "[사진=NHN]  간편결제 서비스 NHN페이코에서 606만명 규모의 개인정보가 유출된 가운데 사고와 관련된 외부 인터넷주소(IP)에서 인공지능(AI) 기반 자율 침투 도구 '아르텍스(ARTEX)'의 흔적이 관측된 것으로 전해졌다. AI를...",
+      "pubDate": "2026-12-08T07:14:00+00:00",
+      "category": "페이코",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "NHN페이코, 회원 606만명 개인정보 유출…주민번호·신분증 사본까지",
+      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142038",
+      "originallink": "http://www.newslock.co.kr/news/articleView.html?idxno=142038",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코에서 외부 해킹으로 회원 약 606만명의 개인정보가 유출됐다. NHN페이코는 8일 홈페이지에 정승규 대표이사 명의의 사과문을 올리고 개인회원 약 570만명과 가맹점회원 약...",
+      "pubDate": "2026-12-08T07:12:00+00:00",
+      "category": "페이코",
+      "source": "뉴스락"
+    },
+    {
+      "title": "NHN클라우드 데이터센터 해킹에 NHN페이코도 570만명 대규모 유출사고",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147856",
+      "originallink": "https://www.boannews.com/news/articleView.html?idxno=147856",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코에서 해킹 공격으로 인해 570만건 이상의 개인정보가 유출되는 대규모 사고가 발생했다. NHN페이코는 5일 외부인의 비인가 접근을 통한 악성코드 설치로 개인정보 유출...",
+      "pubDate": "2026-12-08T07:08:00+00:00",
+      "category": "페이코",
+      "source": "보안뉴스"
+    },
+    {
+      "title": "국책은행·보안기관·핀테크 가리지 않고 탈탈 … 금융권 덮친 '해킹 뉴...",
+      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850275.html",
+      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850275.html",
+      "description": "금융보안 전문기관과 국책은행이 잇따라 뚫린 데 이어 대형 간편결제업체에서도 대규모 개인정보 유출... 8일 금융권에 따르면 NHN페이코는 지난 5일 발생한 침해사고로 개인회원 약 570만명과 가맹점회원 약 36만명의...",
+      "pubDate": "2026-12-08T07:08:00+00:00",
+      "category": "간편결제",
+      "source": "뉴데일리경제"
+    },
+    {
+      "title": "NHN페이코 606만명 정보 유출… CI·생년월일 암호화도 안 했다",
+      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46098",
+      "originallink": "https://www.s-journal.co.kr/news/articleView.html?idxno=46098",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코에서 약 606만 명(개인회원 570만 명·가맹점회원 36만 명)의 개인정보가 유출됐다. 일부는 주민등록번호와 신분증 사본까지 빠져나갔다. 생년월일과 연계정보(CI) 등은...",
+      "pubDate": "2026-12-08T07:06:00+00:00",
+      "category": "페이코",
+      "source": "S저널"
+    },
+    {
+      "title": "삼성전자, '삼성 월렛' 연간 결제액 100조원 돌파",
+      "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126387",
+      "originallink": "http://www.newscape.co.kr/news/articleView.html?idxno=126387",
+      "description": "삼성전자의 통합 디지털 지갑 서비스 '삼성 월렛'이 국내 간편결제 서비스 가운데 처음으로 연간 결제액 100조원 시대를 열었다. 삼성전자는 올해 들어 지난 7일까지 삼성 월렛의 누적 결제액이 100조원을 넘어섰다고 8일...",
+      "pubDate": "2026-12-08T07:06:00+00:00",
+      "category": "삼성페이",
+      "source": "뉴스케이프"
+    },
+    {
+      "title": "삼성 월렛, 연간 결제액 첫 100조원 돌파…기념 이벤트 진행",
+      "link": "https://n.news.naver.com/mnews/article/243/0000106890?sid=101",
+      "originallink": "https://economist.co.kr/article/view/ecn202612080046",
+      "description": "한국은행에 따르면 국내 간편결제 시장은 2016년 약 23조5000억원에서 지난 2025년 약 403조원 규모로 성장하며 약 17배 이상 확대됐다. 삼성전자 관계자는 “삼성 월렛은 지난 2015년 8월 출시 이후 지속적인 투자를 통해...",
+      "pubDate": "2026-12-08T07:03:00+00:00",
+      "category": "삼성페이",
+      "source": "이코노미스트"
+    },
+    {
+      "title": "[뉴스줌인]해외로 향하는 토스, 서비스 밑그림 그린다",
+      "link": "https://n.news.naver.com/mnews/article/030/0003494601?sid=101",
+      "originallink": "https://www.etnews.com/20261208000305",
+      "description": "간편송금으로 출발한 토스는 결제·은행·증권으로 서비스를 확대했다. 이승건 토스 대표는 앞으로 5년 안에 전체 이용자의 절반가량을 외국인으로 확보하겠다는 목표를 제시하기도 했다. 해외 진출은 슈퍼앱의 파이를...",
+      "pubDate": "2026-12-08T07:01:00+00:00",
+      "category": "토스페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "NHN페이코 해킹으로 개인정보 570만건 유출…“결제·카드 정보는 제외...",
+      "link": "https://n.news.naver.com/mnews/article/123/0002395703?sid=101",
+      "originallink": "http://www.joseilbo.com/news/news_read.php?uid=581342&class=18&grp=",
+      "description": "간편결제 서비스 페이코에서 해킹으로 개인회원 약 570만명과 가맹점회원 약 36만명 등 606만명의 개인정보가 유출됐다. 일부 개인회원의 주민등록번호와 신분증 사본도 유출 대상에 포함됐다. NHN페이코는 8일 홈페이지...",
+      "pubDate": "2026-12-08T07:01:00+00:00",
+      "category": "페이코",
+      "source": "조세일보"
+    },
+    {
+      "title": "페이코 600만명 '날벼락'…이름·주민·계좌까지 탈탈 털렸다",
+      "link": "https://n.news.naver.com/mnews/article/437/0000524520?sid=102",
+      "originallink": "https://news.jtbc.co.kr/article/NB12331927?influxDiv=NAVER",
+      "description": "간편결제 서비스 페이코에서 회원 600만 명이 넘는 개인정보가 유출됐습니다. 이번 사고는 앞서 발생한 NHN클라우드 데이터센터에 대한 해킹 공격에서 비롯된 것으로 파악됩니다. NHN페이코는 지난달 29일 외부 공격이...",
+      "pubDate": "2026-12-08T06:57:00+00:00",
+      "category": "페이코",
+      "source": "jtbc"
+    },
+    {
+      "title": "NHN페이코 \"책임 깊이 통감\" 해킹으로 606만명 개인정보 유출",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=759998",
+      "originallink": "https://www.econovill.com/news/articleView.html?idxno=759998",
+      "description": "네이버페이와 카카오페이, 토스 등 경쟁 업체들도 보유한 신원 정보의 암호화 범위와 관리 권한 체계를 다시 들여다봐야 한다는 지적이 나온다. 금융당국 조사 결과에 따라 NHN페이코가 받을 제재 수위에도 관심이 쏠린다....",
+      "pubDate": "2026-12-08T06:56:00+00:00",
+      "category": "페이코",
+      "source": "이코노믹리뷰"
+    },
+    {
+      "title": "삼성월렛 100조원 시대…글로벌 '디지털 지갑' 패권 경쟁",
+      "link": "http://www.4th.kr/news/articleView.html?idxno=2123726",
+      "originallink": "http://www.4th.kr/news/articleView.html?idxno=2123726",
+      "description": "네이버페이·카카오페이 등 플랫폼 사업자와 삼성전자·애플 등 스마트폰 제조사, 은행·카드사 등 전통 금융회사들이 시장 주도권을 놓고 경쟁하고 있다. 삼성월렛의 성장 기반은 기존 신용카드 결제 인프라와의...",
+      "pubDate": "2026-12-08T06:56:00+00:00",
+      "category": "삼성페이",
+      "source": "포쓰저널"
+    },
+    {
+      "title": "'간편결제' 페이코, 개인정보 606만명분 유출…\"결제정보는 안 털려\"",
+      "link": "https://n.news.naver.com/mnews/article/448/0000656044?sid=101",
+      "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890177.html",
+      "description": "간편결제 서비스 '페이코'의 운영사 NHN페이코가 해킹 피해로 회원 정보 606만 명 분이 유출됐다. 8일 NHN페이코는 지난 5일 외부인의 비인가 접근 및 악성코드 설치로 고객 개인정보가 유출된 사실을 확인했다고 밝혔다....",
+      "pubDate": "2026-12-08T06:55:00+00:00",
+      "category": "페이코",
+      "source": "tvchosun"
+    },
+    {
+      "title": "NHN페이코 개인정보 유출",
+      "link": "https://n.news.naver.com/mnews/article/421/0009333422?sid=105",
+      "originallink": "https://www.news1.kr/photos/8253441",
+      "description": "간편결제 서비스 기업 NHN페이코가 NHN클라우드 해킹 사고의 여파로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 8일 밝혔다. NHN클라우드가 다른 고객사의 피해 여부도 조사 중인...",
+      "pubDate": "2026-12-08T06:54:00+00:00",
+      "category": "페이코",
+      "source": "뉴스1"
+    },
+    {
+      "title": "NHN페이코, 회원·가맹점 등 606만여명 정보유출 사고",
+      "link": "https://www.newsway.co.kr/news/view?ud=2026120814452118452",
+      "originallink": "https://www.newsway.co.kr/news/view?ud=2026120814452118452",
+      "description": "간편결제 서비스 페이코를 운영하는 NHN페이코에서 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출됐다. NHN페이코는 지난 5일 외부인의 비인가 접근과 악성코드 설치로 보안 침해 사고가 발생했으며...",
+      "pubDate": "2026-12-08T06:54:00+00:00",
+      "category": "페이코",
+      "source": "뉴스웨이"
+    },
+    {
+      "title": "'삼성 월렛' 연간 누적 결제액 100조 돌파 ··· 디지털 생활 플랫폼으...",
+      "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301023",
+      "originallink": "https://www.datanet.co.kr/news/articleView.html?idxno=301023",
+      "description": "삼성 월렛은 지난 2015년 8월 출시 이후 지속적인 투자를 통해 국내 간편결제 시장의 성장을 이끌어 왔다. 지난 10여 년간 간편결제를 넘어 다양한 생활 서비스와 고객 혜택을 제공하는 디지털 생활 플랫폼으로...",
+      "pubDate": "2026-12-08T06:54:00+00:00",
+      "category": "삼성페이",
+      "source": "데이터넷"
+    },
+    {
+      "title": "NHN페이코, 해킹으로 총 606만명 정보 유출",
+      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502032",
+      "originallink": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502032",
+      "description": "간편결제 서비스 NHN페이코에서 해킹 사고가 발생해 개인회원과 가맹점회원 등 606만명의 개인정보가 유출됐다. 이름과 휴대전화번호, 계좌번호는 물론 일부 회원의 주민등록번호와 신분증 사본까지 외부로 빠져나갔다....",
+      "pubDate": "2026-12-08T06:53:00+00:00",
+      "category": "페이코",
+      "source": "이뉴스투데이"
+    },
+    {
+      "title": "“간편 결제도 털렸다”… 잇단 해킹에 개인정보 보호 '비상'",
+      "link": "https://www.asiatime.co.kr/article/20261208500348",
+      "originallink": "https://www.asiatime.co.kr/article/20261208500348",
+      "description": "(사진=NHN페이코) 8일 업계에 따르면 간편결제 서비스 페이코(PAYCO)를 운영하는 NHN페이코에서 해킹 사고가 발생해 개인회원 약 570만명과 가맹점 회원 약 36만명 등 총 606만명의 개인정보가 외부로 유출됐다. NHN페이코에...",
+      "pubDate": "2026-12-08T06:52:00+00:00",
+      "category": "간편결제",
+      "source": "아시아타임즈"
+    },
+    {
+      "title": "페이코도 뚫렸다…570만명 개인정보 유출, 일부 신분증까지",
+      "link": "https://n.news.naver.com/mnews/article/629/0000559583?sid=105",
+      "originallink": "https://news.tf.co.kr/read/economy/2398405.htm",
+      "description": "가맹점회원 36만명도 피해…생년월일·연계정보는 암호화 없이 유출 간편결제 서비스 페이코에서도 대규모 개인정보 유출 사고가 발생했다. 개인회원 약 570만명과 가맹점회원 약 36만명의 정보가 외부로 빠져나갔다....",
+      "pubDate": "2026-12-08T06:52:00+00:00",
+      "category": "페이코",
+      "source": "더팩트"
+    },
+    {
+      "title": "NHN페이코 해킹에 개인 570만·가맹점 36만 회원정보 털려",
+      "link": "https://n.news.naver.com/mnews/article/421/0009333413?sid=105",
+      "originallink": "https://www.news1.kr/photos/8253434",
+      "description": "간편결제 서비스 기업 NHN페이코가 NHN클라우드 해킹 사고의 여파로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 8일 밝혔다. NHN클라우드가 다른 고객사의 피해 여부도 조사 중인...",
+      "pubDate": "2026-12-08T06:51:00+00:00",
+      "category": "페이코",
+      "source": "뉴스1"
+    },
+    {
+      "title": "페이코에 켜진 '보안 빨간불'",
+      "link": "https://n.news.naver.com/mnews/article/421/0009333412?sid=105",
+      "originallink": "https://www.news1.kr/photos/8253438",
+      "description": "간편결제 서비스 기업 NHN페이코가 NHN클라우드 해킹 사고의 여파로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 8일 밝혔다. NHN클라우드가 다른 고객사의 피해 여부도 조사 중인...",
+      "pubDate": "2026-12-08T06:51:00+00:00",
+      "category": "페이코",
+      "source": "뉴스1"
+    },
+    {
+      "title": "NHN페이코 해킹 606만명 정보 유출…간편결제 최대 규모",
+      "link": "https://n.news.naver.com/mnews/article/421/0009333408?sid=105",
+      "originallink": "https://www.news1.kr/photos/8253426",
+      "description": "간편결제 서비스 기업 NHN페이코가 NHN클라우드 해킹 사고의 여파로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 8일 밝혔다. NHN클라우드가 다른 고객사의 피해 여부도 조사 중인...",
+      "pubDate": "2026-12-08T06:49:00+00:00",
+      "category": "페이코",
+      "source": "뉴스1"
+    },
+    {
+      "title": "페이코 회원 정보 유출…NHN클라우드 해킹 여파",
+      "link": "https://n.news.naver.com/mnews/article/421/0009333405?sid=105",
+      "originallink": "https://www.news1.kr/photos/8253402",
+      "description": "간편결제 서비스 기업 NHN페이코가 NHN클라우드 해킹 사고의 여파로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 8일 밝혔다. NHN클라우드가 다른 고객사의 피해 여부도 조사 중인...",
+      "pubDate": "2026-12-08T06:48:00+00:00",
+      "category": "페이코",
+      "source": "뉴스1"
+    },
+    {
+      "title": "NHN페이코, 개인·가맹점 회원 정보 약 606만 명분 유출 확인",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=418610",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=418610",
+      "description": "개인회원 약 570만 명·가맹점회원 약 36만 명…8일부터 문자 안내 간편결제 서비스 페이코를 운영하는 NHN페이코가 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 외부로 유출됐다고 8일 밝혔다. 회사는 두...",
+      "pubDate": "2026-12-08T06:48:00+00:00",
+      "category": "페이코",
+      "source": "vegannews"
+    },
+    {
+      "title": "NHN페이코, 해킹에 606만명 규모 개인정보 유출",
+      "link": "http://www.newsprime.co.kr/news/article.html?no=758274",
+      "originallink": "http://www.newsprime.co.kr/news/article.html?no=758274",
+      "description": "간편결제 서비스 페이코(PAYCO)를 운영하는 NHN페이코에서 약 606만명 규모의 개인정보가 유출되는 보안 사고가 발생했다. 일부 회원의 주민등록번호와 신분증 사본까지 유출된 가운데 NHN페이코는 추가 피해 방지와 고객...",
+      "pubDate": "2026-12-08T06:48:00+00:00",
+      "category": "페이코",
+      "source": "프라임경제"
+    },
+    {
+      "title": "NHN페이코, 클라우드 해킹 여파…개인회원 570만명 정보 유출",
+      "link": "http://www.press9.kr/news/articleView.html?idxno=87920",
+      "originallink": "http://www.press9.kr/news/articleView.html?idxno=87920",
+      "description": "NHN클라우드의 데이터센터 해킹 피해가 간편결제 서비스로 확산됐다. NHN페이코에서 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 외부로 유출된 것으로 확인됐다. NHN페이코는 지난달 29일 전산 인프라에...",
+      "pubDate": "2026-12-08T06:48:00+00:00",
+      "category": "페이코",
+      "source": "PRESS9"
+    },
+    {
+      "title": "페이코 회원 정보 유출…NHN클라우드 해킹 여파",
+      "link": "https://n.news.naver.com/mnews/article/421/0009333400?sid=105",
+      "originallink": "https://www.news1.kr/photos/8253423",
+      "description": "간편결제 서비스 기업 NHN페이코가 NHN클라우드 해킹 사고의 여파로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 8일 밝혔다. NHN클라우드가 다른 고객사의 피해 여부도 조사 중인...",
+      "pubDate": "2026-12-08T06:47:00+00:00",
+      "category": "페이코",
+      "source": "뉴스1"
+    },
+    {
+      "title": "NHN페이코, 해킹으로 600만명 개인정보 유출",
+      "link": "https://www.ekn.kr/web/view.php?key=20261208025150351",
+      "originallink": "https://www.ekn.kr/web/view.php?key=20261208025150351",
+      "description": "간편결제 서비스인 '페이코'를 운영하는 NHN페이코에서 외부 해킹 공격의 여파로 600만명에 이르는 개인정보가 유출되는 사고가 발생했다. 최근 NHN 계열사에서 보안 침해사고가 잇따르는 가운데 피해 규모가 더욱...",
+      "pubDate": "2026-12-08T06:46:00+00:00",
+      "category": "페이코",
+      "source": "에너지경제"
+    },
+    {
+      "title": "'NHN클라우드 해킹' 도미노…페이코 606만 회원정보 유출",
+      "link": "https://n.news.naver.com/mnews/article/421/0009333389?sid=105",
+      "originallink": "https://www.news1.kr/photos/8253403",
+      "description": "간편결제 서비스 기업 NHN페이코가 NHN클라우드 해킹 사고의 여파로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 8일 밝혔다. NHN클라우드가 다른 고객사의 피해 여부도 조사 중인...",
+      "pubDate": "2026-12-08T06:44:00+00:00",
+      "category": "페이코",
+      "source": "뉴스1"
+    },
+    {
+      "title": "'NHN클라우드 해킹' 도미노…페이코 606만 회원정보 유출",
+      "link": "https://n.news.naver.com/mnews/article/421/0009333388?sid=105",
+      "originallink": "https://www.news1.kr/photos/8253405",
+      "description": "간편결제 서비스 기업 NHN페이코가 NHN클라우드 해킹 사고의 여파로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 8일 밝혔다. NHN클라우드가 다른 고객사의 피해 여부도 조사 중인...",
+      "pubDate": "2026-12-08T06:44:00+00:00",
+      "category": "페이코",
+      "source": "뉴스1"
+    },
+    {
+      "title": "NHN페이코 606만명 개인정보 유출…NHN클라우드 해킹 여파",
+      "link": "https://n.news.naver.com/mnews/article/028/0002835898?sid=101",
+      "originallink": "https://www.hani.co.kr/arti/economy/finance/1291039.html",
+      "description": "간편결제 서비스 엔에이치엔(NHN)페이코에서 해킹 공격으로 회원 606만명의 개인정보가 유출되는 사고가 발생했다. 전날 엔에이치엔클라우드 해킹 사고의 여파인 것으로 추정된다. 페이코는 지난 5일 외부인의 비인가...",
+      "pubDate": "2026-12-08T06:44:00+00:00",
+      "category": "페이코",
+      "source": "한겨레"
+    },
+    {
+      "title": "NHN 페이코, 해킹으로 606만 명 개인정보 유출…주민번호·신분증 사본까...",
+      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102833",
+      "originallink": "https://www.newsian.co.kr/news/articleView.html?idxno=102833",
+      "description": "［뉴시안= 조현선 기자］간편결제 서비스 '페이코(PAYCO)'에서 대규모 해킹 사고가 발생해 개인회원과 가맹점주 등 약 606만명의 개인정보가 유출됐다. 유출된 항목에는 이름과 연락처, 계좌번호뿐만 아니라 일부 회원의...",
+      "pubDate": "2026-12-08T06:42:00+00:00",
+      "category": "페이코",
+      "source": "뉴시안"
+    },
+    {
+      "title": "[ST PICK]NHN페이코 해킹에 606만 회원 정보 유출…NHN그룹 보안관리 도...",
+      "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51291",
+      "originallink": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51291",
+      "description": "간편결제 서비스 '페이코(PAYCO)'를 운영하는 NHN페이코가 외부 해킹 공격을 받아 개인회원과 가맹점회원 등 약 606만 회원의 개인정보가 유출되는 대규모 보안사고가 발생했다. 최근 NHN클라우드와 NHN두레이, NHN KCP 등...",
+      "pubDate": "2026-12-08T06:40:00+00:00",
+      "category": "페이코",
+      "source": "스마트타임스"
+    },
+    {
+      "title": "NHN페이코 해킹에 606만명 정보 유출",
+      "link": "https://n.news.naver.com/mnews/article/421/0009333376?sid=105",
+      "originallink": "https://www.news1.kr/photos/8253386",
+      "description": "간편결제 서비스 기업 NHN페이코가 NHN클라우드 해킹 사고의 여파로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 8일 밝혔다. NHN클라우드가 다른 고객사의 피해 여부도 조사 중인...",
+      "pubDate": "2026-12-08T06:39:00+00:00",
+      "category": "페이코",
+      "source": "뉴스1"
+    },
+    {
+      "title": "간편결제 '페이코' 대규모 개인정보 유출",
+      "link": "https://n.news.naver.com/mnews/article/421/0009333378?sid=105",
+      "originallink": "https://www.news1.kr/photos/8253388",
+      "description": "간편결제 서비스 기업 NHN페이코가 NHN클라우드 해킹 사고의 여파로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 8일 밝혔다. NHN클라우드가 다른 고객사의 피해 여부도 조사 중인...",
+      "pubDate": "2026-12-08T06:39:00+00:00",
+      "category": "페이코",
+      "source": "뉴스1"
+    },
+    {
+      "title": "NHN페이코 해킹에 606만명 정보 유출",
+      "link": "https://n.news.naver.com/mnews/article/421/0009333377?sid=105",
+      "originallink": "https://www.news1.kr/photos/8253387",
+      "description": "간편결제 서비스 기업 NHN페이코가 NHN클라우드 해킹 사고의 여파로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 8일 밝혔다. NHN클라우드가 다른 고객사의 피해 여부도 조사 중인...",
+      "pubDate": "2026-12-08T06:39:00+00:00",
+      "category": "페이코",
+      "source": "뉴스1"
+    },
+    {
+      "title": "NHN페이코, 606만명 개인정보 유출…클라우드 사고 여파",
+      "link": "https://www.news2day.co.kr/article/20261208500195",
+      "originallink": "https://www.news2day.co.kr/article/20261208500195",
+      "description": "NHN의 간편결제 서비스 자회사 'NHN페이코'에서 600만명이 넘는 개인정보가 유출되는 보안사고가 발생했다. NHN은 로그인 정보나 결제 비밀번호, 카드 정보 등은 유출되지 않았다고 강조했다. NHN페이코는 8일 공지사항을...",
+      "pubDate": "2026-12-08T06:38:00+00:00",
+      "category": "페이코",
+      "source": "뉴스투데이"
+    },
+    {
+      "title": "삼성전자 '삼성 월렛', 연간 누적 결제 금액 100조 원 돌파... '투게더 페...",
+      "link": "http://www.sisacast.kr/news/articleView.html?idxno=102913",
+      "originallink": "http://www.sisacast.kr/news/articleView.html?idxno=102913",
+      "description": "한국은행에 따르면 국내 간편결제 시장은 지난 2016년 약 23조 5천억 원에서 지난해 약 403조 원 규모로 약 17배 이상 성장했다. 시장 규모가 빠르게 커지는 가운데 삼성 월렛은 시장 내 독보적인 위치를 점하고 있다. 지난...",
+      "pubDate": "2026-12-08T06:38:00+00:00",
+      "category": "삼성페이",
+      "source": "시사캐스트"
+    },
+    {
+      "title": "삼성전자 '삼성 월렛', 연간 결제 금액 100조원 시대 열었다…국내 간편...",
+      "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117740",
+      "originallink": "https://www.thedailypost.kr/news/articleView.html?idxno=117740",
+      "description": "ㅣ데일리포스트=곽민구 기자ㅣ삼성전자의 통합 디지털 지갑 서비스 '삼성 월렛'이 국내 간편결제 서비스 사상 최초로 연간 거래액 100조 원 시대를 열었다. 삼성전자는 \"올 들어 지난 7일까지 '삼성 월렛' 누적...",
+      "pubDate": "2026-12-08T06:34:00+00:00",
+      "category": "삼성페이",
+      "source": "데일리포스트"
+    },
+    {
+      "title": "페이코 해킹에 AI 도구 '아르텍스' 사용 정황…IP서 관측",
+      "link": "https://n.news.naver.com/mnews/article/001/0016486979?sid=101",
+      "originallink": "https://www.yna.co.kr/view/AKR20261208132500017?input=1195m",
+      "description": "보안업계 \"통신 점검 요청 IP서 아르텍스 포착…해킹 일상화\" 명령 한줄로 취약점 탐색·침투 자동화…국내 금융권 해킹에 악용 오지은 이학범 기자 = 간편결제 서비스 NHN페이코에서 600만명이 넘는 개인정보가 유출된...",
+      "pubDate": "2026-12-08T06:31:00+00:00",
+      "category": "페이코",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "“내 정보도 털렸나”…페이코 606만 회원 정보 유출에 피해 구제 안내",
+      "link": "https://n.news.naver.com/mnews/article/009/0005774964?sid=105",
+      "originallink": "https://www.mk.co.kr/article/12228894",
+      "description": "“피해 의심되면 연락달라”…606만 회원 정보 털린 페이코, 직접 조회해보니 계좌번호에 자택 주소까지…생년월일·국적은 암호화도 안 됐다 간편결제 서비스 페이코에서 대규모 개인정보 유출 사고가 발생한 가운데...",
+      "pubDate": "2026-12-08T06:31:00+00:00",
+      "category": "페이코",
+      "source": "매일경제"
+    },
+    {
+      "title": "NHN페이코, 회원 606만명 개인정보 유출…계좌·주민번호 포함",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891695",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891695",
+      "description": "| 서울=한스경제 유은주 기자 | 간편결제 서비스 페이코에서 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출됐다. 이름과 휴대전화번호는 물론 계좌번호와 일부 회원의 주민등록번호·신분증 사본까지...",
+      "pubDate": "2026-12-08T06:30:00+00:00",
+      "category": "페이코",
+      "source": "한스경제"
+    },
+    {
+      "title": "NHN페이코 해킹에 606만명 개인정보 유출…주민번호·신분증 사본까지 ...",
+      "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89045",
+      "originallink": "https://www.pointe.co.kr/news/articleView.html?idxno=89045",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코에서 대규모 해킹 사고가 발생해 600만명이 넘는 개인 및 가맹점 회원의 개인정보가 외부로 유출됐다. 최근 NHN클라우드와 NHN두레이 등 NHN 계열사 전반에서 보안 침해...",
+      "pubDate": "2026-12-08T06:30:00+00:00",
+      "category": "페이코",
+      "source": "포인트경제"
+    },
+    {
+      "title": "NHN페이코 해킹, 606만명 개인정보 유출",
+      "link": "http://www.breaknews.com/1257791",
+      "originallink": "http://www.breaknews.com/1257791",
+      "description": "간편결제 서비스 페이코에서 해킹 사고가 발생해 개인회원과 가맹점회원 등 약 606만명의 개인정보가 유출됐다. 유출 정보에는 이름과 연락처, 계좌번호는 물론...",
+      "pubDate": "2026-12-08T06:28:00+00:00",
+      "category": "페이코",
+      "source": "브레이크뉴스"
+    },
+    {
+      "title": "NHN페이코 해킹에 606만 회원 정보 유출··· 주민번호·계좌번호까지",
+      "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308292",
+      "originallink": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308292",
+      "description": "간편결제 서비스 페이코(PAYCO)를 운영하는 NHN페이코가 해킹 공격을 받아 개인회원과 가맹점회원 등 약 606만명의 정보가 유출됐다. 일부 회원의 주민등록번호와 신분증 사본까지 유출된 가운데, NHN페이코는 금융당국에...",
+      "pubDate": "2026-12-08T06:26:00+00:00",
+      "category": "페이코",
+      "source": "그린포스트코리아"
+    },
+    {
+      "title": "NHN페이코 해킹에 회원 606만명 개인정보 유출...계열사 보안사고 잇따...",
+      "link": "https://www.m-economynews.com/news/article.html?no=74142",
+      "originallink": "https://www.m-economynews.com/news/article.html?no=74142",
+      "description": "개인회원 570만명·가맹점회원 36만명 피해...NHN클라우드 해킹 여파 로그인·결제 비밀번호와 카드 정보는 유출되지 않아...피해 구제 추진 간편결제 서비스 ‘페이코’를 운영하는 NHN페이코가 해킹 공격을 받아...",
+      "pubDate": "2026-12-08T06:26:00+00:00",
+      "category": "페이코",
+      "source": "m-economynews"
+    },
+    {
+      "title": "삼성 월렛, 연간 결제액 100조원 돌파… 국내 간편결제 최초",
+      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363955",
+      "originallink": "http://www.biztribune.co.kr/news/articleView.html?idxno=363955",
+      "description": "출처=삼성전자 삼성전자 디지털 지갑 서비스 '삼성 월렛'이 국내 간편결제 서비스 최초로 연간 결제액 100조원을 돌파했다. 가입자도 2000만명을 넘어서며 모바일 플랫폼 경쟁력을 강화하고 있다. 삼성전자는 올해...",
+      "pubDate": "2026-12-08T06:26:00+00:00",
+      "category": "삼성페이",
+      "source": "비즈트리뷴"
+    },
+    {
+      "title": "NHN페이코 회원 570만 명 등 정보 유출...NHN클라우드 해킹 여파",
+      "link": "https://n.news.naver.com/mnews/article/052/0002443796?sid=101",
+      "originallink": "https://www.ytn.co.kr/_ln/0102_202612081522121024",
+      "description": "NHN클라우드의 인프라 서비스 침해사고로 간편결제 서비스를 운영하는 NHN페이코의 개인 회원 570만 명 등의 정보가 유출됐습니다. NHN페이코는 홈페이지 안내를 통해 외부 비인가 접근을 통한 보안 침해사고로 개인 회원...",
+      "pubDate": "2026-12-08T06:22:00+00:00",
+      "category": "페이코",
+      "source": "YTN"
+    },
+    {
+      "title": "NHN페이코 해킹으로 개인정보 570만건 유출…\"계좌·주민번호 포함\"",
+      "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83043",
+      "originallink": "http://www.newsfc.co.kr/news/articleView.html?idxno=83043",
+      "description": "NHN페이코 제공 간편결제 서비스를 운영하는 NHN페이코에서 개인회원 약 570만명과 가맹점 회원 약 36만명의 개인정보가 유출됐다. 페이코는 8일 홈페이지에 대표이사 명의의 공지문을 통해 개인정보 유출 사실을 알리며...",
+      "pubDate": "2026-12-08T06:22:00+00:00",
+      "category": "페이코",
+      "source": "금융소비자뉴스"
+    },
+    {
+      "title": "NHN클라우드 뚫은 해커, 페이코 606만명 정보도 털어",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081500234900453",
+      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081500234900453",
+      "description": "페이코가 쓰는 NHN클라우드 뚫려 계좌번호·일부 주민번호 유출돼 GPU 드라이버 취약점 통해 침입 [대한경제=최형균 기자]NHN클라우드가 해킹당해 이 회사 인프라를 쓰는 간편결제 계열사 NHN페이코의 회원 약 606만명...",
+      "pubDate": "2026-12-08T06:22:00+00:00",
+      "category": "페이코",
+      "source": "대한경제"
+    },
+    {
+      "title": "NHN페이코, 회원 606만명 개인정보 유출… '주민번호·계좌번호'도 포함",
+      "link": "https://www.asiatime.co.kr/article/20261208500325",
+      "originallink": "https://www.asiatime.co.kr/article/20261208500325",
+      "description": "개인회원 570만명·가맹점 회원 36만명 정보 유출 암호화 키·결제 비밀번호·카드 정보 유출 없어 금융당국, 14일까지 현장 점검 실시 [아시아타임즈=윤수현 기자] 간편결제 서비스 페이코(PAYCO)를 운영하는 NHN페이코에서...",
+      "pubDate": "2026-12-08T06:20:00+00:00",
+      "category": "페이코",
+      "source": "아시아타임즈"
+    },
+    {
+      "title": "NHN페이코 \"해킹으로 개인 회원 570만 명 정보 유출\"",
+      "link": "https://n.news.naver.com/mnews/article/214/0001540725?sid=101",
+      "originallink": "https://imnews.imbc.com/replay/2026/nw1400/article/6871822_36974.html",
+      "description": "간편 결제 플랫폼 NHN페이코에서 해킹으로 고객 정보 570만 건이 유출됐습니다. NHN페이코는 지난달 29일부터 외부인의 공격이 시작돼 개인 회원 약 570만 명과 가맹점 회원 약 36만 명의 개인 정보가 유출됐다고...",
+      "pubDate": "2026-12-08T06:19:00+00:00",
+      "category": "페이코",
+      "source": "MBC 뉴스"
+    },
+    {
+      "title": "NHN페이코도 뚫렸다…이름·전화번호·계좌번호 유출",
+      "link": "https://n.news.naver.com/mnews/article/050/0000114290?sid=101",
+      "originallink": "https://magazine.hankyung.com/business/article/202612086902b",
+      "description": "간편결제 서비스를 운영하는 NHN페이코에서 개인정보 유출 사고가 발생했다. 생년월일과 휴대전화번호 등 개인 신상정보는 물론 계좌번호까지 유출된 것으로 확인됐다. NHN페이코가 고객에게 안내한 개인정보 유출...",
+      "pubDate": "2026-12-08T06:19:00+00:00",
+      "category": "페이코",
+      "source": "hankyung"
+    },
+    {
+      "title": "NHN페이코 570만 회원 정보 유출...암호화되지 않은 생년월일·성별 등 ...",
+      "link": "https://n.news.naver.com/mnews/article/243/0000106883?sid=105",
+      "originallink": "https://economist.co.kr/article/view/ecn202612080038",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코도 해킹에 뚫렸다. 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출됐다는 설명이다. NHN페이코는 지난 5일 외부인의 비인가 접근과 악성코드 설치로...",
+      "pubDate": "2026-12-08T06:18:00+00:00",
+      "category": "페이코",
+      "source": "이코노미스트"
+    },
+    {
+      "title": "NHN페이코 해킹으로 개인정보 570만 건 유출…“일부 비암호화된 채 유...",
+      "link": "https://n.news.naver.com/mnews/article/056/0012309016?sid=101",
+      "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733068&ref=A",
+      "description": "간편결제 서비스 NHN페이코에서 외부 해킹 공격으로 개인회원 570만 명가량의 개인정보가 유출됐습니다. NHN페이코는 오늘(8일) 공지를 통해 “지난 5일 외부인의 무단 접근과 악성코드 설치로 개인정보가 유출된 사실을...",
+      "pubDate": "2026-12-08T06:16:00+00:00",
+      "category": "페이코",
+      "source": "kbs"
+    },
+    {
+      "title": "NHN페이코, 개인 570만명·가맹 36만 정보 해킹…계좌, 주민번호 등 유출",
+      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69129",
+      "originallink": "http://www.newsroad.co.kr/news/articleView.html?idxno=69129",
+      "description": "간편결제 플랫폼 NHN페이코에서 보안 침해사고가 발생해 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 외부로 유출됐다. 결제 비밀번호와 카드 정보는 빠졌지만, 가맹점 회원 중 일부는 주민등록번호와...",
+      "pubDate": "2026-12-08T06:16:00+00:00",
+      "category": "페이코",
+      "source": "뉴스로드"
+    },
+    {
+      "title": "NHN페이코, 개인 570만·가맹점 36만 회원 정보 유출",
+      "link": "https://www.cstimes.com/news/articleView.html?idxno=731056",
+      "originallink": "https://www.cstimes.com/news/articleView.html?idxno=731056",
+      "description": "NHN페이코 (사진=NHN페이코) 컨슈머타임스=이필립 기자 | 간편결제 서비스 '페이코'를 운영하는 NHN페이코가 해킹 공격을 받아 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다. 유출은 지난 6일 공지된...",
+      "pubDate": "2026-12-08T06:16:00+00:00",
+      "category": "페이코",
+      "source": "컨슈머타임스(Consumertimes)"
+    },
+    {
+      "title": "금감원, '606만 명 개인정보 유출' NHN페이코 현장점검 착수",
+      "link": "https://n.news.naver.com/mnews/article/421/0009333287?sid=101",
+      "originallink": "https://www.news1.kr/finance/general-finance/6379878",
+      "description": "김도엽 김정현 한병찬 기자 = 간편결제 서비스 '페이코'를 운영하는 NHN페이코에서 약 606만 명의 개인정보가 유출돼 금융감독원이 현장점검에 나섰다. 고객의 이름과 휴대전화번호, 계좌번호는 물론 일부 고객의...",
+      "pubDate": "2026-12-08T06:16:00+00:00",
+      "category": "페이코",
+      "source": "뉴스1"
+    },
+    {
+      "title": "삼성월렛 연간 결제액 100조원 돌파…간편결제 시장 주도",
+      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889972",
+      "originallink": "https://www.getnews.co.kr/news/articleView.html?idxno=889972",
+      "description": "국내 간편결제 시장은 삼성월렛·네이버페이·카카오페이·토스 등 주요 사업자가 경쟁하는 다자 구도다. 삼성월렛은 오프라인 결제와 갤럭시 생태계, 네이버페이는 온라인 쇼핑과 포인트, 카카오페이는 카카오 플랫폼...",
+      "pubDate": "2026-12-08T06:14:00+00:00",
+      "category": "삼성페이",
+      "source": "글로벌경제신문"
+    },
+    {
+      "title": "NHN페이코 해킹에 개인정보 570만건 유출",
+      "link": "https://n.news.naver.com/mnews/article/001/0016486890?sid=105",
+      "originallink": "https://www.yna.co.kr/view/PYH20261208143900013?input=1196m",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코가 해킹 공격을 받아 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출되는 사고가 벌어졌다. NHN페이코는 지난 5일 외부인의 비인가 접근과 악성코드...",
+      "pubDate": "2026-12-08T06:12:00+00:00",
+      "category": "페이코",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "NHN페이코 해킹에 개인정보 570만건 유출",
+      "link": "https://n.news.naver.com/mnews/article/001/0016486884?sid=105",
+      "originallink": "https://www.yna.co.kr/view/PYH20261208142900013?input=1196m",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코가 해킹 공격을 받아 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출되는 사고가 벌어졌다. NHN페이코는 지난 5일 외부인의 비인가 접근과 악성코드...",
+      "pubDate": "2026-12-08T06:11:00+00:00",
+      "category": "페이코",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "NHN페이코 해킹에 개인정보 570만건 유출",
+      "link": "https://n.news.naver.com/mnews/article/001/0016486889?sid=105",
+      "originallink": "https://www.yna.co.kr/view/PYH20261208143700013?input=1196m",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코가 해킹 공격을 받아 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출되는 사고가 벌어졌다. NHN페이코는 지난 5일 외부인의 비인가 접근과 악성코드...",
+      "pubDate": "2026-12-08T06:11:00+00:00",
+      "category": "페이코",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "NHN페이코 해킹에 개인정보 570만건 유출",
+      "link": "https://n.news.naver.com/mnews/article/001/0016486886?sid=105",
+      "originallink": "https://www.yna.co.kr/view/PYH20261208143300013?input=1196m",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코가 해킹 공격을 받아 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출되는 사고가 벌어졌다. NHN페이코는 지난 5일 외부인의 비인가 접근과 악성코드...",
+      "pubDate": "2026-12-08T06:11:00+00:00",
+      "category": "페이코",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "NHN페이코 해킹에 개인정보 570만건 유출",
+      "link": "https://n.news.naver.com/mnews/article/001/0016486885?sid=105",
+      "originallink": "https://www.yna.co.kr/view/PYH20261208143100013?input=1196m",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코가 해킹 공격을 받아 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출되는 사고가 벌어졌다. NHN페이코는 지난 5일 외부인의 비인가 접근과 악성코드...",
+      "pubDate": "2026-12-08T06:11:00+00:00",
+      "category": "페이코",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "NHN페이코 해킹에 개인정보 570만건 유출",
+      "link": "https://n.news.naver.com/mnews/article/001/0016486887?sid=105",
+      "originallink": "https://www.yna.co.kr/view/PYH20261208143500013?input=1196m",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코가 해킹 공격을 받아 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출되는 사고가 벌어졌다. NHN페이코는 지난 5일 외부인의 비인가 접근과 악성코드...",
+      "pubDate": "2026-12-08T06:11:00+00:00",
+      "category": "페이코",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "NHN페이코 570만 명 정보 유출…카드 정보는 미포함",
+      "link": "https://n.news.naver.com/mnews/article/586/0000143874?sid=101",
+      "originallink": "https://www.sisajournal.com/news/articleView.html?idxno=396726",
+      "description": "가맹점회원 36만 명 정보도 유출…일부 회원 신분증 사본까지 8일부터 유출 대상 고객에 순차 안내…피해 지원·보상 추진 간편결제 서비스를 운영하는 NHN페이코에서 대규모 개인정보 유출 사고가 발생했다. 이름과...",
+      "pubDate": "2026-12-08T06:10:00+00:00",
+      "category": "페이코",
+      "source": "시사저널"
+    },
+    {
+      "title": "삼성 월렛, 결제액 100조 돌파…생활 플랫폼으로 진화",
+      "link": "https://www.metroseoul.co.kr/article/20261208500832",
+      "originallink": "https://www.metroseoul.co.kr/article/20261208500832",
+      "description": "2024년 3월 모바일 신분증 도입에 맞춰 삼성페이를 삼성 월렛으로 개편한 데 이어 지난해 4월에는 민간 애플리케이션 최초로 모바일 주민등록증 서비스를 출시했다. 자동차 디지털 키 등도 지원한다. 이처럼 스마트폰의...",
+      "pubDate": "2026-12-08T06:10:00+00:00",
+      "category": "삼성페이",
+      "source": "메트로신문"
+    },
+    {
+      "title": "NHN페이코 해킹에 606만명 정보 유출… 주민번호·계좌번호까지",
+      "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733023",
+      "originallink": "http://www.the-biz.co.kr/news/articleView.html?idxno=733023",
+      "description": "간편결제 서비스 '페이코(PAYCO)'를 운영하는 NHN페이코가 해킹 공격을 받아 개인회원과 가맹점회원 약 606만명의 개인정보가 유출됐다. 유출 항목에는 일부 회원의 주민등록번호와 신분증 사본 이미지, 계좌번호 등이...",
+      "pubDate": "2026-12-08T06:08:00+00:00",
+      "category": "페이코",
+      "source": "THE Biz(더비즈)"
+    },
+    {
+      "title": "NHN페이코 해킹에 606만명 개인정보 유출…계좌번호·CI 등 털려",
+      "link": "https://dealsite.co.kr/articles/174293",
+      "originallink": "https://dealsite.co.kr/articles/174293",
+      "description": "공격 시작 일주일 뒤에야 인지…NHN페이코 \"결제 비밀번호·카드 정보·해독 키는 노출 안 돼\" 간편결제 서비스 '페이코' 운영사 NHN페이코가 해킹 공격을 받아 개인회원과 가맹점회원 약 606만명의 개인정보가 빠져나갔다....",
+      "pubDate": "2026-12-08T06:06:00+00:00",
+      "category": "페이코",
+      "source": "dealsite"
+    },
+    {
+      "title": "NHN페이코, 회원 600여만명 개인정보 유출…주민번호·신분증 사본까지",
+      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602858",
+      "originallink": "https://www.autodaily.co.kr/news/articleView.html?idxno=602858",
+      "description": "간편결제 서비스 페이코(PAYCO)를 운영하는 NHN페이코는 회원 600여만명의 개인정보가 외부인의 비인가 접근을 통한 보안 침해사고로 유출된 것을 확인했다고 8일 밝혔다. NHN페이코에 따르면 일부 회원들은 주민등록번호와...",
+      "pubDate": "2026-12-08T06:04:00+00:00",
+      "category": "페이코",
+      "source": "엠투데이"
+    },
+    {
+      "title": "NHN페이코 해킹에 606만명 정보 유출…간편결제 최대 규모",
+      "link": "https://n.news.naver.com/mnews/article/092/0002448713?sid=105",
+      "originallink": "https://zdnet.co.kr/view/?no=20261208144634",
+      "description": "간편결제 서비스 기업 NHN페이코가 해킹 사고로 약 606만명에 달하는 개인·가맹점 회원 개인정보가 유출됐다. 로그인 정보와 결제 비밀번호, 카드 정보 등은 유출되지 않은 것으로 파악됐다. NHN페이코는 외부인이 인프라...",
+      "pubDate": "2026-12-08T05:54:00+00:00",
+      "category": "페이코",
+      "source": "ZDNet"
+    },
+    {
+      "title": "간편결제 페이코 '570만 회원'과 '36만 가맹점' 정보유출",
+      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55657",
+      "originallink": "https://www.koreareport.co.kr/news/articleView.html?idxno=55657",
+      "description": "NHN페이코는 NHN의 자회사로 간편결제 서비스 페이코(PAYCO)를 운영하고 기업 복지 포인트 등을 운영하는 핀테크 기업이다. 미리 결제수단을 등록하고 등록한 결제수단으로 결제하는 간편결제 서비스다. 페이코는...",
+      "pubDate": "2026-12-08T05:52:00+00:00",
+      "category": "페이코",
+      "source": "코리아리포트"
+    },
+    {
+      "title": "NHN페이코도 뚫렸다…개인회원 570만명 정보 유출",
+      "link": "https://www.newspost.kr/news/articleView.html?idxno=228223",
+      "originallink": "https://www.newspost.kr/news/articleView.html?idxno=228223",
+      "description": "간편결제 서비스 페이코를 운영하는 NHN페이코에서 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출되는 사고가 발생했다. 외부 공격자가 회사가 이용하는 전산 인프라의 취약점을 악용해 관리자 권한을...",
+      "pubDate": "2026-12-08T05:52:00+00:00",
+      "category": "페이코",
+      "source": "뉴스포스트"
+    },
+    {
+      "title": "NHN페이코 해킹, 개인정보 570만명 유출",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371529",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=371529",
+      "description": "간편결제 서비스 페이코를 운영하는 NHN페이코에서 개인회원 약 570만명과 가맹점 회원 약 36만명의 개인정보가 유출됐다. NHN페이코는 로그인 아이디와 비밀번호, 결제 비밀번호, 카드 정보는 현재까지 유출되지 않은...",
+      "pubDate": "2026-12-08T05:52:00+00:00",
+      "category": "페이코",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "NHN페이코, 개인정보 600만명분 유출…간편결제 보안 신뢰 흔들",
+      "link": "http://www.newskr.kr/news/articleView.html?idxno=108665",
+      "originallink": "http://www.newskr.kr/news/articleView.html?idxno=108665",
+      "description": "간편결제 서비스 NHN페이코에서 약 600만명에 달하는 개인정보가 유출되는 사고가 발생했다. 이름과 휴대전화번호는 물론 계좌번호와 일부 회원의 주민등록번호까지 유출 대상에 포함되면서 고객 정보 관리와 보안 체계에...",
+      "pubDate": "2026-12-08T05:48:00+00:00",
+      "category": "페이코",
+      "source": "센트럴경제"
+    },
+    {
+      "title": "NHN클라우드 광주 데이터센터 뚫리니 우수수…페이코 570만명 개인정보...",
+      "link": "https://n.news.naver.com/mnews/article/088/0001044625?sid=105",
+      "originallink": "https://www.imaeil.com/page/view/2026120814454194972",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코에서 대규모 개인정보 유출 사고가 발생했다. 개인회원 약 570만명과 가맹점회원 약 36만명의 정보가 외부로 유출된 것으로 확인됐다. 유출된 정보에는 이름과...",
+      "pubDate": "2026-12-08T05:46:00+00:00",
+      "category": "페이코",
+      "source": "매일신문"
+    },
+    {
+      "title": "NHN페이코, 외부 사이버공격에 600만명 개인 정보 유출",
+      "link": "https://hbnpress.com/news/view/1065591735426950",
+      "originallink": "https://hbnpress.com/news/view/1065591735426950",
+      "description": "NHN의 간편결제 서비스 자회사인 NHN페이코는 지난 5일 발생한 보안 침해사고로 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출된 사실을 확인했다고 8일 밝혔다. NHN페이코 홈페이지 내 공지 사항. [이미지...",
+      "pubDate": "2026-12-08T05:46:00+00:00",
+      "category": "페이코",
+      "source": "hbnpress"
+    },
+    {
+      "title": "\"용돈 관리 그 이상\"···카뱅·토스의 청소년 공략법",
+      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501960",
+      "originallink": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501960",
+      "description": "카카오뱅크와 토스는 간편결제와 금융교육, 게임형 콘텐츠 등으로 청소년의 일상 속 접점을 넓히고 있지만... 미니카드에 애플페이를 도입한 데 이어 내년 2분기에는 청소년 전용 체크카드를 출시할 계획이다. 카드리스...",
+      "pubDate": "2026-12-08T05:43:00+00:00",
+      "category": "토스페이",
+      "source": "이뉴스투데이"
+    },
+    {
+      "title": "삼성 월렛, 연간 결제액 100조원 시대 열었다… 간편 결제 시장 최초",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=330404",
+      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=330404",
+      "description": "2015년 8월 삼성페이로 출시된 삼성 월렛은 지난달 가입자 2000만명을 돌파했다. 결제액은 삼성 월렛을 통해 이뤄진 전체 결제 금액으로 삼성전자의 매출과는 별개다. 가입자 수는 서비스 등록 인원으로 실제 월간 결제...",
+      "pubDate": "2026-12-08T05:38:00+00:00",
+      "category": "삼성페이",
+      "source": "더퍼블릭"
+    },
+    {
+      "title": "NHN페이코 해킹에 606만 회원정보 유출…주민번호·신분증 사본까지",
+      "link": "https://www.ppss.kr/news/articleView.html?idxno=325511",
+      "originallink": "https://www.ppss.kr/news/articleView.html?idxno=325511",
+      "description": "지난 9월 금융감독원은 신용정보가 유출된 토스페이먼츠와 코엠페이먼츠에 대한 현장검사에 착수했으며 지난달에는 웰컴페이먼츠와 KIS정보통신에서도 정보 유출 사고가 발생했다. NHN페이코는 금융위원회와...",
+      "pubDate": "2026-12-08T05:37:00+00:00",
+      "category": "페이코",
+      "source": "ㅍㅍㅅㅅ PPSS"
+    },
+    {
+      "title": "'삼성 월렛' 연간 결제 금액 100조 넘겨",
+      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027137",
+      "originallink": "https://www.cnbnews.com/news/articleView.html?idxno=1027137",
+      "description": "KB국민·신한·삼성·우리·BC카드·롯데·NH농협 등 주요 파트너사와 힘을 합쳐 네이버플러스 스토어와... 삼성 월렛은 삼성전자의 지갑 플랫폼이며 대한민국을 뺀 전 지역에서 삼성 페이 대신 서비스됐다. 지난 2024년...",
+      "pubDate": "2026-12-08T05:36:00+00:00",
+      "category": "삼성페이",
+      "source": "CNB뉴스"
+    },
+    {
+      "title": "삼성월렛, 연간 결제액 100조원 시대…가입자도 2000만명 돌파",
+      "link": "https://n.news.naver.com/mnews/article/009/0005774898?sid=101",
+      "originallink": "https://www.mk.co.kr/article/12228810",
+      "description": "이 중 삼성페이와 애플페이 등 휴대폰 제조사가 제공하는 간편결제 서비스의 하루 평균 결제액은... 네이버플러스 스토어와 롯데온, 요기요, 무신사, 29CM 등에서 삼성월렛으로 온라인 결제하면 할인 혜택을 제공한다....",
+      "pubDate": "2026-12-08T05:12:00+00:00",
+      "category": "삼성페이",
+      "source": "매일경제"
+    },
+    {
+      "title": "삼성 눈치에 애플페이 외면…신한·KB카드, 고객 편익 뒷전",
+      "link": "https://www.newstopkorea.com/ko-kr/articles/49586",
+      "originallink": "https://www.newstopkorea.com/ko-kr/articles/49586",
+      "description": "8일 관련 업계에 따르면 카카오뱅크가 지난달 은행권 최초로 애플페이 서비스를 시작한 데 이어 토스뱅크도 이달 자사 체크카드에 애플페이를 도입했다. 앞서 2023년 3월 현대카드가 국내에 애플페이를 처음 선보인 이후...",
+      "pubDate": "2026-12-08T05:02:00+00:00",
+      "category": "애플페이",
+      "source": "뉴스톱"
+    },
+    {
+      "title": "삼성 월렛, 연간 누적 결제액 100조원 돌파…가입자 수 2000만명 시대 열...",
+      "link": "http://www.ttlnews.com/news/articleView.html?idxno=3170273",
+      "originallink": "http://www.ttlnews.com/news/articleView.html?idxno=3170273",
+      "description": "2015년 8월 삼성페이라는 이름으로 첫선을 보인 지 11년 만에 달성한 이정표이자, 2026년 11월 기준 누적... KB국민·신한·삼성·우리·BC·롯데·NH농협카드와 협업해 네이버플러스 스토어, 롯데온, 요기요, 무신사, 29CM 등...",
+      "pubDate": "2026-12-08T04:58:00+00:00",
+      "category": "삼성페이",
+      "source": "퍼블릭뉴스통신(Public news-network for TTL)"
+    },
+    {
+      "title": "카드 단말기 그대로, 결제는 휴대전화로…삼성 월렛 100조 돌파 쾌거",
+      "link": "https://www.kgnews.co.kr/news/article.html?no=922917",
+      "originallink": "https://www.kgnews.co.kr/news/article.html?no=922917",
+      "description": "이달 7일 작년 전체 결제액 넘어…가입자 2000만 명 네이버페이도 삼성 결제망 활용…경기지역화폐 2021년 연동 삼성전자의 삼성 월렛의 올해 결제액이 100조 원을 넘어섰다. 매장이 기존 카드 단말기로 휴대전화...",
+      "pubDate": "2026-12-08T04:54:00+00:00",
+      "category": "삼성페이",
+      "source": "kgnews"
+    },
+    {
+      "title": "삼성 월렛, 연간 결제액 100조원 돌파… 생활 서비스 확대",
+      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46065",
+      "originallink": "https://www.s-journal.co.kr/news/articleView.html?idxno=46065",
+      "description": "삼성 월렛은 2015년 '삼성페이'로 출시될 당시 기존 카드 결제 단말기를 교체하지 않고도 모바일 결제가 가능한 마그네틱 보안 전송(MST) 기술을 도입했다. 근거리 무선통신(NFC) 방식도 지원했다. 삼성전자는 국내...",
+      "pubDate": "2026-12-08T04:46:00+00:00",
+      "category": "삼성페이",
+      "source": "S저널"
+    },
+    {
+      "title": "수수료 없는 삼성페이 연간 결제 금액 100조 돌파",
+      "link": "https://www.raonnews.com/news/article.html?no=63449",
+      "originallink": "https://www.raonnews.com/news/article.html?no=63449",
+      "description": "현대카드에 이어 카카오페이가 최근 애플 페이를 도입하면서 수수료 문제가 도마 위에 오르기도 했다. 지난해 기준 국내 간편 결제 시장 규모는 403조원으로 추산된다. 지난 2016년 당시 국내 간편 결제 시장 규모는 약...",
+      "pubDate": "2026-12-08T04:20:00+00:00",
+      "category": "삼성페이",
+      "source": "raonnews"
+    },
+    {
+      "title": "‘삼성 월렛’결제 100조원 넘었다",
+      "link": "https://www.naeil.com/news/read/611619?ref=naver",
+      "originallink": "https://www.naeil.com/news/read/611619?ref=naver",
+      "description": "삼성 월렛은 삼성전자가 2015년 8월에 출시한 모바일 결제 서비스 ‘삼성 페이’와 전자 신분증 등을... KB국민·신한·삼성·우리·BC카드·롯데·NH농협 등 주요 파트너사와 협력해 네이버플러스스토어 롯데온 요기요...",
+      "pubDate": "2026-12-08T04:06:00+00:00",
+      "category": "삼성페이",
+      "source": "내일신문"
+    },
+    {
+      "title": "김포시, '위기브' 연계 고향사랑기부제 이벤트…선착순 300명 네이버페이...",
+      "link": "https://www.greened.kr/news/articleView.html?idxno=356767",
+      "originallink": "https://www.greened.kr/news/articleView.html?idxno=356767",
+      "description": "10만 원 기부 때 전액 세액공제와 3만 원 상당의 답례품이 주어지며, 조건을 충족한 선착순 300명에게는 네이버페이 2만 원이 추가로 지급된다. 시는 이벤트 홍보를 높이기 위해 카카오톡 비즈보드도 활용할 계획이다....",
+      "pubDate": "2026-12-08T04:00:00+00:00",
+      "category": "네이버페이",
+      "source": "녹색경제신문"
+    },
+    {
+      "title": "삼성 월렛, 결제액 100조원 시대 열었다… 가입자 2000만명 넘어",
+      "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159898",
+      "originallink": "https://www.koreaittimes.com/news/articleView.html?idxno=159898",
+      "description": "2015년 8월 '삼성페이'로 국내 시장에 처음 등장한 이후 온·오프라인 결제 기능을 중심으로 이용자 접점을... 네이버플러스 스토어와 롯데온을 비롯해 요기요, 무신사, 29CM 등 쇼핑·배달·패션 플랫폼에서 삼성 월렛으로...",
+      "pubDate": "2026-12-08T03:48:00+00:00",
+      "category": "삼성페이",
+      "source": "Korea IT Times"
+    },
+    {
+      "title": "카뱅·토뱅 애플페이 달 때…케이뱅크는 교통비 캐시백으로 '주 카드화...",
+      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195927",
+      "originallink": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195927",
+      "description": "8일 금융권에 따르면 카카오뱅크가 지난달 16일 애플페이를 도입한 데 이어 토스뱅크도 이달 3일부터 체크카드 애플페이 서비스를 시작했다. 인터넷은행들이 아이폰 이용자의 결제 접점을 넓히는 가운데, 케이뱅크는 기존...",
+      "pubDate": "2026-12-08T03:10:00+00:00",
+      "category": "애플페이",
+      "source": "위키리크스한국"
+    },
+    {
+      "title": "삼성월렛, 年이용금액 100조 돌파… 국내 간편결제 최초",
+      "link": "https://n.news.naver.com/mnews/article/021/0002838485?sid=101",
+      "originallink": "https://www.munhwa.com/article/11637122?ref=naver",
+      "description": "삼성전자가 통합 디지털 지갑 서비스 ‘삼성월렛’ 연간 결제 금액이 처음으로 100조 원을 넘어섰다고 8일 밝혔다. 지난해 전체 결제액(96조 원)을 훌쩍 넘어선 수치로, 국내 간편결제 서비스 가운데 연간 결제 규모가...",
+      "pubDate": "2026-12-08T02:58:00+00:00",
+      "category": "삼성페이",
+      "source": "문화일보"
+    },
+    {
+      "title": "이렇게 많이 썼다고?…삼성월렛 결제액 100조원 돌파",
+      "link": "https://www.wikitree.co.kr/articles/1181332",
+      "originallink": "https://www.wikitree.co.kr/articles/1181332",
+      "description": "한편 유가증권시장에서 삼성전자 주가는 메모리 가격 정점 우려 등의 영향으로 소폭 약세를 보이며 18만 4천 원대에 거래되고 있다.삼성페이 / 뉴스1삼성전자는 올해 들어 지난 7일까지 삼성 월렛의 누적 결제 금액이...",
+      "pubDate": "2026-12-08T02:36:00+00:00",
+      "category": "삼성페이",
+      "source": "위키트리"
+    },
+    {
+      "title": "삼성월렛, 연간 결제액 100조원 돌파…국내 간편결제 서비스 ‘최초’",
+      "link": "https://n.news.naver.com/mnews/article/009/0005774821?sid=101",
+      "originallink": "https://www.mk.co.kr/article/12228680",
+      "description": "오프라인 결제 고객에게는 최대 1만 포인트와 갤럭시 Z폴드8 등 경품 당첨 기회를 제공한다. 한편, 국내 주요 간편결제 플랫폼은 삼성월렛(삼성페이), 네이버페이, 카카오페이, 토스페이 등이다.",
+      "pubDate": "2026-12-08T02:26:00+00:00",
+      "category": "삼성페이",
+      "source": "매일경제"
+    },
+    {
+      "title": "삼성 월렛, 연간 결제액 첫 100조원 돌파",
+      "link": "https://n.news.naver.com/mnews/article/023/0004014077?sid=105",
+      "originallink": "https://www.chosun.com/economy/tech_it/2026/12/08/KNACC4YW5FHMLGP32K4LNUJHHQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "description": "3줄 요약 ㆍ삼성 월렛 국내 누적 결제액 100조원 돌파 ㆍ지난해 연간 결제액 96조원 이미 추월 ㆍ갤럭시... 2015년 삼성페이란 이름으로 서비스를 시작한지 11년 만에 국내 대표 간편 결제 플랫폼으로 자리 잡았다는 평가다....",
+      "pubDate": "2026-12-08T02:05:00+00:00",
+      "category": "삼성페이",
+      "source": "조선일보"
+    },
+    {
+      "title": "네이버파이낸셜·두나무 기업결합 심사 장기화…공정위 판단 내년으로 ...",
+      "link": "http://www.queen.co.kr/news/articleView.html?idxno=467568",
+      "originallink": "http://www.queen.co.kr/news/articleView.html?idxno=467568",
+      "description": "지난해 경기도 성남시에 위치한 네이버 1784에서 진행된 네이버-네이버파이낸셜-두나무 3사 공동 기자간담회에서 3사 경영진들이 발표를 진행하고 있다. (네이버 제공)) 네이버파이낸셜과 가상자산거래소 업비트를...",
+      "pubDate": "2026-12-08T01:20:00+00:00",
+      "category": "네이버페이",
+      "source": "queen"
+    },
+    {
+      "title": "카카오페이 퀴즈 정답(12월8일)",
+      "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113824",
+      "originallink": "https://www.gametoc.co.kr/news/articleView.html?idxno=113824",
+      "description": "'카카오페이 퀴즈타임'는 많은 관심을 받고 있는 이벤트로, 사용자들이 퀴즈에 참여하여 카카오페이 퀴즈타임 정답을 맞히면 다양한 보상을 받을 수 있는 퀴즈이다. 카카오페이 퀴즈타임 정답을 공개한다. 8일 출제된...",
+      "pubDate": "2026-12-08T01:20:00+00:00",
+      "category": "카카오페이",
+      "source": "게임톡"
+    },
+    {
+      "title": "삼성 월렛, 일상이 됐다... 연간 결제 100조, 가입자 2000만명 돌파",
+      "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61605",
+      "originallink": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61605",
+      "description": "15%를 받는 것으로 알려졌다. 현대카드에 이어 지난달 카카오뱅크도 애플페이를 도입하면서, 삼성월렛의 수수료 무료 정책이 언제까지 이어질지에 대해 카드 업계의 관심이 쏠리고 있다.",
+      "pubDate": "2026-12-08T01:12:00+00:00",
+      "category": "삼성페이",
+      "source": "디지털포스트(PC사랑 AI 에디션)"
+    },
+    {
+      "title": "카카오페이 퀴즈타임 정답 (12월 8일)",
+      "link": "https://www.wikitree.co.kr/articles/1181297",
+      "originallink": "https://www.wikitree.co.kr/articles/1181297",
+      "description": "12월 8일 카카오페이 퀴즈타임 정답이 공개됐다. 카카오페이 퀴즈타임은 금융 서비스와 제휴 브랜드에 관한 문제를 풀고 포인트를 적립하는 앱테크 이벤트다. 금융 상품부터 카카오페이 서비스, 제휴 브랜드 정보까지...",
+      "pubDate": "2026-12-08T01:08:00+00:00",
+      "category": "카카오페이",
+      "source": "위키트리"
+    },
+    {
+      "title": "네이버·토스 등 주요 전자금융社, 내년부터 분기 실적 공개",
+      "link": "https://n.news.naver.com/mnews/article/366/0001210102?sid=101",
+      "originallink": "https://biz.chosun.com/stock/finance/2026/12/08/Z2TABUUEXVAJHC26K5J6DJGNDI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "description": "이에 따라 내년부터는 토스페이먼츠·네이버파이낸셜 등 비상장 전자금융업자의 분기별 재무 정보를 확인할 수 있게 된다. 정산 자금 외부 관리 의무와 자본금 요건 강화까지 맞물리면서 수수료 중심이었던 PG 업계의...",
+      "pubDate": "2026-12-08T01:01:00+00:00",
+      "category": "토스페이",
+      "source": "조선비즈"
+    },
+    {
+      "title": "'삼성 월렛' 연간 결제 금액 100조 돌파…국내 간편결제 시장 최초",
+      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905876",
+      "originallink": "https://www.newsworks.co.kr/news/articleView.html?idxno=905876",
+      "description": "한편 애플페이가 카카오뱅크를 통해 지난 11월부터 서비스를 제공하는 가운데 애플페이와 삼성월렛은 수수료 면에서 큰 차이가 있다. 삼성월렛은 결제 생태계와 상생을 이유로 카드사에 별도의 이용 수수료를 받지...",
+      "pubDate": "2026-12-08T00:46:00+00:00",
+      "category": "삼성페이",
+      "source": "뉴스웍스"
+    },
+    {
+      "title": "결제액 100조원 넘긴 삼성 월렛…국내 간편결제 첫 기록",
+      "link": "https://www.newsinside.kr/news/articleView.html?idxno=5066778",
+      "originallink": "https://www.newsinside.kr/news/articleView.html?idxno=5066778",
+      "description": "삼성 월렛의 올해 결제액이 이달 7일 기준 100조원을 넘어섰다. 삼성전자는 지난해 연간 결제액 96조원을... 8일 삼성전자에 따르면 지난 2015년 8월 삼성페이로 출발한 이 서비스는 지난달 가입자 2000만명을 넘어섰다....",
+      "pubDate": "2026-12-08T00:42:00+00:00",
+      "category": "삼성페이",
+      "source": "뉴스인사이드"
+    },
+    {
+      "title": "삼성페이에서 삼성월렛까지···10년 만에 연간 결제액 100조원 시대 열...",
+      "link": "https://www.smartbizn.com/news/articleView.html?idxno=161779",
+      "originallink": "https://www.smartbizn.com/news/articleView.html?idxno=161779",
+      "description": "| 스마트비즈 = 양대규 기자 | 삼성전자의 간편결제 서비스 삼성페이가 삼성월렛으로 진화하며 국내 모바일 결제 시장에서 새로운 기록을 세웠다. 2015년 출시 이후 10년 만에 연간 결제 금액 100조원을 돌파하고 가입자...",
+      "pubDate": "2026-12-08T00:38:00+00:00",
+      "category": "삼성페이",
+      "source": "스마트비즈"
+    },
+    {
+      "title": "삼성 월렛, 연간 결제액 100조원 첫 돌파…가입자 2000만명 넘어",
+      "link": "http://www.popcornnews.net/news/articleView.html?idxno=143178",
+      "originallink": "http://www.popcornnews.net/news/articleView.html?idxno=143178",
+      "description": "월렛의 결제 규모 확대는 국내 간편결제 시장의 성장과 맞물려 있다. 한국은행에 따르면 국내 간편결제 시장 규모는 2016년 약 23조 5000억 원에서 2025년 약 403조 원으로 약 17배 증가했다. 삼성전자는 2015년 8월 삼성페이...",
+      "pubDate": "2026-12-08T00:28:00+00:00",
+      "category": "삼성페이",
+      "source": "팝콘뉴스"
+    },
+    {
+      "title": "[초점] 애플페이, 카뱅 이어 토뱅 확장…삼성페이 유료화 가능성은",
+      "link": "http://www.newswatch.kr/news/articleView.html?idxno=82267",
+      "originallink": "http://www.newswatch.kr/news/articleView.html?idxno=82267",
+      "description": "토스뱅크는 애플페이 결제에도 기존 체크카드에서 제공해 오던 온·오프라인 캐시백과 해외 결제 혜택을 동일하게 적용했다. 현대카드의 서비스 단독 구도가 약 3년 8개월 만에 깨진 가운데 고객의 간편결제 선택지가...",
+      "pubDate": "2026-12-08T00:22:00+00:00",
+      "category": "삼성페이",
+      "source": "뉴스워치"
+    },
+    {
+      "title": "삼성월렛 결제액 100조 돌파…가입자 2000만 ‘국민 지갑’ 됐다",
+      "link": "https://n.news.naver.com/mnews/article/119/0003163656?sid=105",
+      "originallink": "https://www.dailian.co.kr/news/view/1724310/?sc=Naver",
+      "description": "텐센트·우리은행과 '삼성월렛 머니' 해외 결제 서비스 지원 및 협력 강화를 위한 업무협약을 체결했다. 국내 삼성월렛 이용자는 중국 방문 시 위챗페이 가맹점의 QR코드를 활용해 삼성월렛 머니로 결제할 수 있다.",
+      "pubDate": "2026-12-07T23:05:00+00:00",
+      "category": "삼성페이",
+      "source": "데일리안"
+    },
+    {
+      "title": "[핀테크핫이슈] AI 금융거래 실증 나선다…증안펀드 가동 초읽기",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721100",
+      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721100",
+      "description": "토스뱅크는 퇴직연금 운용상품으로 사업 영역을 넓혔으며 네이버는 광주은행과 지역 소상공인의 금융... KG파이낸셜은 모빌카드에 대리운전 서비스를 추가하는 등 생활밀착형 서비스로 고객 접점을 넓히고 있다....",
+      "pubDate": "2026-12-07T22:30:00+00:00",
+      "category": "간편결제",
+      "source": "디지털투데이"
+    },
+    {
+      "title": "인뱅, 애플페이 시장 선점… 카드사는 실익 불투명에 ‘신중’",
+      "link": "https://www.g-enews.com/view.php?ud=202612071530226072a6e8311f64_1",
+      "originallink": "https://www.g-enews.com/view.php?ud=202612071530226072a6e8311f64_1",
+      "description": "국내 결제시장에서 삼성페이(삼성월렛)는 오랜 기간 카드사에 별도의 결제 수수료를 부과하지 않았는데, 반면 애플페이는 비용을 요구하는 구조다. 카드사들이 애플페이에 참여하는 과정에서 삼성페이까지 유료화에...",
+      "pubDate": "2026-12-07T09:00:00+00:00",
+      "category": "애플페이",
+      "source": "글로벌이코노믹"
+    },
+    {
+      "title": "BNK부산은행·토스플레이스 \"최대 8만 원 캐시백 드려요\"",
+      "link": "https://n.news.naver.com/mnews/article/082/0001410746?sid=101",
+      "originallink": "https://www.busan.com/view/busan/view.php?code=2026120717360883352",
+      "description": "BNK부산은행이 토스플레이스와 손잡고 개인사업자 고객을 대상으로 최대 8만 원의 캐시백 혜택을 제공하는 이벤트를 진행한다. BNK부산은행은 오는 24일까지 토스플레이스와 ‘사장님을 위한 크리스마스 캐시백 이벤트’...",
+      "pubDate": "2026-12-07T08:37:00+00:00",
+      "category": "토스페이",
+      "source": "부산일보"
+    },
+    {
+      "title": "인터넷은행 비이자이익 키워도 수수료로 버는 곳은 카카오뱅크뿐, 토스...",
+      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453864",
+      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=453864",
+      "description": "카카오뱅크는 10월 전월 이용실적 조건 없이 혜택을 제공하는 '더(The) 체크카드'를 출시한 데 이어 11월16일 애플페이 서비스를 시작했다. 7일에는 해외여행객을 겨냥한 트래블 체크카드도 내놨다. 수신 경쟁력을...",
+      "pubDate": "2026-12-07T08:16:00+00:00",
+      "category": "토스페이",
+      "source": "비즈니스포스트"
+    },
+    {
+      "title": "카카오뱅크, '트래블 체크카드' 출시…애플페이는 내년 1분기 연동",
+      "link": "https://n.news.naver.com/mnews/article/215/0001275291?sid=101",
+      "originallink": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070146&t=NN",
+      "description": "카카오뱅크가 처음으로 비자(Visa) 브랜드를 적용한 카드로, 내년 1분기에는 애플페이로도 이용할 수 있을 전망이다. 국내에서는 원화통장에서, 해외에서는 외화통장에 보유한 현지 통화로 결제하거나 출금할 수 있다....",
+      "pubDate": "2026-12-07T07:10:00+00:00",
+      "category": "애플페이",
+      "source": "owtv"
+    },
+    {
+      "title": "토스, 키오스크 진출…'얼굴 결제' 선점한다",
+      "link": "https://n.news.naver.com/mnews/article/015/0005362835?sid=105",
+      "originallink": "https://www.hankyung.com/article/2026120732741",
+      "description": "◇ 수익보단 키오스크 보급 최우선 7일 업계에 따르면 토스의 결제 솔루션 자회사 토스플레이스는 자체 브랜드의 대형 키오스크 개발을 마치고 국내 주요 카페 프랜차이즈 등과 공급 협상을 진행하고 있다. 전국에 1000개...",
+      "pubDate": "2026-12-07T07:06:00+00:00",
+      "category": "토스페이",
+      "source": "한국경제"
+    },
+    {
+      "title": "토스, ‘민희진 콘텐츠’ 폐기… 협업하는 하이브 압박 있었나",
+      "link": "https://n.news.naver.com/mnews/article/366/0001209962?sid=101",
+      "originallink": "https://biz.chosun.com/stock/finance/2026/12/07/RF5HKTSCRRCHVJJSF5GMIOJHSE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "description": "하이브 측이 네이버파이낸셜 주주가 될 예정인 점도 토스의 결단에 영향을 줬을 가능성이 제기된다. 토스는 현재 얼굴 결제 시스템을 비롯한 오프라인 결제 시장에서 네이버파이낸셜과 주도권 싸움을 벌이고 있다. 이...",
+      "pubDate": "2026-12-07T07:01:00+00:00",
+      "category": "토스페이",
+      "source": "조선비즈"
+    },
+    {
+      "title": "네이버파이낸셜-두나무 기업결합 심사, 이달 중순 넘기나…위원장 해외...",
+      "link": "https://www.widedaily.com/news/articleView.html?idxno=305823",
+      "originallink": "https://www.widedaily.com/news/articleView.html?idxno=305823",
+      "description": "네이버파이낸셜과 두나무의 기업결합 심사 결과 발표가 이번 주를 넘길 가능성이 커졌다. 공정거래위원회가 두 차례의 전원회의 심의를 마치고 최종 합의를 이어가는 가운데, 주병기 공정거래위원장의 해외 출장과 국회의...",
+      "pubDate": "2026-12-07T05:48:00+00:00",
+      "category": "네이버페이",
+      "source": "와이드경제"
+    },
+    {
       "title": "기보, 네이버페이와 제19기 기보벤처캠프 통합 데모데이 개최",
       "link": "https://www.cnbnews.com/news/articleView.html?idxno=1026890",
       "originallink": "https://www.cnbnews.com/news/articleView.html?idxno=1026890",
@@ -1006,7 +2266,7 @@
       "description": "그래픽=토스뱅크 ◇토스뱅크, 체크카드 애플페이 도입…기존 캐시백·해외 결제 혜택 유지 토스뱅크는 자사 체크카드에 애플의 간편결제 서비스인 '애플페이(Apple Pay)'를 도입한다고 3일 밝혔다. 고객은 국내외 비접촉식...",
       "pubDate": "2026-12-03T06:06:00+00:00",
       "category": "애플페이",
-      "source": "비즈니스플러스"
+      "source": "businessplus"
     },
     {
       "title": "토스뱅크도 애플페이 도입···현대카드·카뱅 이어 세 번째",
@@ -3058,7 +4318,7 @@
       "description": "/ 사진=카카오페이 카카오페이가 온·오프라인 기부 마라톤을 통해 조성한 20억원을 소상공인 지원을 위해 기부했다. 올해 대회에는 지난해보다 약 9만명 많은 35만여명이 참여했다. 카카오페이는 지난 28일 경기...",
       "pubDate": "2026-11-29T14:06:00+00:00",
       "category": "카카오페이",
-      "source": "비즈니스플러스"
+      "source": "businessplus"
     },
     {
       "title": "카카오페이, '2026 LONG RUN' 성료… 35만명 참여·20억원 기부",
@@ -5524,7 +6784,7 @@
       "description": "양사는 앞으로 △간편결제 인프라 구축 △결제 데이터 분석 지원 △공동 마케팅 등 다방면에서 협력을 이어갈 예정이다. 우선 호반프라퍼티가 운영하는 복합상업시설 '아브뉴프랑' 입점 매장과 계열사 삼성금거래소...",
       "pubDate": "2026-11-25T01:36:00+00:00",
       "category": "네이버페이",
-      "source": "비즈니스플러스"
+      "source": "businessplus"
     },
     {
       "title": "카카오페이, 핀테크 위크 부스서 AI코치 체험·스테이블코인 설명",
@@ -7342,7 +8602,7 @@
       "description": "카카오페이와 토스가 23일부터 비대면 고객확인 과정에서 주민등록증의 사진정보까지 포함해 신분증 진위를... 윤호중 행안부 장관은 \"간편결제와 송금 환경에서도 은행 수준의 정확한 신분증 진위확인이 가능해진다\"며...",
       "pubDate": "2026-11-22T03:02:00+00:00",
       "category": "카카오페이",
-      "source": "메트로신문"
+      "source": "metroseoul"
     },
     {
       "title": "카카오페이·토스도 주민증 진위 확인한다…은행 수준 보안 적용",
@@ -7612,7 +8872,7 @@
       "description": "사진=트리니티항공 트리니티항공이 항공권 결제 금액에 따라 네이버페이 포인트를 적립해주는 프로모션을 이달 말까지 진행한다. 이번 행사는 항공권 구매 과정에서 네이버페이를 이용하는 고객을 대상으로 결제...",
       "pubDate": "2026-11-21T00:34:00+00:00",
       "category": "네이버페이",
-      "source": "비즈니스플러스"
+      "source": "businessplus"
     },
     {
       "title": "‘혁신금융서비스’ 대형사 싹쓸이… 당국·국회, 핀테크 보호 나선다",
@@ -7738,7 +8998,7 @@
       "description": "2025년 8월 삼성월렛 출시 10주년 관련 이미지./삼성전자 카카오뱅크에 이어 주요 금융사들이 애플페이 도입을 추진하면서 국내 간편결제 시장의 수수료 논란이 재점화되고 있다. 삼성월렛과 달리 카드사에 수수료를...",
       "pubDate": "2026-11-20T07:00:00+00:00",
       "category": "삼성페이",
-      "source": "메트로신문"
+      "source": "metroseoul"
     },
     {
       "title": "네이버페이, 기업 전용 복지몰 출시…중소기업도 구축비 없이 도입",
@@ -8755,7 +10015,7 @@
       "description": "카카오뱅크 합류로 애플페이 이용 고객이 늘면 매장의 단말기 교체 압박도 커진다. 단말기 전환이 추가 매출로 이어질지, 기존 현금이나 실물카드 결제가 애플페이로 옮겨가는 데 그칠지는 알 수 없다. 금융업계...",
       "pubDate": "2026-11-19T01:42:00+00:00",
       "category": "애플페이",
-      "source": "비즈니스플러스"
+      "source": "businessplus"
     },
     {
       "title": "홍천에 10만원 이상 고향사랑기부하면 네이버페이 1만 포인트",
@@ -9124,7 +10384,7 @@
       "description": "카드업계 부담 최대 1조1000억원 추정…혜택 축소·수수료 인상 압박 가능성 카카오뱅크가 애플페이를 도입하면서 카드업계에서는 애플페이 확산에 따른 수수료 부담을 우려하는 목소리가 나온다. 애플페이 도입에 따른...",
       "pubDate": "2026-11-18T08:02:00+00:00",
       "category": "애플페이",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "카뱅 '애플페이' 도입에 셈법 복잡…토뱅 \"연내 도입\"·카드사 \"수수료...",
@@ -10321,7 +11581,7 @@
       "description": "국내에서는 네이버페이·카카오페이 등 간편결제사뿐 아니라 삼성전자와BC카드,은행들이 해외QR결제 시장을 넓히고 있다. APEC에서의 논의 진전으로 역내 결제망이 연결되면 새 시장에 진출할 때 드는 비용을 줄일...",
       "pubDate": "2026-11-17T03:32:00+00:00",
       "category": "삼성페이",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "네이버페이, 베이커리 축제서 안면인식 입장·결제 지원",
@@ -10393,7 +11653,7 @@
       "description": "다만 네이버페이와 토스 등 핀테크 기업이 오프라인 결제 단말기 사업에 뛰어들면서 NFC 기반 인프라는 점차 넓어지는 추세다. 오히려 압박은 후발 카드사 쪽으로 향한다. 아이폰 이용 비중이 높은 청년층과 청소년층을...",
       "pubDate": "2026-11-17T01:22:00+00:00",
       "category": "애플페이",
-      "source": "lawtv"
+      "source": "법률방송뉴스"
     },
     {
       "title": "현대카드 독점 깬 카카오뱅크 애플페이…타 금융사 진입은 언제쯤",
@@ -11329,7 +12589,7 @@
       "description": "체크카드에도 애플페이가 도입되면서 청소년 고객까지 모바일 결제 서비스를 이용할 수 있게 됐다. 금융투자업계에서는 퇴직연금 제도 개편에 대비한 기업 대상 세미나가 열렸고, 은행권에서는 인공지능(AI) 개발...",
       "pubDate": "2026-11-16T06:30:00+00:00",
       "category": "애플페이",
-      "source": "비즈니스플러스"
+      "source": "businessplus"
     },
     {
       "title": "'아이폰만 갖다 대면 결제 끝'…카카오뱅크, 현대카드 이어 애플페이 도...",
@@ -11518,7 +12778,7 @@
       "description": "산업·기업 신용 동향을 요약·영상·오디오로 제공 보고서 원문도 연결 /한국신용평가 개인투자자가 네이버페이에서 채권을 발행한 기업의 신용 이슈와 업종별 동향을 살펴볼 수 있게 된다. 채권과 신용상품에 투자하는...",
       "pubDate": "2026-11-16T01:34:00+00:00",
       "category": "네이버페이",
-      "source": "메트로신문"
+      "source": "metroseoul"
     },
     {
       "title": "한신평, 네이버페이와 금융 리서치 제공",
@@ -13561,7 +14821,7 @@
       "description": "애플페이 연동 관련 안내 이미지./애플 홈페이지 갈무리 카카오뱅크와 토스뱅크가 연내 애플페이 도입을 추진하면서 카드업계의 셈법이 복잡해지고 있다. 애플페이 확산에 따른 경쟁 압박이 커질 것으로 예상되나 여전히...",
       "pubDate": "2026-11-10T01:22:00+00:00",
       "category": "애플페이",
-      "source": "메트로신문"
+      "source": "metroseoul"
     },
     {
       "title": "네이버페이, ‘2026 서울카페쇼’ 참가…‘Npay 커넥트’ 사업 알려",
@@ -14003,115 +15263,7 @@
       "pubDate": "2026-11-08T08:14:00+00:00",
       "category": "토스페이",
       "source": "한국금융경제신문"
-    },
-    {
-      "title": "네이버ㆍ토스, 얼굴결제 ‘최대 20% 적립’ 경쟁⋯대중화는 ‘숙제’",
-      "link": "https://www.etoday.co.kr/news/view/2645148",
-      "originallink": "https://www.etoday.co.kr/news/view/2645148",
-      "description": "이투데이=연희진 기자 | 높은 포인트 적립률로 고객 확보전⋯초기 호응 토스, 한시적 혜택 확대 속 상시 적립률 하향 조정 마케팅 비용·서비스 신뢰·가맹점 접근성 등 관건 네이버페이와 토스가 얼굴인식 결제 서비스에...",
-      "pubDate": "2026-11-08T06:50:00+00:00",
-      "category": "토스페이",
-      "source": "이투데이"
-    },
-    {
-      "title": "토스, '가디언즈 26'서 AI 에이전트 보안 노하우 공유",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=562134",
-      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=562134",
-      "description": "발표 세션에는 토스와 토스뱅크, 토스증권, 토스플레이스, 토스인컴, 토스모바일 등 6개 계열사 보안 전문가가 연사로 나섰다. 3개 트랙에서 21개 세션이 열려 AI 기반 보안관제와 위협 탐지, 제로트러스트 기반...",
-      "pubDate": "2026-11-08T06:50:00+00:00",
-      "category": "토스페이",
-      "source": "중앙이코노미뉴스"
-    },
-    {
-      "title": "토스, '가디언즈 26' 개최…AI 시대 보안 기술·대응 경험 공유",
-      "link": "https://n.news.naver.com/mnews/article/030/0003483299?sid=101",
-      "originallink": "https://www.etnews.com/20261108000078",
-      "description": "발표에는 토스와 토스뱅크, 토스증권, 토스플레이스, 토스인컴, 토스모바일 등 6개사의 보안 전문가가 참여했다. 총 3개 트랙, 21개 세션에서 AI 기반 보안관제와 위협 탐지, 제로트러스트 기반 접근 통제, 레드티밍과...",
-      "pubDate": "2026-11-08T06:43:00+00:00",
-      "category": "토스페이",
-      "source": "전자신문"
-    },
-    {
-      "title": "서귀포 중심상가 46억 투입… 네이버페이 결제망 도입 추진",
-      "link": "https://n.news.naver.com/mnews/article/014/0005600920?sid=102",
-      "originallink": "https://www.fnnews.com/news/202611081428238446",
-      "description": "46억원이 투입되는 제주 서귀포중심상가 육성사업에 네이버페이의 디지털 결제기술이 도입된다. 외국인 관광객의 결제 편의를 높이고 지역 상인들의 온라인 홍보와 고객관리 역량을 강화하기 위한 협력이 추진된다. 8일...",
-      "pubDate": "2026-11-08T05:35:00+00:00",
-      "category": "네이버페이",
-      "source": "파이낸셜뉴스"
-    },
-    {
-      "title": "토스는 ‘선별’, 네이버페이는 ‘일괄’…얼굴결제 혜택 전략 엇갈려",
-      "link": "https://www.viva100.com/article/20261107500075",
-      "originallink": "https://www.viva100.com/article/20261107500075",
-      "description": "얼굴인식 결제시장에서 토스와 네이버페이의 포인트 적립 전략이 엇갈리고 있다. 토스는 기본 적립 방식을 조정하는 대신 일부 고객에게 특별 혜택을 몰아주고, 네이버페이는 한시적 고율 적립을 모든 이용자에게...",
-      "pubDate": "2026-11-08T02:22:00+00:00",
-      "category": "네이버페이",
-      "source": "브릿지경제"
-    },
-    {
-      "title": "토스, AI 시대 보안 해법 공유…'가디언즈 26' 성료",
-      "link": "https://n.news.naver.com/mnews/article/119/0003152525?sid=101",
-      "originallink": "https://www.dailian.co.kr/news/view/1712154/?sc=Naver",
-      "description": "이날 콘퍼런스에는 토스를 비롯해 토스뱅크, 토스증권, 토스플레이스, 토스인컴, 토스모바일 등 6개 계열사의 보안 전문가들이 참여했다. 총 3개 트랙에서 21개 세션이 진행됐으며 AI 기반 보안관제와 위협 탐지...",
-      "pubDate": "2026-11-08T01:21:00+00:00",
-      "category": "토스페이",
-      "source": "데일리안"
-    },
-    {
-      "title": "토스, 보안 콘퍼런스 '가디언즈 26' 개최···AI 시대 대응 전략 공유",
-      "link": "https://www.ziksir.com/news/articleView.html?idxno=152425",
-      "originallink": "https://www.ziksir.com/news/articleView.html?idxno=152425",
-      "description": "이어진 발표에는 ▲토스 ▲토스뱅크 ▲토스증권 ▲토스플레이스 ▲토스인컴 ▲토스모바일 등 6개 계열사의 보안 전문가들이 참여했다. 총 3개 분야에서 21개 발표 세션이 진행됐으며, AI 기반 보안관제와 위협 탐지...",
-      "pubDate": "2026-11-08T01:18:00+00:00",
-      "category": "토스페이",
-      "source": "직썰"
-    },
-    {
-      "title": "토스, '가디언즈 26' 개최… AI 시대 보안 대응 전략 공유",
-      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=325173",
-      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=325173",
-      "description": "발표 세션에는 토스를 비롯해 토스뱅크, 토스증권, 토스플레이스, 토스인컴, 토스모바일 등 6개 계열사 보안 전문가들이 참여했다. 총 3개 트랙, 21개 세션에서 AI 기반 보안관제, 위협 탐지, 제로트러스트 접근...",
-      "pubDate": "2026-11-08T00:34:00+00:00",
-      "category": "토스페이",
-      "source": "포인트데일리"
-    },
-    {
-      "title": "토스, 보안 콘퍼런스 '가디언즈 26' 개최…AI 시대 보안 전략 공유",
-      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=320173",
-      "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=320173",
-      "description": "이어진 발표에는 토스와 토스뱅크, 토스증권, 토스플레이스, 토스인컴, 토스모바일 등 6개 계열사의 보안 전문가들이 연사로 참여했다. 전문가들은 총 3개 트랙에서 21개 세션을 진행하며 AI 기반 보안관제와 위협 탐지...",
-      "pubDate": "2026-11-07T23:40:00+00:00",
-      "category": "토스페이",
-      "source": "월요신문"
-    },
-    {
-      "title": "\"혁신 이끄는 보안의 역할 조명\"…토스, 보안 콘퍼런스 '가디언즈 26' 성...",
-      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=93417",
-      "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=93417",
-      "description": "이어진 발표 세션에는 토스를 비롯해 토스뱅크, 토스증권, 토스플레이스, 토스인컴, 토스모바일 등 6개 주요 계열사의 보안 전문가들이 연사로 나서 전문성을 뽐냈다. 총 3개 트랙으로 나뉘어 진행된 21개 세션에서는...",
-      "pubDate": "2026-11-07T23:34:00+00:00",
-      "category": "토스페이",
-      "source": "더페어"
-    },
-    {
-      "title": "네이버페이 vs. 카카오페이 결제 승자 누가 될까…금융사업 모든 곳이 ...",
-      "link": "https://n.news.naver.com/mnews/article/016/0002720317?sid=101",
-      "originallink": "https://biz.heraldcorp.com/article/10929352?ref=naver",
-      "description": "간편결제 시장 양강인 네이버페이와 카카오페이가 앞다퉈 매출·상권 분석으로 가맹점주를 끌어들이고, 자체 신용평가모형과 인공지능(AI) 자산관리 서비스를 앞세워 금융 소비자 공략에 속도를 내고 있다. 결제...",
-      "pubDate": "2026-11-07T22:51:00+00:00",
-      "category": "네이버페이",
-      "source": "헤럴드경제"
-    },
-    {
-      "title": "스트라이프, 삼성페이·카드·ACH로 USDC 구매 지원…안드로이드 13·지문...",
-      "link": "https://www.wikitree.co.kr/articles/1172720",
-      "originallink": "https://www.wikitree.co.kr/articles/1172720",
-      "description": "거래 수수료는 확정 전에 삼성 월렛이나 제공업체 웹페이지에 표시된다. 은행·카드 발급사·외부 지갑 업체가 별도로 비용을 매길 수도 있다.삼성은 10월 발표에서 외부 지갑으로 USDC를 보낼 때 자체 수수료는 받지...",
-      "pubDate": "2026-11-07T13:30:00+00:00",
-      "category": "삼성페이",
-      "source": "위키트리"
     }
   ],
-  "lastFetch": "2026-12-07T04:14:20.083518+00:00"
+  "lastFetch": "2026-12-08T08:11:49.716199+00:00"
 }
