@@ -1,6 +1,744 @@
 {
   "articles": [
     {
+      "title": "[포토] 신세계백화점에서도 애플페이 결제",
+      "link": "https://n.news.naver.com/mnews/article/030/0003495775?sid=101",
+      "originallink": "https://www.etnews.com/20261210000527",
+      "description": "신세계백화점이 주요 지점에 근거리무선통신(NFC) 단말기를 설치하고 애플페이 결제 지원에 돌입했다. 10일 서울 중구 신세계백화점 본관 푸드마켓에서 고객이 애플페이를 이용해 결제를 하고 있다.",
+      "pubDate": "2026-12-10T09:54:00+00:00",
+      "category": "애플페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "[포토] 신세계백화점에서도 애플페이 결제",
+      "link": "https://n.news.naver.com/mnews/article/030/0003495773?sid=101",
+      "originallink": "https://www.etnews.com/20261210000526",
+      "description": "신세계백화점이 주요 지점에 근거리무선통신(NFC) 단말기를 설치하고 애플페이 결제 지원에 돌입했다. 10일 서울 중구 신세계백화점 본관 푸드마켓에서 고객이 애플페이를 이용해 결제를 하고 있다.",
+      "pubDate": "2026-12-10T09:53:00+00:00",
+      "category": "애플페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "[네이버 종합] 네이버페이 및 네이버클라우드 소식 외",
+      "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63053",
+      "originallink": "https://www.gamevu.co.kr/news/articleView.html?idxno=63053",
+      "description": "■ 네이버페이(Npay), 전남광주통합특별시와 고향사랑기부제 디지털화를 위한 업무협약 체결 네이버페이(Npay, 대표이사 박상진)가 전남광주통합특별시와 고향사랑기부제 활성화 및 디지털화를 위한 업무협약(MOU)을...",
+      "pubDate": "2026-12-10T09:44:00+00:00",
+      "category": "네이버페이",
+      "source": "게임뷰"
+    },
+    {
+      "title": "카카오페이, '오래오래 함께가게' 캠페인으로 '2026 올해의 우리말빛' 수...",
+      "link": "http://www.sisacast.kr/news/articleView.html?idxno=103071",
+      "originallink": "http://www.sisacast.kr/news/articleView.html?idxno=103071",
+      "description": "카카오페이는 '오래오래 함께가게'가 '2026 올해의 우리말빛'에서 특별기림상을 수상했다. 사진=카카오페이  카카오페이의 소상공인 상생 캠페인 '오래오래 함께가게'가 우리말을 활용해 상생의 가치를 전달한 성과를...",
+      "pubDate": "2026-12-10T09:42:00+00:00",
+      "category": "카카오페이",
+      "source": "시사캐스트"
+    },
+    {
+      "title": "네이버페이, 전남광주 고향사랑기부제 디지털화…NFT 기부증서 발급 추...",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2029720",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2029720",
+      "description": "매일일보 = 권소윤 기자   |  네이버페이가 블록체인 기술과 결제 인프라를 활용해 고향사랑기부제 활성화와 지역경제 지원에 나선다. 네이버페이는 전남광주통합특별시와 고향사랑기부제 활성화 및 디지털화를 위한...",
+      "pubDate": "2026-12-10T09:02:00+00:00",
+      "category": "네이버페이",
+      "source": "매일일보"
+    },
+    {
+      "title": "애플페이가 뭐길래…카뱅 이어 토뱅도 뛰어들어",
+      "link": "https://n.news.naver.com/mnews/article/243/0000107028?sid=101",
+      "originallink": "https://economist.co.kr/article/view/ecn202612100042",
+      "description": "카카오뱅크와 토스뱅크의 애플페이 경쟁은 단순한 ‘지갑 없는 결제’ 경쟁을 넘어, 고객의 생활비 통장을 누가 주거래 계좌로 선점하느냐의 싸움이 될 전망이다. 케이뱅크도 애플페이 도입 가능성을 살피고 있지만, 아직...",
+      "pubDate": "2026-12-10T09:01:00+00:00",
+      "category": "애플페이",
+      "source": "이코노미스트"
+    },
+    {
+      "title": "한경TV '고향드림'서 기부땐 네이버페이 포인트 쌓인다",
+      "link": "https://n.news.naver.com/mnews/article/015/0005364370?sid=105",
+      "originallink": "https://www.hankyung.com/article/2026121026931",
+      "description": "한국경제TV와 액티부키가 공동 운영하는 고향사랑기부 플랫폼 ‘고향드림’이 네이버페이와 손잡고 기부 혜택 확대에 나선다. 전남광주시에 기부하면 네이버페이 포인트와 대체불가능토큰(NFT) 기부증서, 숙박 할인...",
+      "pubDate": "2026-12-10T08:36:00+00:00",
+      "category": "네이버페이",
+      "source": "한국경제"
+    },
+    {
+      "title": "[핀테크 NOW] 네이버페이·카카오페이·토스",
+      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196120",
+      "originallink": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196120",
+      "description": "■ 네이버페이, 고향사랑기부에 'Npay 월렛' NFT 기부증서 도입 네이버페이(Npay)가 Web3 디지털 자산 지갑과 결제 인프라를 지방자치단체 제도에 접목해 고향사랑기부제 활성화와 지역 상권 부흥을 이끄는 디지털 상생 모델...",
+      "pubDate": "2026-12-10T08:34:00+00:00",
+      "category": "네이버페이",
+      "source": "위키리크스한국"
+    },
+    {
+      "title": "'마이프차 FMS26' 성료 ··· '토스·당근·배민·카카오·네이버' 한자...",
+      "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301129",
+      "originallink": "https://www.datanet.co.kr/news/articleView.html?idxno=301129",
+      "description": "토스플레이스, 당근, 배달의민족, 카카오, 네이버 등 빅테크 플랫폼 5곳의 연사가 참여해 ▲데이터로 찾는 매장별 성장 기회 ▲생활 상권 기반의 로컬 마케팅 ▲멤버십을 활용한 단골 확보 ▲검색부터 결제, 재방문까지...",
+      "pubDate": "2026-12-10T08:30:00+00:00",
+      "category": "토스페이",
+      "source": "데이터넷"
+    },
+    {
+      "title": "서금원, 네이버페이·토스·카카오페이와 비금융서비스 협력",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329582",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329582",
+      "description": "이민수(왼쪽부터 ) 카카오페이 크레딧사업부문장, 서관수 핀다 부사장, 정건효 비바리퍼블리카(토스) 금융사업부문 부사장, 정제용 서금원 부원장, 조재박 네이버페이 부사장, 김성수 카카오뱅크 여신사업본부장, 심재철...",
+      "pubDate": "2026-12-10T08:26:00+00:00",
+      "category": "네이버페이",
+      "source": "포인트데일리"
+    },
+    {
+      "title": "카카오페이, 소상공인 상생 캠페인 특별기림상 수상",
+      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601222392861",
+      "originallink": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601222392861",
+      "description": "카카오페이가 소상공인의 판로 개척과 사업 경쟁력 강화를 위해 추진해 온 상생 캠페인의 가치를 인정받았다. 올해로 4년째를 맞은 캠페인의 누적 지원 브랜드는 364개로 늘었으며 온·오프라인 누적 방문객은 52만 명에...",
+      "pubDate": "2026-12-10T08:22:00+00:00",
+      "category": "카카오페이",
+      "source": "megaeconomy"
+    },
+    {
+      "title": "네이버페이, 전남광주통합특별시와 고향사랑기부제 디지털화 추진",
+      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93577",
+      "originallink": "http://www.worktoday.co.kr/news/articleView.html?idxno=93577",
+      "description": "네이버페이(Npay, 대표이사 박상진)가 전남광주통합특별시와 고향사랑기부제 활성화 및 디지털화를 위한 업무협약(MOU)을 9일 체결했다고 10일 전했다. 양측은 고향사랑기부 민간 플랫폼 '고향드림' 운영사 액티부키와...",
+      "pubDate": "2026-12-10T08:18:00+00:00",
+      "category": "네이버페이",
+      "source": "워크투데이"
+    },
+    {
+      "title": "[써보니] 메타 '뮤즈'로 영화 예매…네이버페이는 성공, 카카오페이는 ...",
+      "link": "https://www.itdaily.kr/news/articleView.html?idxno=243606",
+      "originallink": "https://www.itdaily.kr/news/articleView.html?idxno=243606",
+      "description": "결과부터 말하면 네이버페이로는 예매에 성공했지만, 카카오페이를 선택했을 때는 결제 단계에서 막혔다. 기자는 12월 10일 저녁 광화문 인근 영화관에서 상영 중인 영화 '폭설'의 1인 좌석을 예매해 달라고 요청했다....",
+      "pubDate": "2026-12-10T08:16:00+00:00",
+      "category": "네이버페이",
+      "source": "아이티데일리"
+    },
+    {
+      "title": "페이코, 탈퇴 회원 개인정보도 유출…606만명 정보 털렸다",
+      "link": "https://www.todayeconomic.com/news/article.html?no=33220",
+      "originallink": "https://www.todayeconomic.com/news/article.html?no=33220",
+      "description": "2차 피해 우려…보상 문의 접수 페이코는 결제와 송금, 포인트 적립 등을 제공하는 간편결제 서비스인 만큼 개인정보 유출에 따른 2차 피해 우려도 커지고 있다. 로그인 및 결제 비밀번호와 카드 정보는 유출되지...",
+      "pubDate": "2026-12-10T08:16:00+00:00",
+      "category": "페이코",
+      "source": "todayeconomic"
+    },
+    {
+      "title": "네이버페이, 전남광주통합특별시와 '고향사랑기부제' 디지털화 나선다",
+      "link": "https://n.news.naver.com/mnews/article/215/0001275766?sid=101",
+      "originallink": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100179&t=NN",
+      "description": "네이버페이는 전남광주통합특별시와 고향사랑기부제 활성화와 디지털화를 위한 업무협약(MOU)을 체결했다고 10일 밝혔다. 양측은 고향사랑기부 민간 플랫폼 '고향드림' 운영사 액티부키와 함께 전남광주 지역 대상...",
+      "pubDate": "2026-12-10T08:15:00+00:00",
+      "category": "네이버페이",
+      "source": "owtv"
+    },
+    {
+      "title": "네이버페이, AX 기술선도상 수상",
+      "link": "https://n.news.naver.com/mnews/article/421/0009338640?sid=101",
+      "originallink": "https://www.news1.kr/photos/8258037",
+      "description": "10일 서울 중구 한국프레스센터 프레스클럽에서 열린 2026 대한민국 AX 미래혁신대상에서 김창봉 심사위원장이 이석영 네이버페이 혁신성장지원실 총괄매니저(오른쪽)에게 AX 기술선도상을 수여한 뒤 기념...",
+      "pubDate": "2026-12-10T08:04:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "[A 현장] \"매장마다 판매전략 달라야\"...토스플레이스 소상공인 전략은",
+      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275510",
+      "originallink": "https://www.asiaa.co.kr/news/articleView.html?idxno=275510",
+      "description": "매출이 같아도 전략이 다를 수 있습니다.\"<최재호 토스플레이스 대표> 자영업자가 600만명에 육박하는 시대가 도래하면서 매장 특화 판매전략이 주요 과제로 떠올랐다. 토스플레이스는 데이터를 세분화해 접근하되...",
+      "pubDate": "2026-12-10T07:58:00+00:00",
+      "category": "토스페이",
+      "source": "아시아A"
+    },
+    {
+      "title": "페이코 해킹, 일부 회원은 신분증 사본까지 유출…집단소송 움직임",
+      "link": "https://www.eroun.net/news/articleView.html?idxno=98584",
+      "originallink": "https://www.eroun.net/news/articleView.html?idxno=98584",
+      "description": "신분증 사본은 암호화 상태…법무법인 세담, 유출 확인된 개인회원 공동소송 참여 신청 받아 이로운넷 = 이승재 기자 간편결제 서비스 페이코 해킹으로 일부 회원의 신분증 사본 이미지와 주민등록번호가 외부로...",
+      "pubDate": "2026-12-10T07:50:00+00:00",
+      "category": "페이코",
+      "source": "이로운넷"
+    },
+    {
+      "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147913",
+      "originallink": "https://www.boannews.com/news/articleView.html?idxno=147913",
+      "description": "간편결제 플랫폼 페이코를 둘러싼 개인정보유출과 해킹 사고가 디지털 금융 전반에 깊은 충격을 남겼다. 썸트렌드(SomeTrend)가 지난 12월 7~8일 집계한 빅데이터 연관어 분석에서도 페이코를 중심으로 개인정보유출, 해킹...",
+      "pubDate": "2026-12-10T07:38:00+00:00",
+      "category": "페이코",
+      "source": "보안뉴스"
+    },
+    {
+      "title": "[더밸류 브리핑] 오늘의 디지털금융 소식...카카오페이·PFCT",
+      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204257",
+      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=204257",
+      "description": "카카오페이가 소상공인 상생 캠페인으로 ‘2026 올해의 우리말빛’ 특별기림상을 받았다. 또 PFCT가 웹케시와 금융 AI 에이전트 솔루션 공동 사업을 추진한다. ◆ 카카오페이, 소상공인 상생 캠페인 ‘오래오래...",
+      "pubDate": "2026-12-10T07:34:00+00:00",
+      "category": "카카오페이",
+      "source": "더밸류뉴스"
+    },
+    {
+      "title": "[더밸류 브리핑] 오늘의 금융계 소식...우리자산신탁·토스·새마을금고...",
+      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204248",
+      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=204248",
+      "description": "조재박 네이버페이 부사장, 김성수 카카오뱅크 여신사업본부장, 심재철 서금원 상담지원본부장)이 지난 9일 서민금융진흥원 14층 대회의실에서 열린 업무협약식에서 기념촬영을 하고 있다. [제공=토스] 토스(운영사...",
+      "pubDate": "2026-12-10T07:30:00+00:00",
+      "category": "토스페이",
+      "source": "더밸류뉴스"
+    },
+    {
+      "title": "[금융계 동향] 메리츠화재·한화생명·토스",
+      "link": "http://www.iminju.net/news/articleView.html?idxno=173929",
+      "originallink": "http://www.iminju.net/news/articleView.html?idxno=173929",
+      "description": "지난 9일 열린 협약식에는 토스를 비롯해 네이버페이, 카카오뱅크, 카카오페이, 핀다 등 민간 플랫폼 5개사가 참여했다. 토스는 기존 대출 거절 이용자를 중심으로 제공해 온 정책서민금융 및 고용·복지 등 복합지원...",
+      "pubDate": "2026-12-10T07:24:00+00:00",
+      "category": "토스페이",
+      "source": "민주신문"
+    },
+    {
+      "title": "토스, 서금원과 손잡고 금융·복지 지원 문턱 낮춘다",
+      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027627",
+      "originallink": "https://www.cnbnews.com/news/articleView.html?idxno=1027627",
+      "description": "협약과 관련된 민간 플랫폼은 네이버페이, 카카오뱅크, 카카오페이, 핀다 등이다. 이번 협약은 민간 플랫폼을 활용해 비금융서비스 협력 체계를 구축하고, 서민금융 및 각종 지원제도에 대한 국민의 인지도를 높여 지원...",
+      "pubDate": "2026-12-10T07:24:00+00:00",
+      "category": "토스페이",
+      "source": "CNB뉴스"
+    },
+    {
+      "title": "서금원, 고용·복지 정보 일반 이용자한테도···토스 등 민간 플랫폼 ...",
+      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262169",
+      "originallink": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262169",
+      "description": "10일 업계에 따르면 서금원은 전날 네이버페이, 비바리퍼블리카(토스), 카카오뱅크, 카카오페이, 핀다와 비금융 서비스 협력 활성화를 위한 업무협약을 맺었다.서금원은 이번 협약을 통해 기존에 대출 거절자를 중심으로...",
+      "pubDate": "2026-12-10T07:24:00+00:00",
+      "category": "토스페이",
+      "source": "여성경제신문"
+    },
+    {
+      "title": "토스, 휴면예금 33억3000만원 돌려줬다…서금원과 금융안전망 강화",
+      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216076",
+      "originallink": "http://www.thefirstmedia.net/news/articleView.html?idxno=216076",
+      "description": "지난 9일 서금원 대회의실에서 열린 협약식에는 정제용 서금원 부원장과 정건효 토스 금융사업부문 부사장을 비롯해 네이버페이, 카카오뱅크, 카카오페이, 핀다 등 민간 플랫폼 5개사 관계자들이 참석했다. 이번 협약은...",
+      "pubDate": "2026-12-10T07:22:00+00:00",
+      "category": "토스페이",
+      "source": "더퍼스트미디어"
+    },
+    {
+      "title": "카카오페이 '오래오래 함께가게', 올해의 우리말빛 특별기림상 받아",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=154774",
+      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=154774",
+      "description": "카카오페이가 추진한 소상공인 상생 프로젝트 '오래오래 함께가게'가 '2026 올해의 우리말빛' 특별기림상을 받았다. 사진=카카오페이 카카오페이는 소상공인 상생 캠페인 '오래오래 함께가게'가 '2026 올해의 우리말빛...",
+      "pubDate": "2026-12-10T07:22:00+00:00",
+      "category": "카카오페이",
+      "source": "비즈월드뉴스"
+    },
+    {
+      "title": "네이버페이, 결제·금융 AI 혁신…AX 미래혁신대상 기술선도상 수상",
+      "link": "https://n.news.naver.com/mnews/article/421/0009338477?sid=105",
+      "originallink": "https://www.news1.kr/it-science/internet-platform/6382614",
+      "description": "네이버페이가 10일 서울 중구 한국프레스센터에서 뉴스1 주최로 열린 '2026 대한민국 AX 미래혁신대상' 시상식에서 AX 기술선도상을 수상했다. 네이버페이는 인공지능(AI) 기술을 기반으로 온오프라인 결제 환경을...",
+      "pubDate": "2026-12-10T07:18:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "토스, 서민금융진흥원과 협력 확대…금융·복지 지원 접근성 강화",
+      "link": "http://www.kdfnews.com/news/articleView.html?idxno=192108",
+      "originallink": "http://www.kdfnews.com/news/articleView.html?idxno=192108",
+      "description": "협약식에는 토스를 비롯해 네이버페이, 카카오뱅크, 카카오페이, 핀다 등 민간 플랫폼 5개사 관계자들이 참석했다. 금융 사업부문 부사장, 정제용 서민금융진흥원 부원장, 조재박 네이버페이 부사장, 김성수 카카오뱅크...",
+      "pubDate": "2026-12-10T07:18:00+00:00",
+      "category": "토스페이",
+      "source": "한국면세뉴스"
+    },
+    {
+      "title": "노후자산 관리+뉴스 콘텐츠, 토스의 광폭 확장 [뉴스Q]",
+      "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501194",
+      "originallink": "https://www.newsq.co.kr/news/articleView.html?idxno=501194",
+      "description": "기자 / 토스가 기존 금융서비스 중심의 사업 구조에서 벗어나 플랫폼 영토 확장에 속도를 낸다. 간편송금과... 특히 젊은 층을 겨냥한 콘텐츠로 앱 체류시간을 늘리고 금융·결제 등 기존 서비스 이용까지 유도해 플랫폼...",
+      "pubDate": "2026-12-10T07:16:00+00:00",
+      "category": "토스페이",
+      "source": "뉴스Q(뉴스큐)"
+    },
+    {
+      "title": "페이코·현대카드·11번가 이어 코웨이까지…고객 7만8000명 정보 털렸다",
+      "link": "https://n.news.naver.com/mnews/article/009/0005776121?sid=101",
+      "originallink": "https://www.mk.co.kr/article/12231045",
+      "description": "간편결제업체 NHN페이코에서는 개인 회원 약 570만명과 가맹점 회원 36만명 가량의 개인정보가 유출됐으며, 현대카드에서도 외부 해킹으로 인해 약 80만명의 가맹점주 개인정보가 유출됐다. 패션기업 LF가 운영하는...",
+      "pubDate": "2026-12-10T06:45:00+00:00",
+      "category": "페이코",
+      "source": "매일경제"
+    },
+    {
+      "title": "네이버페이, 전남광주 고향사랑기부자에 NFT 기부증서 발급",
+      "link": "https://n.news.naver.com/mnews/article/021/0002839154?sid=101",
+      "originallink": "https://www.munhwa.com/article/11637803?ref=naver",
+      "description": "네이버페이(Npay)가 전남광주통합특별시에 고향사랑기부를 한 사람에게 NFT(대체불가능토큰) 디지털 기부증서를 발급한다. 네이버페이는 지난 9일 전남광주통합특별시 무안청사에서 전남광주통합특별시와...",
+      "pubDate": "2026-12-10T06:39:00+00:00",
+      "category": "네이버페이",
+      "source": "문화일보"
+    },
+    {
+      "title": "카카오페이·토스證 이어...키움증권도 미국 주식 배당금 토요일 지급",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2029609",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2029609",
+      "description": "한편 미국주식 배당금을 토요일에도 지급하는 증권사는 카카오페이증권과 토스증권이 있다. 카카오페이증권은 지난해 9월 업계 최초로 토요일 미국주식 배당금 지급을 시작했고, 올해 5월 토스증권도 같은 서비스를...",
+      "pubDate": "2026-12-10T06:38:00+00:00",
+      "category": "카카오페이",
+      "source": "매일일보"
+    },
+    {
+      "title": "카카오페이 '오래오래 함께가게', 올해의 우리말빛 특별기림상",
+      "link": "https://n.news.naver.com/mnews/article/030/0003495652?sid=101",
+      "originallink": "https://www.etnews.com/20261210000418",
+      "description": "카카오페이의 소상공인 지원 캠페인 '오래오래 함께가게'가 '2026 올해의 우리말빛'에서 특별기림상을 받았다. 소상공인 브랜드가 오래 사업을 이어갈 수 있도록 돕는다는 취지를 쉬운 우리말로 표현한 점이 좋은 평가를...",
+      "pubDate": "2026-12-10T06:17:00+00:00",
+      "category": "카카오페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "토스, 서민금융진흥원과 협력 확대…금융·복지 지원 문턱 낮춘다",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371735",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=371735",
+      "description": "지난 9일 서금원 대회의실에서 열린 협약식에는 정제용 서금원 부원장과 정건효 토스 금융사업부문 부사장을 비롯해 네이버페이, 카카오뱅크, 카카오페이, 핀다 등 민간 플랫폼 5개사 관계자들이 참석했다. 이번 협약은...",
+      "pubDate": "2026-12-10T06:14:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "카카오페이, '2026 올해의 우리말빛' 특별기림상 수상",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371738",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=371738",
+      "description": "카카오페이의 소상공인 상생 캠페인 '오래오래 함께가게'가 '2026 올해의 우리말빛' 특별기림상을 받았다. 카카오페이는 소상공인 상생 캠페인 '오래오래 함께가게'가 '2026 올해의 우리말빛' 특별기림상을 수상했다고 10일...",
+      "pubDate": "2026-12-10T06:12:00+00:00",
+      "category": "카카오페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "토스플레이스 최재호 \"결제 데이터로 가맹점별 매출 전략 차별화해야\"",
+      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093742",
+      "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093742",
+      "description": "10일 최재호 토스플레이스 대표는 마이프랜차이즈가 서울 강남구 한국과학기술회관 국제회의실에서 개최한 'FMS26'에 참석해 이같이 말했다. FMS26은 매장이 소비자에게 처음 노출되는 단계부터 실제 구매와 재방문으로...",
+      "pubDate": "2026-12-10T05:50:00+00:00",
+      "category": "토스페이",
+      "source": "신아일보"
+    },
+    {
+      "title": "네이버페이, 전남광주와 고향사랑기부 디지털화 추진",
+      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91254",
+      "originallink": "https://www.industrynews.co.kr/news/articleView.html?idxno=91254",
+      "description": "인더스트리뉴스 김은경 기자  네이버페이(Npay)가 전남광주통합특별시와 손잡고 고향사랑기부제 활성화와 지역 경제 살리기에 나선다. 네이버페이는 전남광주통합특별시와 고향사랑기부제 활성화 및 디지털화를 위한...",
+      "pubDate": "2026-12-10T05:46:00+00:00",
+      "category": "네이버페이",
+      "source": "인더스트리뉴스"
+    },
+    {
+      "title": "[단독] 마이데이터 가이드라인 안 지킨 토스… “동의 절차 개선”",
+      "link": "https://n.news.naver.com/mnews/article/366/0001210791?sid=101",
+      "originallink": "https://biz.chosun.com/stock/finance/2026/12/10/EQSOFKCOW5HOTJASJPK7H6QWKU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "description": "2023년 하반기 금융감독원 집계에서는 토스(1485만명)가 마이데이터 가입자 1위, 카카오페이(1029만명)가 2위였지만, 지난달 카카오페이가 2400만명으로 토스를 앞질렀다. 업계에서는 1위 자리를 내준 토스가 가입자와 활용...",
+      "pubDate": "2026-12-10T05:35:00+00:00",
+      "category": "토스페이",
+      "source": "조선비즈"
+    },
+    {
+      "title": "카카오페이, '오래오래 함께가게' 올해의 우리말빛 특별기림상 수상",
+      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46183",
+      "originallink": "https://www.s-journal.co.kr/news/articleView.html?idxno=46183",
+      "description": "카카오페이(대표 신원근)가 소상공인 상생 캠페인 '오래오래 함께가게'로 우리말의 가치와 상생 의미를 함께 인정받았다. 카카오페이는 소상공인 상생 캠페인 '오래오래 함께가게'가 '2026 올해의 우리말빛' 특별기림상을...",
+      "pubDate": "2026-12-10T05:30:00+00:00",
+      "category": "카카오페이",
+      "source": "S저널"
+    },
+    {
+      "title": "[단독] 신세계백화점에서도 애플페이 쓴다…인뱅 연동에 결제처까지 확...",
+      "link": "https://n.news.naver.com/mnews/article/030/0003495577?sid=101",
+      "originallink": "https://www.etnews.com/20261210000367",
+      "description": "지난 11월 카카오뱅크, 이달 초 토스뱅크가 애플페이 연동을 시작했고, 토스와 네이버페이가 NFC 결제를 지원하는 자체 단말기를 빠르게 도입하며 애플페이가 확산할 수 있는 인프라가 구축됐다.",
+      "pubDate": "2026-12-10T05:28:00+00:00",
+      "category": "애플페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "'기부'부터 '매장 운영·출입'까지...네이버페이, 일상 곳곳에 스며든다",
+      "link": "https://www.techm.kr/news/articleView.html?idxno=158233",
+      "originallink": "https://www.techm.kr/news/articleView.html?idxno=158233",
+      "description": "네이버페이가 지방자치단체와 상업시설, 대학 등 다양한 분야로 협력 영역을 넓히며 일상 속 서비스 접점을 확대하고 있다. 이 과정에서 디지털 자산 지갑 'Npay 월렛'과 오프라인 통합 단말기 'Npay 커넥트', 얼굴인증...",
+      "pubDate": "2026-12-10T05:24:00+00:00",
+      "category": "네이버페이",
+      "source": "techm"
+    },
+    {
+      "title": "토스, 서민금융진흥원과 협력 확대…금융·고용·복지 접근성 높인다",
+      "link": "https://www.ziksir.com/news/articleView.html?idxno=156521",
+      "originallink": "https://www.ziksir.com/news/articleView.html?idxno=156521",
+      "description": "서금원 대회의실에서 열린 협약식에는 정제용 서금원 부원장과 정건효 토스 금융사업부문 부사장을 비롯해 네이버페이, 카카오뱅크, 카카오페이, 핀다 등 민간 플랫폼 5개사 관계자들이 참석했다. 토스는 이번 협약에...",
+      "pubDate": "2026-12-10T05:22:00+00:00",
+      "category": "토스페이",
+      "source": "직썰"
+    },
+    {
+      "title": "네이버페이, 전남광주통합특별시와 고향사랑기부제 디지털화 추진",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123995",
+      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123995",
+      "description": "네이버페이가 전남광주통합특별시와 고향사랑기부제 활성화와 디지털화를 위한 협력에 나섭니다. 네이버페이는 어제 전남광주통합특별시와 업무협약을 체결하고, 고향사랑기부 민간 플랫폼 '고향드림' 운영사...",
+      "pubDate": "2026-12-10T05:14:00+00:00",
+      "category": "네이버페이",
+      "source": "불교방송"
+    },
+    {
+      "title": "네이버페이, 전남광주통합특별시와 맞손…고향사랑기부에 NFT 증서·포인...",
+      "link": "https://n.news.naver.com/mnews/article/030/0003495550?sid=101",
+      "originallink": "https://www.etnews.com/20261210000337",
+      "description": "네이버페이가 전남광주통합특별시와 고향사랑기부제 활성화와 디지털화를 위한 업무협약을 체결했다. 양사는 전남광주 지역 기부자에게 디지털 기부증서와 네이버페이 포인트 혜택을 제공하고, 지역 관광과 상권으로...",
+      "pubDate": "2026-12-10T05:10:00+00:00",
+      "category": "네이버페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "12월 10일 카카오페이 퀴즈타임 정답…라떼·등심 빈칸은?",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=419747",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=419747",
+      "description": "스타벅스 음료는 ‘블랙’, 고향사랑기부 답례품은 ‘한우’ 10일 카카오페이 퀴즈타임에 스타벅스 음료 이름과 고향사랑기부 답례품을 묻는 빈칸 문제 2건이 나왔다. 라떼 문항의 정답은 ‘블랙’, 등심 문항의 정답은...",
+      "pubDate": "2026-12-10T05:08:00+00:00",
+      "category": "카카오페이",
+      "source": "vegannews"
+    },
+    {
+      "title": "서민금융부터 고용·복지까지···토스, 공공 지원 연결고리 된다",
+      "link": "https://n.news.naver.com/mnews/article/014/0005617315?sid=101",
+      "originallink": "https://www.fnnews.com/news/202612101050541086",
+      "description": "체결식에는 정제용 서금원 부원장과 정건효 토스 금융사업부문 부사장을 비롯해 네이버페이, 카카오뱅크, 카카오페이, 핀다 등의 관계자들이 참석했다. 이번 협약은 민간 플랫폼을 공공 지원제도의 전달 창구로 활용하는...",
+      "pubDate": "2026-12-10T05:02:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "title": "[보험·카드24시] 토스, 서민·취약계층 비금융서비스 확대 外",
+      "link": "https://news.dealsitetv.com/articles/179891",
+      "originallink": "https://news.dealsitetv.com/articles/179891",
+      "description": "◆카카오페이 상생 캠페인, '우리말빛' 특별기림상 카카오페이의 소상공인 상생 캠페인 '오래오래 함께가게'가 '2026 올해의 우리말빛' 특별기림상을 받았다고 10일 밝혔다. '올해의 우리말빛' 행사는 쉽고 바른...",
+      "pubDate": "2026-12-10T05:02:00+00:00",
+      "category": "토스페이",
+      "source": "DealSite경제TV"
+    },
+    {
+      "title": "네이버페이, 고향사랑기부제에 NFT 접목…전남광주 지역경제 활성화 지...",
+      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141932",
+      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=141932",
+      "description": "| 이코노미사이언스 박성현 기자 | 네이버페이가 블록체인 기반 디지털 자산 지갑과 결제 인프라를 활용해 고향사랑기부제 활성화에 나선다. 기부자에게 대체불가능토큰(NFT) 형태의 디지털 기부증서와 포인트 혜택을...",
+      "pubDate": "2026-12-10T05:00:00+00:00",
+      "category": "네이버페이",
+      "source": "이코노미사이언스"
+    },
+    {
+      "title": "네이버페이, 고향사랑기부제 디지털화 나선다···NFT·포인트로 참여...",
+      "link": "https://www.smartbizn.com/news/articleView.html?idxno=162111",
+      "originallink": "https://www.smartbizn.com/news/articleView.html?idxno=162111",
+      "description": "| 스마트비즈 = 양대규 기자 | 네이버페이(Npay)가 간편결제 인프라와 디지털 자산 기술을 앞세워 고향사랑기부제 활성화에 나선다. NFT(대체불가능토큰) 기반 디지털 기부증서와 포인트 리워드를 도입하고 지역 관광 및...",
+      "pubDate": "2026-12-10T04:46:00+00:00",
+      "category": "네이버페이",
+      "source": "스마트비즈"
+    },
+    {
+      "title": "Npay, 전남광주통합특별시와 고향사랑기부 디지털화 협력",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=154772",
+      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=154772",
+      "description": "사진=네이버페이  네이버페이(이하 Npay)가 전남광주통합특별시와 고향사랑기부제 활성화와 디지털화를 위한 업무협약을 체결했다고 밝혔다. 협약식은 지난 9일 전남광주통합특별시 무안청사에서 열렸다. 10일 Npay에...",
+      "pubDate": "2026-12-10T04:20:00+00:00",
+      "category": "네이버페이",
+      "source": "비즈월드뉴스"
+    },
+    {
+      "title": "카카오페이 퀴즈타임 정답 2개 (12월 10일)",
+      "link": "https://www.wikitree.co.kr/articles/1181931",
+      "originallink": "https://www.wikitree.co.kr/articles/1181931",
+      "description": "카카오페이가 스타벅스 음료 할인과 연말정산 혜택에 관한 새로운 퀴즈를 공개했다. 이날은 총 2개의 문제가 출제돼 앱테크 이용자들의 관심을 끌고 있다.카카오페이 퀴즈타임은 생활 상식과 금융 정보, 각종 할인 행사...",
+      "pubDate": "2026-12-10T04:20:00+00:00",
+      "category": "카카오페이",
+      "source": "위키트리"
+    },
+    {
+      "title": "네이버페이, NFT 기부증서 도입···전남광주와 협약",
+      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94241",
+      "originallink": "https://www.thereport.co.kr/news/articleView.html?idxno=94241",
+      "description": "네이버페이(Npay)는 전남광주통합특별시와 고향사랑기부제 활성화 및 디지털화를 위한 업무협약을 했다고 10일 밝혔다. 이번 협약에는 고향사랑기부 민간 플랫폼 '고향드림' 운영사 액티부키도 참여했다. 양측은...",
+      "pubDate": "2026-12-10T03:40:00+00:00",
+      "category": "네이버페이",
+      "source": "더리포트"
+    },
+    {
+      "title": "토스, 서금원과 협력 확대…금융·복지 지원 접근성 높인다",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=154775",
+      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=154775",
+      "description": "이민수 카카오페이 크레딧사업부문장, 서관수 핀다 부사장, 정건효 비바리퍼블리카(토스) 금융 사업부문 부사장, 정제용 서민금융진흥원 부원장, 조재박 네이버페이 부사장, 김성수 카카오뱅크 여신사업본부장, 심재철...",
+      "pubDate": "2026-12-10T03:26:00+00:00",
+      "category": "토스페이",
+      "source": "비즈월드뉴스"
+    },
+    {
+      "title": "대출부터 고용·복지까지…토스, 서금원과 지원 사각지대 해소",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306090",
+      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=306090",
+      "description": "토스를 비롯해 네이버페이, 카카오뱅크, 카카오페이, 핀다 등 5개사가 참여했다. 토스는 기존 대출이 거절된 이용자를 중심으로 제공해 온 정책서민금융 및 고용·복지 등 복합지원 서비스의 안내·연계 대상을 확대한다....",
+      "pubDate": "2026-12-10T02:52:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜포스트"
+    },
+    {
+      "title": "카카오페이, 소상공인 364개 브랜드 지원",
+      "link": "https://sateconomy.co.kr/news/view/1065575288269594",
+      "originallink": "https://sateconomy.co.kr/news/view/1065575288269594",
+      "description": "'오래오래 함께가게' 누적 방문객 52만명…올해 100개 브랜드 추가 지원 우리말빛 특별기림상 수상…일회성 판촉 넘어 소상공인 자생력 강화 추진 ▲ 카카오페이의 소상공인 상생 캠페인 '오래오래 함께가게'가 '2026...",
+      "pubDate": "2026-12-10T02:46:00+00:00",
+      "category": "카카오페이",
+      "source": "위성경제신문"
+    },
+    {
+      "title": "[네이버] 내년말 서울 전역 오늘·새벽배송…네이버페이, 고향사랑기부...",
+      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2410530",
+      "originallink": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2410530",
+      "description": "네이버페이는 고향사랑기부제 디지털화를 추진하며 네이버클라우드는 사이버작전사령부와 군의 실전 경험을 반영한 사이버보안 특화 AI 모델 개발에 나선다. 네이버, '간편물류' 구축…오늘·새벽배송 소요시간 30~40...",
+      "pubDate": "2026-12-10T02:32:00+00:00",
+      "category": "네이버페이",
+      "source": "웹이코노미"
+    },
+    {
+      "title": "[로펌은 지금]엘케이파트너스, 페이코 개인정보 유출 손해배상 공동소송...",
+      "link": "https://n.news.naver.com/mnews/article/277/0005854653?sid=102",
+      "originallink": "https://view.asiae.co.kr/article/2026121011294206419",
+      "description": "해킹 공격으로 간편결제 서비스 '페이코'를 이용하는 개인·가맹점 회원 606만명의 개인정보가 유출된 사고와 관련해 공동소송이 추진된다. 10일 법무법인 엘케이파트너스는 엔에이치엔페이코 주식회사(NHN 페이코·이하...",
+      "pubDate": "2026-12-10T02:29:00+00:00",
+      "category": "페이코",
+      "source": "아시아경제"
+    },
+    {
+      "title": "네이버페이, 고향사랑기부 '디지털 기부증서' 발급… 전남광주와 MOU",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=330824",
+      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=330824",
+      "description": "네이버페이(Npay)가 전남광주통합특별시 고향사랑기부제에 대체 불가 토큰(NFT) 기술을 도입하는 방안을 추진한다. 기부자를 대상으로 NFT 형태의 디지털 기부증서를 발급하고 네이버페이 포인트 혜택을 제공한다는...",
+      "pubDate": "2026-12-10T02:28:00+00:00",
+      "category": "네이버페이",
+      "source": "더퍼블릭"
+    },
+    {
+      "title": "카카오페이 '오래오래 함께가게', 우리말빛 특별기림상 수상",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329482",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329482",
+      "description": "사진=카카오페이  카카오페이의 소상공인 상생 캠페인 '오래오래 함께가게'가 친근한 우리말로 상생의 의미를 전달한 점을 인정받아 수상의 영예를 안았다. 카카오페이는 '오래오래 함께가게'가 '2026 올해의 우리말빛...",
+      "pubDate": "2026-12-10T02:24:00+00:00",
+      "category": "카카오페이",
+      "source": "포인트데일리"
+    },
+    {
+      "title": "“네이버페이·토스·카뱅 등 복합지원 서비스 대상 확대”…서금원, 민...",
+      "link": "https://n.news.naver.com/mnews/article/016/0002735174?sid=101",
+      "originallink": "https://biz.heraldcorp.com/article/10965313?ref=naver",
+      "description": "네이버페이와 토스 등 민간 금융 플랫폼을 통해 고용·복지 지원제도를 안내받고 신용·부채관리 상담까지 받을 수 있도록 서비스 연계가 강화된다. 금융소비자가 일상적으로 이용하는 플랫폼을 활용해 서민금융 지원...",
+      "pubDate": "2026-12-10T02:17:00+00:00",
+      "category": "네이버페이",
+      "source": "헤럴드경제"
+    },
+    {
+      "title": "토스, 서금원과 정책금융·복지서비스 연계 협력",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329476",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329476",
+      "description": "이민수(왼쪽부터)  카카오페이 크레딧사업부문장, 서관수 핀다 부사장, 정건효 비바리퍼블리카(토스) 금융 사업부문 부사장, 정제용 서민금융진흥원 부원장, 조재박 네이버페이 부사장, 김성수 카카오뱅크 여신사업본부장...",
+      "pubDate": "2026-12-10T02:10:00+00:00",
+      "category": "토스페이",
+      "source": "포인트데일리"
+    },
+    {
+      "title": "NHN페이코 570만 명 개인정보 유출 사건…손해배상 공동소송 진행",
+      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210128",
+      "originallink": "https://www.dailysecu.com/news/articleView.html?idxno=210128",
+      "description": "간편결제 서비스 페이코(PAYCO)의 대규모 개인정보 유출 사고가 민사 손해배상 소송으로 번질 전망이다. 개인회원 약 570만 명의 개인정보가 유출된 가운데 피해 회원들을 대상으로 한 공동소송 참여자 모집이 시작됐다....",
+      "pubDate": "2026-12-10T01:56:00+00:00",
+      "category": "페이코",
+      "source": "데일리시큐"
+    },
+    {
+      "title": "컨슈머인사이트 \"은행앱 고객, 계열사 카드앱보다 토스·네페 더 써\"",
+      "link": "http://www.breaknews.com/1258491",
+      "originallink": "http://www.breaknews.com/1258491",
+      "description": "NH·하나·우리 등 3개 금융그룹의 은행앱 고객은 같은 그룹의 카드·페이앱보다 토스와 네이버페이, 카카오페이를 더 많이 쓰는 것으로 나타났다. 금융 리서치...",
+      "pubDate": "2026-12-10T01:48:00+00:00",
+      "category": "토스페이",
+      "source": "브레이크뉴스"
+    },
+    {
+      "title": "카카오페이 '오래오래 함께가게', 우리말빛 특별기림상 수상",
+      "link": "http://www.popcornnews.net/news/articleView.html?idxno=143579",
+      "originallink": "http://www.popcornnews.net/news/articleView.html?idxno=143579",
+      "description": "카카오페이가 소상공인의 판로를 지원하며 붙인 캠페인 이름 '오래오래 함께가게'다. 10일 카카오페이에 따르면 '오래오래 함께가게'는 '2026 올해의 우리말빛'에서 정책·사업·행사 부문 특별기림상을 받았다....",
+      "pubDate": "2026-12-10T01:44:00+00:00",
+      "category": "카카오페이",
+      "source": "팝콘뉴스"
+    },
+    {
+      "title": "토스, 서금원과 금융취약계층 지원 확대…휴면예금 33억원 환급",
+      "link": "https://www.thepowernews.co.kr/view.php?ud=202612101037408130de3f0aa1be_7",
+      "originallink": "https://www.thepowernews.co.kr/view.php?ud=202612101037408130de3f0aa1be_7",
+      "description": "협약에는 토스를 비롯해 네이버페이, 카카오뱅크, 카카오페이, 핀다 등 민간 금융 플랫폼 5개사가 참여했다. 이번 협약에 따라 토스는 정책서민금융과 고용·복지 지원제도의 안내 대상을 확대하고, 금융교육 및 신용...",
+      "pubDate": "2026-12-10T01:38:00+00:00",
+      "category": "토스페이",
+      "source": "더파워"
+    },
+    {
+      "title": "카카오페이 '오래오래 함께가게', 올해의 우리말빛 특별기림상 수상",
+      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212859",
+      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=212859",
+      "description": "라이센스뉴스 = 김상미 기자 | 카카오페이(대표 신원근)의 소상공인 상생 캠페인 '오래오래 함께가게'가 '2026 올해의 우리말빛' 특별기림상을 수상했다. 소상공인의 지속 성장을 지원한다는 취지를 쉽고 친근한 우리말로...",
+      "pubDate": "2026-12-10T01:28:00+00:00",
+      "category": "카카오페이",
+      "source": "라이센스뉴스"
+    },
+    {
+      "title": "카카오페이, 소상공인 캠페인 이름으로 우리말빛 특별기림상",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=570166",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=570166",
+      "description": "|중앙이코노미뉴스 정재혁 기자|카카오페이는 소상공인 상생 캠페인 '오래오래 함께가게'가 '2026 올해의 우리말빛' 특별기림상을 수상했다고 10일 밝혔다. [사진=카카오페이] 카카오페이는 소상공인 상생 캠페인...",
+      "pubDate": "2026-12-10T01:26:00+00:00",
+      "category": "카카오페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "토스, 서금원과 취약계층 지원 협약…휴면예금 33억원 반환",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=570164",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=570164",
+      "description": "왼쪽부터 이민수 카카오페이 크레딧사업부문장, 서관수 핀다 부사장, 정건효 비바리퍼블리카(토스) 금융 사업부문 부사장, 정제용 서민금융진흥원 부원장, 조재박 네이버페이 부사장, 김성수 카카오뱅크 여신사업본부장...",
+      "pubDate": "2026-12-10T01:24:00+00:00",
+      "category": "토스페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "카카오페이 '오래오래 함께가게', 올해의 우리말빛 특별기림상 수상",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892494",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892494",
+      "description": "카카오페이의 소상공인 상생 캠페인 '오래오래 함께가게'가 '2026 올해의 우리말빛' 특별기림상을 수상했다. 카카오페이 제공. | 서울=한스경제 유은주 기자 | 카카오페이의 소상공인 상생 캠페인 '오래오래 함께가게'가...",
+      "pubDate": "2026-12-10T01:06:00+00:00",
+      "category": "카카오페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "[금융레이더] 카카오뱅크/전북은행/BNK부산은행/네이버페이/신용보증기...",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612100900176560725",
+      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612100900176560725",
+      "description": "◆카카오뱅크,주택담보대출 중도상환해약금 면제 연장 카카오뱅크가 주택담보대출 중도상환해약금 면제... ◆네이버페이(Npay), 고향사랑기부제 디지털화를 위한 업무협약 체결 네이버페이가 전남광주통합특별시와...",
+      "pubDate": "2026-12-10T01:02:00+00:00",
+      "category": "네이버페이",
+      "source": "대한경제"
+    },
+    {
+      "title": "토스, 서민금융진흥원과 협력 확대… 금융·복지 지원 접근성 높인다",
+      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/10/2026121080028.html",
+      "originallink": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/10/2026121080028.html",
+      "description": "지난 9일 서금원 대회의실에서 열린 협약식에는 서민금융진흥원 정제용 부원장과 토스 정건효 금융사업부문 부사장을 비롯해 네이버페이, 카카오뱅크, 카카오페이, 핀다 등 민간 플랫폼 5개사 관계자들이 참석했다. 이번...",
+      "pubDate": "2026-12-10T01:02:00+00:00",
+      "category": "토스페이",
+      "source": "dizzo"
+    },
+    {
+      "title": "카카오페이 소상공인 상생 캠페인, '올해의 우리말빛' 특별기림상",
+      "link": "https://n.news.naver.com/mnews/article/018/0006423231?sid=105",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=02236966645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "description": "카카오페이의 소상공인 상생 캠페인이 가치를 인정 받았다. 카카오페이는 ‘오래오래 함께가게’가 ‘2026 올해의 우리말빛’ ‘특별기림상’을 수상했다고 10일 밝혔다. ‘오래오래 함께가게’는 카카오페이와...",
+      "pubDate": "2026-12-10T00:46:00+00:00",
+      "category": "카카오페이",
+      "source": "이데일리"
+    },
+    {
+      "title": "카카오페이 ‘오래오래 함께가게’, 상생 가치 담은 우리말로 특별기림...",
+      "link": "https://www.socialvalue.kr/news/view/1065573826534712",
+      "originallink": "https://www.socialvalue.kr/news/view/1065573826534712",
+      "description": "카카오페이가 소상공인의 지속적인 성장을 지원하는 상생 캠페인 명칭으로 우리말의 가치를 알린 공로를 인정받았다. 카카오페이는 ‘오래오래 함께가게’가 ‘2026 올해의 우리말빛’ 정책·사업·행사 부문에서...",
+      "pubDate": "2026-12-10T00:46:00+00:00",
+      "category": "카카오페이",
+      "source": "socialvalue"
+    },
+    {
+      "title": "토스, '900만 페이스페이·50만 매장' 묶어 결제 영토 넓힌다",
+      "link": "http://www.press9.kr/news/articleView.html?idxno=88087",
+      "originallink": "http://www.press9.kr/news/articleView.html?idxno=88087",
+      "description": "비바리퍼블리카는 이미 토스페이먼츠를 연결 실적에 반영하고 있다. 합병의 효과는 온라인 결제 사업을 본사에 편입한 뒤 토스 앱과 매장 결제 사업을 얼마나 긴밀하게 운영하느냐에서 나타날 것으로 보인다. 페이스페...",
+      "pubDate": "2026-12-10T00:18:00+00:00",
+      "category": "토스페이",
+      "source": "PRESS9"
+    },
+    {
+      "title": "네이버페이, 고향사랑기부제 디지털화 추진",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371678",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=371678",
+      "description": "네이버페이가 전남광주통합특별시와 손잡고 고향사랑기부제 디지털화에 나선다. 네이버페이는... 기여할 수 있도록 전남광주통합특별시와 다양한 협력 방안을 적극 모색해 나가겠다\"고 말했다. 파이낸셜투데이",
+      "pubDate": "2026-12-09T23:44:00+00:00",
+      "category": "네이버페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "김기홍號 JB금융, 글로벌·핀테크 동맹 확대…리플·앤트·핀다까지 [지...",
+      "link": "https://www.fntimes.com/html/view.php?ud=2026120913350170215e6e69892f_18",
+      "originallink": "https://www.fntimes.com/html/view.php?ud=2026120913350170215e6e69892f_18",
+      "description": "계좌·체크카드·대출 간편신청, 통신·생활정보 등을 제공하고 있다. 유학·취업을 위해 입국한 고객이 정착하는 과정에서 금융거래를 시작하고, 이후 송금과 일상 결제까지 이용하도록 접점을 넓히는 방향으로...",
+      "pubDate": "2026-12-09T22:02:00+00:00",
+      "category": "간편결제",
+      "source": "한국금융신문"
+    },
+    {
+      "title": "[Who Is ?] 신원근 카카오페이 대표이사",
+      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=452597",
+      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=452597",
+      "description": "왼쪽부터 윤호중 행정안전부 장관, 박상진 네이버페이 대표, 신원근 대표, 채병득 금융결제원장.... 카카오페이는 2026년 9월 보유하고 있는 미국 증권사 시버트파이낸셜과 국내 대체거래소 넥스트레이드의 주식...",
+      "pubDate": "2026-12-09T22:00:00+00:00",
+      "category": "카카오페이",
+      "source": "비즈니스포스트"
+    },
+    {
+      "title": "NHN페이코 570만 회원 해킹 후폭풍…탈퇴회원 포함·비암호화 CI 유출 '파...",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305955",
+      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=305955",
+      "description": "간편결제 서비스 '페이코'를 운영하는 NHN페이코의 대규모 해킹 사고 대상에 이미 서비스를 탈퇴한 이용자의 개인정보까지 포함된 것으로 드러났다. 특히 유출된 항목 가운데 생년월일, 성별, 국적, 연계정보(CI) 등이...",
+      "pubDate": "2026-12-09T10:08:00+00:00",
+      "category": "페이코",
+      "source": "파이낸셜포스트"
+    },
+    {
+      "title": "‘간편결제 앱’서 개인정보 유출 “또 털렸나” 커지는 소비자 불안",
+      "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1557115",
+      "originallink": "https://www.knnews.co.kr/news/articleView.php?idxno=1557115",
+      "description": "간편결제 서비스 페이코에서 대규모 개인정보 유출 사고가 일어났다. OTT와 은행, 우체국에 이어 결제 플랫폼까지 뚫리면서 소비자 불안이 커지고 있다. NHN페이코는 해킹으로 개인회원 약 570만 명과 가맹점회원 약...",
+      "pubDate": "2026-12-09T10:04:00+00:00",
+      "category": "간편결제",
+      "source": "경남신문"
+    },
+    {
+      "title": "전남광주시 \"NHN페이코 정보 유출, 시 관리 책임 무관\"",
+      "link": "https://n.news.naver.com/mnews/article/003/0014373787?sid=102",
+      "originallink": "https://www.newsis.com/view/NISX20261209_0003902629",
+      "description": "전남광주통합특별시가 국가 인공지능(AI) 데이터센터 내 NHN클라우드 보안 침해사고에 이어 간편결제서비스 '페이코'의 대규모 정보 유출이 발생한 데 대해 책임을 부인했다. 광주특별시는 9일 입장 자료를 통해...",
+      "pubDate": "2026-12-09T09:30:00+00:00",
+      "category": "페이코",
+      "source": "뉴시스"
+    },
+    {
+      "title": "전남광주시, 페이코 정보 유출에 \"시 관리 영역 아니다\"",
+      "link": "https://n.news.naver.com/mnews/article/001/0016489957?sid=101",
+      "originallink": "https://www.yna.co.kr/view/AKR20261209169700054?input=1195m",
+      "description": "국가 AI데이터센터 해킹 파장 확산에 잇따라 해명 광주 국가 인공지능(AI) 데이터센터에서 시작된 해킹 사고가 간편결제 서비스 페이코의 대규모 개인정보 유출로 이어지자 전남광주통합특별시가 관리 책임 논란에 대해...",
+      "pubDate": "2026-12-09T09:07:00+00:00",
+      "category": "페이코",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "NHN페이코 탈퇴회원 개인정보도 유출…문자로 통지",
+      "link": "https://www.slist.kr/news/articleView.html?idxno=788487",
+      "originallink": "https://www.slist.kr/news/articleView.html?idxno=788487",
+      "description": "간편결제 서비스 페이코를 운영하는 NHN페이코 해킹으로 이미 페이코를 탈퇴한 일부 이용자가 서비스 이용 당시 등록한 개인정보도 유출됐다. 9일 NHN페이코에 따르면 전날 회사가 발표한 개인정보 유출 대상 개인회원...",
+      "pubDate": "2026-12-09T08:42:00+00:00",
+      "category": "페이코",
+      "source": "싱글리스트"
+    },
+    {
       "title": "경찰, 페이코 개인정보 유출 수사 착수…570만 명 피해",
       "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546522",
       "originallink": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546522",
@@ -1258,7 +1996,7 @@
       "description": "간편결제 서비스 페이코(PAYCO)를 운영하는 NHN페이코에서 약 606만명 규모의 개인정보가 유출되는 보안 사고가 발생했다. 일부 회원의 주민등록번호와 신분증 사본까지 유출된 가운데 NHN페이코는 추가 피해 방지와 고객...",
       "pubDate": "2026-12-08T06:48:00+00:00",
       "category": "페이코",
-      "source": "프라임경제"
+      "source": "newsprime"
     },
     {
       "title": "NHN페이코, 클라우드 해킹 여파…개인회원 570만명 정보 유출",
@@ -1429,7 +2167,7 @@
       "description": "간편결제 서비스 페이코에서 해킹 사고가 발생해 개인회원과 가맹점회원 등 약 606만명의 개인정보가 유출됐다. 유출 정보에는 이름과 연락처, 계좌번호는 물론...",
       "pubDate": "2026-12-08T06:28:00+00:00",
       "category": "페이코",
-      "source": "breaknews"
+      "source": "브레이크뉴스"
     },
     {
       "title": "NHN페이코 해킹에 606만 회원 정보 유출··· 주민번호·계좌번호까지",
@@ -1654,7 +2392,7 @@
       "description": "공격 시작 일주일 뒤에야 인지…NHN페이코 \"결제 비밀번호·카드 정보·해독 키는 노출 안 돼\" 간편결제 서비스 '페이코' 운영사 NHN페이코가 해킹 공격을 받아 개인회원과 가맹점회원 약 606만명의 개인정보가 빠져나갔다....",
       "pubDate": "2026-12-08T06:06:00+00:00",
       "category": "페이코",
-      "source": "dealsite"
+      "source": "딜사이트"
     },
     {
       "title": "NHN페이코, 회원 600여만명 개인정보 유출…주민번호·신분증 사본까지",
@@ -4120,7 +4858,7 @@
       "description": "결제 늘수록 수수료 부담도 커져…체크카드 중심 인뱅, 주거래 고객 확보 관건 애플페이를 바라보는 인터넷전문은행 3사의 셈법이 엇갈리고 있다. 카카오뱅크가 은행권 최초로 서비스를 출시한 데 이어 토스뱅크도 연내...",
       "pubDate": "2026-12-01T23:22:00+00:00",
       "category": "애플페이",
-      "source": "dealsite"
+      "source": "딜사이트"
     },
     {
       "title": "[코인거래소 지배구조 빅뱅] 업비트 품으려는 네이버파이낸셜…15조 빅...",
@@ -4129,7 +4867,7 @@
       "description": "③ 두나무 100% 편입 추진에도 지배력 약화 가능성…원화코인 사업 주도권도 변수 두나무를 완전자회사로 품기 위해 15조원 규모의 신주 발행을 추진하는 네이버파이낸셜의 기업결합 셈법이 복잡해졌다. 정부가...",
       "pubDate": "2026-12-01T22:04:00+00:00",
       "category": "네이버페이",
-      "source": "dealsite"
+      "source": "딜사이트"
     },
     {
       "title": "아이폰 결제 선택권 넓어지나…금융권 애플페이 도입 ‘고심’",
@@ -5785,7 +6523,7 @@
       "description": "네이버페이(Npay)가 케이뱅크·웰컴저축은행과 함께 대안신용평가모형 'Npay 스코어'를 기반으로 직접 대출심사를 하는 신용대출 상품을 출시한다고 27일 밝혔다. Npay는...",
       "pubDate": "2026-11-27T02:28:00+00:00",
       "category": "네이버페이",
-      "source": "breaknews"
+      "source": "브레이크뉴스"
     },
     {
       "title": "케이뱅크, 네이버페이와 손잡고 '사장님 신용대출' 출시",
@@ -7153,7 +7891,7 @@
       "description": "빗썸이 NHN페이코와 손잡고 페이코 포인트 결제 실적에 따라 비트코인(BTC) 리워드를 제공하는 ‘PAYCO X 빗썸... 헥토파이낸셜은 간편현금결제, 가상계좌, PG, 펌뱅킹 등 결제 인프라 전반을 갖춘 전자금융 기업으로...",
       "pubDate": "2026-11-25T04:42:00+00:00",
       "category": "페이코",
-      "source": "dealsite"
+      "source": "딜사이트"
     },
     {
       "title": "네이버페이 손바닥, 카카오페이 코인, 뱅크샐러드·토스 AI…양재 달군 ...",
@@ -8143,7 +8881,7 @@
       "description": "그럼에도 카카오뱅크가 애플페이 도입에 나선 것은 지급결제가 은행의 다른 금융서비스로 고객을 끌어들이는 주요 접점이기 때문이다. 체크카드 이용을 활성화해 고객 자금을 자사 계좌에 머물게 하고 앱 이용 빈도를...",
       "pubDate": "2026-11-24T05:45:00+00:00",
       "category": "애플페이",
-      "source": "mydaily"
+      "source": "마이데일리"
     },
     {
       "title": "\"얼굴 인증만으로 도서관 출입\"…네이버페이 '페이스사인', 단국대 캠퍼...",
@@ -8260,7 +8998,7 @@
       "description": "시는 추첨을 통해 총 500명에게 네이버페이 쿠폰을 제공할 예정이다. 경품은 5만 원권 10명, 3만 원권 30명, 1만 원권 460명에게 각각 돌아간다. 당첨자에게는 12월 24일 이후...",
       "pubDate": "2026-11-24T04:24:00+00:00",
       "category": "네이버페이",
-      "source": "breaknews"
+      "source": "브레이크뉴스"
     },
     {
       "title": "학생증 없이 얼굴로 도서관 출입…단국대, 대학 최초 Npay 연동",
@@ -8926,7 +9664,7 @@
       "description": "카카오페이가 4400만명에 달하는 누적 가입자를 기반으로 금융 서비스 개인화에 속도를 낸다. 결제·송금 내역과 마이데이터를 결합해 맞춤형 금융 서비스를 강화하고, 인공지능(AI)과 대안신용평가를 활용한 사업...",
       "pubDate": "2026-11-23T02:46:00+00:00",
       "category": "카카오페이",
-      "source": "mydaily"
+      "source": "마이데일리"
     },
     {
       "title": "위조 신분증 걸러낸다…카카오페이·네이버페이·토스, 주민등록증 진위...",
@@ -9943,7 +10681,7 @@
       "description": "최근 카카오뱅크가 애플페이를 도입하면서 일부 카드사와 인터넷은행들도 도입을 검토하고 있다. 애플페이 수수료 부담에 국내 결제망이 위축될 수 있는 만큼 이를 막기 위한 국가 차원의 근본적인 대책 마련이...",
       "pubDate": "2026-11-20T03:10:00+00:00",
       "category": "애플페이",
-      "source": "프라임경제"
+      "source": "newsprime"
     },
     {
       "title": "대한안경사협회, 네이버페이와 디지털 결제 업무협약 체결",
@@ -11185,7 +11923,7 @@
       "description": "카드업계 부담 최대 1조1000억원 추정…혜택 축소·수수료 인상 압박 가능성 카카오뱅크가 애플페이를 도입하면서 카드업계에서는 애플페이 확산에 따른 수수료 부담을 우려하는 목소리가 나온다. 애플페이 도입에 따른...",
       "pubDate": "2026-11-18T08:02:00+00:00",
       "category": "애플페이",
-      "source": "dealsite"
+      "source": "딜사이트"
     },
     {
       "title": "카뱅 '애플페이' 도입에 셈법 복잡…토뱅 \"연내 도입\"·카드사 \"수수료...",
@@ -11257,7 +11995,7 @@
       "description": "카카오뱅크가 애플페이를 도입하면서 국내 간편결제 시장에 파장이 일고 있다. 간편결제 시장 확대에 대한 기대감이 커지는 가운데 금융사가 부담하는 수수료와 추가 비용이 결국 소비자 혜택 축소로 이어질 수 있다는...",
       "pubDate": "2026-11-18T07:36:00+00:00",
       "category": "애플페이",
-      "source": "프라임경제"
+      "source": "newsprime"
     },
     {
       "title": "대구 동구, 환경개선부담금 체납액 카톡 '고지·간편결제'",
@@ -12382,7 +13120,7 @@
       "description": "국내에서는 네이버페이·카카오페이 등 간편결제사뿐 아니라 삼성전자와BC카드,은행들이 해외QR결제 시장을 넓히고 있다. APEC에서의 논의 진전으로 역내 결제망이 연결되면 새 시장에 진출할 때 드는 비용을 줄일...",
       "pubDate": "2026-11-17T03:32:00+00:00",
       "category": "삼성페이",
-      "source": "dealsite"
+      "source": "딜사이트"
     },
     {
       "title": "네이버페이, 베이커리 축제서 안면인식 입장·결제 지원",
@@ -15020,790 +15758,7 @@
       "pubDate": "2026-11-10T12:52:00+00:00",
       "category": "네이버페이",
       "source": "게임톡"
-    },
-    {
-      "title": "두나무·네이버파이낸셜, 합치는 시점만큼 중요한 '묶어 쓰는 조건'",
-      "link": "https://www.insight.co.kr/news/581462",
-      "originallink": "https://www.insight.co.kr/news/581462",
-      "description": "공정거래위원회 사무처가 네이버파이낸셜과 두나무의 기업결합에 경쟁사업자 동등 대우와 영업 방식 제한을 담은 시정조치 의견을 냈다. 두 회사가 제출한 시정방안 초안으로는 경쟁제한 우려를 해소하기 어렵다고 보고...",
-      "pubDate": "2026-11-10T09:36:00+00:00",
-      "category": "네이버페이",
-      "source": "인사이트"
-    },
-    {
-      "title": "토스의 그늘, 직원 3명 중 1명 비정규직…대부분 '초단기 계약'",
-      "link": "https://www.thepublic.kr/news/articleView.html?idxno=325964",
-      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=325964",
-      "description": "네이버와 카카오 등 국내 주요 IT 기업들과 비교해도 높은 수준이라고 한다. 특히 비정규직 가운데 약... 이는 토스가 최근 공격적으로 드라이브를 걸고 있는 '페이스페이' 등 신사업 확장의 상당 부분이 사회 초년생...",
-      "pubDate": "2026-11-10T09:14:00+00:00",
-      "category": "토스페이",
-      "source": "더퍼블릭"
-    },
-    {
-      "title": "카카오페이, AI·DB로 보험대리업 승부수",
-      "link": "https://n.news.naver.com/mnews/article/014/0005602211?sid=101",
-      "originallink": "https://www.fnnews.com/news/202611101811363810",
-      "description": "카카오페이가 인공지능(AI)과 고객 데이터베이스(DB)를 앞세워 침체된 보험대리점(GA) 사업의 활성화를 추진한다. 금융소비자보호법과 비대면 판매의 한계에 부딪혀 수년 간 적자를 이어왔으나 강점인 디지털 기술을...",
-      "pubDate": "2026-11-10T09:13:00+00:00",
-      "category": "카카오페이",
-      "source": "파이낸셜뉴스"
-    },
-    {
-      "title": "공정위 '두나무·네이버파이낸셜 기업결합' 심의 시작, 올해 안 결론 목...",
-      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=451657",
-      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=451657",
-      "description": "공정거래위원회(공정위)가 네이버파이낸셜과 두나무의 기업결합 심의 절차에 착수했다. 공정위는 10일 네이버파이낸셜과 두나무 기업결합 심의 절차를 개시했다고 밝혔다. 지난해 11월28일 네이버파이낸셜과 두나무가...",
-      "pubDate": "2026-11-10T09:12:00+00:00",
-      "category": "네이버페이",
-      "source": "비즈니스포스트"
-    },
-    {
-      "title": "네이버파이낸셜-두나무 기업결합 심의 절차 개시…공정위 \"조속한 시일...",
-      "link": "https://www.fntimes.com/html/view.php?ud=2026111016513447390f4390e77d_18",
-      "originallink": "https://www.fntimes.com/html/view.php?ud=2026111016513447390f4390e77d_18",
-      "description": "공정거래위원회가 네이버파이낸셜과 두나무의 기업결합에 대한 심의 절차에 착수했다. 공정위는 두 회사의 결합이 10개 시장에서 경쟁을 제한할 우려가 있다고 판단했다. 공정위는 네이버파이낸셜-두나무 기업결합건에...",
-      "pubDate": "2026-11-10T08:38:00+00:00",
-      "category": "네이버페이",
-      "source": "한국금융신문"
-    },
-    {
-      "title": "12개 결합 유형 중 10개 경쟁제한 우려…네이버파이낸셜·두나무 심의 착...",
-      "link": "https://www.tokenpost.kr/news/policy/435753",
-      "originallink": "https://www.tokenpost.kr/news/policy/435753",
-      "description": "공정거래위원회가 네이버파이낸셜과 두나무의 기업결합 심의에 착수했다. 심사관은 12개 결합 유형 가운데 10개에서 경쟁제한 우려가 있다고 판단했다. 공정위는 10일 브리핑에서 두 회사의 포괄적 주식교환에 관한...",
-      "pubDate": "2026-11-10T08:02:00+00:00",
-      "category": "네이버페이",
-      "source": "tokenpost"
-    },
-    {
-      "title": "공정위, '네이버파이낸셜-두나무 기업결합' 심의 착수…\"경쟁제한 요소...",
-      "link": "https://www.tfmedia.co.kr/news/article.html?no=208773",
-      "originallink": "https://www.tfmedia.co.kr/news/article.html?no=208773",
-      "description": "국내 원화 스테이블코인 발행 시장 등과의 혼합결합 및 수직결합에서 타사와의 경쟁 제한 우려  공정거래위원회가 네이버파이낸셜과 두나무간 기업결합에 대한 심의 절차에 착수했다. 공정위는 빠른 시일 내...",
-      "pubDate": "2026-11-10T07:46:00+00:00",
-      "category": "네이버페이",
-      "source": "더팩트"
-    },
-    {
-      "title": "트래블카드 다음은 애플페이·삼성월렛…은행권 해외결제 2차전",
-      "link": "https://n.news.naver.com/mnews/article/008/0005439190?sid=101",
-      "originallink": "https://www.mt.co.kr/finance/2026/11/11/2026111016083494535",
-      "description": "일반 고객의 카드 등록과 실제 매장 결제까지 이뤄지면서 업계에선 카카오뱅크의 애플페이 도입이 임박한 것으로 보고 있다. 토스뱅크도 연내 도입을 목표로 준비 중이다. 두 은행의 체크카드가 애플페이에 들어가면...",
-      "pubDate": "2026-11-10T07:41:00+00:00",
-      "category": "삼성페이",
-      "source": "머니투데이"
-    },
-    {
-      "title": "간편결제·코인 1위 결합에 '경쟁제한 우려'…공정위, 네이버·두나무 합...",
-      "link": "https://www.widedaily.com/news/articleView.html?idxno=303303",
-      "originallink": "https://www.widedaily.com/news/articleView.html?idxno=303303",
-      "description": "국내 간편결제 1위 네이버파이낸셜과 최대 디지털자산 거래소 업비트의 운영사 두나무의 기업결합을 두고 공정거래위원회가 본격적인 제재 심의에 착수했다. 공정위 심사관은 두 거대 플랫폼의 결합이 시장 경쟁을...",
-      "pubDate": "2026-11-10T07:20:00+00:00",
-      "category": "간편결제",
-      "source": "와이드경제"
-    },
-    {
-      "title": "수수료 부담에도 애플페이 도입···현대카드 독점 깬 것은 '고객 확보...",
-      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=424918",
-      "originallink": "https://www.sisajournal-e.com/news/articleView.html?idxno=424918",
-      "description": "10일 금융권에 따르면 카카오뱅크와 토스뱅크는 애플페이 도입을 위한 기술적 준비를 마치고 연내 서비스 출시를 추진하고 있다. 카카오뱅크는 이르면 이달 중 서비스를 시작할 것으로 예상되며 토스뱅크는 연내 상용화를...",
-      "pubDate": "2026-11-10T07:00:00+00:00",
-      "category": "애플페이",
-      "source": "시사저널e"
-    },
-    {
-      "title": "미성년 파고드는 인뱅, 애플페이 추진···카드사와 1020 잡기 겨룬다",
-      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=718660",
-      "originallink": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=718660",
-      "description": "카카오뱅크와 토스뱅크가 애플페이 도입을 추진하면서 미성년 고객 기반이 두터운 인터넷은행과 청소년 카드로 먼저 공략에 나선 현대카드 간 경쟁 구도가 형성되고 있다. 10일 금융권에 따르면 최근 카카오뱅크...",
-      "pubDate": "2026-11-10T06:56:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스프리존"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜·두나무 결합 '조건부 승인' 심의",
-      "link": "http://www.fieldnews.kr/news/articleView.html?idxno=32981",
-      "originallink": "http://www.fieldnews.kr/news/articleView.html?idxno=32981",
-      "description": "공정거래위원회가 네이버파이낸셜과 두나무의 기업결합을 독과점 우려 해소를 조건으로 승인할지 심의한다. 10일 공정위에 따르면 사무처는 두 회사가 제출한 시정방안을 검토한 뒤 조치 의견을 담은 심사보고서를...",
-      "pubDate": "2026-11-10T06:54:00+00:00",
-      "category": "네이버페이",
-      "source": "필드뉴스"
-    },
-    {
-      "title": "연말정산 세금 덜내고 Npay 1만원까지...카카오뱅크, 새 서비스 출시",
-      "link": "https://www.insight.co.kr/news/581415",
-      "originallink": "https://www.insight.co.kr/news/581415",
-      "description": "카카오뱅크는 연말까지 고향사랑기부제로 10만원 이상 기부한 고객 중 선착순 10만명에게 네이버페이 1만원권 또는 2027년 춘식이 한정판 다이어리를 증정하는 이벤트를 진행한다. 카카오뱅크 관계자는 \"연말정산 시즌에...",
-      "pubDate": "2026-11-10T06:40:00+00:00",
-      "category": "네이버페이",
-      "source": "인사이트"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜·두나무 결합에 경쟁제한 우려 제기",
-      "link": "https://n.news.naver.com/mnews/article/138/0002247959?sid=101",
-      "originallink": "https://www.ddaily.co.kr/page/view/2026111014281845908",
-      "description": "공정거래위원회가 네이버파이낸셜과 두나무의 기업결합에 대해 시장 경쟁을 실질적으로 제한할 우려가 있다고 판단했다. 공정위 사무처는 두 회사의 포괄적 주식 교환 방식 기업 결합이 온라인 간편결제와...",
-      "pubDate": "2026-11-10T06:17:00+00:00",
-      "category": "네이버페이",
-      "source": "디지털데일리"
-    },
-    {
-      "title": "페이스결제, 혜택 넘어 일상 속으로…토스·네이버페이 확장 시험대",
-      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=881656",
-      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=881656",
-      "description": "머니투데이방송(MTN)이 국회 제출자료를 토대로 보도한 바에 따르면 올해 2분기 말 기준 토스플레이스의 결제 단말기 설치 가맹점은 34만9189곳이다. 네이버페이는 6월 말 기준 Npay 커넥트 가맹점이 10만곳을 넘어섰다고...",
-      "pubDate": "2026-11-10T06:10:00+00:00",
-      "category": "네이버페이",
-      "source": "한스경제"
-    },
-    {
-      "title": "공정위 네이버-두나무 기업결합 심의 착수 “간편결제·가상자산 경쟁제...",
-      "link": "https://www.ekn.kr/web/view.php?key=20261110025457574",
-      "originallink": "https://www.ekn.kr/web/view.php?key=20261110025457574",
-      "description": "공정거래위원회가 네이버파이낸셜과 두나무의 기업결합 관련 심의에 착수했다. 네이버파이낸셜이 신주를 발행, 두나무 주식과 교환하는 '포괄적 주식교환'을 통해 두나무를 100% 자회사로 편입하는 내용이다. 온라인...",
-      "pubDate": "2026-11-10T05:52:00+00:00",
-      "category": "간편결제",
-      "source": "에너지경제"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시",
-      "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=209810",
-      "originallink": "https://www.kdpress.co.kr/news/articleView.html?idxno=209810",
-      "description": "네이버파이낸셜 주식회사(이하 '네이버파이낸셜')와 두나무 주식회사(이하 '두나무') 간 포괄적 주식교환1)을 통해 추진 중인 기업결합 건에 대한 공정거래위원회의 심의 절차가 개신된다. 공정거래위원회(위원장 주병기...",
-      "pubDate": "2026-11-10T04:38:00+00:00",
-      "category": "네이버페이",
-      "source": "데일리경제"
-    },
-    {
-      "title": "Npay, '2026 서울카페쇼' 공식 스폰서 참가…'Npay 커넥트' 노하우 공유",
-      "link": "http://www.bizwnews.com/news/articleView.html?idxno=151444",
-      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=151444",
-      "description": "네이버페이가 오는 11일 열리는 '제25회 서울카페쇼'의 공식 스폰서로 참가한다. 사진=네이버페이  네이버페이(대표 박상진, 이하 Npay)가 오는 11일 열리는 '제25회 서울카페쇼'의 공식 스폰서로 참가한다고 밝혔다....",
-      "pubDate": "2026-11-10T04:24:00+00:00",
-      "category": "네이버페이",
-      "source": "비즈월드뉴스"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 결합 심의 착수…\"경쟁 제한 우려\"",
-      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=902560",
-      "originallink": "https://www.newsworks.co.kr/news/articleView.html?idxno=902560",
-      "description": "네이버파이낸셜과 두나무 간 기업결합이 심의 단계에 돌입했다. 10일 공정거래위원회에 따르면 사무처는 네이버파이낸셜과 두나무 간 포괄적 주식교환을 통해 추진 중인 기업결합 건에 대해 시정방안 제출 절차를 거쳐...",
-      "pubDate": "2026-11-10T04:18:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스웍스"
-    },
-    {
-      "title": "네이버파이낸셜-두나무 기업결합 심의 본격 착수",
-      "link": "https://www.naeil.com/news/read/608251?ref=naver",
-      "originallink": "https://www.naeil.com/news/read/608251?ref=naver",
-      "description": "공정거래위원회가 네이버파이낸셜과 국내 최대 가상자산 거래소 업비트의 운영사인 두나무 간 포괄적 주식교환 기업결합에 대해 경쟁 제한 우려를 공식화하고 본격적인 심의 절차에 돌입했다. 국내 온라인 간편결제...",
-      "pubDate": "2026-11-10T04:04:00+00:00",
-      "category": "네이버페이",
-      "source": "내일신문"
-    },
-    {
-      "title": "네이버페이, 서울카페쇼서 매장 운영·결제 솔루션 선봬",
-      "link": "https://www.m-i.kr/news/articleView.html?idxno=2016623",
-      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2016623",
-      "description": "매일일보 = 권소윤 기자   |  네이버페이가 식음료 사업자와 예비 창업자를 대상으로 결제와 매출 분석을 결합한 매장 운영 지원 서비스를 소개한다. 네이버페이는 오는 11일부터 14일까지 서울 코엑스에서 열리는 '제25회...",
-      "pubDate": "2026-11-10T03:46:00+00:00",
-      "category": "네이버페이",
-      "source": "매일일보"
-    },
-    {
-      "title": "네이버파이낸셜과 두나무의 기업결합, 공정위 심의에 네티즌 '촉각'",
-      "link": "https://www.gokorea.kr/news/articleView.html?idxno=884914",
-      "originallink": "https://www.gokorea.kr/news/articleView.html?idxno=884914",
-      "description": "공정거래위원회는 네이버파이낸셜과 두나무의 기업결합에 대해 경쟁 제한 우려를 해소할 조건으로 승인 여부를 심의하고 있다. 심사를 위해 공정위 사무처는 네이버파이낸셜과 두나무로부터 시정 방안을 제출받고...",
-      "pubDate": "2026-11-10T03:40:00+00:00",
-      "category": "네이버페이",
-      "source": "공감신문"
-    },
-    {
-      "title": "네이버페이, '서울카페쇼'서 오프라인 매장 운영 지원 솔루션 공개",
-      "link": "https://www.thepublic.kr/news/articleView.html?idxno=325805",
-      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=325805",
-      "description": "네이버페이가 카페와 외식업 사업자를 대상으로 오프라인 매장 운영 지원 서비스를 선보인다. 결제 단말기를 중심으로 리뷰 관리와 매출 분석 기능을 연계해 소상공인과 예비 창업자에게 관련 서비스를 소개한다....",
-      "pubDate": "2026-11-10T03:34:00+00:00",
-      "category": "네이버페이",
-      "source": "더퍼블릭"
-    },
-    {
-      "title": "네이버파이낸셜·두나무 합병 심의 본격화…공정위 \"경쟁제한 우려\"",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=502677",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=502677",
-      "description": "사진=연합뉴스 공정거래위원회가 네이버파이낸셜과 두나무의 기업결합에 경쟁제한 우려가 있다고 판단하고 본격적인 심의 절차에 착수했다. 간편결제와 가상자산거래소 등 주요 시장의 1위 사업자 간 결합이 시장 경쟁을...",
-      "pubDate": "2026-11-10T03:34:00+00:00",
-      "category": "네이버페이",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "[취재수첩] 네이버페이·업비트 '1위끼리 결합'…혁신인가, 시장 독점의...",
-      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=100963",
-      "originallink": "https://www.newsian.co.kr/news/articleView.html?idxno=100963",
-      "description": "［뉴시안= 이상선 기자］간편결제 1위 네이버페이와 가상자산거래소 1위 업비트가 하나의 기업집단으로 묶이는 길목에 섰다. 두 회사는 사업 확장과 혁신을 기대하겠지만, 소비자에게도 이익이 돌아갈지는 별개의 문제다....",
-      "pubDate": "2026-11-10T03:32:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴시안"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 심의 개시",
-      "link": "https://n.news.naver.com/mnews/article/214/0001534621?sid=101",
-      "originallink": "https://imnews.imbc.com/replay/2026/nw1200/article/6864538_36967.html",
-      "description": "현재 두 회사는 네이버파이낸셜이 두나무의 주식을 전부 취득하고, 두나무 주주들에게 네이버파이낸셜 주식을 지급하는 방식의 '포괄적 주식교환'을 통한 기업결합을 추진 중입니다. 앞서 공정위 심사관은 두 회사의...",
-      "pubDate": "2026-11-10T03:23:00+00:00",
-      "category": "네이버페이",
-      "source": "MBC 뉴스"
-    },
-    {
-      "title": "네이버페이·업비트 '1위끼리 결합'…공정위 심사관 \"경쟁 제한\", 전원회...",
-      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=100961",
-      "originallink": "https://www.newsian.co.kr/news/articleView.html?idxno=100961",
-      "description": "［뉴시안= 이상선 기자］국내 온라인 간편결제 1위 네이버페이와 가상자산거래소 1위 업비트의 결합이 공정거래위원회 전원회의 심의에 오른다. 공정위 심사관은 두 회사가 결합하면 여러 시장에서 경쟁이 실질적으로...",
-      "pubDate": "2026-11-10T03:22:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴시안"
-    },
-    {
-      "title": "네이버파이낸셜·두나무 결합, 스테이블코인까지 심사…10개 시장 분석",
-      "link": "https://www.kizmom.com/news/articleView.html?idxno=113869",
-      "originallink": "https://www.kizmom.com/news/articleView.html?idxno=113869",
-      "description": "네이버파이낸셜과 두나무의 기업결합이 간편결제와 디지털자산거래소 등 여러 시장의 경쟁을 제한할 우려가 있다는 공정거래위원회 심사관의 판단이 나왔다. 최종 승인 여부와 시정조치 내용은 향후 전원회의 심의를...",
-      "pubDate": "2026-11-10T03:10:00+00:00",
-      "category": "네이버페이",
-      "source": "키즈맘"
-    },
-    {
-      "title": "네이버파이낸셜·두나무 결합 '경쟁제한 우려'…공정위 심의 개시",
-      "link": "https://www.newspim.com/news/view/20261110000611",
-      "originallink": "https://www.newspim.com/news/view/20261110000611",
-      "description": "네이버파이낸셜과 두나무의 기업결합이 공정거래위원회 심의 절차에 들어갔다. 공정위 사무처는 국내 온라인 간편결제와 디지털자산거래소 등 다수 시장에서 경쟁을 실질적으로 제한할 우려가 있다고 판단했다....",
-      "pubDate": "2026-11-10T03:07:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스핌"
-    },
-    {
-      "title": "네이버페이, 서울카페쇼서 결제·매장 운영 서비스 선봬",
-      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=325414",
-      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=325414",
-      "description": "사진=네이버페이  네이버페이(Npay)가 서울카페쇼에서 오프라인 결제 서비스와 매장 운영 솔루션을 선보인다. 결제 기능을 넘어 매출 분석과 상권 정보 등 사업자 지원 서비스를 앞세워 오프라인 시장에서의 접점을...",
-      "pubDate": "2026-11-10T03:04:00+00:00",
-      "category": "네이버페이",
-      "source": "포인트데일리"
-    },
-    {
-      "title": "네이버파이낸셜-두나무 기업결합 심의 본격 착수",
-      "link": "https://www.naeil.com/news/read/608165?ref=naver",
-      "originallink": "https://www.naeil.com/news/read/608165?ref=naver",
-      "description": "공정거래위원회가 네이버파이낸셜과 국내 최대 가상자산 거래소 업비트의 운영사인 두나무 간 포괄적 주식교환 기업결합에 대해 경쟁 제한 우려를 공식화하고 본격적인 심의 절차에 돌입했다. 국내 온라인 간편결제...",
-      "pubDate": "2026-11-10T03:02:00+00:00",
-      "category": "네이버페이",
-      "source": "내일신문"
-    },
-    {
-      "title": "두나무 품는 네이버파이낸셜, 시정방안 냈다…공정위 전원회의 심의",
-      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4443965",
-      "originallink": "https://news.einfomax.co.kr/news/articleView.html?idxno=4443965",
-      "description": "공정위는 네이버파이낸셜과 두나무 간 포괄적 주식교환을 통한 기업결합 건에 대해 시정방안 제출 절차를 거쳐 위원회에 심사보고서를 제출하고 심의 절차를 개시했다고 10일 밝혔다. 공정위는 지난 6일 두 회사에도...",
-      "pubDate": "2026-11-10T03:02:00+00:00",
-      "category": "네이버페이",
-      "source": "연합인포맥스"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜·두나무 결합 심의 착수…\"경쟁제한 우려 有\"",
-      "link": "https://www.newsway.co.kr/news/view?ud=2026111011334084404",
-      "originallink": "https://www.newsway.co.kr/news/view?ud=2026111011334084404",
-      "description": "공정거래위원회가 네이버파이낸셜과 두나무의 기업결합에 대한 심의 절차에 착수했다. 공정위 사무처는 양사가 제출한 시정방안 검토를 마치고 심사보고서를 위원회에 제출했다. 보고서에는 간편결제와...",
-      "pubDate": "2026-11-10T03:02:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스웨이"
-    },
-    {
-      "title": "공정위 “네이버파이낸셜의 두나무 인수, 독과점 우려” 의견... 전원회...",
-      "link": "https://n.news.naver.com/mnews/article/366/0001203740?sid=101",
-      "originallink": "https://biz.chosun.com/policy/policy_sub/2026/11/10/746G5CVWYFFHHNXELVAKVZT7A4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-      "description": "“이종 기업 결합 중 가장 복잡한 사안” 두 회사 결합 영향 받는 시장 10개 업비트+네이버페이 결합 상품, 경쟁사 위협 공정거래위원회가 “국내 간편 결제 1위 ‘네이버파이낸셜’이 1위 가상 자산 거래소 업비트 운영사...",
-      "pubDate": "2026-11-10T03:01:00+00:00",
-      "category": "네이버페이",
-      "source": "조선비즈"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜·두나무 기업결합 심의 절차 개시...심사관은 경...",
-      "link": "https://n.news.naver.com/mnews/article/023/0004008773?sid=101",
-      "originallink": "https://www.chosun.com/economy/economy_general/2026/11/10/RYDXFGC3DJD27CMOQ6HOHBF5OQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-      "description": "3줄 요약 ㆍ10개 시장·12개 결합 유형 경쟁제한 우려 ㆍ심사관, 시정조치 의견 조건부 승인 제시 ㆍ공정위 전원회의 심의 예정·두나무 절차 협력 공정거래위원회가 네이버파이낸셜과 두나무 간 주식 교환을 통한 기업 결합...",
-      "pubDate": "2026-11-10T03:01:00+00:00",
-      "category": "네이버페이",
-      "source": "조선일보"
-    },
-    {
-      "title": "네이버파이낸셜·두나무 결합에 공정위 ‘경쟁제한 우려’",
-      "link": "https://n.news.naver.com/mnews/article/119/0003153371?sid=101",
-      "originallink": "https://www.dailian.co.kr/news/view/1713036/?sc=Naver",
-      "description": "﻿공정거래위원회 사무처가 네이버파이낸셜과 두나무의 기업결합이 주요 금융·플랫폼 시장의 경쟁을 제한할 우려가 있다고 판단했다. 공정위는 10일 양사의 기업결합 심사보고서를 위원회에 제출하고 심의 절차에...",
-      "pubDate": "2026-11-10T03:01:00+00:00",
-      "category": "네이버페이",
-      "source": "데일리안"
-    },
-    {
-      "title": "네이버페이·업비트 한집 되나...공정위, 10개 시장 영향·원화 스테이블...",
-      "link": "https://www.etoday.co.kr/news/view/2646245",
-      "originallink": "https://www.etoday.co.kr/news/view/2646245",
-      "description": "이투데이=세종=노승길 기자 | 공정위 “시정방안으로 경쟁 우려 해소 가능”⋯경쟁사 동등 대우 등 제시 원화 스테이블코인까지 10개 시장 검토⋯연내 전원회의 심의 목표 네이버페이와 업비트를 한 지붕 아래 두려는...",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "이투데이"
-    },
-    {
-      "title": "네이버파이낸셜-두나무 합병 결과 곧 나온다…양사 기업결합 공정위 심...",
-      "link": "https://n.news.naver.com/mnews/article/277/0005840528?sid=101",
-      "originallink": "https://view.asiae.co.kr/article/2026111009524891711",
-      "description": "공정거래위원회가 네이버파이낸셜과 두나무의 초대형 기업결합 승인 여부를 가리기 위해 전원회의를 개최한다. 기업결합 신고가 접수된 지 약 1년 만에 규제 당국의 최종 심판대가 열리는 셈이다. 이번 심의에서는 플랫폼...",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "아시아경제"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜·두나무 기업결합 심의 개시…경쟁제한 우려",
-      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5081608",
-      "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5081608",
-      "description": "공정거래위원회(공정위)가 네이버파이낸셜과 두나무의 기업결합에 대한 심의 절차에 들어갔다. 공정위 사무처는 양사의 결합이 온라인 간편결제와 디지털자산거래소 등 다수 시장에서 경쟁을 실질적으로 제한할 우려가...",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "신아일보"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 심의절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/001/0016433167?sid=101",
-      "originallink": "https://www.yna.co.kr/view/PYH20261110068800013?input=1196m",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시와 관련해 브리핑하고 있다. 2026.11.10",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜·두나무 결합 심의 돌입··· \"경쟁제한 우려...",
-      "link": "https://www.seoulfn.com/news/articleView.html?idxno=642357",
-      "originallink": "https://www.seoulfn.com/news/articleView.html?idxno=642357",
-      "description": "공정거래위원회 사무처가 네이버파이낸셜과 두나무의 기업결합이 온라인 간편결제와 디지털자산거래소 등 다수 시장의 경쟁을 제한할 우려가 있다고 판단하고 심의 절차에 착수했다. 공정위는 시정방안 제출 절차를...",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "서울파이낸스"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/421/0009280889?sid=102",
-      "originallink": "https://www.news1.kr/photos/8206414",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시에 관한 내용을 발표하고 있다. 2026.11.10/뉴스1",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스1"
-    },
-    {
-      "title": "공정위, '네이버파이낸셜'과 '두나무' 기업결합 심의 절차 개시",
-      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4117604",
-      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4117604",
-      "description": "공정거래위원회가 네이버파이낸셜과 두나무의 기업결합에 대해 경쟁을 제한할 우려가 있다고 판단하고 본격적인 심의에 들어갔습니다. 공정위는 네이버파이낸셜과 두나무의 포괄적 주식교환으로 추진 중인 기업결합이...",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "불교방송"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 건 심의절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/003/0014312914?sid=100",
-      "originallink": "https://www.newsis.com/view/NISI20261110_0021527210",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 오전 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의절차 개시 브리핑을 하고 있다. 2026.11.10. dahora83@newsis.com",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "네이버파이낸셜-두나무 기업결합 심의절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/003/0014312912?sid=100",
-      "originallink": "https://www.newsis.com/view/NISI20261110_0021527211",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 오전 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의절차 개시 브리핑을 하고 있다. 2026.11.10. dahora83@newsis.com",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/421/0009280902?sid=102",
-      "originallink": "https://www.news1.kr/photos/8206415",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시에 관한 내용을 발표하고 있다. 2026.11.10/뉴스1",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스1"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 심의절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/001/0016433168?sid=101",
-      "originallink": "https://www.yna.co.kr/view/PYH20261110068700013?input=1196m",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시와 관련해 브리핑하고 있다. 2026.11.10",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 심의절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/001/0016433169?sid=101",
-      "originallink": "https://www.yna.co.kr/view/PYH20261110068600013?input=1196m",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시와 관련해 브리핑하고 있다. 2026.11.10",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "네이버파이낸셜·두나무 합병 제동 걸리나…공정위 \"시장 경쟁 제한 우...",
-      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=285824",
-      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=285824",
-      "description": "공정거래위원회가 네이버파이낸셜과 두나무의 기업결합에 대해 시장 경쟁을 제한할 우려가 있다고 판단하고 본격적인 심의 절차에 착수했다. 국내 간편결제와 가상자산거래소 시장의 주요 사업자가 결합하는 만큼 향후...",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "파이낸셜포스트"
-    },
-    {
-      "title": "네이버파이낸셜-두나무 기업결합 심의 브리핑",
-      "link": "https://n.news.naver.com/mnews/article/003/0014312917?sid=100",
-      "originallink": "https://www.newsis.com/view/NISI20261110_0021527207",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 오전 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의절차 개시 브리핑을 하고 있다. 2026.11.10. dahora83@newsis.com",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/421/0009280905?sid=102",
-      "originallink": "https://www.news1.kr/photos/8206412",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시에 관한 내용을 발표하고 있다. 2026.11.10/뉴스1",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스1"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 심의절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/001/0016433166?sid=101",
-      "originallink": "https://www.yna.co.kr/view/PYH20261110069200013?input=1196m",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시와 관련해 브리핑하고 있다. 2026.11.10",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/421/0009280903?sid=102",
-      "originallink": "https://www.news1.kr/photos/8206413",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의 절차 개시에 관한 내용을 발표하고 있다. 2026.11.10/뉴스1",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스1"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 심의",
-      "link": "https://n.news.naver.com/mnews/article/003/0014312919?sid=100",
-      "originallink": "https://www.newsis.com/view/NISI20261110_0021527206",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 오전 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의절차 개시 브리핑을 하고 있다. 2026.11.10. dahora83@newsis.com",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "네이버파이낸셜-두나무 기업결합 공정위 심의절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/003/0014312918?sid=100",
-      "originallink": "https://www.newsis.com/view/NISI20261110_0021527205",
-      "description": "전성복 공정거래위원회 기업거래결합심사국장이 10일 오전 세종시 정부세종청사에서 네이버파이낸셜-두나무 기업결합 건 심의절차 개시 브리핑을 하고 있다. 2026.11.10. dahora83@newsis.com",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜-두나무 기업결합 심의절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/214/0001534607?sid=101",
-      "originallink": "https://imnews.imbc.com/news/2026/econo/article/6864525_36932.html",
-      "description": "네이버파이낸셜과 두나무의 기업결합에 대한 공정거래위원회의 심의 절차가 개시됐습니다. 공정위 사무처는 기업결합을 추진 중인 두 회사로부터 시정방안 제출 절차를 거친 뒤, 심사보고서를 위원회에 제출했다고...",
-      "pubDate": "2026-11-10T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "MBC 뉴스"
-    },
-    {
-      "title": "[컨콜] NHN \"페이코, 2027년 연간 흑자 전환 목표\"",
-      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1731062",
-      "originallink": "https://www.ebn.co.kr/news/articleView.html?idxno=1731062",
-      "description": "NHN이 간편결제 서비스 페이코의 2027년 연간 흑자 전환을 추진한다. 스테이블코인과 인공지능(AI) 에이전트 기반 결제 기술 확보에도 속도를 낼 계획이다. 정우진 NHN 대표는 10일 2026년 3분기 실적 발표...",
-      "pubDate": "2026-11-10T02:38:00+00:00",
-      "category": "페이코",
-      "source": "EBN"
-    },
-    {
-      "title": "네이버페이, 서울카페쇼서 'Npay 커넥트' 활용 사례 소개",
-      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=93195",
-      "originallink": "https://www.thereport.co.kr/news/articleView.html?idxno=93195",
-      "description": "네이버페이(Npay)는 오는 11~14일 서울 코엑스에서 열리는 '제25회 서울카페쇼'에 공식 스폰서로 참가한다고 10일 밝혔다. 서울카페쇼는 매년 10만명 이상이 방문하는 세계 최대 규모의 F&B 산업 전문 전시회다. 차별화된...",
-      "pubDate": "2026-11-10T02:32:00+00:00",
-      "category": "네이버페이",
-      "source": "더리포트"
-    },
-    {
-      "title": "신한카드, 다이소몰과 손잡고 간편결제 마케팅 강화",
-      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1023043",
-      "originallink": "https://www.cnbnews.com/news/articleView.html?idxno=1023043",
-      "description": "카드업계에서는 이커머스 및 생활 밀착형 쇼핑몰과의 결합을 통해 간편결제 플랫폼 활용도를 끌어올리려는 마케팅 경쟁이 꾸준히 전개되고 있다. 소액 결제 빈도가 높은 제휴 플랫폼을 고리로 자사 간편결제 앱...",
-      "pubDate": "2026-11-10T02:32:00+00:00",
-      "category": "간편결제",
-      "source": "CNB뉴스"
-    },
-    {
-      "title": "네이버페이, 서울카페쇼 공식 스폰서 참가…'Npay 커넥트' 체험 부스 운...",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=502636",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=502636",
-      "description": "네이버페이(Npay)가 국내외 식음료(F&B) 업계 관계자와 예비 창업자들을 대상으로 오프라인 매장 운영 솔루션과 결제 서비스를 선보인다. 네이버페이는 오는 11일부터 14일까지 서울 코엑스에서 열리는 '제25회...",
-      "pubDate": "2026-11-10T02:20:00+00:00",
-      "category": "네이버페이",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "네이버페이, 카페쇼서 'Npay 커넥트' 선봬…매장 운영 지원 확대",
-      "link": "https://n.news.naver.com/mnews/article/003/0014312719?sid=101",
-      "originallink": "https://www.newsis.com/view/NISX20261110_0003861821",
-      "description": "네이버페이(Npay)가 오프라인 매장 운영에 필요한 결제와 데이터 분석, 리뷰 관리 등을 아우르는 통합 솔루션 알리기에 나선다. 네이버페이는 서울 코엑스에서 열리는 '제25회 서울카페쇼'에 공식 스폰서로 참여한다고...",
-      "pubDate": "2026-11-10T02:19:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "카뱅·토스 애플페이 도입하는데…카드사 \"남의 일\"",
-      "link": "https://www.asiatime.co.kr/article/20261109500279",
-      "originallink": "https://www.asiatime.co.kr/article/20261109500279",
-      "description": "(사진=챗GPT) 10일 금융권에 따르면 카카오뱅크와 토스뱅크는 애플페이 도입을 위한 기술적 준비를 마치고 연내 서비스 출시를 추진중이다. 카카오뱅크는 이르면 이달 중 서비스를 개시할 것으로 알려졌다. 카카오뱅크와...",
-      "pubDate": "2026-11-10T02:16:00+00:00",
-      "category": "토스페이",
-      "source": "아시아타임즈"
-    },
-    {
-      "title": "네이버페이, 서울카페쇼서 'Npay 커넥트' 활용",
-      "link": "https://n.news.naver.com/mnews/article/374/0000542693?sid=101",
-      "originallink": "https://biz.sbs.co.kr/article_hub/20000345337?division=NAVER",
-      "description": "네이버페이가 오는 11일 열리는 ‘제25회 서울카페쇼’의 공식 스폰서로 참가한다고 오늘(10일) 밝혔습니다. ‘서울카페쇼’는 매해 10만 명 이상이 방문하는 세계 최대 규모의 F&B 산업 전문 전시회로, 차별화된 매장과...",
-      "pubDate": "2026-11-10T01:55:00+00:00",
-      "category": "네이버페이",
-      "source": "SBS Biz"
-    },
-    {
-      "title": "네이버페이, '2026 서울카페쇼' 공식 스폰서 참가",
-      "link": "http://www.breaknews.com/1249720",
-      "originallink": "http://www.breaknews.com/1249720",
-      "description": "네이버페이는 11일부터 14일까지 서울 강남구 코엑스에서 열리는 '제25회 서울카페쇼'에 공식 스폰서로 참가한다고 10일 밝혔다. 서울카페쇼는 매년 10만명 이상이...",
-      "pubDate": "2026-11-10T01:40:00+00:00",
-      "category": "네이버페이",
-      "source": "breaknews"
-    },
-    {
-      "title": "네이버페이 서울카페쇼 공식 스폰서로 첫선 \"Npay 커넥트 앞세워 사장님...",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=756635",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=756635",
-      "description": "네이버페이가 11일 서울 코엑스에서 개막하는 '제25회 서울카페쇼'에 공식 스폰서로 참가해 오프라인 통합 단말기 'Npay 커넥트'를 앞세운 매장 운영 노하우를 선보인다고 10일 밝혔다. 결제 시장의 경쟁 무대가...",
-      "pubDate": "2026-11-10T01:36:00+00:00",
-      "category": "네이버페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "네이버페이, 서울카페쇼 공식 스폰서 참여...매장 운영 솔루션 공개",
-      "link": "https://www.dizzotv.com/site/data/html_dir/2026/11/10/2026111080053.html",
-      "originallink": "https://www.dizzotv.com/site/data/html_dir/2026/11/10/2026111080053.html",
-      "description": "네이버페이는 오는 11일부터 14일까지 서울 코엑스에서 열리는 '제25회 서울카페쇼'에 공식 스폰서로 참여한다고 10일 밝혔다. 올해로 25회를 맞은 서울카페쇼는 커피와 베이커리, 디저트, 매장 설비 등 F&B 산업 전반의...",
-      "pubDate": "2026-11-10T01:28:00+00:00",
-      "category": "네이버페이",
-      "source": "디지틀조선TV"
-    },
-    {
-      "title": "인뱅도 뛰어드나…카드사 '애플페이' 셈법 복잡",
-      "link": "http://www.metroseoul.co.kr/article/20261110500007",
-      "originallink": "http://www.metroseoul.co.kr/article/20261110500007",
-      "description": "애플페이 연동 관련 안내 이미지./애플 홈페이지 갈무리 카카오뱅크와 토스뱅크가 연내 애플페이 도입을 추진하면서 카드업계의 셈법이 복잡해지고 있다. 애플페이 확산에 따른 경쟁 압박이 커질 것으로 예상되나 여전히...",
-      "pubDate": "2026-11-10T01:22:00+00:00",
-      "category": "애플페이",
-      "source": "메트로신문"
-    },
-    {
-      "title": "네이버페이, ‘2026 서울카페쇼’ 참가…‘Npay 커넥트’ 사업 알려",
-      "link": "https://www.inthenews.co.kr/news/article.html?no=94246",
-      "originallink": "https://www.inthenews.co.kr/news/article.html?no=94246",
-      "description": "인더뉴스 이종현 기자ㅣ네이버페이(대표이사 박상진)는 오는 11일 서울 코엑스에서 열리는 ‘제25회 서울카페쇼’의 공식 스폰서로 참가, ‘Npay 커넥트’를 활용한 매장 운영 노하우 등 다양한 콘텐츠와 솔루션을...",
-      "pubDate": "2026-11-10T01:08:00+00:00",
-      "category": "네이버페이",
-      "source": "inthenews"
-    },
-    {
-      "title": "온라인 결제 시장 커진다… NHN·NHN KCP 매수세 불붙었다",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=502599",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=502599",
-      "description": "네이버 증권. 전자결제(전자화폐) 관련주가 10일 강세를 나타내고 있다. 온라인 쇼핑과 디지털 콘텐츠 시장... 헥토파이낸셜도 국내외 결제망 확대와 해외 송금·정산 서비스 성장 가능성에 관심이 쏠린다. 글로벌 온라인...",
-      "pubDate": "2026-11-10T00:22:00+00:00",
-      "category": "간편결제",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "[컨콜] NHN \"페이코, 내년 연간 흑자 전환 목표\"",
-      "link": "https://n.news.naver.com/mnews/article/003/0014312125?sid=105",
-      "originallink": "https://www.newsis.com/view/NISX20261110_0003861484",
-      "description": "NHN이 간편결제 서비스 '페이코'의 내년 연간 흑자 전환을 목표로 수익성 높은 사업을 확대한다. 정우진 NHN 대표는 10일 3분기 실적 발표 컨퍼런스콜에서 \"내년 연간 흑자 전환을 목표로 수익성 위주의 사업 확대에...",
-      "pubDate": "2026-11-10T00:18:00+00:00",
-      "category": "페이코",
-      "source": "뉴시스"
-    },
-    {
-      "title": "애플페이 출시 3년 지났지만...카드사 발목 잡는 \"수수료\"",
-      "link": "https://www.youthdaily.co.kr/news/article.html?no=229573",
-      "originallink": "https://www.youthdaily.co.kr/news/article.html?no=229573",
-      "description": "한편 최근 카카오뱅크·토스뱅크의 애플페이 도입 추진 소식이 알려졌다. 카드사가 신규 회원 유치 효과와 결제 비용을 저울질한다면, 인터넷은행은 체크카드를 계기로 젊은 고객의 계좌 개설을 유도할 수 있다....",
-      "pubDate": "2026-11-09T23:02:00+00:00",
-      "category": "애플페이",
-      "source": "청년일보"
-    },
-    {
-      "title": "“내 개인정보는 안전할까”…해외 간편결제, 보안 시험대",
-      "link": "https://n.news.naver.com/mnews/article/243/0000105432?sid=101",
-      "originallink": "https://economist.co.kr/article/view/ecn202611040063",
-      "description": "“계좌번호 대신 암호화 ID”…은행별 보안 관리 방식은 우리은행은 삼성월렛 머니를 통해 중국 위챗페이와 전 세계 마스터카드 결제망을 이용할 수 있도록 하고 있다. 우리은행에 따르면 해외 결제 과정에서 현지...",
-      "pubDate": "2026-11-09T23:01:00+00:00",
-      "category": "간편결제",
-      "source": "이코노미스트"
-    },
-    {
-      "title": "\"생활 밀착형 간편결제 혜택 강화\"…신한카드, 다이소몰 연계 적립 행사...",
-      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=93603",
-      "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=93603",
-      "description": "신한카드가 온라인 생활용품 쇼핑 수요 증가에 발맞춰 대표 간편결제 플랫폼을 활용한 포인트 적립 혜택을 펼친다. 신한카드는 온라인 다이소몰 이용 고객을 대상으로 다채로운 포인트 증정 이벤트를 선보인다고 10일...",
-      "pubDate": "2026-11-09T22:58:00+00:00",
-      "category": "간편결제",
-      "source": "더페어"
-    },
-    {
-      "title": "[핀테크핫이슈] 증시 급락·해킹 확산...금융당국 '전전긍긍'",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=713899",
-      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=713899",
-      "description": "네이버파이낸셜과 두나무의 기업결합에 대해서는 공정거래위원회가 심의 결과가 아직 확정되지 않았다고 밝혔다. 두나무는 국회 입법박람회에서 사망자의 디지털자산을 보호하고 상속인이 보유 자산을 통합 조회할...",
-      "pubDate": "2026-11-09T22:30:00+00:00",
-      "category": "간편결제",
-      "source": "디지털투데이"
-    },
-    {
-      "title": "[단독]카카오뱅크 애플페이, 100분간 열렸다…“결제도 성공”",
-      "link": "https://n.news.naver.com/mnews/article/030/0003483800?sid=101",
-      "originallink": "https://www.etnews.com/20261110000010",
-      "description": "카카오뱅크의 애플페이 도입 움직임은 가맹점 결제 준비 과정에서도 포착됐다. 앞서 토스페이먼츠가 가맹점에 카카오뱅크 체크카드의 애플페이 지원을 예고하고, 기존 결제 시스템 점검을 요청한 사실이 알려졌다. 다른...",
-      "pubDate": "2026-11-09T22:23:00+00:00",
-      "category": "애플페이",
-      "source": "전자신문"
-    },
-    {
-      "title": "애플페이 문 두드리는 은행권…카드사 대신해 카카오·토스뱅크 도입 추...",
-      "link": "https://www.ceoscoredaily.com/page/view/2026110915365369397",
-      "originallink": "https://www.ceoscoredaily.com/page/view/2026110915365369397",
-      "description": "10일 금융업계에 따르면 최근 카카오뱅크와 토스뱅크가 애플페이 도입을 위한 물밑 작업을 진행하고 있는 것으로 알려졌다. 이르면 연내 카카오뱅크와 토스뱅크의 체크카드를 아이폰의 애플 지갑에 등록해 결제할 수...",
-      "pubDate": "2026-11-09T22:00:00+00:00",
-      "category": "애플페이",
-      "source": "CEOSCOREDAILY"
-    },
-    {
-      "title": "카드·환전·현지 앱 없이…은행까지 뛰어든 해외 간편결제",
-      "link": "https://n.news.naver.com/mnews/article/243/0000105431?sid=101",
-      "originallink": "https://economist.co.kr/article/view/ecn202611030051",
-      "description": "카카오페이·네이버페이 등 핀테크가 먼저 연 시장에 시중은행까지 가세했다. 은행권은 해외 결제 수수료 자체보다 여행 중에도 고객이 자사 앱을 열게 해 ‘주결제 수단’으로 자리 잡겠다는 전략이다. 삼성월렛 머니...",
-      "pubDate": "2026-11-09T22:00:00+00:00",
-      "category": "간편결제",
-      "source": "이코노미스트"
-    },
-    {
-      "title": "삼성SDS, IT서비스 브랜드평판 1위…현대오토에버·카카오페이 추격",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=502547",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=502547",
-      "description": "현대오토에버와 카카오페이가 각각 2위와 3위에 올랐다. 상위 5개 기업의 브랜드평판지수가 모두 전월보다 하락한 가운데 IT서비스 상장기업 전체 브랜드 빅데이터도 30% 넘게 줄었다. 소비자 참여와 온라인...",
-      "pubDate": "2026-11-09T21:58:00+00:00",
-      "category": "카카오페이",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "인뱅발 '애플페이 도입설' 다시 솔솔…간편결제 경쟁 본격화",
-      "link": "https://www.news2day.co.kr/article/20261109500350",
-      "originallink": "https://www.news2day.co.kr/article/20261109500350",
-      "description": "10일 금융권에 따르면 카카오뱅크와 토스뱅크 등이 애플페이 연내 도입을 위해 움직인다고 알려졌다. 이들 두 은행은 현재 애플페이 도입을 위한 서비스 점검 등 기술적 준비를 마치는 등 정식 출시를 염두에 두고...",
-      "pubDate": "2026-11-09T21:52:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스투데이"
-    },
-    {
-      "title": "[취재수첩] 애플페이 도입 이후가 더 걱정인 카드사들",
-      "link": "https://n.news.naver.com/mnews/article/015/0005352055?sid=110",
-      "originallink": "https://www.hankyung.com/article/2026110957411",
-      "description": "“애플페이를 안 할 수도 없고, 그렇다고 적극적으로 할 상황도 아닙니다.” 카카오뱅크와 토스뱅크가 애플페이를 도입한다는 본지 보도를 접한 한 카드사 임원은 이렇게 말했다. 해외에서는 애플페이가 일상적인 결제...",
-      "pubDate": "2026-11-09T17:09:00+00:00",
-      "category": "애플페이",
-      "source": "한국경제"
-    },
-    {
-      "title": "네이버페이, 불법사금융 예방 '사람 살리는 금융' 캠페인 동참",
-      "link": "https://www.thepublic.kr/news/articleView.html?idxno=325752",
-      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=325752",
-      "description": "이어 박상진 대표는 다음 주자로 조창현 현대카드 대표와 신원근 카카오페이 대표를 지목했다. 한편, 네이버페이는 소상공인 등 금융 취약계층을 위한 상생 금융 서비스를 제공하고 있다. 대표적으로 '빠른정산' 서비스는...",
-      "pubDate": "2026-11-09T12:38:00+00:00",
-      "category": "네이버페이",
-      "source": "더퍼블릭"
-    },
-    {
-      "title": "토스 '빽다방 0원 쿠폰' 논란…더본코리아 \"협의 없이 진행\"",
-      "link": "https://www.consumuch.com/news/articleView.html?idxno=79513",
-      "originallink": "https://www.consumuch.com/news/articleView.html?idxno=79513",
-      "description": "한편 간편결제 시장에서는 네이버페이와 토스가 얼굴인식 결제 서비스를 앞세워 오프라인 시장 공략에 나서고 있다. 양사는 각각 '페이스사인'과 '페이스페이'를 운영하며 가맹점 확대와 이용자 확보 경쟁을 벌이고 있다....",
-      "pubDate": "2026-11-09T08:36:00+00:00",
-      "category": "토스페이",
-      "source": "컨슈머치"
-    },
-    {
-      "title": "애플페이, 현대카드 3년 독주 끝날까···인터넷은행·카드사 진입 '채...",
-      "link": "http://www.finomy.com/news/articleView.html?idxno=266083",
-      "originallink": "http://www.finomy.com/news/articleView.html?idxno=266083",
-      "description": "카카오뱅크는 애플페이 도입을 검토하며 기술 테스트를 진행했지만, 실제 도입 여부와 출시 시점은 정해지지 않았다. 토스뱅크는 지난해 11월 금융감독원에 애플페이 관련 약관 심사를 신청해 올해 1월 심사를 마쳤다....",
-      "pubDate": "2026-11-09T08:34:00+00:00",
-      "category": "애플페이",
-      "source": "현대경제신문"
-    },
-    {
-      "title": "[IT 투데이] ​네이버페이, 불법사금융 피해 예방 캠페인 동참 外",
-      "link": "https://news.dealsitetv.com/articles/178294",
-      "originallink": "https://news.dealsitetv.com/articles/178294",
-      "description": "◆네이버페이, 불법사금융 피해 예방 캠페인 동참 外 네이버페이 박상진 대표와 임직원들이... ◆카카오엔터·아틀란틱 뮤직 그룹, K팝 해외 진출 카카오엔터테인먼트와 미국 아틀란틱 뮤직 그룹(AMG)이 '글로벌 K팝...",
-      "pubDate": "2026-11-09T08:10:00+00:00",
-      "category": "네이버페이",
-      "source": "DealSite경제TV"
-    },
-    {
-      "title": "[더밸류 브리핑] 오늘의 금융계 소식…현대카드·네이버페이·티머니",
-      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203092",
-      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=203092",
-      "description": "박 대표는 캠페인 다음 참여자로 조창현 현대카드 대표와 신원근 카카오페이 대표를 지목했다. ◆ 티머니, ‘모두의카드’ 편의점 판매 개시…구매 접근성 확대 티머니(대표이사 최문근)가 ‘모두의카드(기후동행패스)...",
-      "pubDate": "2026-11-09T07:54:00+00:00",
-      "category": "네이버페이",
-      "source": "더밸류뉴스"
-    },
-    {
-      "title": "[더밸류 브리핑] 오늘의 금융계 소식…하나은행·토스",
-      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203091",
-      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=203091",
-      "description": "발표에는 토스·토스뱅크·토스증권·토스플레이스·토스인컴·토스모바일 등 6개 계열사의 보안 전문가가 참여했다. 3개 트랙에서 총 21개 세션이 열렸으며 AI 기반 보안관제와 위협 탐지, 제로트러스트 기반 접근 통제...",
-      "pubDate": "2026-11-09T07:54:00+00:00",
-      "category": "토스페이",
-      "source": "더밸류뉴스"
-    },
-    {
-      "title": "애플페이 도입 확산 조짐…카드사 수수료 부담 커질까",
-      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=325330",
-      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=325330",
-      "description": "9일 금융권에 따르면 카카오뱅크와 토스뱅크 등 인터넷전문은행은 올해 안에 애플페이 서비스를 선보이기 위해 준비 중이다. 여기에 신한카드와 KB국민카드, BC카드 등 대형 카드사들까지 도입 검토에 가세하면서 서비스...",
-      "pubDate": "2026-11-09T07:52:00+00:00",
-      "category": "애플페이",
-      "source": "포인트데일리"
     }
   ],
-  "lastFetch": "2026-12-09T07:41:12.918300+00:00"
+  "lastFetch": "2026-12-10T11:16:39.646664+00:00"
 }
