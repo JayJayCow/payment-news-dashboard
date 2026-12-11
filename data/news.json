@@ -1,6 +1,843 @@
 {
   "articles": [
     {
+      "title": "법무법인 세담, 페이코 개인정보 유출 집단소송 참여 신청 접수",
+      "link": "https://www.koreadaily.com/article/20261211014220480",
+      "originallink": "https://www.koreadaily.com/article/20261211014220480",
+      "description": "법무법인 세담이 간편결제 서비스 페이코의 개인정보 유출 사고와 관련해 손해배상 공동소송 참여 신청을 받고 있다. 개인정보 유출이 확인된 개인회원을 대상으로 지난 9일부터 신청을 접수하고 있으며, 부정결제 등...",
+      "pubDate": "2026-12-11T09:44:00+00:00",
+      "category": "페이코",
+      "source": "미주중앙일보"
+    },
+    {
+      "title": "[기업] 스타벅스, 전국 매장서 네이버페이 QR 결제 도입",
+      "link": "https://n.news.naver.com/mnews/article/052/0002445602?sid=101",
+      "originallink": "https://www.ytn.co.kr/_ln/0102_202612111828039354",
+      "description": "앞으로 전국 스타벅스 매장에서 네이버페이로 큐알 결제를 할 수 있게 됐습니다. 스타벅스코리아는 SSG(쓱)페이나 카카오페이 등에 이어 네이버 페이의 큐알 코드 결제를 지원한다고 밝혔습니다. 스타벅스코리아와...",
+      "pubDate": "2026-12-11T09:28:00+00:00",
+      "category": "네이버페이",
+      "source": "YTN"
+    },
+    {
+      "title": "[네이버페이] 대구 지역 소상공인에 100억원 규모 금융지원 外",
+      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93658",
+      "originallink": "http://www.worktoday.co.kr/news/articleView.html?idxno=93658",
+      "description": "■ iM뱅크·대구신용보증재단과 9일 금융지원 위한 업무협약 체결 Npay 커넥트 설치 사업자 대상…업체당 최대 5000만원 대출 지원 네이버페이(Npay, 대표 박상진)가 iM뱅크, 대구신용보증재단과 '대구광역시 소상공인...",
+      "pubDate": "2026-12-11T09:28:00+00:00",
+      "category": "네이버페이",
+      "source": "워크투데이"
+    },
+    {
+      "title": "Npay, iM뱅크·대구신용보증재단과 맞손…대구 소상공인에 상생 금융 지...",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=154885",
+      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=154885",
+      "description": "사진=네이버페이  네이버페이(이하 Npay)는 iM뱅크, 대구신용보증재단과 '대구광역시 소상공인 상생협력을 위한 금융지원 업무협약'을 체결했다고 밝혔다. 협약식은 지난 9일 대국광역시 iM뱅크 본사에서 열렸다. 11일...",
+      "pubDate": "2026-12-11T09:18:00+00:00",
+      "category": "네이버페이",
+      "source": "비즈월드뉴스"
+    },
+    {
+      "title": "스타벅스, 전 매장서 네이버페이 QR 결제 가능 간편결제 선택지 넓혀",
+      "link": "https://www.hinews.co.kr/view.php?ud=202612111800405734e2061ec2df_48",
+      "originallink": "https://www.hinews.co.kr/view.php?ud=202612111800405734e2061ec2df_48",
+      "description": "스타벅스 전 매장에서 11일부터 네이버페이(Npay) QR코드로 음료값을 낼 수 있다. 간편결제 이용자와 새 접점을 만들고, 매장을 찾는 소비자의 결제 선택지를 넓히기 위한 목적이다. 도입을 기념해 이달 31일까지는 Npay...",
+      "pubDate": "2026-12-11T09:06:00+00:00",
+      "category": "네이버페이",
+      "source": "하이뉴스"
+    },
+    {
+      "title": "전남광주특별시, 네이버페이·액티부키와 손잡고 고향사랑기부제 활성...",
+      "link": "http://www.breaknews.com/1259185",
+      "originallink": "http://www.breaknews.com/1259185",
+      "description": "전남광주통합특별시는 최근 무안청사에서 네이버페이, 고향사랑기부제 민간 플랫폼 ‘고향드림’ 운영사인 액티부키㈜와 ‘고향사랑기부제 활성화를 위한...",
+      "pubDate": "2026-12-11T08:50:00+00:00",
+      "category": "네이버페이",
+      "source": "브레이크뉴스"
+    },
+    {
+      "title": "스타벅스·네이버페이 제휴…매장 QR 결제 시작·음료 20% 할인 제공",
+      "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117892",
+      "originallink": "https://www.thedailypost.kr/news/articleView.html?idxno=117892",
+      "description": "ㅣ데일리포스트=곽민구 기자ㅣ스타벅스 코리아가 전 매장에 네이버페이(Npay) QR 결제를 도입하고, 오는 31일까지 양사 공동 프로모션을 열어 포인트 적립과 제조 음료 할인 쿠폰을 제공한다. 스타벅스 코리아는...",
+      "pubDate": "2026-12-11T08:44:00+00:00",
+      "category": "네이버페이",
+      "source": "데일리포스트"
+    },
+    {
+      "title": "[핀테크 NOW] 네이버페이·카카오페이·토스",
+      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196205",
+      "originallink": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196205",
+      "description": "■ 네이버페이, iM뱅크·대구신보와 소상공인 100억 금융지원 협약 네이버페이(Npay)가 iM뱅크 및 대구신용보증재단과 손을 맞잡고 대구 지역 소상공인의 유동성 확보와 디지털 결제 전환을 동시에 뒷받침하는 100억 원...",
+      "pubDate": "2026-12-11T08:40:00+00:00",
+      "category": "네이버페이",
+      "source": "위키리크스한국"
+    },
+    {
+      "title": "[포토] iM뱅크·네이버페이 \"대구 소상공인 지원\"",
+      "link": "https://n.news.naver.com/mnews/article/009/0005776796?sid=101",
+      "originallink": "https://www.mk.co.kr/article/12232238",
+      "description": "",
+      "pubDate": "2026-12-11T08:38:00+00:00",
+      "category": "네이버페이",
+      "source": "매일경제"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입…간편결제 선택지 확대",
+      "link": "https://n.news.naver.com/mnews/article/138/0002251856?sid=101",
+      "originallink": "https://www.ddaily.co.kr/page/view/2026121117364888890",
+      "description": "스타벅스가 네이버페이(Npay)와 손잡고 오프라인 매장의 간편결제 수단을 확대한다. 양사는 결제 서비스 제휴와 함께 포인트 적립 및 음료 할인 등 공동 프로모션을 통해 고객 접점을 넓힌다. 스타벅스 코리아는 오늘...",
+      "pubDate": "2026-12-11T08:38:00+00:00",
+      "category": "네이버페이",
+      "source": "디지털데일리"
+    },
+    {
+      "title": "네이버페이, SK주유소 포인트 적립 서비스 개시",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371811",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=371811",
+      "description": "네이버페이가 SK에너지와 손잡고 SK주유소 포인트 적립 서비스를 선보인다. 네이버페이는 SK에너지와 협력해 내년 1월 13일부터 SK주유소 적립 서비스를 시작한다고 11일 밝혔다. 이에 앞서 서비스 오픈을 기념한...",
+      "pubDate": "2026-12-11T08:36:00+00:00",
+      "category": "네이버페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "토스플레이스에 힘 싣는 토스…600억원 신주 인수",
+      "link": "http://www.newsdream.kr/news/articleView.html?idxno=124264",
+      "originallink": "http://www.newsdream.kr/news/articleView.html?idxno=124264",
+      "description": "특히 토스플레이스는 오프라인에서 네이버(네이버페이)와 경쟁을 이어가고 있다. 현재 전국 오프라인 매장에 설치된 토스플레이스의 결제 단말기는 50만대, 네이버페이는 10만대다. 일단 토스플레이스가 우위를 점하고...",
+      "pubDate": "2026-12-11T08:22:00+00:00",
+      "category": "토스페이",
+      "source": "뉴스드림"
+    },
+    {
+      "title": "iM뱅크·네이버페이, 대구 소상공인에 100억원 금융지원",
+      "link": "http://www.finomy.com/news/articleView.html?idxno=269733",
+      "originallink": "http://www.finomy.com/news/articleView.html?idxno=269733",
+      "description": "현대경제신문 정준기 기자 | iM뱅크가 네이버페이와 손잡고 대구 지역 중소기업과 소상공인을 대상으로 100억원 규모의 금융지원에 나선다. 양사는 기존 지역화폐와 디지털 결제 분야에서 이어온 협력 범위를 소상공인...",
+      "pubDate": "2026-12-11T08:18:00+00:00",
+      "category": "네이버페이",
+      "source": "현대경제신문"
+    },
+    {
+      "title": "네이버페이, 스타벅스 QR 결제 지원···20% 할인·포인트 혜택",
+      "link": "https://www.smartbizn.com/news/articleView.html?idxno=162278",
+      "originallink": "https://www.smartbizn.com/news/articleView.html?idxno=162278",
+      "description": "| 스마트비즈 = 이서윤 기자 | 커피를 주문한 뒤 결제할 때 스마트폰 QR코드를 제시하면 네이버페이로 간편하게 결제할 수 있게 됐다. 네이버페이가 전국 스타벅스 매장에 QR 결제를 도입하고 할인 쿠폰과 포인트 적립...",
+      "pubDate": "2026-12-11T08:16:00+00:00",
+      "category": "네이버페이",
+      "source": "스마트비즈"
+    },
+    {
+      "title": "네이버페이, iM뱅크·대구신보 맞손…대구 소상공인 협약보증",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371808",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=371808",
+      "description": "네이버페이가 iM뱅크, 대구신용보증재단과 함께 대구 소상공인 금융지원에 나선다. 네이버페이는 iM뱅크, 대구신용보증재단과 '대구광역시 소상공인 상생협력을 위한 금융지원 업무협약'을 체결했다고 11일 밝혔다....",
+      "pubDate": "2026-12-11T08:16:00+00:00",
+      "category": "네이버페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "[더밸류 브리핑] 오늘의 디지털금융 소식...네이버페이·카카오페이",
+      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204271",
+      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=204271",
+      "description": "네이버페이가 iM뱅크, 대구신용보증재단과 대구 소상공인에게 총 100억원 규모 협약보증을 제공하는 상생 금융 MOU를 체결했다. 또 카카오페이가 임직원 100명이 참여한 ‘산타원정대’ 활동으로 취약계층 아동에게 전할...",
+      "pubDate": "2026-12-11T08:14:00+00:00",
+      "category": "네이버페이",
+      "source": "더밸류뉴스"
+    },
+    {
+      "title": "[더밸류 브리핑] 오늘의 금융계 소식...신한라이프·네이버페이·토스인...",
+      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204309",
+      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=204309",
+      "description": "또 네이버페이가 스타벅스 매장 QR 결제를 지원하고 내년 1월 SK주유소 적립 서비스를 선보인다. 토스인사이트가 글로벌 선도은행의 AI 초개인화 구현 전략 보고서를 발간했다. ◆ 신한라이프, 신한라이프케어 ‘쏠라체...",
+      "pubDate": "2026-12-11T08:04:00+00:00",
+      "category": "네이버페이",
+      "source": "더밸류뉴스"
+    },
+    {
+      "title": "네이버페이·iM뱅크, 대구 소상공인에 최대 5000만원 대출 지원",
+      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94294",
+      "originallink": "https://www.thereport.co.kr/news/articleView.html?idxno=94294",
+      "description": "네이버페이는 iM뱅크, 대구신용보증재단과 '대구광역시 소상공인 상생협력을 위한 금융지원 업무협약'을 했다고 11일 밝혔다. 이번 협약으로 네이버페이는 3억원, iM뱅크는 5억원을 대구신용보증재단에...",
+      "pubDate": "2026-12-11T07:58:00+00:00",
+      "category": "네이버페이",
+      "source": "더리포트"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입",
+      "link": "http://www.kdfnews.com/news/articleView.html?idxno=192175",
+      "originallink": "http://www.kdfnews.com/news/articleView.html?idxno=192175",
+      "description": "스타벅스가 네이버페이(Npay)와 제휴해 오프라인 매장의 간편결제 수단을 확대한다. 스타벅스 코리아는 11일부터 매장 현장결제 수단에 네이버페이 QR 결제를 추가했다. 간편결제 플랫폼과의 제휴를 통해 고객의 결제...",
+      "pubDate": "2026-12-11T07:52:00+00:00",
+      "category": "네이버페이",
+      "source": "한국면세뉴스"
+    },
+    {
+      "title": "네이버페이, 스타벅스 전국 매장서 QR 결제 지원",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893074",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893074",
+      "description": "네이버페이(Npay)가 전국 스타벅스 매장에서 Npay QR 결제를 지원한다고 11일 밝혔다. 네이버페이 제공. | 서울=한스경제 유은주 기자 | 네이버페이(Npay)가 전국 스타벅스 매장에서 QR 결제를 지원한다. 연말까지 제조...",
+      "pubDate": "2026-12-11T07:50:00+00:00",
+      "category": "네이버페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "카뱅·토뱅 뛰어든 애플페이…케이뱅크는 관망",
+      "link": "https://www.ajunews.com/view/20261211150656070",
+      "originallink": "https://www.ajunews.com/view/20261211150656070",
+      "description": "앞서 지난달 16일 카카오뱅크는 인터넷은행 최초로 애플페이를 선보였다. 카카오뱅크의 합류로 2023년 3월부터 3년 넘게 이어진 현대카드의 국내 애플페이 단독 서비스 체제가 막을 내렸다. 인터넷은행들이 추가 수수료...",
+      "pubDate": "2026-12-11T07:42:00+00:00",
+      "category": "애플페이",
+      "source": "아주경제"
+    },
+    {
+      "title": "iM뱅크·네이버페이·대구신용보증재단, 대구 소상공인에 100억원 협약보...",
+      "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171630",
+      "originallink": "http://www.ttlnews.com/news/articleView.html?idxno=3171630",
+      "description": "iM뱅크는 12월 9일 대구 수성구 본점에서 네이버페이(대표 박상진), 대구신용보증재단과 함께 iM뱅크-네이버페이 공동출연을 통한 대구광역시 소상공인 상생협력 금융지원 업무협약을 체결했다. 이번 협약은 2024년부터...",
+      "pubDate": "2026-12-11T07:38:00+00:00",
+      "category": "네이버페이",
+      "source": "퍼블릭뉴스통신(Public news-network for TTL)"
+    },
+    {
+      "title": "스타벅스에서도 이제 네이버페이로 결제하자 소식 외",
+      "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63099",
+      "originallink": "https://www.gamevu.co.kr/news/articleView.html?idxno=63099",
+      "description": "■ 이제 스타벅스 매장에서도 네이버페이(Npay) QR 결제 네이버페이(Npay)가 전국 스타벅스 매장에서 Npay QR 결제를 지원한다고 11일 밝혔다. 스타벅스 매장에서 결제 시, Npay 앱 결제 탭의 'QR 보여주기'를 선택한 후 QR...",
+      "pubDate": "2026-12-11T07:36:00+00:00",
+      "category": "네이버페이",
+      "source": "게임뷰"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입",
+      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890441",
+      "originallink": "https://www.getnews.co.kr/news/articleView.html?idxno=890441",
+      "description": "이달부터 스타벅스에서 네이버페이(Npay) 간편결제를 사용할 수 있게 된다. 스타벅스 코리아(이하 스타벅스)는 11일부터 매장 결제 수단에 네이버페이 QR 결제를 추가했다고 밝혔다. 스타벅스에 따르면 네이버페이 QR...",
+      "pubDate": "2026-12-11T07:32:00+00:00",
+      "category": "네이버페이",
+      "source": "글로벌경제신문"
+    },
+    {
+      "title": "iM뱅크·네이버페이, 상생금융 협력…소상공인에 100억원 지원",
+      "link": "https://www.ajunews.com/view/20261211162223298",
+      "originallink": "https://www.ajunews.com/view/20261211162223298",
+      "description": "대구신용보증재단에 8억원 특별출연 최대 5000만원 지원…고정 보증료율 연 1% 아주경제=김윤섭 기자 angks678@ajunews.com 박상진 네이버페이 대표(왼쪽부터), 강정훈 iM뱅크 은행장, 최상수 대구신용보증재단 이사장이...",
+      "pubDate": "2026-12-11T07:30:00+00:00",
+      "category": "네이버페이",
+      "source": "아주경제"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입…고객 결제 편의성 강화",
+      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216240",
+      "originallink": "http://www.thefirstmedia.net/news/articleView.html?idxno=216240",
+      "description": "사진=스타벅스 스타벅스가 네이버페이(Npay)와 손잡고 매장 내 결제 수단을 확대한다. 기존 SSG페이와 카카오페이 등 다양한 간편결제 서비스를 지원해 온 데 이어 네이버페이 QR 결제를 추가하며 고객 편의성을 높이고...",
+      "pubDate": "2026-12-11T07:30:00+00:00",
+      "category": "네이버페이",
+      "source": "더퍼스트미디어"
+    },
+    {
+      "title": "네이버페이, 대구 소상공인 금융지원 협약",
+      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669829",
+      "originallink": "https://www.kfenews.co.kr/news/articleView.html?idxno=669829",
+      "description": "박상진 네이버페이 대표(왼쪽)와 강정훈 iM뱅크 은행장(가운데), 최상수 대구신용보증재단 이사장(오른쪽)이 9일 대구 iM뱅크 본사에서 열린 협약식에서 기념촬영을 하고 있다. 사진=네이버페이 한국금융경제신문=박형준...",
+      "pubDate": "2026-12-11T07:24:00+00:00",
+      "category": "네이버페이",
+      "source": "한국금융경제신문"
+    },
+    {
+      "title": "iM뱅크, 네이버페이·대구신보와 지역 소상공인 상생금융 지원 협약",
+      "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134714",
+      "originallink": "http://www.efnews.co.kr/news/articleView.html?idxno=134714",
+      "description": "박상진 네이버페이 대표, 강정훈 iM뱅크 은행장, 최상수 대구신용보증재단 이사장이 지난 9일 대구 수성구 소재 iM뱅크 본점에서 진행한 '지역 소상공인 상생협력 금융지원 업무협약식'에서 기념 촬영을 하고 있다. (사진...",
+      "pubDate": "2026-12-11T07:16:00+00:00",
+      "category": "네이버페이",
+      "source": "파이낸셜신문"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입…결제 편의성 강화",
+      "link": "https://www.ngetnews.com/news/articleView.html?idxno=556975",
+      "originallink": "https://www.ngetnews.com/news/articleView.html?idxno=556975",
+      "description": "뉴스저널리즘 최대성 기자 = 스타벅스에서 네이버페이(Npay) QR 결제가 가능해졌다. 11일 스타벅스 코리아는 매장 결제 수단에 Npay QR 결제를 도입했다고 밝혔다. 간편결제 플랫폼과 제휴로 신규 고객 접점을 넓히고...",
+      "pubDate": "2026-12-11T07:06:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴스저널리즘"
+    },
+    {
+      "title": "네이버페이, 전국 스타벅스 매장서 QR 결제 지원…최대 20% 혜택",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124289",
+      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124289",
+      "description": "네이버페이가 전국 스타벅스 매장에서 QR 결제 서비스를 지원합니다. 네이버페이는 스타벅스 코리아와 함께 오는 31일까지 Npay 머니·포인트 QR 결제 고객에게 제조 음료 할인과 포인트 추가 적립 혜택을 제공한다고...",
+      "pubDate": "2026-12-11T07:02:00+00:00",
+      "category": "네이버페이",
+      "source": "불교방송"
+    },
+    {
+      "title": "네이버페이, 전국 SK주유소 포인트 적립 서비스 선보인다",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124290",
+      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124290",
+      "description": "네이버페이가 SK에너지와 협력해 전국 SK주유소에서 포인트 적립 서비스를 시작합니다. 네이버페이는 서비스 출시를 앞두고 내년 1월 12일까지 사전 이용 동의 고객을 대상으로 포인트 지급 프로모션을 진행한다고...",
+      "pubDate": "2026-12-11T07:02:00+00:00",
+      "category": "네이버페이",
+      "source": "불교방송"
+    },
+    {
+      "title": "네이버페이·iM뱅크, 대구 소상공인에 100억원 규모 금융지원",
+      "link": "https://n.news.naver.com/mnews/article/119/0003165542?sid=101",
+      "originallink": "https://www.dailian.co.kr/news/view/1726412/?sc=Naver",
+      "description": "네이버페이와 iM뱅크가 대구 지역 소상공인의 자금 조달을 돕기 위해 100억원 규모의 보증부 대출 지원에 나선다. 지역화폐와 결제 인프라 구축을 중심으로 이어온 양사의 협력이 금융지원 영역으로 확대되는 것이다....",
+      "pubDate": "2026-12-11T06:56:00+00:00",
+      "category": "네이버페이",
+      "source": "데일리안"
+    },
+    {
+      "title": "iM뱅크·네이버페이 8억원 출연…대구 소상공인에 100억원 보증 공급",
+      "link": "https://n.news.naver.com/mnews/article/018/0006424102?sid=103",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=03188166645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "description": "iM뱅크와 네이버페이가 대구신용보증재단에 총 8억원을 특별출연해 지역 소상공인 등을 위한 100억원 규모의 보증부 대출을 지원한다. 네이버페이의 오프라인 결제 단말기 ‘Npay 커넥트’를 설치한 대구 소재 사업자가...",
+      "pubDate": "2026-12-11T06:46:00+00:00",
+      "category": "네이버페이",
+      "source": "이데일리"
+    },
+    {
+      "title": "스타벅스에서 네이버페이 QR 되네?…\"간편결제 확대\"",
+      "link": "https://n.news.naver.com/mnews/article/374/0000548903?sid=101",
+      "originallink": "https://biz.sbs.co.kr/article_hub/20000352260?division=NAVER",
+      "description": "스타벅스에서 네이버페이(Npay) 큐알(QR·정보무늬) 결제가 가능해졌습니다. 스타벅스코리아는 그동안 SSG페이, 카카오페이, 위챗페이, 알리페이 등에 이어 네이버페이 QR을 도입해 매장방문 고객에 여러 간편결제 수단을...",
+      "pubDate": "2026-12-11T06:43:00+00:00",
+      "category": "네이버페이",
+      "source": "SBS Biz"
+    },
+    {
+      "title": "네이버페이·iM뱅크, 대구 소상공인에 100억 원 규모 금융지원",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124269",
+      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124269",
+      "description": "네이버페이와 iM뱅크, 대구신용보증재단이 대구 지역 중소기업과 소상공인을 위한 100억 원 규모의 금융지원에 나섭니다. 네이버페이는 iM뱅크, 대구신용보증재단과 협약을 맺고 특별출연금 8억 원을 바탕으로 신용보증을...",
+      "pubDate": "2026-12-11T06:36:00+00:00",
+      "category": "네이버페이",
+      "source": "불교방송"
+    },
+    {
+      "title": "가평군, 고향사랑 10만 원 기부 시 네이버페이 1만 원 제공",
+      "link": "https://n.news.naver.com/mnews/article/421/0009340633?sid=102",
+      "originallink": "https://www.news1.kr/local/gyeonggi/6384175",
+      "description": "경기 가평군은 14~18일 고향사랑기부에 10만 원 이상 참여한 기부자 전원에게 네이버페이 1만원 권을 지급한다고 11일 밝혔다. 기부자 중 20명에겐 추첨을 통해 모바일 피자 상품권을 추가로 제공한다. 경품을 받으려면...",
+      "pubDate": "2026-12-11T06:31:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "스타벅스, 전국 매장에 네이버페이 QR 결제 도입",
+      "link": "https://www.pennmike.com/news/articleView.html?idxno=134114",
+      "originallink": "https://www.pennmike.com/news/articleView.html?idxno=134114",
+      "description": "스타벅스 코리아는 11일부터 전국 매장에서 네이버페이(Npay) QR 결제를 지원한다고 밝혔다. 스타벅스 별을 적립하려면 스타벅스 카드로 3천원 이상 먼저 결제한 뒤 나머지 금액을 Npay QR로 결제하면 된다. 오는...",
+      "pubDate": "2026-12-11T06:30:00+00:00",
+      "category": "네이버페이",
+      "source": "펜앤마이크"
+    },
+    {
+      "title": "카카오페이, 임직원 100명 참여해 취약계층 아동에 선물키트 전달",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893055",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893055",
+      "description": "지난 10일 카카오페이 판교 오피스에서 진행된 연말 사회공헌활동 '산타원정대'에 참여한 신원근 카카오페이 대표(왼쪽에서 두 번째)와 임직원들이 취약계층 아동들에게 전달할 선물키트를 포장하고 있다. 카카오페이...",
+      "pubDate": "2026-12-11T06:30:00+00:00",
+      "category": "카카오페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "스타벅스, 매장에 네이버페이 QR 결제 도입",
+      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003177",
+      "originallink": "https://it.chosun.com/news/articleView.html?idxno=3000000003177",
+      "description": "스타벅스가 네이버페이와 협업관계를 구축했다. 다양한 결제 수단을 확보해 수익성을 끌어올리려는 조치로 풀이된다. 스타벅스 코리아는 이달 11일부터 매장 결제 수단에 네이버페이(Npay) QR 결제를 추가하고, 이를...",
+      "pubDate": "2026-12-11T06:28:00+00:00",
+      "category": "네이버페이",
+      "source": "IT조선"
+    },
+    {
+      "title": "스타벅스, 오늘부터 네이버페이 QR 결제 도입",
+      "link": "https://www.cnbizm.com/news/articleView.html?idxno=324643",
+      "originallink": "https://www.cnbizm.com/news/articleView.html?idxno=324643",
+      "description": "문화경제 CNB저널 | CNB저널 | 씨앤비저널 스타벅스와 네이버페이(Npay)가 만났다. 스타벅스 코리아는 오늘(11일)부터 매장 결제 수단에 Npay QR 결제를 추가한다고 밝혔다. 이를 기념해 오는 31일까지 고객 이벤트도...",
+      "pubDate": "2026-12-11T06:24:00+00:00",
+      "category": "네이버페이",
+      "source": "문화경제"
+    },
+    {
+      "title": "iM뱅크와 네이버페이, 대구 소상공인에 100억원 금융지원",
+      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364206",
+      "originallink": "http://www.biztribune.co.kr/news/articleView.html?idxno=364206",
+      "description": "ㅣiM뱅크 iM뱅크가 네이버페이, 대구신용보증재단과 함께 대구 지역 소상공인을 대상으로 100억원 규모 금융지원에 나선다. 네이버페이 오프라인 결제 단말기 'Npay 커넥트'를 설치한 사업자가 대상으로, 업체당 최대...",
+      "pubDate": "2026-12-11T06:24:00+00:00",
+      "category": "네이버페이",
+      "source": "비즈트리뷴"
+    },
+    {
+      "title": "카카오페이 임직원, 취약계층 아동 위한 크리스마스 선물 제작",
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=220115",
+      "originallink": "http://www.srtimes.kr/news/articleView.html?idxno=220115",
+      "description": "카카오페이 임직원들이 연말을 맞아 취약계층 아동을 위한 크리스마스 선물 키트를 제작했다. 카카오페이는 지난 10일 판교 오피스에서 임직원 참여형 사회공헌활동 '산타원정대'를 진행했다고 11일 밝혔다. 이날...",
+      "pubDate": "2026-12-11T06:12:00+00:00",
+      "category": "카카오페이",
+      "source": "SR타임스"
+    },
+    {
+      "title": "iM뱅크·네이버페이, 대구 소상공인 100억원 규모 금융지원…디지털 결...",
+      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750525",
+      "originallink": "https://www.polinews.co.kr/news/articleView.html?idxno=750525",
+      "description": "iM뱅크와 네이버페이는 대구신용보증재단과 협력해 100억원 규모의 협약보증 대출을 공급하고 지역 소상공인의 경영 안정과 디지털 결제 인프라 확대를 지원한다. iM뱅크는 지난 9일 대구 수성구 본점에서 네이버페이...",
+      "pubDate": "2026-12-11T05:53:00+00:00",
+      "category": "네이버페이",
+      "source": "폴리뉴스 Polinews"
+    },
+    {
+      "title": "산타 된 카카오페이·대구부터 스타벅스까지 누빈 네이버페이 [핀테크 ...",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2030047",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2030047",
+      "description": "카카오페이 임직원 100명은 산타가 돼 취약계층 아동들의 선물 꾸러미를 쌌고 네이버페이는 대구 소상공인 금융지원부터 주유소 포인트 적립, 스타벅스 QR 결제까지 생활 결제 영토를 사방으로 넓혔다. 11일 업계에...",
+      "pubDate": "2026-12-11T05:36:00+00:00",
+      "category": "네이버페이",
+      "source": "매일일보"
+    },
+    {
+      "title": "네이버페이, 스타벅스서 '현장결제' 승부수",
+      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094099",
+      "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094099",
+      "description": "네이버페이(Npay)가 전국 스타벅스 매장에 QR 결제 서비스를 도입한다. 11일 네이버페이에 따르면, 소비자는 스타벅스 매장에서 Npay 애플리케이션(앱)의 결제 탭에 있는 'QR 보여주기'를 선택해 코드를 제시하면 결제할...",
+      "pubDate": "2026-12-11T05:34:00+00:00",
+      "category": "네이버페이",
+      "source": "신아일보"
+    },
+    {
+      "title": "네이버페이·iM뱅크, 대구 소상공인에 100억원 규모 금융지원",
+      "link": "https://n.news.naver.com/mnews/article/030/0003496065?sid=101",
+      "originallink": "https://www.etnews.com/20261211000276",
+      "description": "네이버페이가 iM뱅크와 손잡고 대구 지역 소상공인을 대상으로 100억원 규모 금융지원에 나선다. 소상공인 금융지원을 병행한다. 네이버페이는 iM뱅크, 대구신용보증재단과 대구광역시 소상공인 금융지원을 위한...",
+      "pubDate": "2026-12-11T05:29:00+00:00",
+      "category": "네이버페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "iM뱅크, 네이버페이·대구신보와 소상공인에 100억 보증대출",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=570570",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=570570",
+      "description": "|중앙이코노미뉴스 정재혁 기자|iM뱅크는 네이버페이, 대구신용보증재단과 함께 대구 지역 소상공인의 경영 활성화를 위한 '대구광역시 소상공인 상생협력 금융지원' 업무협약을 맺었다고 11일 밝혔다. [사진=iM뱅크]...",
+      "pubDate": "2026-12-11T05:28:00+00:00",
+      "category": "네이버페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "스타벅스 매장서 네이버페이 QR 결제하면 20% 할인·적립",
+      "link": "http://www.breaknews.com/1259111",
+      "originallink": "http://www.breaknews.com/1259111",
+      "description": "네이버페이(Npay)가 전국 스타벅스 매장에서 Npay QR 결제를 지원한다고 11일 밝혔다. 스타벅스 매장에서 결제할 때 Npay 앱 결제 탭의 ‘QR 보여주기’를 선택한 뒤 QR...",
+      "pubDate": "2026-12-11T05:18:00+00:00",
+      "category": "네이버페이",
+      "source": "브레이크뉴스"
+    },
+    {
+      "title": "신한·KB국민카드, '애플페이' 관망…확장·비용 두고 저울질",
+      "link": "https://n.news.naver.com/mnews/article/293/0000094629?sid=101",
+      "originallink": "https://www.bloter.net/news/articleView.html?idxno=681089",
+      "description": "2023년 3월 현대카드가 국내 금융사 최초로 도입한 뒤 올해 11월과 12월에 각각 카카오뱅크, 토스뱅크가 합류했다. 하지만 정작 결제가 본업인 카드사는 뚜렷한 후속 움직임을 보이지 않고 있다. 국내 애플페이 4호 사업자에...",
+      "pubDate": "2026-12-11T05:18:00+00:00",
+      "category": "애플페이",
+      "source": "블로터"
+    },
+    {
+      "title": "하루 1.2조 시장 잡아라…판 커지는 간편결제 전쟁",
+      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148230",
+      "originallink": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148230",
+      "description": "네이버페이와 카카오페이, 토스 등 핀테크 업체들은 자체 결제 단말기와 생체인증 기술 등을 앞세워 온라인을 넘어 오프라인으로 경쟁 무대를 넓히고 있다. 11일 한국은행에 따르면 올해 상반기 국내 간편결제 서비스의...",
+      "pubDate": "2026-12-11T05:14:00+00:00",
+      "category": "간편결제",
+      "source": "오피니언뉴스"
+    },
+    {
+      "title": "스타벅스, 전 매장서 네이버페이 QR 결제 도입…연말까지 20% 적립",
+      "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51398",
+      "originallink": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51398",
+      "description": "스타벅스 코리아는 전국 매장에서 네이버페이(Npay) QR 결제를 도입하고 이를 기념해 오는 31일까지 공동 이벤트를 진행한다고 11일 밝혔다. Npay QR 결제는 매장 현장 결제 때 이용할 수 있다. 스타벅스 별 적립을 원하는...",
+      "pubDate": "2026-12-11T05:10:00+00:00",
+      "category": "네이버페이",
+      "source": "스마트타임스"
+    },
+    {
+      "title": "스타벅스, 전 매장서 네이버페이 QR 결제 도입…31일까지 공동 이벤트",
+      "link": "https://www.gokorea.kr/news/articleView.html?idxno=888935",
+      "originallink": "https://www.gokorea.kr/news/articleView.html?idxno=888935",
+      "description": "스타벅스 코리아가 11일부터 전 매장에서 네이버페이(Npay) QR 결제를 도입한다. 스타벅스는 이를 기념해 오는 31일까지 네이버페이와 공동 이벤트 '더블 그린 페스타'를 진행한다고 밝혔다. 별 적립을 원하는 고객은...",
+      "pubDate": "2026-12-11T05:08:00+00:00",
+      "category": "네이버페이",
+      "source": "공감신문"
+    },
+    {
+      "title": "네이버페이, 스타벅스 QR결제 지원…오프라인 결제 접점 확대",
+      "link": "https://n.news.naver.com/mnews/article/030/0003496049?sid=101",
+      "originallink": "https://www.etnews.com/20261211000253",
+      "description": "네이버페이가 전국 스타벅스 매장으로 QR결제 서비스를 확대한다. 국내 대표 커피 프랜차이즈인 스타벅스를 결제처로 확보하면서 오프라인 결제 시장에서 입지를 넓히게 됐다. 온라인 쇼핑을 중심으로 성장한...",
+      "pubDate": "2026-12-11T05:05:00+00:00",
+      "category": "네이버페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "스타벅스, 전국 매장에 네이버페이 QR 결제 도입",
+      "link": "https://www.sentv.co.kr/article/view/sentv202612110133",
+      "originallink": "https://www.sentv.co.kr/article/view/sentv202612110133",
+      "description": "스타벅스 코리아가 11일부터 전국 매장에서 네이버페이(Npay) QR 결제를 지원한다고 밝혔다. 기존 SSG페이, 카카오페이, 위챗페이, 알리페이 등에 이어 네이버페이를 매장 결제 수단에 추가했다. 네이버페이 QR 결제는...",
+      "pubDate": "2026-12-11T05:04:00+00:00",
+      "category": "네이버페이",
+      "source": "서울경제TV"
+    },
+    {
+      "title": "285명 아이들에 크리스마스 선물… 카카오페이 임직원, '1일 산타'로 변...",
+      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46244",
+      "originallink": "https://www.s-journal.co.kr/news/articleView.html?idxno=46244",
+      "description": "카카오페이(대표 신원근) 임직원들이 연말을 맞아 취약계층 아동들에게 따뜻한 온기를 전하는 '산타원정대' 사회공헌활동을 진행했다. 카카오페이는 지난 10일 판교 오피스에서 임직원 참여형 사회공헌 프로그램인...",
+      "pubDate": "2026-12-11T04:54:00+00:00",
+      "category": "카카오페이",
+      "source": "S저널"
+    },
+    {
+      "title": "카카오페이, 취약계층 아동에 크리스마스 선물 전달",
+      "link": "https://n.news.naver.com/mnews/article/030/0003496040?sid=101",
+      "originallink": "https://www.etnews.com/20261211000246",
+      "description": "카카오페이 임직원들이 연말을 맞아 취약계층 아동을 위한 크리스마스 선물 제작에 나섰다. 카카오페이는 지난 10일 판교 오피스에서 임직원 참여형 사회공헌활동 '산타원정대'를 진행했다. 임직원 100명이 취약계층...",
+      "pubDate": "2026-12-11T04:53:00+00:00",
+      "category": "카카오페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입...매장 간편결제 접점 확대",
+      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142077",
+      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=142077",
+      "description": "스타벅스는 기존에 SSG페이와 카카오페이 등 국내 간편결제 서비스뿐 아니라 위챗페이와 알리페이도 지원해 왔다. 지난 11월에는 카카오페이의 상시 할인 결제 서비스 '굿딜'에도 입점했다. 스타벅스는 네이버플러스...",
+      "pubDate": "2026-12-11T04:46:00+00:00",
+      "category": "네이버페이",
+      "source": "이코노미사이언스"
+    },
+    {
+      "title": "[뉴스워커_카카오페이] 임직원 100명이 산타로 변신…취약계층 아동 위...",
+      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519202",
+      "originallink": "https://www.newsworker.co.kr/news/articleView.html?idxno=519202",
+      "description": "카카오페이가 연말을 맞아 취약계층 아동을 위한 임직원 참여형 사회공헌활동 '산타원정대'를 진행했다고 11일 밝혔다. 지난 10일 카카오페이 판교 오피스에서 열린 행사에는 자발적으로 참여를 신청한 임직원 100명이...",
+      "pubDate": "2026-12-11T04:42:00+00:00",
+      "category": "카카오페이",
+      "source": "뉴스워커"
+    },
+    {
+      "title": "신원근 대표가 이끄는 카카오페이 ‘산타원정대’⋯취약계층 아동에 선...",
+      "link": "https://www.etoday.co.kr/news/view/2659889",
+      "originallink": "https://www.etoday.co.kr/news/view/2659889",
+      "description": "이투데이=연희진 기자 | 임직원 자발적 참여로 선물키트 285세트 제작 카카오페이 임직원들이 연말을 맞아 취약계층 아동에게 전달할 크리스마스 선물을 직접 제작했다. 카카오페이는 전날 판교 오피스에서 임직원 참여형...",
+      "pubDate": "2026-12-11T04:40:00+00:00",
+      "category": "카카오페이",
+      "source": "이투데이"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입",
+      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142349",
+      "originallink": "http://www.newslock.co.kr/news/articleView.html?idxno=142349",
+      "description": "스타벅스는 그동안 SSG페이, 카카오페이, 위챗페이, 알리페이 등 다양한 간편결제 수단을 지원해 왔다. 전병재 스타벅스 마케팅담당은 \"고객이 매장을 이용하는 과정에서 필요한 부분이 무엇인지 세심히 살피고, 다양한...",
+      "pubDate": "2026-12-11T04:38:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴스락"
+    },
+    {
+      "title": "스타벅스, 네이버페이 손잡고 오프라인 고객 접점 확대",
+      "link": "https://www.meconomynews.com/news/articleView.html?idxno=204768",
+      "originallink": "https://www.meconomynews.com/news/articleView.html?idxno=204768",
+      "description": "지난달 카카오페이에 이어 네이버페이와도 협력에 나섰다. 스타벅스 코리아는 11일부터 전국 매장에서 네이버페이(Npay) QR 결제를 지원한다고 밝혔다. 별 적립을 원하는 고객은 종전 기준과 동일하게 스타벅스 카드로...",
+      "pubDate": "2026-12-11T04:32:00+00:00",
+      "category": "네이버페이",
+      "source": "시장경제신문"
+    },
+    {
+      "title": "스타벅스, 전 매장에 네이버페이 QR 결제 도입…31일까지 20% 적립",
+      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635461",
+      "originallink": "https://www.cbci.co.kr/news/articleView.html?idxno=635461",
+      "description": "스타벅스는 그동안 SSG페이, 카카오페이, 위챗페이, 알리페이 등 간편결제 수단을 지원해 왔다. 지난달에는 카카오페이의 상시 할인 서비스 '굿딜'에도 입점했다. 전병재 스타벅스 마케팅담당은 \"고객이 매장을...",
+      "pubDate": "2026-12-11T04:32:00+00:00",
+      "category": "네이버페이",
+      "source": "CBC뉴스"
+    },
+    {
+      "title": "산타로 변신한 카카오페이 임직원···아이들에게 연말 온기 전해",
+      "link": "https://n.news.naver.com/mnews/article/018/0006423994?sid=105",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=02663366645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "description": "카카오페이 임직원들이 연말을 맞아 취약계층 아동들에게 따뜻한 마음을 전했다. 카카오페이(377300)는 지난 10일 카카오페이 판교 오피스에서 임직원 참여형 사회공헌활동 ‘산타원정대’를 진행했다. 이번 활동은 사내...",
+      "pubDate": "2026-12-11T04:22:00+00:00",
+      "category": "카카오페이",
+      "source": "이데일리"
+    },
+    {
+      "title": "스타벅스, 네이버페이와 손잡았다…결제 편의에 연말 혜택까지",
+      "link": "https://wemakenews.co.kr/news/view.php?no=27067",
+      "originallink": "https://wemakenews.co.kr/news/view.php?no=27067",
+      "description": "스타벅스는 그동안 SSG페이, 카카오페이, 위챗페이, 알리페이 등 다양한 간편결제 서비스를 지원해 왔다. 지난달에는 카카오페이의 상시 할인 결제 서비스인 ‘굿딜’에도 입점하는 등 고객 혜택을 확대하고 있다....",
+      "pubDate": "2026-12-11T04:12:00+00:00",
+      "category": "네이버페이",
+      "source": "emakenews"
+    },
+    {
+      "title": "토스, 자회사 토스플레이스에 600억 추가 출자…자본잠식 해소",
+      "link": "https://www.newstopkorea.com/ko-kr/articles/49667",
+      "originallink": "https://www.newstopkorea.com/ko-kr/articles/49667",
+      "description": "토스 운영사 비바리퍼블리카가 오프라인 결제사업을 담당하는 자회사 토스플레이스에 600억원을 추가 출자한다. 지난 9월 1200억원 규모의 영구채 발행을 지원한 지 석 달 만에 직접 자금 수혈에 나서며 완전자본잠식...",
+      "pubDate": "2026-12-11T04:10:00+00:00",
+      "category": "토스페이",
+      "source": "뉴스톱"
+    },
+    {
+      "title": "12월 11일 카카오페이 퀴즈타임 정답…이번 주 미션 게임은?",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=420133",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=420133",
+      "description": "‘어서타요!’ 뒤에 들어갈 네 글자 11일 카카오페이 퀴즈타임에는 이번 주 미션 게임의 이름을 묻는 문제가 나왔다. 문제는 ‘어서타요!’ 뒤에 들어갈 네 글자를 맞히는 형식이다. 정답은 ‘만원버스’다. 문항은...",
+      "pubDate": "2026-12-11T04:08:00+00:00",
+      "category": "카카오페이",
+      "source": "vegannews"
+    },
+    {
+      "title": "카카오페이 ‘산타원정대’ 활동",
+      "link": "https://www.naeil.com/news/read/612079?ref=naver",
+      "originallink": "https://www.naeil.com/news/read/612079?ref=naver",
+      "description": "",
+      "pubDate": "2026-12-11T04:04:00+00:00",
+      "category": "카카오페이",
+      "source": "내일신문"
+    },
+    {
+      "title": "카카오페이 임직원 100명 1일 산타로 변신, 아동 선물키트 285세트 손수...",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=760510",
+      "originallink": "https://www.econovill.com/news/articleView.html?idxno=760510",
+      "description": "카카오페이가 10일 판교 오피스에서 임직원 참여형 사회공헌활동 '산타원정대'를 진행해 취약계층 아동을 위한 맞춤형 선물키트 285세트를 제작했다고 11일 밝혔다. 이번 활동은 사내 자발적 나눔 문화를 확산하고 지역사회...",
+      "pubDate": "2026-12-11T03:48:00+00:00",
+      "category": "카카오페이",
+      "source": "이코노믹리뷰"
+    },
+    {
+      "title": "카카오페이 퀴즈타임 정답 (12월 11일)",
+      "link": "https://www.wikitree.co.kr/articles/1182416",
+      "originallink": "https://www.wikitree.co.kr/articles/1182416",
+      "description": "카카오페이 퀴즈타임 12월 11일 문제와 답이 공개됐다.AI툴로 생성한 자료사진.11일 출제된 카카오페이 퀴즈타임 문제는 '매주 바뀌는 미션 게임 할 때마다 포인트 주는 이번 주 미션 게임은 어서타요! OOOO예요'이다.정답은...",
+      "pubDate": "2026-12-11T03:26:00+00:00",
+      "category": "카카오페이",
+      "source": "위키트리"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입… 간편결제 확대해 고객 접점 넓힌...",
+      "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6712",
+      "originallink": "https://www.newsmap.co.kr/news/articleView.html?idxno=6712",
+      "description": "기존 SSG페이와 카카오페이, 위챗페이, 알리페이 등 국내외 간편결제 서비스를 지원해 왔으며 지난 11월에는 카카오페이의 상시 할인 결제 서비스인 '굿딜'에도 입점했다. 이번 네이버페이 QR 결제 도입은 고객의 결제...",
+      "pubDate": "2026-12-11T03:24:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴스맵"
+    },
+    {
+      "title": "카카오페이 임직원 100명 ‘1일 산타’ 변신…취약계층 아동에 선물키트...",
+      "link": "https://n.news.naver.com/mnews/article/021/0002839425?sid=101",
+      "originallink": "https://www.munhwa.com/article/11638077?ref=naver",
+      "description": "카카오페이 임직원들이 연말을 맞아 취약계층 아동에게 줄 선물을 직접 준비해 사회공헌활동을 펼쳤다. 카카오페이는 지난 10일 경기 성남시 판교 오피스에서 임직원 참여형 사회공헌활동 ‘산타원정대’를 진행했다고...",
+      "pubDate": "2026-12-11T03:09:00+00:00",
+      "category": "카카오페이",
+      "source": "문화일보"
+    },
+    {
+      "title": "카카오페이, 임직원 '산타원정대' 운영…취약계층 아동에 연말 선물 지...",
+      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142062",
+      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=142062",
+      "description": "| 이코노미사이언스 박성현 기자 | 카카오페이가 연말을 맞아 임직원 참여형 사회공헌활동을 통해 지역사회 취약계층 아동 지원에 나섰다. 임직원들이 직접 제작한 크리스마스 선물과 응원 메시지를 전달하며 사내 자발적...",
+      "pubDate": "2026-12-11T03:00:00+00:00",
+      "category": "카카오페이",
+      "source": "이코노미사이언스"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입···매장 결제수단 확대",
+      "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269681",
+      "originallink": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269681",
+      "description": "스타벅스는 간편결제 플랫폼 제휴를 통해 신규 고객 접점을 넓히고 매장 방문 고객에게 다양한 결제 수단과 혜택을 제공하겠다는 방침이다. Npay QR 결제는 매장 현장결제 시 가능하다. 스타벅스 별 적립을 원하는...",
+      "pubDate": "2026-12-11T02:56:00+00:00",
+      "category": "네이버페이",
+      "source": "화이트페이퍼"
+    },
+    {
+      "title": "카카오페이 임직원, 취약계층 아동에 크리스마스 선물 전달",
+      "link": "https://n.news.naver.com/mnews/article/421/0009340147?sid=105",
+      "originallink": "https://www.news1.kr/it-science/internet-platform/6383853",
+      "description": "카카오페이(377300)는 지난 10일 경기 성남기 판교 오피스에서 취약계층 아동을 위한 임직원 참여형 사회공헌활동 '산타원정대'를 진행했다고 11일 밝혔다. 이번 행사에는 신원근 카카오페이 대표를 비롯해 자발적으로...",
+      "pubDate": "2026-12-11T02:49:00+00:00",
+      "category": "카카오페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "카카오페이 '산타원정대', 취약계층 아동 나눔 활동",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371809",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=371809",
+      "description": "카카오페이 임직원들이 연말을 맞아 취약계층 아동을 위한 나눔 활동에 나섰다. 카카오페이는 지난 10일 판교 오피스에서 임직원 참여형 사회공헌활동 '산타원정대'를 진행했다고 11일 밝혔다. 이번 활동은 사내 자발적...",
+      "pubDate": "2026-12-11T02:48:00+00:00",
+      "category": "카카오페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입…8000원 이상 결제 시 결제액의 20% ...",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513322",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513322",
+      "description": "스타벅스는 그동안 SSG페이·카카오페이·위챗페이·알리페이 등 다양한 간편결제 수단을 지원해 왔다. 지난달에는 별도 조건 없이 상시 할인 혜택을 제공하는 카카오페이 결제 서비스 '굿딜'에도 입점했다. 전병재...",
+      "pubDate": "2026-12-11T02:46:00+00:00",
+      "category": "네이버페이",
+      "source": "핀포인트뉴스"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입…연말 맞아 포인트·음료 할인",
+      "link": "https://n.news.naver.com/mnews/article/030/0003495984?sid=101",
+      "originallink": "https://www.etnews.com/20261211000170",
+      "description": "스타벅스는 기존에도 SSG페이와 카카오페이, 위챗페이, 알리페이 등 다양한 간편결제 서비스를 지원해 왔다. 지난 11월에는 카카오페이의 상시 할인 결제 서비스인 '굿딜'에도 입점했다. 이번 Npay 제휴를 통해...",
+      "pubDate": "2026-12-11T02:41:00+00:00",
+      "category": "네이버페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "스타벅스, 오늘부터 네이버페이 QR 결제 가능",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3456692",
+      "originallink": "https://www.newscj.com/news/articleView.html?idxno=3456692",
+      "description": "스타벅스는 그동안 SSG페이와 카카오페이, 위챗페이, 알리페이 등 다양한 간편결제 수단을 지원해 왔다. 지난 11월에는 카카오페이의 상시 할인 결제 서비스인 굿딜에도 입점했다. 한편 스타벅스는 네이버플러스...",
+      "pubDate": "2026-12-11T02:36:00+00:00",
+      "category": "네이버페이",
+      "source": "여론조사에 강한 신문- 천지일보"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입…매장 결제 수단 확대",
+      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180078.html",
+      "originallink": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180078.html",
+      "description": "스타벅스는 기존에 SSG페이와 카카오페이, 위챗페이, 알리페이 등을 결제 수단으로 지원해 왔다. 지난달에는 카카오페이의 할인 서비스인 굿딜에 입점했다. 스타벅스 관계자는 “고객 편의성과 혜택을 강화하기 위해...",
+      "pubDate": "2026-12-11T02:36:00+00:00",
+      "category": "네이버페이",
+      "source": "dizzo"
+    },
+    {
+      "title": "카카오페이, 임직원 100명 참여 ‘산타원정대’… 취약계층 아동에 선물...",
+      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180077.html",
+      "originallink": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180077.html",
+      "description": "송정현 기자 | 카카오페이가 연말을 맞아 취약계층 아동을 위한 임직원 참여형 사회공헌활동 ‘산타원정대’를 진행했다고 11일 밝혔다. 지난 10일 카카오페이 판교 오피스에서 진행된 이번 활동은 임직원의 자발적인 나눔...",
+      "pubDate": "2026-12-11T02:34:00+00:00",
+      "category": "카카오페이",
+      "source": "dizzo"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입…간편결제 생태계 넓힌다",
+      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134010",
+      "originallink": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134010",
+      "description": "스타벅스는 기존 SSG페이, 카카오페이, 위챗페이, 알리페이 등 국내외 간편결제 서비스를 지원해 왔다. 지난달에는 카카오페이의 상시 할인 서비스 '굿딜'에도 입점하는 등 외부 플랫폼과의 제휴를 지속하고 있다....",
+      "pubDate": "2026-12-11T02:30:00+00:00",
+      "category": "네이버페이",
+      "source": "스마트경제"
+    },
+    {
+      "title": "스타벅스, 네이버페이 연동···간편결제 다변화",
+      "link": "http://www.finomy.com/news/articleView.html?idxno=269628",
+      "originallink": "http://www.finomy.com/news/articleView.html?idxno=269628",
+      "description": "현대경제신문 길나영 기자 | 스타벅스 코리아가 카카오페이에 이어 네이버페이와 결제 서비스 제휴에 나섰다. 외부 플랫폼과의 연계를 통해 매장 결제 수단을 다양화하고 고객 접점을 넓힌다는 전략이다....",
+      "pubDate": "2026-12-11T02:30:00+00:00",
+      "category": "네이버페이",
+      "source": "현대경제신문"
+    },
+    {
+      "title": "스타벅스, 전 매장에 네이버페이 QR 결제 도입",
+      "link": "https://www.lawissue.co.kr/view.php?ud=202612111123301819204ead0791_12",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=202612111123301819204ead0791_12",
+      "description": "기존에 제공하던 SSG페이와 카카오페이, 위챗페이, 알리페이 등에 이어 결제 선택지를 확대했다. 스타벅스 별 적립을 원하는 고객은 기존과 동일하게 스타벅스 카드로 3000원 이상 결제한 뒤 나머지 금액을 네이버페이 QR...",
+      "pubDate": "2026-12-11T02:26:00+00:00",
+      "category": "네이버페이",
+      "source": "로이슈"
+    },
+    {
+      "title": "스타벅스, 네이버페이 QR 결제 도입…연말까지 결제액 20% 적립",
+      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91334",
+      "originallink": "https://www.industrynews.co.kr/news/articleView.html?idxno=91334",
+      "description": "스타벅스는 SSG페이와 카카오페이, 위챗페이, 알리페이 등을 지원하고 있으며 지난 11월에는 카카오페이 상시 할인 결제 서비스인 '굿딜'에도 입점했다. 전병재 스타벅스 마케팅담당은 \"고객이 매장을 이용하는...",
+      "pubDate": "2026-12-11T02:18:00+00:00",
+      "category": "네이버페이",
+      "source": "인더스트리뉴스"
+    },
+    {
+      "title": "스타벅스, 고객 접점 강화…네이버페이 QR 결제 도입",
+      "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945195",
+      "originallink": "https://sports.hankooki.com/news/articleView.html?idxno=6945195",
+      "description": "한편 스타벅스는 SSG페이, 카카오페이, 위챗페이, 알리페이 등 간편결제 서비스를 지원하고 있다. 지난 11월에는 카카오페이의 할인 결제 서비스 '굿딜'에도 입점했다. 전병재 스타벅스 마케팅담당은 \"다양한...",
+      "pubDate": "2026-12-11T02:10:00+00:00",
+      "category": "네이버페이",
+      "source": "스포츠한국"
+    },
+    {
+      "title": "'토스 행운 퀴즈' 12월 11일 정답은?",
+      "link": "https://www.wikitree.co.kr/articles/1182369",
+      "originallink": "https://www.wikitree.co.kr/articles/1182369",
+      "description": "정답을 알고 있어도 늦게 들어가면 보상을 받지 못할 수 있다.토스는 비바리퍼블리카가 운영하는 모바일 금융 플랫폼이다. 2015년 간편송금 서비스로 시작해 지금은 결제, 계좌·카드 조회, 신용 관리, 보험, 증권...",
+      "pubDate": "2026-12-11T01:40:00+00:00",
+      "category": "토스페이",
+      "source": "위키트리"
+    },
+    {
+      "title": "2·3분기 연속 적자에 달라진 스타벅스…네이버페이 손잡고 ‘외부 페이...",
+      "link": "https://n.news.naver.com/mnews/article/117/0004132435?sid=102",
+      "originallink": "https://www.mydaily.co.kr/page/view/2026121110282450658",
+      "description": "한국은행 집계 기준 올해 상반기 간편결제 일평균 이용금액은 1조2264억원으로 1년 전보다 16.8% 증가했다. 토스가 자체 단말기 ‘토스 프론트’와 ‘페이스페이’로 오프라인 세를 넓히고 카카오페이가 굿딜 제휴처를...",
+      "pubDate": "2026-12-11T01:29:00+00:00",
+      "category": "네이버페이",
+      "source": "마이데일리"
+    },
+    {
+      "title": "스타벅스, 네이버페이 결제 도입…오프라인 간편결제 경쟁",
+      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212937",
+      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=212937",
+      "description": "라이센스뉴스 = 최은경 기자 | 커피전문점과 외식업체에서 모바일 간편결제를 이용할 수 있는 매장이 늘고... 매장 결제와 네이버 서비스 간 연동 기능을 갖췄다. 다이닝브랜즈그룹의 한우 전문점 창고43은 NHN페이코...",
+      "pubDate": "2026-12-11T01:24:00+00:00",
+      "category": "네이버페이",
+      "source": "라이센스뉴스"
+    },
+    {
+      "title": "\"전국 매장에서 네이버페이 쓴다\" 스타벅스, 매장 결제 수단 확대",
+      "link": "https://n.news.naver.com/mnews/article/003/0014377500?sid=103",
+      "originallink": "https://www.newsis.com/view/NISX20261211_0003904956",
+      "description": "지난해 8월에는 페이코 식권에 이어 일반 간편결제를 도입했으며 지난달 24일에는 카카오페이의 상시 할인 결제 서비스 '굿딜'에 입점해 결제 시 3% 할인 혜택을 제공하고 있다．",
+      "pubDate": "2026-12-11T01:12:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴시스"
+    },
+    {
+      "title": "3년 8개월 만에 깨진 현대카드 독점…애플페이 다음 주자 등판 임박",
+      "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126466",
+      "originallink": "http://www.newscape.co.kr/news/articleView.html?idxno=126466",
+      "description": "토스플레이스 '토스 프론트' 가맹점이 50만 곳을 넘고 네이버페이 '커넥트' 실제 결제 가맹점도 8만 3713곳에 달하는 등 결제 인프라가 넓어진 점도 도입 여건을 뒷받침한다. 시선은 박창훈 대표 체제의 신한카드로...",
+      "pubDate": "2026-12-11T00:10:00+00:00",
+      "category": "애플페이",
+      "source": "뉴스케이프"
+    },
+    {
+      "title": "네이버페이 iM뱅크와 대구 소상공인에 100억 보증 지원",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=760448",
+      "originallink": "https://www.econovill.com/news/articleView.html?idxno=760448",
+      "description": "토스는 결제 단말기 '토스 프런트'를 앞세워 가맹점을 빠르게 늘려 왔으며 카카오페이도 오프라인 결제처 확대에 공을 들이고 있다. 온라인 간편결제 시장이 성숙하며 핀테크 기업들이 오프라인 매장으로 눈을 돌리고...",
+      "pubDate": "2026-12-10T23:50:00+00:00",
+      "category": "네이버페이",
+      "source": "이코노믹리뷰"
+    },
+    {
+      "title": "토스, 한국형 핀테크 기술 세계로…호주 금융앱 출시·일본 증권 플랫폼...",
+      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142003",
+      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=142003",
+      "description": "| 이코노미사이언스 박성현 기자 | 간편송금에서 출발해 자산관리와 결제, 증권 서비스를 하나의 앱으로 연결해 온 토스가 한국형 핀테크 기술의 해외 확장에 나섰다. 호주에서 첫 정식 서비스를 시작한...",
+      "pubDate": "2026-12-10T22:00:00+00:00",
+      "category": "토스페이",
+      "source": "이코노미사이언스"
+    },
+    {
+      "title": "얼굴결제에 돈 쏟는 토스·네이버페이⋯핀테크 오프라인 금융시장 경쟁",
+      "link": "https://www.etoday.co.kr/news/view/2659484",
+      "originallink": "https://www.etoday.co.kr/news/view/2659484",
+      "description": "토스 자회사 토스플레이스는 이달 첫 자체 브랜드 키오스크를 출시했다. 얼굴인식 카메라와 결제 리더기를 일체형으로 탑재해 별도의 장비 없이 페이스페이를 이용할 수 있다. 전국 단위 프랜차이즈 카페와 음식점을...",
+      "pubDate": "2026-12-10T21:00:00+00:00",
+      "category": "네이버페이",
+      "source": "이투데이"
+    },
+    {
       "title": "[포토] 신세계백화점에서도 애플페이 결제",
       "link": "https://n.news.naver.com/mnews/article/030/0003495775?sid=101",
       "originallink": "https://www.etnews.com/20261210000527",
@@ -148,7 +985,7 @@
       "title": "[A 현장] \"매장마다 판매전략 달라야\"...토스플레이스 소상공인 전략은",
       "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275510",
       "originallink": "https://www.asiaa.co.kr/news/articleView.html?idxno=275510",
-      "description": "매출이 같아도 전략이 다를 수 있습니다.\"<최재호 토스플레이스 대표> 자영업자가 600만명에 육박하는 시대가 도래하면서 매장 특화 판매전략이 주요 과제로 떠올랐다. 토스플레이스는 데이터를 세분화해 접근하되...",
+      "description": "매출이 같아도 전략이 다를 수 있습니다.\" 자영업자가 600만명에 육박하는 시대가 도래하면서 매장 특화 판매전략이 주요 과제로 떠올랐다. 토스플레이스는 데이터를 세분화해 접근하되...",
       "pubDate": "2026-12-10T07:58:00+00:00",
       "category": "토스페이",
       "source": "아시아A"
@@ -1996,7 +2833,7 @@
       "description": "간편결제 서비스 페이코(PAYCO)를 운영하는 NHN페이코에서 약 606만명 규모의 개인정보가 유출되는 보안 사고가 발생했다. 일부 회원의 주민등록번호와 신분증 사본까지 유출된 가운데 NHN페이코는 추가 피해 방지와 고객...",
       "pubDate": "2026-12-08T06:48:00+00:00",
       "category": "페이코",
-      "source": "newsprime"
+      "source": "프라임경제"
     },
     {
       "title": "NHN페이코, 클라우드 해킹 여파…개인회원 570만명 정보 유출",
@@ -3805,7 +4642,7 @@
       "description": "그래픽=토스뱅크 ◇토스뱅크, 체크카드 애플페이 도입…기존 캐시백·해외 결제 혜택 유지 토스뱅크는 자사 체크카드에 애플의 간편결제 서비스인 '애플페이(Apple Pay)'를 도입한다고 3일 밝혔다. 고객은 국내외 비접촉식...",
       "pubDate": "2026-12-03T06:06:00+00:00",
       "category": "애플페이",
-      "source": "businessplus"
+      "source": "비즈니스플러스"
     },
     {
       "title": "토스뱅크도 애플페이 도입···현대카드·카뱅 이어 세 번째",
@@ -5857,7 +6694,7 @@
       "description": "/ 사진=카카오페이 카카오페이가 온·오프라인 기부 마라톤을 통해 조성한 20억원을 소상공인 지원을 위해 기부했다. 올해 대회에는 지난해보다 약 9만명 많은 35만여명이 참여했다. 카카오페이는 지난 28일 경기...",
       "pubDate": "2026-11-29T14:06:00+00:00",
       "category": "카카오페이",
-      "source": "businessplus"
+      "source": "비즈니스플러스"
     },
     {
       "title": "카카오페이, '2026 LONG RUN' 성료… 35만명 참여·20억원 기부",
@@ -8323,7 +9160,7 @@
       "description": "양사는 앞으로 △간편결제 인프라 구축 △결제 데이터 분석 지원 △공동 마케팅 등 다방면에서 협력을 이어갈 예정이다. 우선 호반프라퍼티가 운영하는 복합상업시설 '아브뉴프랑' 입점 매장과 계열사 삼성금거래소...",
       "pubDate": "2026-11-25T01:36:00+00:00",
       "category": "네이버페이",
-      "source": "businessplus"
+      "source": "비즈니스플러스"
     },
     {
       "title": "카카오페이, 핀테크 위크 부스서 AI코치 체험·스테이블코인 설명",
@@ -10411,7 +11248,7 @@
       "description": "사진=트리니티항공 트리니티항공이 항공권 결제 금액에 따라 네이버페이 포인트를 적립해주는 프로모션을 이달 말까지 진행한다. 이번 행사는 항공권 구매 과정에서 네이버페이를 이용하는 고객을 대상으로 결제...",
       "pubDate": "2026-11-21T00:34:00+00:00",
       "category": "네이버페이",
-      "source": "businessplus"
+      "source": "비즈니스플러스"
     },
     {
       "title": "‘혁신금융서비스’ 대형사 싹쓸이… 당국·국회, 핀테크 보호 나선다",
@@ -10681,7 +11518,7 @@
       "description": "최근 카카오뱅크가 애플페이를 도입하면서 일부 카드사와 인터넷은행들도 도입을 검토하고 있다. 애플페이 수수료 부담에 국내 결제망이 위축될 수 있는 만큼 이를 막기 위한 국가 차원의 근본적인 대책 마련이...",
       "pubDate": "2026-11-20T03:10:00+00:00",
       "category": "애플페이",
-      "source": "newsprime"
+      "source": "프라임경제"
     },
     {
       "title": "대한안경사협회, 네이버페이와 디지털 결제 업무협약 체결",
@@ -11554,7 +12391,7 @@
       "description": "카카오뱅크 합류로 애플페이 이용 고객이 늘면 매장의 단말기 교체 압박도 커진다. 단말기 전환이 추가 매출로 이어질지, 기존 현금이나 실물카드 결제가 애플페이로 옮겨가는 데 그칠지는 알 수 없다. 금융업계...",
       "pubDate": "2026-11-19T01:42:00+00:00",
       "category": "애플페이",
-      "source": "businessplus"
+      "source": "비즈니스플러스"
     },
     {
       "title": "홍천에 10만원 이상 고향사랑기부하면 네이버페이 1만 포인트",
@@ -11995,7 +12832,7 @@
       "description": "카카오뱅크가 애플페이를 도입하면서 국내 간편결제 시장에 파장이 일고 있다. 간편결제 시장 확대에 대한 기대감이 커지는 가운데 금융사가 부담하는 수수료와 추가 비용이 결국 소비자 혜택 축소로 이어질 수 있다는...",
       "pubDate": "2026-11-18T07:36:00+00:00",
       "category": "애플페이",
-      "source": "newsprime"
+      "source": "프라임경제"
     },
     {
       "title": "대구 동구, 환경개선부담금 체납액 카톡 '고지·간편결제'",
@@ -14128,7 +14965,7 @@
       "description": "체크카드에도 애플페이가 도입되면서 청소년 고객까지 모바일 결제 서비스를 이용할 수 있게 됐다. 금융투자업계에서는 퇴직연금 제도 개편에 대비한 기업 대상 세미나가 열렸고, 은행권에서는 인공지능(AI) 개발...",
       "pubDate": "2026-11-16T06:30:00+00:00",
       "category": "애플페이",
-      "source": "businessplus"
+      "source": "비즈니스플러스"
     },
     {
       "title": "'아이폰만 갖다 대면 결제 끝'…카카오뱅크, 현대카드 이어 애플페이 도...",
@@ -15344,421 +16181,7 @@
       "pubDate": "2026-11-11T15:01:00+00:00",
       "category": "애플페이",
       "source": "더팩트"
-    },
-    {
-      "title": "[가봤다] \"얼굴만 보여주면 결제 끝\"...커피 향 속 피어난 네이버페이의...",
-      "link": "https://www.techm.kr/news/articleView.html?idxno=157215",
-      "originallink": "https://www.techm.kr/news/articleView.html?idxno=157215",
-      "description": "이어 \"제주도는 특히 외국인이 많이 방문하는 만큼 애플페이나 알리페이와도 연동돼 간단하게 터치로도 결제가 되는 만큼 외국인 관광객들도 편리하게 이용하는 모습을 볼 수 있었다\"고 덧붙였다. '장사노트'를 꾸미고 있는...",
-      "pubDate": "2026-11-11T09:02:00+00:00",
-      "category": "네이버페이",
-      "source": "테크M"
-    },
-    {
-      "title": "주가 맞히면 포인트…카카오페이 '오늘의 예감'에 폴리마켓 유사 지적",
-      "link": "https://n.news.naver.com/mnews/article/001/0016436724?sid=105",
-      "originallink": "https://www.yna.co.kr/view/AKR20261111153600017?input=1195m",
-      "description": "엔비디아 주가 예측에 1만6천여명 참여…해당 문항 보상 총 10만 포인트 카카오페이 \"사용자 자금 투입안돼…폴리마켓과 크게 달라\" 한상용 박수현 기자 = 카카오페이가 주가 등락 등 미래 사건의 결과를 맞히면...",
-      "pubDate": "2026-11-11T08:41:00+00:00",
-      "category": "카카오페이",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "[마켓+] 인뱅發 '애플페이 도입설' 솔솔···현대카드 독점 깨질까",
-      "link": "https://www.seoulfn.com/news/articleView.html?idxno=642572",
-      "originallink": "https://www.seoulfn.com/news/articleView.html?idxno=642572",
-      "description": "네이버페이나 카카오페이도 결제 수단으로 카드를 등록하거나 신규 가입하는 고객에게 혜택을 제공하며 이용자를 늘리고 있다. 일정한 마케팅 비용을 부담하더라도 플랫폼에 고객을 유입시켜 지속적인 이용을 유도하는...",
-      "pubDate": "2026-11-11T08:34:00+00:00",
-      "category": "애플페이",
-      "source": "서울파이낸스"
-    },
-    {
-      "title": "예금 비교·추천 제도권 편입…핀테크, 상품 경쟁서 '추천 신뢰' 경쟁으...",
-      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=194501",
-      "originallink": "https://www.wikileaks-kr.org/news/articleView.html?idxno=194501",
-      "description": "카카오페이는 올해 3분기 연결 기준 금융 서비스 매출이 1334억원으로 전년 동기 대비 41% 증가했다. 같은 기간 결제 서비스 매출은 1547억원으로 19% 늘었다. 금융 서비스 부문의 성장세가 결제보다 가팔랐지만, 해당 매출에는...",
-      "pubDate": "2026-11-11T07:48:00+00:00",
-      "category": "간편결제",
-      "source": "위키리크스한국"
-    },
-    {
-      "title": "'삼성 눈치보기' 언제까지…애플페이 두고 인뱅 선택은?",
-      "link": "https://theviewers.co.kr/View.aspx?No=4307790",
-      "originallink": "https://theviewers.co.kr/View.aspx?No=4307790",
-      "description": "국내 간편결제 시장내 삼성페이가 차지하는 위상 때문이다. 카드사에 이어 인터넷은행까지 삼성페이 눈치를... 토스뱅크 역시 애플페이 도입 준비를 마치고 출시 시점을 조율 중이다. 두 인터넷은행 모두 기술적인 준비는...",
-      "pubDate": "2026-11-11T06:16:00+00:00",
-      "category": "애플페이",
-      "source": "뷰어스"
-    },
-    {
-      "title": "비에이치소프트 ‘에듀OK’, 번호 인증부터 토스플레이스 제휴 얼굴인식...",
-      "link": "https://www.globalepic.co.kr/view.php?ud=20261111150603712148439a4874_29",
-      "originallink": "https://www.globalepic.co.kr/view.php?ud=20261111150603712148439a4874_29",
-      "description": "학생이 직접 누르는 번호 인증과 토스플레이스 제휴로 도입된 얼굴인식 서비스 ‘페이스패스(FacePass)’를 자유롭게 교차 운용할 수 있다. 채현철 경영지원실 실장은 \"학원 현장의 행정 인프라와 원생 특성을...",
-      "pubDate": "2026-11-11T06:08:00+00:00",
-      "category": "토스페이",
-      "source": "글로벌에픽"
-    },
-    {
-      "title": "카카오페이, ESG 평가 통합 A등급 획득",
-      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=325546",
-      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=325546",
-      "description": "사진=카카오페이  카카오페이가 한국ESG기준원(KCGS)의 ESG 평가에서 전년도에 이어 통합 A등급을 획득했다. 카카오페이는 한국ESG기준원이 발표한 '2026년 ESG 평가'에서 환경(E) A, 사회(S) A+, 지배구조(G) A등급을 받았다고...",
-      "pubDate": "2026-11-11T02:36:00+00:00",
-      "category": "카카오페이",
-      "source": "포인트데일리"
-    },
-    {
-      "title": "[테크스냅] 카카오페이, 한국ESG기준원 평가서 2년째 통합A등급",
-      "link": "https://n.news.naver.com/mnews/article/001/0016435360?sid=101",
-      "originallink": "https://www.yna.co.kr/view/AKR20261111084700017?input=1195m",
-      "description": "딥엑스, AI 연산 가속기 특허로 홍대용상 수상 PFCT, 금융 업무 계획·실행 돕는 AI 도구 개발 호프만에이전시코리아, AI 답변 속 브랜드 분석 도구 출시 (서울=연합뉴스) 한상용 기자 = 카카오페이가 한국ESG기준원(KCGS)...",
-      "pubDate": "2026-11-11T02:24:00+00:00",
-      "category": "카카오페이",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "카카오페이, 한국ESG기준원 '통합 A'…사회부문 A+",
-      "link": "https://n.news.naver.com/mnews/article/277/0005841138?sid=101",
-      "originallink": "https://view.asiae.co.kr/article/2026111111223494117",
-      "description": "카카오페이는 2026년 한국ESG기준원(KCGS)의 ESG(환경·사회·지배구조) 평가에서 지난해에 이어 통합 A등급을 획득했다고 11일 밝혔다. 카카오페이는 평가에서 환경 분야 A, 사회 A+, 지배구조 A를 각각 획득했다....",
-      "pubDate": "2026-11-11T02:22:00+00:00",
-      "category": "카카오페이",
-      "source": "아시아경제"
-    },
-    {
-      "title": "[증권 소식] 카카오페이·한국투자증권·미래에셋증권",
-      "link": "https://sateconomy.co.kr/news/view/1065579204183699",
-      "originallink": "https://sateconomy.co.kr/news/view/1065579204183699",
-      "description": "카카오페이, KCGS ESG 평가 통합 A등급 유지 한국투자증권, 올해 마지막 실전투자대회 '한투배틀 파이널' 개최 미래에셋증권, 11월 개인투자용 국채 2000억원 발행 ▲ AI 생성 이미지 [토요경제] 카카오페이는...",
-      "pubDate": "2026-11-11T02:20:00+00:00",
-      "category": "카카오페이",
-      "source": "위성경제신문"
-    },
-    {
-      "title": "카카오페이, ESG 평가 2년 연속 통합 A등급 획득",
-      "link": "https://www.lawissue.co.kr/view.php?ud=2026111111142212089817d053b9_12",
-      "originallink": "https://www.lawissue.co.kr/view.php?ud=2026111111142212089817d053b9_12",
-      "description": "카카오페이가 한국ESG기준원(KCGS)의 2026년 ESG 평가에서 전년도에 이어 통합 A등급을 받았다고 11일 밝혔다. 카카오페이에 따르면 이번 평가에서 환경 부문 A등급, 사회 부문 A+등급, 지배구조 부문 A등급을 획득했다....",
-      "pubDate": "2026-11-11T02:16:00+00:00",
-      "category": "카카오페이",
-      "source": "로이슈"
-    },
-    {
-      "title": "카카오페이 지속가능경영 역량 인정···ESG 평가 ‘통합 A등급’",
-      "link": "https://n.news.naver.com/mnews/article/018/0006408109?sid=105",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=04050806645644736&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "description": "카카오페이(377300)가 한국ESG기준원(KCGS)이 발표한 ‘2026년 ESG 평가’에서 전년도에 이어 통합 ‘A등급’을 받았다. 한국ESG기준원은 국내외 기관투자자와 기업을 대상으로 기업 지배구조와 ESG 관련 조사·평가, 의결권...",
-      "pubDate": "2026-11-11T02:12:00+00:00",
-      "category": "카카오페이",
-      "source": "이데일리"
-    },
-    {
-      "title": "카카오페이, KCGS ESG 평가서 전 부문 'A등급' 이상 획득",
-      "link": "https://www.pointe.co.kr/news/articleView.html?idxno=87544",
-      "originallink": "https://www.pointe.co.kr/news/articleView.html?idxno=87544",
-      "description": "카카오페이가 한국ESG기준원(KCGS)이 발표한 '2026년 ESG 평가'에서 전년도에 이어 통합 'A등급'을 달성했다. 11일 카카오페이에 따르면 이번 평가에서 부문별로는 환경(E) 'A', 사회(S) 'A+', 지배구조(G) 'A' 등급을 기록하며...",
-      "pubDate": "2026-11-11T02:10:00+00:00",
-      "category": "카카오페이",
-      "source": "포인트경제"
-    },
-    {
-      "title": "카카오페이, ESG 평가 '통합 A등급' 획득... 2년 연속 안정적 결실",
-      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=139837",
-      "originallink": "http://www.newslock.co.kr/news/articleView.html?idxno=139837",
-      "description": "카카오페이가 지속가능경영 역량을 입증하며 연속으로 ESG 성과를 창출했다. 카카오페이(대표 신원근)는 한국ESG기준원이 발표한 '2026년 ESG 평가'에서 전년도에 이어 통합 'A등급'을 획득했다고 11일 밝혔다. 카카오페이는...",
-      "pubDate": "2026-11-11T02:08:00+00:00",
-      "category": "카카오페이",
-      "source": "뉴스락"
-    },
-    {
-      "title": "카카오페이, ESG 통합 A등급 유지…사회 부문 A+로 최고 평가",
-      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578442305956",
-      "originallink": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578442305956",
-      "description": "카카오페이가 한국ESG기준원(KCGS)의 2026년 ESG 평가에서 통합 A등급을 유지했다. 특히 사회(S) 부문에서는 A+등급을 기록하며 정보보호와 인권, 공급망 관리 등 비재무적 위험 관리 역량을 인정받았다. 카카오페이는...",
-      "pubDate": "2026-11-11T02:02:00+00:00",
-      "category": "카카오페이",
-      "source": "megaeconomy"
-    },
-    {
-      "title": "카카오페이, KCGS ESG 평가 통합 'A등급'…사회 부문은 A+",
-      "link": "https://n.news.naver.com/mnews/article/003/0014314999?sid=101",
-      "originallink": "https://www.newsis.com/view/NISX20261111_0003863468",
-      "description": "카카오페이가 한국ESG기준원(KCGS)의 ESG 평가에서 지난해에 이어 통합 A등급을 획득했다. 카카오페이는 2026년 KCGS의 ESG평가 환경, 사회, 지배구조 분야에서 각각 A·A+·A 등급을 받았다고 11일 밝혔다. 환경...",
-      "pubDate": "2026-11-11T01:55:00+00:00",
-      "category": "카카오페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "카카오페이, 기후변화 대응부터 지배구조 투명성까지 ESG 경쟁력 입증",
-      "link": "https://www.g-enews.com/view.php?ud=202611111021288019cd0bfacc1c_1",
-      "originallink": "https://www.g-enews.com/view.php?ud=202611111021288019cd0bfacc1c_1",
-      "description": "카카오페이(대표 신원근)가 환경·사회·지배구조(ESG) 전 부문에서 우수한 평가를 받으며 지속가능경영 역량을 인정받았다. 기후변화 대응 전략과 정보보호 체계, 이사회 운영의 투명성 등을 바탕으로 지난해에 이어...",
-      "pubDate": "2026-11-11T01:54:00+00:00",
-      "category": "카카오페이",
-      "source": "글로벌이코노믹"
-    },
-    {
-      "title": "[기업家] 네이버 ㉒ㅣ AI·핀테크·로봇으로 영토 확장",
-      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=625585",
-      "originallink": "https://www.cbci.co.kr/news/articleView.html?idxno=625585",
-      "description": "● 2026-11-06 서귀포중심상가-네이버페이, 디지털 결제 협약 체결…외국인 관광객 결제 편의↑ 네이버페이 (사진=연합뉴스) 제주 서귀포중심상가의 외국인 관광객 결제 환경 개선과 상권 활성화를 위해 제주애퐁당과...",
-      "pubDate": "2026-11-11T01:52:00+00:00",
-      "category": "간편결제",
-      "source": "CBC뉴스"
-    },
-    {
-      "title": "가민, 간편결제 서비스 '가민 페이' 국내 출시…티머니 지원으로 일상 ...",
-      "link": "https://www.epnc.co.kr/news/articleView.html?idxno=409560",
-      "originallink": "https://www.epnc.co.kr/news/articleView.html?idxno=409560",
-      "description": "가민이 티머니 결제 서비스를 탑재한 간편결제 서비스 '가민 페이(Garmin Pay)'를 국내 공식 출시했다고 밝혔다. 가민 페이는 별도의 카드나 스마트폰을 꺼낼 필요 없이 손목의 가민 워치만으로 간편하게 결제할 수 있는...",
-      "pubDate": "2026-11-11T01:50:00+00:00",
-      "category": "간편결제",
-      "source": "테크월드"
-    },
-    {
-      "title": "네이버플러스 멤버십, 파리바게뜨 제휴...Npay 결제시 최대 10% 혜택",
-      "link": "https://www.dizzotv.com/site/data/html_dir/2026/11/11/2026111180035.html",
-      "originallink": "https://www.dizzotv.com/site/data/html_dir/2026/11/11/2026111180035.html",
-      "description": "별도의 사전 등록 없이 네이버페이(Npay) QR로 결제하면 구매 금액의 5%를 현장에서 즉시 할인받고, 추가 5%는 Npay 포인트로 적립받을 수 있다. 할인과 적립을 합산한 혜택 한도는 하루 최대 1만원이다. 가령 10만원어치...",
-      "pubDate": "2026-11-11T01:48:00+00:00",
-      "category": "네이버페이",
-      "source": "디지틀조선TV"
-    },
-    {
-      "title": "신원근 카카오페이 대표, ESG '통합 A등급' 지켰다",
-      "link": "https://www.m-i.kr/news/articleView.html?idxno=2017066",
-      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2017066",
-      "description": "매일일보 = 기영미 기자   |  카카오페이는 한국ESG기준원(KCGS)이 발표한 '2026년 ESG 평가'에서 전년도에 이어 통합 'A등급'을 획득했다고 11일 밝혔다. 카카오페이는 이번 평가에서 환경(E) 'A', 사회(S) 'A+', 지배구조(G) 'A...",
-      "pubDate": "2026-11-11T01:48:00+00:00",
-      "category": "카카오페이",
-      "source": "매일일보"
-    },
-    {
-      "title": "카카오페이, ESG 평가 2년 연속 통합 A등급…\"경영 성과 인정\"",
-      "link": "https://www.ajunews.com/view/20261111103929651",
-      "originallink": "https://www.ajunews.com/view/20261111103929651",
-      "description": "환경 A·사회 A+·지배구조 A 등급 획득 아주경제=김윤섭 기자 angks678@ajunews.com 카카오페이. [사진=연합뉴스] 카카오페이가 한국ESG기준원(KCGS)의 2026년 환경·사회·지배구조(ESG) 평가에서 2년 연속 통합 A등급을...",
-      "pubDate": "2026-11-11T01:48:00+00:00",
-      "category": "카카오페이",
-      "source": "아주경제"
-    },
-    {
-      "title": "카카오페이, 한국ESG기준원 ESG 평가 2년 연속 통합 A등급",
-      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=369390",
-      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=369390",
-      "description": "카카오페이는 한국ESG기준원(KCGS)이 발표한 '2026년 ESG 평가'에서 지난해에 이어 통합 A등급을 받았다고 11일 밝혔다. 부문별로는 환경(E) A, 사회(S) A+, 지배구조(G) A등급을 기록했다. 지난해와 같은 부문별 등급을...",
-      "pubDate": "2026-11-11T01:46:00+00:00",
-      "category": "카카오페이",
-      "source": "파이낸셜투데이"
-    },
-    {
-      "title": "카카오·토스뱅크 애플페이 도입 임박… 고객 확보 경쟁 새 변수",
-      "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=731043",
-      "originallink": "http://www.the-biz.co.kr/news/articleView.html?idxno=731043",
-      "description": "카카오뱅크와 토스뱅크의 애플페이 도입 가능성이 커지면서 소비자들의 관심이 쏠리고 있다. 그간 현대카드에 집중됐던 애플페이 서비스가 인터넷전문은행으로 확대될 경우 아이폰 이용자들의 결제 선택지가 넓어지고...",
-      "pubDate": "2026-11-11T01:44:00+00:00",
-      "category": "애플페이",
-      "source": "THE Biz(더비즈)"
-    },
-    {
-      "title": "카카오페이, 한국ESG기준원 평가 통합 A 유지…사회 부문 A+",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=562928",
-      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=562928",
-      "description": "|중앙이코노미뉴스 정재혁 기자|카카오페이는 한국ESG기준원(KCGS)의 '2026년 ESG 평가'에서 전년에 이어 통합 'A등급'을 받았다고 11일 밝혔다. [사진=카카오페이] 카카오페이는 한국ESG기준원(KCGS)의 '2026년 ESG 평가...",
-      "pubDate": "2026-11-11T01:34:00+00:00",
-      "category": "카카오페이",
-      "source": "중앙이코노미뉴스"
-    },
-    {
-      "title": "카카오페이, ESG 평가 통합 A등급…사회 부문 A+",
-      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=882080",
-      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=882080",
-      "description": "카카오페이 제공. | 서울=한스경제 유은주 기자 | 카카오페이가 한국ESG기준원(KCGS)의 2026년 ESG 평가에서 통합 A등급을 획득했다. 지난해에 이어 환경·사회·지배구조 전 부문에서 우수 등급을 유지했다. 11일...",
-      "pubDate": "2026-11-11T01:32:00+00:00",
-      "category": "카카오페이",
-      "source": "한스경제"
-    },
-    {
-      "title": "'결제부터 매출 분석까지'…네이버페이, 서울카페쇼서 매장 운영법 공개",
-      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=285916",
-      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=285916",
-      "description": "네이버페이는 오는 11~14일 서울 코엑스에서 열리는 '2026 서울카페쇼'에 공식 스폰서로 참가한다고 10일 밝혔다. 네이버페이는 이번 행사에서 오프라인 통합 단말기 'Npay 커넥트'를 활용한 매장 운영 및 사업 지원...",
-      "pubDate": "2026-11-11T01:30:00+00:00",
-      "category": "네이버페이",
-      "source": "파이낸셜포스트"
-    },
-    {
-      "title": "카카오페이, 한국ESG기준원 평가서 2년 연속 통합 A등급",
-      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=286103",
-      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=286103",
-      "description": "카카오페이는 한국ESG기준원이 발표한 '2026년 ESG 평가'에서 지난해에 이어 통합 A등급을 획득했다고 11일 밝혔다. 이번 평가에서 카카오페이는 환경(E) A등급, 사회(S) A+등급, 지배구조(G) A등급을 기록했다. 3개 부문 모두...",
-      "pubDate": "2026-11-11T01:30:00+00:00",
-      "category": "카카오페이",
-      "source": "파이낸셜포스트"
-    },
-    {
-      "title": "\"첫구독시 'Npay20만P·무선에어센서' 쏜다\" SK인텔릭스 '나무엑스 1주년...",
-      "link": "https://www.catchnews.kr/news/articleView.html?idxno=130341",
-      "originallink": "https://www.catchnews.kr/news/articleView.html?idxno=130341",
-      "description": "행사기간 나무엑스를 신규 구독하는 고객 전원에게 네이버페이(Npay) 20만포인트·무선 에어센서를 증정하며 제품상담만 받아도 아메리카노 기프티콘을 제공한다. SK인텔릭스 관계자는 11일 \"지난해 10월 나무엑스...",
-      "pubDate": "2026-11-11T01:27:00+00:00",
-      "category": "네이버페이",
-      "source": "CatchNews"
-    },
-    {
-      "title": "가민, 간편결제 서비스 '가민 페이' 국내 출시… 티머니 지원",
-      "link": "https://www.m-i.kr/news/articleView.html?idxno=2017048",
-      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2017048",
-      "description": "매일일보 = 성승환 기자   |  가민이 간편결제 서비스 '가민 페이(Garmin Pay)'를 국내 공식 출시했다. 티머니(Tmoney) 결제 기능을 탑재한 가민 페이는 별도의 카드나 스마트폰을 꺼낼 필요 없이 손목의 가민 워치만으로...",
-      "pubDate": "2026-11-11T01:22:00+00:00",
-      "category": "간편결제",
-      "source": "매일일보"
-    },
-    {
-      "title": "카카오페이, ESG 평가 2년 연속 통합 A등급..사회 부문 A+ 유지",
-      "link": "https://kpenews.com/View.aspx?No=4307005",
-      "originallink": "https://kpenews.com/View.aspx?No=4307005",
-      "description": "한국정경신문 정주희 기­자 zooey0805@gmail.com [한국정경신문=정주희 기자] 카카오페이가 국내 ESG 평가에서 2년 연속 통합 A등급을 받으며 지속가능경영 성과를 이어갔다. 특히 사회 부문에서 A+등급을 유지하며...",
-      "pubDate": "2026-11-11T01:16:00+00:00",
-      "category": "카카오페이",
-      "source": "한국정경신문"
-    },
-    {
-      "title": "애플페이 문 여는 카뱅·토뱅...‘체크카드’가 무기가 된 이유 [이슈+]",
-      "link": "https://www.ekn.kr/web/view.php?key=20261111029327932",
-      "originallink": "https://www.ekn.kr/web/view.php?key=20261111029327932",
-      "description": "[단독] 애플페이, 카카오뱅크 체크카드로 넓어진다 토스페이먼츠와 카카오뱅크는 “테스트 차원\"이라는 입장을 밝혔지만 가맹점에 구체적인 시점까지 안내되며 서비스 출시가 임박한 것이 아니냐는 예상이 나왔다. 실제...",
-      "pubDate": "2026-11-11T01:12:00+00:00",
-      "category": "애플페이",
-      "source": "에너지경제"
-    },
-    {
-      "title": "\"헥토이노베이션, 3분기 최대 영업익…IT·핀테크 성장 지속\" - 유안타·...",
-      "link": "https://www.newspim.com/news/view/20261111000348",
-      "originallink": "https://www.newspim.com/news/view/20261111000348",
-      "description": "가맹점과 회원제 서비스 확대에 따라 결제대행(PG) 및 간편현금결제 매출이 증가한 영향이다. 반면 헥토헬스케어의 3분기 매출액은 238억원으로 전년 동기 대비 0.1% 감소했다. 다만 프리미엄 신제품 출시와 제품군...",
-      "pubDate": "2026-11-11T01:02:00+00:00",
-      "category": "간편결제",
-      "source": "뉴스핌"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜·두나무 합병 조건부 승인 추진",
-      "link": "https://n.news.naver.com/mnews/article/011/0004680916?sid=101",
-      "originallink": "https://www.sedaily.com/article/20112812?ref=naver",
-      "description": "■ 합병 심사 분수령: 공정거래위원회가 네이버파이낸셜과 두나무의 기업결합에 대해 시정조치 의견을 담은 심사보고서를 양사에 보내고 본격 심의에 들어갔다. 주식교환이 내달 31일로 예정된 가운데 아직...",
-      "pubDate": "2026-11-11T01:01:00+00:00",
-      "category": "네이버페이",
-      "source": "서울경제"
-    },
-    {
-      "title": "가민, 간편결제 서비스 ‘가민 페이’ 국내 공식 출시…티머니 지원으로...",
-      "link": "https://n.news.naver.com/mnews/article/468/0001280120?sid=101",
-      "originallink": "https://www.sportsseoul.com/news/read/1648935?ref=naver",
-      "description": "글로벌 스마트 기기 브랜드 가민(Garmin)이 티머니(Tmoney) 결제 서비스를 탑재한 간편결제 서비스 ‘가민 페이(Garmin Pay)’를 국내에 공식 출시하며 웨어러블 기기의 일상 활용성을 강화한다. 가민 페이는 별도의...",
-      "pubDate": "2026-11-11T00:54:00+00:00",
-      "category": "간편결제",
-      "source": "스포츠서울"
-    },
-    {
-      "title": "가민, 간편결제 서비스 '가민 페이' 국내 출시…티머니 탑재",
-      "link": "https://n.news.naver.com/mnews/article/138/0002248046?sid=105",
-      "originallink": "https://www.ddaily.co.kr/page/view/2026111109425678334",
-      "description": "스마트워치 제조사 가민이 티머니와 손잡고 대중교통과 오프라인 가맹점에서 단말기 태그만으로 결제할 수 있는 간편결제 서비스를 국내에 정식 도입했다. 11일 가민(Garmin)은 티머니(Tmoney) 결제 기능을 내장한...",
-      "pubDate": "2026-11-11T00:45:00+00:00",
-      "category": "간편결제",
-      "source": "디지털데일리"
-    },
-    {
-      "title": "'얼굴결제 대중화' 앞선 토스, 록페 결제 4건 중 1건…네이버는 '인증'으...",
-      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=139420",
-      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=139420",
-      "description": "토스는 지난달 부산국제록페스티벌에서 실제 결제 성과를 확인했고, 네이버페이는 11일 개막하는 서울카페쇼에서 얼굴결제와 매장 운영 서비스를 선보인다. 두 회사가 서로 다른 방식으로 이용자와 가맹점 확보에...",
-      "pubDate": "2026-11-10T23:00:00+00:00",
-      "category": "토스페이",
-      "source": "이코노미사이언스"
-    },
-    {
-      "title": "유안타 \"헥토이노베이션, 핀테크ㆍ정보서비스 성장 지속⋯내년 헬스케...",
-      "link": "https://www.etoday.co.kr/news/view/2646517",
-      "originallink": "https://www.etoday.co.kr/news/view/2646517",
-      "description": "가맹점과 회원제 서비스 확대에 힘입어 전자지급결제대행(PG)과 간편현금결제 매출이 함께 증가했다. 헥토헬스케어 매출은 238억원으로 0.1% 감소했지만 200억원 이상의 매출 규모를 유지했다. 올해 3분기 누적...",
-      "pubDate": "2026-11-10T22:42:00+00:00",
-      "category": "간편결제",
-      "source": "이투데이"
-    },
-    {
-      "title": "[애플페이 도입 3년①] '단독 제휴' 현대카드, 고객 늘었지만…수익성 ...",
-      "link": "http://www.newsdream.kr/news/articleView.html?idxno=121827",
-      "originallink": "http://www.newsdream.kr/news/articleView.html?idxno=121827",
-      "description": "현대카드가 애플페이 단독 제휴를 바탕으로 국내 카드시장 내 입지를 강화했다. 약 3년 반 동안 아이폰 간편결제 시장을 선점하면서 고객 유치와 영업 경쟁력 확대 측면의 성과를 거뒀다는 평가다. 다만 이러한 성과가...",
-      "pubDate": "2026-11-10T22:00:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스드림"
-    },
-    {
-      "title": "인뱅도 출혈 경쟁…현대카드 애플페이 독점 욕심에 결제 생태계 파괴",
-      "link": "http://www.newstomato.com/ReadNews.aspx?no=1319861&inflow=N",
-      "originallink": "http://www.newstomato.com/ReadNews.aspx?no=1319861&inflow=N",
-      "description": "토스뱅크는 올해 초 금융감독원의 관련 약관 심사를 마쳤고, 카카오뱅크도 애플페이 도입을 검토하고 있습니다. 다만 양사는 구체적인 출시 일정과 계약 조건에 대해서는 말을 아끼고 있습니다. 두 은행은 자체...",
-      "pubDate": "2026-11-10T21:00:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스토마토"
-    },
-    {
-      "title": "(K금융, 태국 활로 찾기)②한국 간편결제의 한계",
-      "link": "http://www.newstomato.com/ReadNews.aspx?no=1319853&inflow=N",
-      "originallink": "http://www.newstomato.com/ReadNews.aspx?no=1319853&inflow=N",
-      "description": "현금, 하나은행 계열의 GLN은 물론 삼성페이, 애플페이, 카카오페이, 토스페이, 실물 트래블카드 등을 사용했습니다. QR 결제 보편화…GLN은 소규모 상점에서도 활용 시장조사업체 모르도르 인텔리전스(Mordor Intelligence)의...",
-      "pubDate": "2026-11-10T21:00:00+00:00",
-      "category": "간편결제",
-      "source": "뉴스토마토"
-    },
-    {
-      "title": "카카오페이, 비대면 보험영업에 AI 접목 검토…채팅상담 인력 확충",
-      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5081931",
-      "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5081931",
-      "description": "카카오페이가 비대면 영업 조직 강화에 나선다. 카카오톡 기반 채팅상담 인력 확충과 함께 비대면 보험영업에 인공지능(AI) 활용도 검토 중이다. 11일 신아일보 취재에 따르면, 카카오페이 자회사 법인보험대리점(GA)...",
-      "pubDate": "2026-11-10T21:00:00+00:00",
-      "category": "카카오페이",
-      "source": "신아일보"
-    },
-    {
-      "title": "공정위 “네이버파이낸셜·두나무 결합, 경쟁제한 우려”",
-      "link": "https://byline.network/?p=9004111222626933",
-      "originallink": "https://byline.network/?p=9004111222626933",
-      "description": "공정거래위원회가 네이버파이낸셜과 두나무 기업결합으로 다수 시장에 경쟁이 제한될 우려가 있다고 판단했다. 이에 경쟁제한 우려를 해소하기 위한 시정조치 의견을 제시하고, 기업결합 승인 여부를 결정하는 심의...",
-      "pubDate": "2026-11-10T16:36:00+00:00",
-      "category": "네이버페이",
-      "source": "byline"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜·두나무 결합 심의 착수…10개 시장 '독과점' 쟁...",
-      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7193236",
-      "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7193236",
-      "description": "사진=연합뉴스  공정거래위원회가 네이버파이낸셜과 두나무의 기업결합을 조건부로 승인할지 판단하는 심의에 들어간다. 공정위 사무처는 두 회사로부터 경쟁 제한 우려 해소를 위한 시정방안을 받아 위원회에...",
-      "pubDate": "2026-11-10T16:08:00+00:00",
-      "category": "네이버페이",
-      "source": "주간한국"
-    },
-    {
-      "title": "네이버파이낸셜·두나무 기업결합 심의 절차 개시",
-      "link": "https://n.news.naver.com/mnews/article/023/0004008854?sid=101",
-      "originallink": "https://www.chosun.com/economy/economy_general/2026/11/11/PKJPXGGTGZEXRK6CON3362XYPY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-      "description": "공정위 “여러 시장서 경쟁 제한” 공정거래위원회가 네이버파이낸셜과 두나무 간 주식 교환을 통한 기업 결합 건에 대해 심의 절차를 개시했다고 10일 밝혔다. 공정위에 따르면, 공정위 사무처는 지난 6일 위원회와...",
-      "pubDate": "2026-11-10T15:33:00+00:00",
-      "category": "네이버페이",
-      "source": "조선일보"
-    },
-    {
-      "title": "공정위, 네이버파이낸셜·두나무 기업결합 심의 시작",
-      "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=112958",
-      "originallink": "https://www.gametoc.co.kr/news/articleView.html?idxno=112958",
-      "description": "공정거래위원회(위원장 주병기)는 10일 네이버파이낸셜과 두나무의 포괄적 주식교환 방식 기업결합에 대한 본격적인 심의 절차에 착수했다. 지난해 11월 28일 기업결합 신고가 접수된 지 약 1년 만이다. 기업결합 심의는...",
-      "pubDate": "2026-11-10T12:52:00+00:00",
-      "category": "네이버페이",
-      "source": "게임톡"
     }
   ],
-  "lastFetch": "2026-12-10T11:16:39.646664+00:00"
+  "lastFetch": "2026-12-11T12:04:02.708142+00:00"
 }
