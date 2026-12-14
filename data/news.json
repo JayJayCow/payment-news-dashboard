@@ -1,6 +1,438 @@
 {
   "articles": [
     {
+      "title": "\"올 한 해 카카오페이로만 커피 1만 3천 잔 샀다\"…카카오페이, 결제 분...",
+      "link": "https://n.news.naver.com/mnews/article/448/0000657347?sid=101",
+      "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490230.html",
+      "description": "올 한 해 카카오페이로 가장 많이 커피를 결제한 사람은 총 1만 3,051잔을 구매한 것으로 조사됐다. 14일 카카오페이가 발표한 ‘나의 페이리포트’에 따르면 올해 카카오페이에서 결제된 커피는 총 7,175만 잔으로...",
+      "pubDate": "2026-12-14T09:03:00+00:00",
+      "category": "카카오페이",
+      "source": "tvchosun"
+    },
+    {
+      "title": "카카오페이로 결제된 커피 7175만잔…최다 결제자는 하루 39잔",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329942",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329942",
+      "description": "사진=카카오페이  카카오페이 이용자들이 올해 결제한 커피가 7175만잔에 달한 것으로 나타났다. 한 해 동안 가장 많은 커피를 결제한 이용자는 1만3051잔을 구매해 하루 평균 39잔을 결제한 것으로 집계됐다. 카카오페이는...",
+      "pubDate": "2026-12-14T08:48:00+00:00",
+      "category": "카카오페이",
+      "source": "포인트데일리"
+    },
+    {
+      "title": "[핀테크 NOW] 네이버페이·카카오페이·더존비즈온",
+      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196300",
+      "originallink": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196300",
+      "description": "■ 네이버페이, 세계 최초 3D 기술 적용 'Npay 머니카드' 출시 네이버페이(Npay)가 결제카드 플레이트에 3D 가상 이미지 기술을 세계 최초로 접목한 한정판 트래블 카드를 선보이며 소장 가치와 해외 결제 혜택을 동시에...",
+      "pubDate": "2026-12-14T08:24:00+00:00",
+      "category": "네이버페이",
+      "source": "위키리크스한국"
+    },
+    {
+      "title": "네이버페이, 세계 최초 3D 이미지 카드 출시… 10만장 한정판",
+      "link": "https://n.news.naver.com/mnews/article/366/0001211567?sid=101",
+      "originallink": "https://biz.chosun.com/stock/finance/2026/12/14/FC5DVRL3GBHTJBIWDIVFQIBEQ4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "description": "네이버페이가 세계 최초로 카드 플레이트에 3D 이미지 기술을 적용한 ‘Npay 머니카드 3D 에디션’을 출시했다고 14일 밝혔다. 해외여행 특화 카드라는 점을 강조하기 위해 카드 표면에 지구가 떠 있는 듯한 3D 가상...",
+      "pubDate": "2026-12-14T08:05:00+00:00",
+      "category": "네이버페이",
+      "source": "조선비즈"
+    },
+    {
+      "title": "[AI 플랫폼戰①]토스·카카오페이·키움 '삼파전'…AI가 지형 바꾼다",
+      "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261298",
+      "originallink": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261298",
+      "description": "토스증권·카카오페이증권·키움증권은 AI 기술로 투자자와 소통 창구를 넓히고 자산관리와 기업금융 등 사업영역을 확대하고 있다.  증권업계 종사자 A씨는 5년여간 증권사 취업을 준비한 끝에 지난 2017년 한 온라인...",
+      "pubDate": "2026-12-14T08:04:00+00:00",
+      "category": "카카오페이",
+      "source": "인사이트코리아"
+    },
+    {
+      "title": "화순군, '정기분 자동차세 16,026건 고지'... 간편결제 납부 가능",
+      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519620",
+      "originallink": "https://www.newsworker.co.kr/news/articleView.html?idxno=519620",
+      "description": "이 밖에도 카카오페이와 네이버페이, 페이코 등 주요 간편 결제 앱이나 거래 은행 앱을 통해 지방세 전자고지서를 신청하면 스마트폰 모바일로 고지서를 실시간 받아보고 즉시 납부까지 완료할 수 있다. 특히 지방세...",
+      "pubDate": "2026-12-14T07:56:00+00:00",
+      "category": "간편결제",
+      "source": "뉴스워커"
+    },
+    {
+      "title": "NHN페이코 해킹에 카페24·메이크샵 방어 나서…이커머스 '연결의 역설'",
+      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435285",
+      "originallink": "https://daily.hankooki.com/news/articleView.html?idxno=1435285",
+      "description": "외부 협력사의 보안 사고가 자사의 운영 리스크로 직결되는 이커머스 생태계의 취약점이 드러난 상황에서, 양사는 페이코 간편결제 신규 신청을 중단하고 판매자 보호에 나섰다. 14일 업계에 따르면 카페24와...",
+      "pubDate": "2026-12-14T07:54:00+00:00",
+      "category": "페이코",
+      "source": "데일리한국"
+    },
+    {
+      "title": "오프라인 매장을 둘러싼 토스와 네이버의 동상이몽",
+      "link": "https://byline.network/?p=9004111222631773",
+      "originallink": "https://byline.network/?p=9004111222631773",
+      "description": "오프라인에서는 네이버페이 커넥트가 연결고리 역할을 합니다. 매장에서 고객의 멤버십 가입 여부를 확인하고 쿠폰을 적용하거나 포인트를 적립하는 것은 물론, 결제 직후 별도의 영수증 인증 없이 네이버 플레이스...",
+      "pubDate": "2026-12-14T07:50:00+00:00",
+      "category": "토스페이",
+      "source": "byline"
+    },
+    {
+      "title": "[더밸류 브리핑] 오늘의 디지털금융 소식...카카오페이·안랩·한국블록...",
+      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204369",
+      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=204369",
+      "description": "카카오페이가 올해 이용 데이터를 담은 ‘나의 페이리포트’를 오늘부터 일주일간 순차 공개한다. 안랩이 이명수 팀장의 ‘한국인터넷진흥원장 표창’ 수상 소식을 전했다. 또 한국블록체인산업진흥협회가...",
+      "pubDate": "2026-12-14T07:40:00+00:00",
+      "category": "카카오페이",
+      "source": "더밸류뉴스"
+    },
+    {
+      "title": "애플페이 이어 PLCC도…현대카드 '독점 공식' 흔들, 카드사는 '선택과 집...",
+      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196258",
+      "originallink": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196258",
+      "description": "PLCC 시장을 열어온 현대카드로서는 애플페이 독점이 끝난 데 이어 PLCC의 독점 공식까지 흔들리는 셈이다. 그동안 국내 PLCC 시장은 현대카드를 중심으로 형성돼 왔다. 현대카드는 2015년 이후 코스트코, 대한항공...",
+      "pubDate": "2026-12-14T07:34:00+00:00",
+      "category": "애플페이",
+      "source": "위키리크스한국"
+    },
+    {
+      "title": "네이버페이, 'Npay 머니카드 3D 에디션' 출시",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513951",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513951",
+      "description": "네이버페이는 카드 표면에 3D 이미지 기술을 적용한 한정판 'Npay 머니카드 3D 에디션'을 출시했다고 14일 밝혔다. 이번 한정판은 해외여행 특화 카드의 특성을 반영해 지구 형상을 입체 이미지로 구현한 것이 특징이다....",
+      "pubDate": "2026-12-14T07:32:00+00:00",
+      "category": "네이버페이",
+      "source": "핀포인트뉴스"
+    },
+    {
+      "title": "카카오페이, '나의 페이리포트' 공개...'AI코치'로 한 해 사용 이력 회고",
+      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142450",
+      "originallink": "http://www.newslock.co.kr/news/articleView.html?idxno=142450",
+      "description": "카카오페이는 AI 금융 기술을 활용해 분야별 이용 데이터를 종합한 연말 결산에 나섰다. 카카오페이(대표 신원근)가 일주일간 '나의 페이리포트'를 순차 공개한다고 14일 밝혔다. 올해 결제·혜택·송금 분야별로...",
+      "pubDate": "2026-12-14T07:32:00+00:00",
+      "category": "카카오페이",
+      "source": "뉴스락"
+    },
+    {
+      "title": "카드에 지구 띄운 네이버페이, 커피 7175만잔 센 카카오페이, 언어 장벽...",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2030858",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2030858",
+      "description": "14일 업계에 따르면 네이버페이는 세계 최초로 3D 가상 이미지 기술을 적용한 결제카드를 출시했고 카카오페이는 연말 결산 데이터 콘텐츠 '나의 페이리포트'를 공개했다. 토스는 국내 거주 외국인을 위한 첫 오프라인...",
+      "pubDate": "2026-12-14T07:24:00+00:00",
+      "category": "네이버페이",
+      "source": "매일일보"
+    },
+    {
+      "title": "네이버페이, 세계 첫 3D 이미지 결제카드 한정판 출시",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=571028",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=571028",
+      "description": "|중앙이코노미뉴스 정재혁 기자|네이버페이(Npay)는 카드 플레이트에 3D 이미지 기술을 적용한 한정판 'Npay 머니카드 3D 에디션'을 출시했다고 14일 밝혔다. [사진=네이버페이] 네이버페이(Npay)는 카드 플레이트에 3D...",
+      "pubDate": "2026-12-14T07:22:00+00:00",
+      "category": "네이버페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "쿠팡페이, 중고거래 시장 노린다…간편결제 경쟁 격화",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=331392",
+      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=331392",
+      "description": "네이버페이와 카카오페이 등 기존 간편결제 사업자들이 중고거래 플랫폼과 제휴를 확대하고 있는 가운데 쿠팡페이까지 가세하면서 관련 시장의 경쟁이 한층 치열해질 전망이다. 13일 파이낸셜뉴스 보도에 따르면...",
+      "pubDate": "2026-12-14T07:06:00+00:00",
+      "category": "쿠팡페이",
+      "source": "더퍼블릭"
+    },
+    {
+      "title": "네이버·토스는 계산대 선점…카카오페이 '무단말기 전략' 통할까",
+      "link": "https://www.goodkyung.com/news/articleView.html?idxno=294452",
+      "originallink": "https://www.goodkyung.com/news/articleView.html?idxno=294452",
+      "description": "네이버페이와 토스가 자체 결제 단말기를 앞세워 가맹점과 소비자 접점을 넓히는 가운데 카카오페이는 기존 결제 인프라와의 협력을 통해 시장을 공략하는 자산경량화(Asset-Light) 전략을 고수하고 있다. 카카오페이는...",
+      "pubDate": "2026-12-14T07:06:00+00:00",
+      "category": "카카오페이",
+      "source": "굿모닝경제"
+    },
+    {
+      "title": "네이버페이, 'Npay 머니카드 3D 에디션' 출시 소식 외",
+      "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63191",
+      "originallink": "https://www.gamevu.co.kr/news/articleView.html?idxno=63191",
+      "description": "■ 네이버페이(Npay), 세계 최초로 3D 이미지 기술 적용한 'Npay 머니카드 3D 에디션' 한정판 출시 네이버페이(Npay, 대표이사 박상진)가 카드 플레이트에 3D 이미지 기술이 적용된 한정판 'Npay 머니카드 3D 에디션'을...",
+      "pubDate": "2026-12-14T07:00:00+00:00",
+      "category": "네이버페이",
+      "source": "게임뷰"
+    },
+    {
+      "title": "카카오페이로 결제한 커피 7175만잔…올해 최다 이용자는 하루 39잔",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893678",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893678",
+      "description": "카카오페이가 올해 결제·혜택·송금 등 분야별 카카오페이 이용 데이터를 종합한 '나의 페이리포트'를 공개했다. 카카오페이 제공. | 서울=한스경제 유은주 기자 | 카카오페이로 올해 결제된 커피가 7175만잔에 달한...",
+      "pubDate": "2026-12-14T07:00:00+00:00",
+      "category": "카카오페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "중구, 고향사랑기부 네이버페이 이벤트",
+      "link": "https://news.skbroadband.com/news/articleView.html?idxno=245915",
+      "originallink": "https://news.skbroadband.com/news/articleView.html?idxno=245915",
+      "description": "오는 31일까지 서울 중구에 10만 원 이상 기부하고 답례품 주문을 마치면 추첨을 통해 네이버페이 1만 원을 추가로 증정합니다. 고향사랑기부제는 개인이 주민등록상 주소지를 제외한 지방자치단체에 기부하고...",
+      "pubDate": "2026-12-14T06:56:00+00:00",
+      "category": "네이버페이",
+      "source": "B tv news"
+    },
+    {
+      "title": "간편결제 판 뒤흔든 '네·카·토 페이'…1년새 실사용자 653만명↑",
+      "link": "https://www.newsway.co.kr/news/view?ud=2026121415353910732",
+      "originallink": "https://www.newsway.co.kr/news/view?ud=2026121415353910732",
+      "description": "토스·카카오페이·네이버페이 등 핀테크 3사의 월간활성이용자수(MAU)가 1년 새 653만명 늘어난 반면 카드사 주요 앱 3사의 증가분은 371만명에 그친 것으로 나타났다. 핀테크 플랫폼이 결제와 송금에 쇼핑·포인트...",
+      "pubDate": "2026-12-14T06:50:00+00:00",
+      "category": "간편결제",
+      "source": "뉴스웨이"
+    },
+    {
+      "title": "[뉴스워커_카카오페이] 올해 커피 결제 7175만잔…가장 많이 결제한 사...",
+      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519519",
+      "originallink": "https://www.newsworker.co.kr/news/articleView.html?idxno=519519",
+      "description": "올해 카카오페이를 통해 결제된 커피가 총 7175만잔에 달하는 것으로 나타났다. 카카오페이는 올해 1월 1일부터 11월 30일까지의 이용 데이터를 분석한 연말 결산 콘텐츠 '나의 페이리포트'를 14일부터 순차 공개한다고...",
+      "pubDate": "2026-12-14T06:42:00+00:00",
+      "category": "카카오페이",
+      "source": "뉴스워커"
+    },
+    {
+      "title": "카카오페이, 커피 결제 7175만잔…AI코치 활용 개인 소비 분석 확대",
+      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594965632524",
+      "originallink": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594965632524",
+      "description": "카카오페이가 올해 이용자들의 결제·송금 데이터를 인공지능(AI) 금융 서비스와 연계해 개인화 서비스 강화에 나섰다. 올해 11월까지 카카오페이로 결제된 커피만 7175만잔에 달한 가운데 이용자별 소비 이력을 분석해...",
+      "pubDate": "2026-12-14T06:38:00+00:00",
+      "category": "카카오페이",
+      "source": "megaeconomy"
+    },
+    {
+      "title": "카카오페이 \"올해 결제된 커피 7175만잔\"…연말 결산",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=570998",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=570998",
+      "description": "|중앙이코노미뉴스 정재혁 기자|카카오페이는 올해 결제·혜택·송금 분야별 이용 데이터를 종합한 '나의 페이리포트'를 이날부터 일주일간 차례로 공개한다고 14일 밝혔다. [사진=카카오페이] 카카오페이는 올해 결제...",
+      "pubDate": "2026-12-14T06:28:00+00:00",
+      "category": "카카오페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "한 명이 1만3051잔…카카오페이 커피 결제 7175만 잔",
+      "link": "http://www.newskr.kr/news/articleView.html?idxno=108856",
+      "originallink": "http://www.newskr.kr/news/articleView.html?idxno=108856",
+      "description": "카카오페이 사용자들이 올해 1~11월 이 서비스로 값을 치른 커피가 7175만 잔에 달했다. 한 사람이 1만3051잔을 결제한 사례도 있었다. 카카오페이는 14일 연간 이용 데이터를 주제별로 묶은 '나의 페이리포트'를 이날부터...",
+      "pubDate": "2026-12-14T06:24:00+00:00",
+      "category": "카카오페이",
+      "source": "센트럴경제"
+    },
+    {
+      "title": "네이버페이, 결제카드에 3D 기술 입혔다···디자인 혁신으로 차별화",
+      "link": "https://www.smartbizn.com/news/articleView.html?idxno=162418",
+      "originallink": "https://www.smartbizn.com/news/articleView.html?idxno=162418",
+      "description": "| 스마트비즈 = 양대규 기자 | 네이버페이(Npay)가 결제카드에 새로운 시각 기술을 접목하며 금융 서비스의 디자인 경쟁력을 넓히고 있다. 결제 수단으로서의 기능을 넘어 소장 가치를 갖춘 디자인을 선보이고, 해외 결제...",
+      "pubDate": "2026-12-14T06:22:00+00:00",
+      "category": "네이버페이",
+      "source": "스마트비즈"
+    },
+    {
+      "title": "카카오페이, 연말 결산 '나의 페이리포트' 공개",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371985",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=371985",
+      "description": "카카오페이가 올 한 해 이용 데이터를 주제별로 묶은 연말 결산 콘텐츠를 내놨다. 카카오페이는 결제·혜택·송금 등 생활 속 이용 기록을 정리한 '나의 페이리포트'를 14일부터 일주일 동안 하루에 하나씩 공개한다고...",
+      "pubDate": "2026-12-14T06:22:00+00:00",
+      "category": "카카오페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "카드 명세서도 플랫폼 경쟁…신한카드, 카카오페이와 결별",
+      "link": "http://www.newskr.kr/news/articleView.html?idxno=108854",
+      "originallink": "http://www.newskr.kr/news/articleView.html?idxno=108854",
+      "description": "신한카드가 카카오페이를 통한 카드 이용대금 명세서 서비스를 올해 말 종료하기로 하면서 카드업계의 채널 재편 움직임에도 관심이 쏠린다. 고객 편의성을 높이기보다 자체 앱에서 고객과 직접 만나는 방식을 강화하려는...",
+      "pubDate": "2026-12-14T06:12:00+00:00",
+      "category": "카카오페이",
+      "source": "센트럴경제"
+    },
+    {
+      "title": "[더밸류 브리핑] 오늘의 디지털금융 소식...두나무·네이버페이·빗썸",
+      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204334",
+      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=204334",
+      "description": "네이버페이가 세계 최초로 3D 이미지 기술을 적용한 한정판 '네이버페이 머니카드 3D 에디션'을 출시했다. 또 빗썸이 12월 정보보호 캠페인의 일환으로 '가짜 체인 사기' 예방 가이드를 공개했다. ◆ 두나무...",
+      "pubDate": "2026-12-14T06:10:00+00:00",
+      "category": "네이버페이",
+      "source": "더밸류뉴스"
+    },
+    {
+      "title": "[금융 브리핑] 카카오뱅크·케이뱅크·네이버페이",
+      "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92297",
+      "originallink": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92297",
+      "description": "[사진 = 네이버페이 제공] ◇ 네이버페이, 'Npay 머니카드 3D 에디션' 한정판 출시 네이버페이(이하 Npay)가 카드 플레이트에 3D 이미지 기술이 적용된 한정판 'Npay 머니카드 3D 에디션'을 출시했다고 14일 밝혔다. 'Npay...",
+      "pubDate": "2026-12-14T06:06:00+00:00",
+      "category": "네이버페이",
+      "source": "나이스경제"
+    },
+    {
+      "title": "카카오페이로 결제한 커피 7175만잔…'나의 페이리포트' 공개",
+      "link": "https://www.ajunews.com/view/20261214145217174",
+      "originallink": "https://www.ajunews.com/view/20261214145217174",
+      "description": "커피·편의점 등 7개 분야 이용 데이터 공개 아주경제=김윤섭 기자 angks678@ajunews.com 올해 11월까지 카카오페이로 결제한 커피가 7175만잔에 달하는 것으로 나타났다. 커피를 가장 많이 구매한 이용자는 하루 평균 39잔을...",
+      "pubDate": "2026-12-14T06:02:00+00:00",
+      "category": "카카오페이",
+      "source": "아주경제"
+    },
+    {
+      "title": "카카오페이, AI코치로 연말 소비 분석…'나의 페이리포트' 공개",
+      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213048",
+      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=213048",
+      "description": "라이센스뉴스 = 김상미 기자 | 카카오페이가 연말을 맞아 이용자의 결제·송금·혜택 데이터를 분석한 '나의 페이리포트'를 공개하고 AI 기반 개인 맞춤형 금융 서비스 확대에 나선다. 마이데이터 기반 금융 AI 에이전트...",
+      "pubDate": "2026-12-14T05:56:00+00:00",
+      "category": "카카오페이",
+      "source": "라이센스뉴스"
+    },
+    {
+      "title": "올해 카카오페이로 커피 7175만잔 결제…최대 구매자 1만 3051잔",
+      "link": "https://n.news.naver.com/mnews/article/421/0009343879?sid=105",
+      "originallink": "https://www.news1.kr/it-science/internet-platform/6386047",
+      "description": "카카오페이(377300)는 올해 이용자들의 결제·혜택·송금 데이터를 분석한 콘텐츠 '나의 페이리포트'를 순차 공개한다고 14일 밝혔다. 나의 페이리포트에 따르면 올해 카카오페이로 결제된 커피가 총 7175만 잔에 달하는...",
+      "pubDate": "2026-12-14T05:43:00+00:00",
+      "category": "카카오페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "12월 14일 카카오페이 퀴즈타임 정답, 산타 문항은 ‘썰매’",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=422043",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=422043",
+      "description": "카드 혜택 문항의 세 자리 숫자는 ‘103’ 14일 카카오페이 퀴즈타임에 나온 산타 미션 문항의 정답은 ‘썰매’다. 산타를 도와 목적지까지 밀어야 할 것을 묻는 두 글자 빈칸이 제시됐다. 12월 카드 혜택을 주제로 한...",
+      "pubDate": "2026-12-14T05:06:00+00:00",
+      "category": "카카오페이",
+      "source": "vegannews"
+    },
+    {
+      "title": "카카오페이로 커피 7천만 잔 결제‥1위는 '메가커피'",
+      "link": "https://n.news.naver.com/mnews/article/214/0001541965?sid=101",
+      "originallink": "https://imnews.imbc.com/news/2026/econo/article/10000374_36932.html",
+      "description": "올해 카카오페이로 결제된 커피가 7천만 잔을 넘었습니다. 카카오페이가 오늘 공개한 연말 결산 콘텐츠에 따르면, 올해 1월부터 11월까지 카카오페이로 결제된 커피는 모두 7천1백75만 잔입니다. 카카오페이에서...",
+      "pubDate": "2026-12-14T05:03:00+00:00",
+      "category": "카카오페이",
+      "source": "MBC 뉴스"
+    },
+    {
+      "title": "카카오페이로 올해 커피 7175만잔 결제…메가커피 최다",
+      "link": "https://n.news.naver.com/mnews/article/030/0003496634?sid=101",
+      "originallink": "https://www.etnews.com/20261214000310",
+      "description": "올해 카카오페이로 결제한 커피가 7175만잔에 달하는 것으로 나타났다. 카카오페이 이용자가 가장 많이 결제한 카페 브랜드는 메가MGC커피였다. 카카오페이는 올해 분야별 이용 데이터를 분석한 '나의 페이리포트'를...",
+      "pubDate": "2026-12-14T04:57:00+00:00",
+      "category": "카카오페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "카카오페이, '나의 페이리포트' 공개…AI로 돌아보는 한 해 금융생활",
+      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142213",
+      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=142213",
+      "description": "| 이코노미사이언스 박성현 기자 | 카카오페이가 연말을 맞아 이용자들의 결제와 송금 등 금융생활을 돌아볼 수 있는 콘텐츠를 선보인다. 인공지능(AI) 기반 금융 에이전트를 활용해 개인별 소비내역을 분석하고 소비...",
+      "pubDate": "2026-12-14T04:54:00+00:00",
+      "category": "카카오페이",
+      "source": "이코노미사이언스"
+    },
+    {
+      "title": "네이버페이, 'Npay 머니카드 3D 에디션' 출시···3D 가상 이미지 기술...",
+      "link": "https://www.ziksir.com/news/articleView.html?idxno=156868",
+      "originallink": "https://www.ziksir.com/news/articleView.html?idxno=156868",
+      "description": "[네이버페이]  네이버페이가 세계 최초로 결제카드 플레이트에 3차원(3D) 가상 이미지 기술을 접목한 한정판 트래블 카드를 선보이며 해외여행객 공략에 나선다. 기존 선불카드의 해외 결제 수수료 면제와 포인트...",
+      "pubDate": "2026-12-14T04:52:00+00:00",
+      "category": "네이버페이",
+      "source": "직썰"
+    },
+    {
+      "title": "네이버페이, 세계 최초 결제카드용 3D 이미지 기술 적용 '머니카드' 출시",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124573",
+      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124573",
+      "description": "네이버페이가 카드 플레이트에 3D 이미지 기술을 적용한 한정판 'Npay 머니카드 3D 에디션'을 출시했습니다. 네이버페이는 해외여행 특화 카드의 정체성을 담아 지구 형상을 입체 이미지로 구현한 상품을 선보였다고...",
+      "pubDate": "2026-12-14T04:50:00+00:00",
+      "category": "네이버페이",
+      "source": "불교방송"
+    },
+    {
+      "title": "네이버페이, 입체 영상 입힌 '3D 머니카드' 10만장 한정 출시",
+      "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/14/2026121480069.html",
+      "originallink": "https://www.dizzotv.com/site/data/html_dir/2026/12/14/2026121480069.html",
+      "description": "네이버페이(Npay)는 3D 가상 이미지 기술을 적용한 'Npay 머니카드 3D 에디션'을 출시했다고 14일 밝혔다. 해외여행 특화 카드라는 정체성을 살려 지구 형상을 카드 위에 입체로 구현했다. 카드 규격과 사용 방식은...",
+      "pubDate": "2026-12-14T04:48:00+00:00",
+      "category": "네이버페이",
+      "source": "디지틀조선TV"
+    },
+    {
+      "title": "﻿네이버파이낸셜·두나무 주식교환 1년째 표류…투자자 회수 일정도 지...",
+      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631391",
+      "originallink": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631391",
+      "description": "네이버파이낸셜과 두나무의 기업결합이 추진 1년이 넘도록 결론을 내지 못하고 있다. 양사가 결합을 지속 추진하고 있지만 관련 절차가 장기화하면서, 기존 투자자들의 자금 회수 일정 역시 기약 없이 미뤄지는...",
+      "pubDate": "2026-12-14T04:36:00+00:00",
+      "category": "네이버페이",
+      "source": "메디컬투데이"
+    },
+    {
+      "title": "“공중에 지구 형상이…” 네이버페이, ‘Npay 머니카드 3D 에디션’ 한...",
+      "link": "https://n.news.naver.com/mnews/article/020/0003769567?sid=101",
+      "originallink": "https://www.donga.com/news/Economy/article/all/20261214/135195383/1",
+      "description": "네이버페이(Npay)가 ‘Npay 머니카드 3D 에디션’을 출시했다고 14일 밝혔다. 카드 표면에 지구 형상의 3D 가상 이미지를 적용해 지구가 공중에 있는 것처럼 표현했다. 카드는 10만 장 한정 수량으로 제공된다. 신청은...",
+      "pubDate": "2026-12-14T04:16:00+00:00",
+      "category": "네이버페이",
+      "source": "동아일보"
+    },
+    {
+      "title": "카카오페이로 결제한 커피 7175만잔 \"AI코치로 연말 금융 회고 판 깔았다...",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=760711",
+      "originallink": "https://www.econovill.com/news/articleView.html?idxno=760711",
+      "description": "토스와 네이버페이 등 간편결제 경쟁사들도 AI 기반 금융 비서 서비스를 강화하고 있어 연말 회고 콘텐츠로 AI코치 이용자를 늘리려는 전략으로 풀이된다. 리포트는 하루에 한 주제씩 공개된다. 커피를 시작으로 편의점...",
+      "pubDate": "2026-12-14T02:54:00+00:00",
+      "category": "카카오페이",
+      "source": "이코노믹리뷰"
+    },
+    {
+      "title": "네이버페이, 3D 이미지 결제카드 'Npay 머니카드 3D 에디션' 한정 출시",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371941",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=371941",
+      "description": "네이버페이가 카드 위에 지구가 떠 있는 듯한 3D 디자인의 한정판 선불카드를 내놨다. 네이버페이는 카드... 앞으로도 세계 어디서든 편하게 결제하고 다양한 혜택을 누릴 수 있도록 하겠다고 말했다. 파이낸셜투데이",
+      "pubDate": "2026-12-14T01:40:00+00:00",
+      "category": "네이버페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "애플페이 도입한 카뱅·토뱅… 인터넷은행 중 케뱅만 ‘신중’",
+      "link": "https://n.news.naver.com/mnews/article/366/0001211445?sid=101",
+      "originallink": "https://biz.chosun.com/stock/finance/2026/12/14/ACU6GZSYWZDHHLTZWHZEK6ZV64/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "description": "인터넷은행 3사 중 카카오뱅크와 토스뱅크는 애플페이를 도입했으나 케이뱅크는 신중한 모습이다. 업계에서는 이러한 온도 차가 발생하는 이유로 ‘체력 차이’를 꼽는다. 애플페이를 도입한 금융사는 결제 건당...",
+      "pubDate": "2026-12-14T01:31:00+00:00",
+      "category": "애플페이",
+      "source": "조선비즈"
+    },
+    {
+      "title": "소비자원, 네이버파이낸셜 등 4곳 소비자불만 해결 우수기업 선정",
+      "link": "https://n.news.naver.com/mnews/article/421/0009342961?sid=101",
+      "originallink": "https://www.news1.kr/economy/trend/6385574",
+      "description": "한국소비자원은 소비자불만 해결에 기여한 네이버파이낸셜·알리익스프레스코리아·SSG닷컴·현대홈쇼핑 등 4개사를 우수 참여 기업으로 선정했다고 14일 밝혔다. 소비자원은 지난 11일 서울강원지원에서 '통합...",
+      "pubDate": "2026-12-14T00:59:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "[르포]알리페이 대신 '네·카·삼성월렛' 썼더니 커피 5잔값 뽑았다",
+      "link": "https://n.news.naver.com/mnews/article/648/0000053496?sid=101",
+      "originallink": "https://news.bizwatch.co.kr/article/finance/2026/12/11/0012",
+      "description": "하지만 이제는 카카오페이, 네이버페이를 비롯해 우리은행-삼성월렛머니 등 국내에서 사용하던 간편결제 수단만으로 중국 현지 결제가 가능하다. 최근 2박3일 일정으로 중국 칭다오를 찾은 비즈워치 금융부가 가장...",
+      "pubDate": "2026-12-13T23:00:00+00:00",
+      "category": "삼성페이",
+      "source": "bizwatch"
+    },
+    {
+      "title": "[Invest]투자등급 '턱걸이' 토스, 외화채 시장에서 성장성 입증할까",
+      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/13/2026121380043.html",
+      "originallink": "https://www.investchosun.com/site/data/html_dir/2026/12/13/2026121380043.html",
+      "description": "토스는 간편결제와 금융 플랫폼을 기반으로 사업 영역을 넓혀왔다. 특히 개인투자자의 해외주식 거래가 활발해지면서 중개 시장에서의 점유율을 높여 나갔다.글로벌 신평사들 역시 토스가 주식 거래와 은행, 결제...",
+      "pubDate": "2026-12-13T22:02:00+00:00",
+      "category": "토스페이",
+      "source": "investchosun"
+    },
+    {
+      "title": "NHN클라우드 해킹 여파 확산…페이코·티딜 이어 기아샵도 정보 유출",
+      "link": "https://byline.network/?p=9004111222631771",
+      "originallink": "https://byline.network/?p=9004111222631771",
+      "description": "간편결제 서비스 페이코와 SK텔레콤의 쇼핑 서비스 ‘티딜’에 이어 기아의 공식 온라인 쇼핑몰 ‘기아샵’에서도 고객정보가 유출됐다. 일본에서도 NHN 계열 인프라 사업자의 침해사고로 게임 서비스 중단과 데이터...",
+      "pubDate": "2026-12-13T15:10:00+00:00",
+      "category": "페이코",
+      "source": "byline"
+    },
+    {
       "title": "중고거래 시장 뛰어드는 쿠팡페이… C2C 결제 수요 정조준",
       "link": "https://n.news.naver.com/mnews/article/014/0005618406?sid=105",
       "originallink": "https://www.fnnews.com/news/202612131838388528",
@@ -88,7 +520,7 @@
       "description": "삼성전자 디지털 지갑 서비스 '삼성 월렛'이 연간 누적 결제액 100조원을 돌파했다/사진=삼성전자 제공 한국은행에 따르면 국내 간편결제 시장은 2025년 기준 403조원이다. 삼성 월렛이 25%에 달하는 셈이다. 삼성전자는...",
       "pubDate": "2026-12-13T03:08:00+00:00",
       "category": "삼성페이",
-      "source": "techm"
+      "source": "테크M"
     },
     {
       "title": "클라우드 뚫리자 페이코 정보 유출…사업 다각화에 보안 리스크 부각",
@@ -1492,7 +1924,7 @@
       "description": "네이버페이가 지방자치단체와 상업시설, 대학 등 다양한 분야로 협력 영역을 넓히며 일상 속 서비스 접점을 확대하고 있다. 이 과정에서 디지털 자산 지갑 'Npay 월렛'과 오프라인 통합 단말기 'Npay 커넥트', 얼굴인증...",
       "pubDate": "2026-12-10T05:24:00+00:00",
       "category": "네이버페이",
-      "source": "techm"
+      "source": "테크M"
     },
     {
       "title": "토스, 서민금융진흥원과 협력 확대…금융·고용·복지 접근성 높인다",
@@ -1834,7 +2266,7 @@
       "description": "간편결제 서비스 페이코에서 대규모 개인정보 유출 사고가 일어났다. OTT와 은행, 우체국에 이어 결제 플랫폼까지 뚫리면서 소비자 불안이 커지고 있다. NHN페이코는 해킹으로 개인회원 약 570만 명과 가맹점회원 약...",
       "pubDate": "2026-12-09T10:04:00+00:00",
       "category": "간편결제",
-      "source": "knnews"
+      "source": "경남신문"
     },
     {
       "title": "전남광주시 \"NHN페이코 정보 유출, 시 관리 책임 무관\"",
@@ -3517,7 +3949,7 @@
       "description": "공격 시작 일주일 뒤에야 인지…NHN페이코 \"결제 비밀번호·카드 정보·해독 키는 노출 안 돼\" 간편결제 서비스 '페이코' 운영사 NHN페이코가 해킹 공격을 받아 개인회원과 가맹점회원 약 606만명의 개인정보가 빠져나갔다....",
       "pubDate": "2026-12-08T06:06:00+00:00",
       "category": "페이코",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "NHN페이코, 회원 600여만명 개인정보 유출…주민번호·신분증 사본까지",
@@ -3877,7 +4309,7 @@
       "description": "BNK부산은행이 토스플레이스와 손잡고 개인사업자 고객을 대상으로 최대 8만 원의 캐시백 혜택을 제공하는 이벤트를 진행한다. BNK부산은행은 오는 24일까지 토스플레이스와 ‘사장님을 위한 크리스마스 캐시백 이벤트’...",
       "pubDate": "2026-12-07T08:37:00+00:00",
       "category": "토스페이",
-      "source": "busan"
+      "source": "부산일보"
     },
     {
       "title": "인터넷은행 비이자이익 키워도 수수료로 버는 곳은 카카오뱅크뿐, 토스...",
@@ -5983,7 +6415,7 @@
       "description": "결제 늘수록 수수료 부담도 커져…체크카드 중심 인뱅, 주거래 고객 확보 관건 애플페이를 바라보는 인터넷전문은행 3사의 셈법이 엇갈리고 있다. 카카오뱅크가 은행권 최초로 서비스를 출시한 데 이어 토스뱅크도 연내...",
       "pubDate": "2026-12-01T23:22:00+00:00",
       "category": "애플페이",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "[코인거래소 지배구조 빅뱅] 업비트 품으려는 네이버파이낸셜…15조 빅...",
@@ -5992,7 +6424,7 @@
       "description": "③ 두나무 100% 편입 추진에도 지배력 약화 가능성…원화코인 사업 주도권도 변수 두나무를 완전자회사로 품기 위해 15조원 규모의 신주 발행을 추진하는 네이버파이낸셜의 기업결합 셈법이 복잡해졌다. 정부가...",
       "pubDate": "2026-12-01T22:04:00+00:00",
       "category": "네이버페이",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "아이폰 결제 선택권 넓어지나…금융권 애플페이 도입 ‘고심’",
@@ -9016,7 +9448,7 @@
       "description": "빗썸이 NHN페이코와 손잡고 페이코 포인트 결제 실적에 따라 비트코인(BTC) 리워드를 제공하는 ‘PAYCO X 빗썸... 헥토파이낸셜은 간편현금결제, 가상계좌, PG, 펌뱅킹 등 결제 인프라 전반을 갖춘 전자금융 기업으로...",
       "pubDate": "2026-11-25T04:42:00+00:00",
       "category": "페이코",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "네이버페이 손바닥, 카카오페이 코인, 뱅크샐러드·토스 AI…양재 달군 ...",
@@ -13048,7 +13480,7 @@
       "description": "카드업계 부담 최대 1조1000억원 추정…혜택 축소·수수료 인상 압박 가능성 카카오뱅크가 애플페이를 도입하면서 카드업계에서는 애플페이 확산에 따른 수수료 부담을 우려하는 목소리가 나온다. 애플페이 도입에 따른...",
       "pubDate": "2026-11-18T08:02:00+00:00",
       "category": "애플페이",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "카뱅 '애플페이' 도입에 셈법 복잡…토뱅 \"연내 도입\"·카드사 \"수수료...",
@@ -14245,7 +14677,7 @@
       "description": "국내에서는 네이버페이·카카오페이 등 간편결제사뿐 아니라 삼성전자와BC카드,은행들이 해외QR결제 시장을 넓히고 있다. APEC에서의 논의 진전으로 역내 결제망이 연결되면 새 시장에 진출할 때 드는 비용을 줄일...",
       "pubDate": "2026-11-17T03:32:00+00:00",
       "category": "삼성페이",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "네이버페이, 베이커리 축제서 안면인식 입장·결제 지원",
@@ -15560,124 +15992,7 @@
       "pubDate": "2026-11-14T17:10:00+00:00",
       "category": "카카오페이",
       "source": "이슈앤비즈"
-    },
-    {
-      "title": "‘스마트 기기 활용 커진다’ 가민, 간편결제 서비스 ‘가민 페이’ 국...",
-      "link": "https://n.news.naver.com/mnews/article/144/0001149772?sid=103",
-      "originallink": "https://sports.khan.co.kr/article/202611141342003?pt=nv",
-      "description": "이 같은 웨어러블 기기 시장 리더인 ‘Garmin(가민)’이 티머니 결제 서비스를 탑재한 간편결제 서비스 ‘가민 페이(Garmin Pay)’를 국내 공식 출시해 이목을 끌고 있다. 가민 페이는 별도 카드나 스마트폰을 꺼낼 필요...",
-      "pubDate": "2026-11-14T04:43:00+00:00",
-      "category": "간편결제",
-      "source": "스포츠경향"
-    },
-    {
-      "title": "토스, 3분기 순익 90.6% 감소…누적 매출은 51.6% 증가",
-      "link": "https://www.sentv.co.kr/article/view/sentv202611140011",
-      "originallink": "https://www.sentv.co.kr/article/view/sentv202611140011",
-      "description": "(PG) 등 페이먼츠 네트워크 부문 매출은 8047억원으로 전체의 27.6%를 기록했다. 토스는 금융상품 중개와 투자 서비스, 간편결제 및 PG 사업 등의 매출 증가가 누적 실적 성장에 영향을 미쳤다고 설명했다.",
-      "pubDate": "2026-11-14T00:50:00+00:00",
-      "category": "토스페이",
-      "source": "서울경제TV"
-    },
-    {
-      "title": "카카오페이, 마라톤 캠페인 기부액 20억으로 상향",
-      "link": "https://www.ajunews.com/view/20261113152610158",
-      "originallink": "https://www.ajunews.com/view/20261113152610158",
-      "description": "아주경제=권가림 기자 hidden@ajunews.com 카카오페이가 기부 마라톤 캠페인 ‘2026 LONG RUN’의 기부 규모를 최대 20억원으로 늘린다. 참가자 수가 단일 러닝 이벤트 세계 신기록을 달성하면 기존 목표액보다 5억원을...",
-      "pubDate": "2026-11-14T00:02:00+00:00",
-      "category": "카카오페이",
-      "source": "아주경제"
-    },
-    {
-      "title": "커피원두·머신 사이 포스기…카페쇼에 핀테크가 뜬 이유 [김윤주의 금...",
-      "link": "https://n.news.naver.com/mnews/article/243/0000105663?sid=101",
-      "originallink": "https://economist.co.kr/article/view/ecn202611130034",
-      "description": "페이히어는 자사 무선 단말기 ‘페이히어 터미널’뿐 아니라 ‘네이버페이 커넥트’, ‘토스 프론트’까지 포스에 연동했다. 카페쇼 현장에서는 결제부터 영수증 출력까지 가능한 무선 단말기와 얼굴인식 결제에 특화된...",
-      "pubDate": "2026-11-13T23:00:00+00:00",
-      "category": "간편결제",
-      "source": "이코노미스트"
-    },
-    {
-      "title": "토스, 3분기 만에 매출 2조9천억…작년 연간 실적 '조기 돌파'",
-      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=67725",
-      "originallink": "http://www.newsroad.co.kr/news/articleView.html?idxno=67725",
-      "description": "간편결제와 전자지급결제대행(PG), 오프라인 결제 단말기 '토스플레이스' 등을 포함하는 페이먼츠 네트워크 서비스 부문은 8천47억원을 기록해 비중 27.6%를 나타냈다. 페이스페이를 앞세운 간편결제와 금융상품 중개...",
-      "pubDate": "2026-11-13T23:00:00+00:00",
-      "category": "토스페이",
-      "source": "뉴스로드"
-    },
-    {
-      "title": "진도군, 고향사랑 기부하면 네이버페이 최대 3만 원 지급",
-      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000082481",
-      "originallink": "https://www.jnilbo.com/news/articleView.html?idxno=90000082481",
-      "description": "행사 기간 동안 진도군에 10만 원 이상 기부하면 기존 혜택에 더해 누적 기부 횟수에 따라 최대 3만 원의 네이버페이 포인트가 추가로 제공된다. 기부자가 진도군에 처음 기부할 경우 1만 원, 두 번째 기부 시 2만 원, 세...",
-      "pubDate": "2026-11-13T22:55:00+00:00",
-      "category": "네이버페이",
-      "source": "전남일보"
-    },
-    {
-      "title": "[현장] 검색·리뷰도 '장사 전략'…네이버페이 '커넥트'의 승부수",
-      "link": "https://n.news.naver.com/mnews/article/119/0003155070?sid=101",
-      "originallink": "https://www.dailian.co.kr/news/view/1714781/?sc=Naver",
-      "description": "\"리뷰가 정말 중요해요.\" 13일 서울 강남구 코엑스에서 열린 '2026 서울카페쇼'에서 만난 이영욱 브리나케오슈 대표가 네이버페이 결제 단말기 'Npay 커넥트'를 사용하면서 강조한 말이다. 제주에서 카페 두 곳을 운영하는 그는...",
-      "pubDate": "2026-11-13T22:31:00+00:00",
-      "category": "네이버페이",
-      "source": "데일리안"
-    },
-    {
-      "title": "수수료에 발목 잡힌 애플페이, 간편결제 부상에 입지 좁아져",
-      "link": "https://n.news.naver.com/mnews/article/366/0001204730?sid=101",
-      "originallink": "https://biz.chosun.com/stock/finance/2026/11/14/LF6RRMZV2RCUZBYHOVTRSKEU4M/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-      "description": "현재 네이버페이·카카오페이·토스 등이 간편 결제 서비스를 제공하고 있다. 토스는 NFC 결제 대신 얼굴 인식 결제인 ‘페이스페이’를 제공하고 있다. 토스는 3분기 말 기준 총 50만 가맹점에 페이스페이 전용 단말기인...",
-      "pubDate": "2026-11-13T22:00:00+00:00",
-      "category": "애플페이",
-      "source": "조선비즈"
-    },
-    {
-      "title": "카카오페이, 기부형 러닝 캠페인 '2026 LONG RUN' 참가자 29만5000명 돌파",
-      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=211386",
-      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=211386",
-      "description": "라이센스뉴스 = 김상미 기자 | 카카오페이가 기부형 러닝 캠페인 '2026 LONG RUN'의 참가자 수가 29만5000명을 넘어서자 세계기록 달성을 조건으로 기부금을 최대 20억원까지 확대하기로 했다. 현재까지 확정된 기부금은...",
-      "pubDate": "2026-11-13T21:00:00+00:00",
-      "category": "카카오페이",
-      "source": "라이센스뉴스"
-    },
-    {
-      "title": "[법조광장] 위법수집증거 덫에 걸린 핀테크 가상계좌",
-      "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=228911",
-      "originallink": "https://www.lawtimes.co.kr/news/articleView.html?idxno=228911",
-      "description": "보이스피싱, 전세사기, 중고거래 사기 등 민생을 위협하는 금융범죄 수사 현장에서 핀테크 가상계좌(토스ㆍ카카오페이ㆍ핀스 등)는 범죄 자금의 회피 및 세탁 창구로 빈번히 악용되고 있다. 범죄의 지능화에 발맞추어...",
-      "pubDate": "2026-11-13T20:02:00+00:00",
-      "category": "간편결제",
-      "source": "법률신문"
-    },
-    {
-      "title": "토스, 3분기 누적 순이익 47% 증가…슈퍼앱 매출 2조 넘어",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=563803",
-      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=563803",
-      "description": "간편결제와 PG, 오프라인 결제 단말기(토스플레이스)를 아우르는 페이먼츠 네트워크 서비스 부문은 8047억원(27.6%)이었다. 3분기만 보면 연결 기준 영업수익은 1조252억원으로 1년 전보다 48.7% 늘었고 영업이익은...",
-      "pubDate": "2026-11-13T10:36:00+00:00",
-      "category": "토스페이",
-      "source": "중앙이코노미뉴스"
-    },
-    {
-      "title": "카카오페이, LONG RUN 세계 신기록 도전…최대 20억원 기부",
-      "link": "http://www.bizwnews.com/news/articleView.html?idxno=151867",
-      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=151867",
-      "description": "카카오페이가 기부 마라톤 캠페인 '2026 LONG RUN'에서 세계 신기록을 달성하면 기부금을 최대 20억원으로 확대한다. 사진=카카오페이  카카오페이(대표 신원근)가 기부 마라톤 캠페인 '2026 LONG RUN'에서 세계 신기록을...",
-      "pubDate": "2026-11-13T10:18:00+00:00",
-      "category": "카카오페이",
-      "source": "비즈월드뉴스"
-    },
-    {
-      "title": "이승건 토스 대표, 슈퍼앱 성장에 9개월 만에 작년 연매출 추월 [금융사...",
-      "link": "https://www.fntimes.com/html/view.php?ud=202611131712239955ed56b8e1f8_18",
-      "originallink": "https://www.fntimes.com/html/view.php?ud=202611131712239955ed56b8e1f8_18",
-      "description": "토스페이의 간편결제와 토스페이먼츠의 PG, 토스플레이스의 오프라인 결제 단말기 제작·판매 등이 여기에 포함된다. 금융상품 중개·투자와 간편결제·PG 사업의 고른 성장이 이번 실적을 이끌었다는 설명이다....",
-      "pubDate": "2026-11-13T10:04:00+00:00",
-      "category": "토스페이",
-      "source": "한국금융신문"
     }
   ],
-  "lastFetch": "2026-12-13T10:03:03.147171+00:00"
+  "lastFetch": "2026-12-14T10:41:54.323522+00:00"
 }
