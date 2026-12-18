@@ -1,6 +1,798 @@
 {
   "articles": [
     {
+      "title": "카카오페이, '오래오래 함께가게' 4년간 소상공인 364개 브랜드 지원",
+      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142613",
+      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=142613",
+      "description": "| 이코노미사이언스 박성현 기자 | 카카오페이가 소상공인 상생 캠페인 '오래오래 함께가게'를 통해 지난 4년간 364개 브랜드의 판로 개척과 사업 역량 강화를 지원했다. 온·오프라인 판매 공간 운영과 인력 지원 등을...",
+      "pubDate": "2026-12-18T01:56:00+00:00",
+      "category": "카카오페이",
+      "source": "이코노미사이언스"
+    },
+    {
+      "title": "카카오페이, 소상공인 364개 브랜드 판로 지원…4년간 영업비용 93억 절...",
+      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577750606990",
+      "originallink": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577750606990",
+      "description": "카카오페이가 소상공인 상생 캠페인 오래오래 함께가게를 통해 지난 4년간 364개 브랜드의 판로 개척을 지원했다. 참여 소상공인의 영업비용 절감 효과는 누적 93억원에 달하는 것으로 추산됐다. 카카오페이는...",
+      "pubDate": "2026-12-18T01:52:00+00:00",
+      "category": "카카오페이",
+      "source": "megaeconomy"
+    },
+    {
+      "title": "美 증권사 인수해 수수료 낮춘다던 카카오페이…3년 만에 지분 자회사로...",
+      "link": "http://www.newskr.kr/news/articleView.html?idxno=109027",
+      "originallink": "http://www.newskr.kr/news/articleView.html?idxno=109027",
+      "description": "카카오페이가 미국 나스닥 상장 증권사 시버트파이낸셜(이하 시버트) 지분 19.13%를 100% 자회사 카카오페이증권에 모두 넘겼다. 현물출자일은 15일이다. 시버트 주식 평가액은 222억7915만원이다. 2023년 4월 인수 발표 후...",
+      "pubDate": "2026-12-18T01:44:00+00:00",
+      "category": "카카오페이",
+      "source": "센트럴경제"
+    },
+    {
+      "title": "카카오페이, 4년간 소상공인 364개 브랜드 지원…비용 절감 효과 93억원",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=332159",
+      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=332159",
+      "description": "카카오페이가 소상공인의 판로 개척과 경영 부담 완화를 위한 상생사업을 4년째 이어가고 있다. 오프라인 매장 운영과 마케팅 등을 지원받은 소상공인 브랜드의 누적 비용 절감 효과는 약 93억원에 달하는 것으로...",
+      "pubDate": "2026-12-18T01:30:00+00:00",
+      "category": "카카오페이",
+      "source": "더퍼블릭"
+    },
+    {
+      "title": "'제발 탈롯데카드' MBK 눈칫밥 정상호號...'일모도원' 전에 애플페이 잡...",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307580",
+      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=307580",
+      "description": "이런 가운데 18일 금융권 일각에 따르면 그가 '애플페이' 시장 진출에 도전장을 내밀지 살필 필요가 제기된다. 롯데카드 강점이 풍부한 상황에서 미래성장 동력 발굴 차원에서 도전을 끊을 수 없다는 해석이 나온다. 다만...",
+      "pubDate": "2026-12-18T01:28:00+00:00",
+      "category": "애플페이",
+      "source": "파이낸셜포스트"
+    },
+    {
+      "title": "'수수료 무료'로 몸집 키운 코인원, 보안 고삐…쿠팡페이 출신 CISO 영입",
+      "link": "https://n.news.naver.com/mnews/article/421/0009352619?sid=101",
+      "originallink": "https://www.news1.kr/finance/blockchain-fintech/6391169",
+      "description": "박현영 블록체인전문기자 = 국내 디지털자산(가상자산) 거래소 코인원이 쿠팡페이 출신 보안 전문가를 최고정보보호책임자(CISO)로 영입했다. 거래 수수료 무료화로 시장점유율을 10% 선까지 끌어올린 코인원이 외형...",
+      "pubDate": "2026-12-18T01:26:00+00:00",
+      "category": "쿠팡페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "카카오페이 '오래오래 함께가게', 4년간 방문객 52만명 모았다",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330539",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330539",
+      "description": "사진=카카오페이  카카오페이의 소상공인 상생 캠페인 '오래오래 함께가게'가 4년간 누적 방문객 52만명을 기록하며 소상공인 브랜드와 소비자를 연결하는 판로로 자리 잡았다. 카카오페이는 함께일하는재단과 함께...",
+      "pubDate": "2026-12-18T01:24:00+00:00",
+      "category": "카카오페이",
+      "source": "포인트데일리"
+    },
+    {
+      "title": "카카오페이 '오래오래 함께가게', 4년간 소상공인 364개 브랜드 지원",
+      "link": "https://www.lawissue.co.kr/view.php?ud=2026121810131985399817d053b9_12",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=2026121810131985399817d053b9_12",
+      "description": "카카오페이가 소상공인 상생 캠페인 ‘오래오래 함께가게’를 통해 지난 4년간 364개 브랜드를 지원하고 누적 방문객 52만명을 유치했다고 18일 밝혔다. 카카오페이에 따르면 함께일하는재단과 공동으로 운영하는 이...",
+      "pubDate": "2026-12-18T01:22:00+00:00",
+      "category": "카카오페이",
+      "source": "로이슈"
+    },
+    {
+      "title": "네이버페이, 연말연시 결제 혜택 확대… 케이크 할인부터 교통카드 충전...",
+      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/18/2026121880033.html",
+      "originallink": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/18/2026121880033.html",
+      "description": "송정현 기자 | 네이버페이(Npay)가 연말연시를 맞아 주요 온·오프라인 제휴처의 결제 혜택을 확대하고 모바일티머니 충전 프로모션을 진행한다고 18일 밝혔다. 먼저 연말 케이크 구매 수요를 겨냥해 주요 베이커리...",
+      "pubDate": "2026-12-18T01:10:00+00:00",
+      "category": "네이버페이",
+      "source": "dizzo"
+    },
+    {
+      "title": "카카오페이 퀴즈타임 정답(12월18일)",
+      "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114136",
+      "originallink": "https://www.gametoc.co.kr/news/articleView.html?idxno=114136",
+      "description": "'카카오페이 퀴즈타임'는 많은 관심을 받고 있는 이벤트로, 사용자들이 퀴즈에 참여하여 카카오페이 퀴즈타임 정답을 맞히면 다양한 보상을 받을 수 있는 퀴즈이다. 카카오페이 퀴즈타임 정답을 공개한다. 18일 출제된...",
+      "pubDate": "2026-12-18T01:08:00+00:00",
+      "category": "카카오페이",
+      "source": "게임톡"
+    },
+    {
+      "title": "카카오페이, AI 에이전트 사업 본격화…'금융 코칭·결제 인프라' 투트랙...",
+      "link": "https://n.news.naver.com/mnews/article/092/0002450140?sid=105",
+      "originallink": "https://zdnet.co.kr/view/?no=20261217161245",
+      "description": "인공지능(AI) 에이전트 상용화가 빨라지면서 카카오페이가 관련 금융 서비스와 결제망 연동 사업에 속도를 내고 있다. 이용자의 금융 생활을 관리하고 소비·결제까지 연결하는 흐름에 맞춰 자체 ‘AI 금융 에이전트’...",
+      "pubDate": "2026-12-18T01:01:00+00:00",
+      "category": "카카오페이",
+      "source": "ZDNet"
+    },
+    {
+      "title": "카카오페이, '오래오래 함께가게' 4년간 소상공인 364개 브랜드 지원",
+      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213318",
+      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=213318",
+      "description": "라이센스뉴스 = 김상미 기자 | 카카오페이가 소상공인 상생 캠페인 '오래오래 함께가게'를 통해 4년간 364개 브랜드의 판로 확대를 지원하고 누적 방문객 52만명을 유치했다. 온·오프라인 스토어 운영 지원으로...",
+      "pubDate": "2026-12-18T00:58:00+00:00",
+      "category": "카카오페이",
+      "source": "라이센스뉴스"
+    },
+    {
+      "title": "티머니 \"네이버페이로 모바일티머니 첫 충전 시 최대 1만1000원 혜택\"",
+      "link": "https://www.newspim.com/news/view/20261218000319",
+      "originallink": "https://www.newspim.com/news/view/20261218000319",
+      "description": "\"네이버페이(Npay)로 모바일티머니 충전하고 혜택 받으세요!\" ㈜티머니는 Npay로 모바일티머니를 충전하는 고객에게 풍성한 혜택을 제공하는 'Npay 첫 충전!' 프로모션을 진행한다고 18일 밝혔다. 프로모션은 내년 1월...",
+      "pubDate": "2026-12-18T00:54:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴스핌"
+    },
+    {
+      "title": "티머니, 네이버페이(Npay) 첫 충전 시 최대 1만1000원 혜택",
+      "link": "https://www.sentv.co.kr/article/view/sentv202612180048",
+      "originallink": "https://www.sentv.co.kr/article/view/sentv202612180048",
+      "description": "티머니가 네이버페이(Npay)와 손잡고 모바일티머니 이용 고객을 대상으로 간편 충전 편의성과 혜택을 동시에 높이는 프로모션을 연다. 티머니는 Npay로 모바일티머니를 충전하는 고객에게 풍성한 혜택을 제공하는...",
+      "pubDate": "2026-12-18T00:52:00+00:00",
+      "category": "네이버페이",
+      "source": "서울경제TV"
+    },
+    {
+      "title": "카카오페이, AI 금융 에이전트·결제 인프라 연동으로 AI 에이전트 시장...",
+      "link": "https://n.news.naver.com/mnews/article/015/0005367223?sid=101",
+      "originallink": "https://www.hankyung.com/article/202612188029O",
+      "description": "카카오페이가 AI 에이전트 상용화에 대응해 금융 에이전트 서비스 구축과 결제 인프라 연동을 추진하고 있다. 개인의 소비·자산 관리를 지원하는 AI 금융 에이전트 개발과 외부 AI 에이전트의 결제 기능을 지원하는...",
+      "pubDate": "2026-12-18T00:51:00+00:00",
+      "category": "카카오페이",
+      "source": "한국경제"
+    },
+    {
+      "title": "카카오페이 오래오래 함께가게가 참 귀한 이유",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=761425",
+      "originallink": "https://www.econovill.com/news/articleView.html?idxno=761425",
+      "description": "그러나 카카오페이만큼 극적으로 이 문제 해결의 단초를 연 곳은 없다. 쉬운 길은 아니다. 여기까지 오는데 꽤 많은 시간이 들었다. 2026년의 끝. 그 걸음 하나하나를 더듬어 볼 필요가 있다. 카카오페이가 18일...",
+      "pubDate": "2026-12-18T00:38:00+00:00",
+      "category": "카카오페이",
+      "source": "이코노믹리뷰"
+    },
+    {
+      "title": "티머니, 네이버페이로 모바일티머니 첫 충전하면 최대 1만1000원 혜택",
+      "link": "https://n.news.naver.com/mnews/article/021/0002840945?sid=101",
+      "originallink": "https://www.munhwa.com/article/11639627?ref=naver",
+      "description": "티머니가 네이버페이(Npay)로 모바일티머니 교통카드를 처음 충전하는 고객에게 최대 1만1000원 상당의 혜택을 제공한다. 티머니는 내년 1월 13일까지 네이버페이를 이용해 모바일티머니 교통카드를 충전하는 고객을...",
+      "pubDate": "2026-12-18T00:34:00+00:00",
+      "category": "네이버페이",
+      "source": "문화일보"
+    },
+    {
+      "title": "카카오페이 '오래오래 함께가게', 4년간 소상공인 364개 브랜드 지원",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895863",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895863",
+      "description": "카카오페이 이윤근 ESG협의체장, 우수 상생 브랜드 '지구샵', 우수 스토리 브랜드 '지키다', 우수 파트너 브랜드 '라이즐', 우수 로컬 브랜드 '래티튜드37', 우수 성장 브랜드 '원더플라스틱', 함께일하는재단 이원태...",
+      "pubDate": "2026-12-18T00:30:00+00:00",
+      "category": "카카오페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "카카오페이, 소상공인 364개 브랜드 지원…비용 93억원 절감",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=572026",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=572026",
+      "description": "|중앙이코노미뉴스 정재혁 기자|지난 17일 열린 '2026 오래오래 함께가게 성과공유회'에서 이윤근 카카오페이 ESG협의체장(왼쪽 첫 번째)과 이원태 함께일하는재단 사무국장(오른쪽 첫 번째)이 '오래 리더스'로 뽑힌...",
+      "pubDate": "2026-12-18T00:30:00+00:00",
+      "category": "카카오페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "카카오페이 오래오래 함께가게 4년, 소상공인 364곳 판로 열고 93억원 아...",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=761415",
+      "originallink": "https://www.econovill.com/news/articleView.html?idxno=761415",
+      "description": "카카오페이가 18일 함께일하는재단과 2023년부터 추진해 온 소상공인 상생 캠페인 '오래오래 함께가게'의 4년간 운영 성과를 공개했다. 판로 개척과 사업 역량 강화를 지원하는 카카오페이의 대표 상생 캠페인이다....",
+      "pubDate": "2026-12-18T00:24:00+00:00",
+      "category": "카카오페이",
+      "source": "이코노믹리뷰"
+    },
+    {
+      "title": "364개 브랜드에 방문객 52만 명…카카오페이 '오래오래 함께가게' 성과",
+      "link": "http://www.popcornnews.net/news/articleView.html?idxno=144696",
+      "originallink": "http://www.popcornnews.net/news/articleView.html?idxno=144696",
+      "description": "카카오페이가 지난 4년간 소상공인 브랜드 364곳의 판로 개척을 지원해 약 93억 원의 영업비용 절감 효과를 거둔 것으로 나타났다. 카카오페이는 함께일하는재단과 지난 2023년부터 추진해 온 소상공인 상생 캠페인...",
+      "pubDate": "2026-12-18T00:22:00+00:00",
+      "category": "카카오페이",
+      "source": "팝콘뉴스"
+    },
+    {
+      "title": "4년간 93억원 아꼈다…카카오페이, 소상공인 상생 '오래오래 함께가게'...",
+      "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89511",
+      "originallink": "https://www.pointe.co.kr/news/articleView.html?idxno=89511",
+      "description": "카카오페이와 함께일하는재단이 2023년부터 4년째 공동으로 펼쳐온 소상공인 상생 캠페인 '오래오래 함께가게'의 누적 성과를 18일 공개했다. 양측은 17일 서울 서초구 드림플러스에서 '2026 오래오래 함께가게...",
+      "pubDate": "2026-12-18T00:12:00+00:00",
+      "category": "카카오페이",
+      "source": "포인트경제"
+    },
+    {
+      "title": "애플페이 문 열자…‘무료 삼성월렛’ 유료화 다시 수면 위",
+      "link": "https://n.news.naver.com/mnews/article/243/0000107322?sid=101",
+      "originallink": "https://economist.co.kr/article/view/ecn202612150047",
+      "description": "현대카드만 열어두던 애플페이의 문이 카카오뱅크와 토스뱅크로 넓어졌다. 인터넷전문은행은 체크카드를 앞세워 아이폰 이용자의 생활비 계좌와 주거래 고객을 잡으려 하지만, 대형 카드사는 수수료 부담에 계산기를...",
+      "pubDate": "2026-12-18T00:01:00+00:00",
+      "category": "삼성페이",
+      "source": "이코노미스트"
+    },
+    {
+      "title": "토스, 페이스페이 가입자 1000만명 돌파…가맹점 50만곳 확보",
+      "link": "http://www.sisacast.kr/news/articleView.html?idxno=103345",
+      "originallink": "http://www.sisacast.kr/news/articleView.html?idxno=103345",
+      "description": "토스는 자회사 토스플레이스를 통해 페이스페이 사용처를 전국 50만여 가맹점으로 확대해 왔다. 결제 경험이 재이용으로 이어지는 흐름도 나타났다. 페이스페이로 결제한 고객 가운데 약 65%가 다음 달에도 서비스를...",
+      "pubDate": "2026-12-17T23:30:00+00:00",
+      "category": "토스페이",
+      "source": "시사캐스트"
+    },
+    {
+      "title": "\"스마트폰만 갖다 대면 결제\"…네이버페이, 해외 NFC 탭결제 사전 신청",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=332129",
+      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=332129",
+      "description": "네이버페이가 해외여행 수요에 맞춰 현장 결제 인프라 확충에 나선다. 내년 1분기 탭결제 정식 출시에 앞서 사전 운영으로 검증을 본격화한다는 방침이다. 네이버페이(Npay)가 해외 비자(VISA) 컨택리스 가맹점에서 이용할...",
+      "pubDate": "2026-12-17T23:20:00+00:00",
+      "category": "네이버페이",
+      "source": "더퍼블릭"
+    },
+    {
+      "title": "토스 \"페이스페이 가입자 1000만명, 가맹점 50만곳\"",
+      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199491",
+      "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7199491",
+      "description": "9월 정식 출시 이후 자회사 토스플레이스를 통해 전국 50만여 가맹점으로 사용처를 늘렸다. 토스에 따르면 페이스페이로 결제한 이용자의 약 65%가 다음달에도 같은 서비스를 이용했다. 자주 방문하는 식당에서...",
+      "pubDate": "2026-12-17T22:44:00+00:00",
+      "category": "토스페이",
+      "source": "주간한국"
+    },
+    {
+      "title": "로빈후드 거래대금 1위…미국 핀테크 열풍 국내 증시로 번질까",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515489",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515489",
+      "description": "카카오페이와 헥토파이낸셜도 디지털 금융 서비스 확대와 연결되는 종목이다. 카카오페이는 간편결제와 금융 플랫폼을 운영하고 있으며, 헥토파이낸셜은 전자금융 및 결제 서비스를 제공한다. 미국에서 로빈후드와...",
+      "pubDate": "2026-12-17T22:00:00+00:00",
+      "category": "간편결제",
+      "source": "핀포인트뉴스"
+    },
+    {
+      "title": "[용호상박 카드vs핀테크]결제 넘어 대출ㆍ투자ㆍ자산관리 등 영토확장 ...",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171411394410812",
+      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171411394410812",
+      "description": "네이버페이의 오프라인 통합 결제 단말기 ‘Npay 커넥트’도 지난 6월 말 설치 가맹점 10만곳을 넘어섰다. 올해 3분기 네이버페이의 전체 결제액은 26조2000억원으로 전년 동기 대비 15.6% 증가했으며 외부 결제액 증가율은...",
+      "pubDate": "2026-12-17T21:40:00+00:00",
+      "category": "간편결제",
+      "source": "대한경제"
+    },
+    {
+      "title": "[용호상박 카드vs핀테크]결제회사에서 기술기업으로…카드사 미래금융...",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171047358350733",
+      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171047358350733",
+      "description": "17일 금융권에 따르면 금융결제원과 카드사 6곳, 은행 8곳, 네이버파이낸셜·카카오페이 등은 지난 1일 AI 에이전트 결제 공동실증을 위한 업무협약을 체결했다. 금융결제원은 AI가 소비자를 대신해 결제를 수행할 수...",
+      "pubDate": "2026-12-17T21:40:00+00:00",
+      "category": "간편결제",
+      "source": "대한경제"
+    },
+    {
+      "title": "[용호상박 카드vs핀테크]허물어지는 경계선…고객유치ㆍ점유율 경쟁 불...",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171213210920766",
+      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171213210920766",
+      "description": "아이지에이웍스 모바일인덱스에 따르면 올해 토스·네이버페이·카카오페이의 평균 월간활성이용자(MAU) 합계는 3903만명으로 지난해보다 653만명 증가했다. 주요 카드사 앱 3개의 증가이용자 수는 371만명이었다. 반면...",
+      "pubDate": "2026-12-17T21:40:00+00:00",
+      "category": "간편결제",
+      "source": "대한경제"
+    },
+    {
+      "title": "몸집 키우는 핀테크⋯영세 가맹점 수수료는 여전히 자율",
+      "link": "https://www.etoday.co.kr/news/view/2662343",
+      "originallink": "https://www.etoday.co.kr/news/view/2662343",
+      "description": "이투데이=연희진 기자 | 선불금 기반 간편결제 이용액 1년 새 23.1% 증가 충전한도 최대 500만원 확대 추진…결제 영역 확장 카드와 달리 영세·중소 가맹점 우대수수료 의무 없어 핀테크 업체들이 지급결제 시장에서...",
+      "pubDate": "2026-12-17T20:00:00+00:00",
+      "category": "간편결제",
+      "source": "이투데이"
+    },
+    {
+      "title": "펄어비스 등 6종목 18일 공매도 금지…카카오페이 연장",
+      "link": "http://www.kjdaily.com/article.php?aid=1797520102695799276",
+      "originallink": "http://www.kjdaily.com/article.php?aid=1797520102695799276",
+      "description": "52배 -카카오페이 이틀 연속 7% 이상 하락 펄어비스와 세화피앤씨, 루멘스바이오스 등 코스닥시장 5종목이 공매도 과열종목으로 신규 지정됐다. 카카오페이는 공매도 금지일에도 주가가 7% 넘게 하락하면서 금지...",
+      "pubDate": "2026-12-17T15:10:00+00:00",
+      "category": "카카오페이",
+      "source": "kjdaily"
+    },
+    {
+      "title": "태백시, 고향사랑기부자 200명에게 네이버페이 2만포인트 추가 지급",
+      "link": "https://n.news.naver.com/mnews/article/087/0001238906?sid=102",
+      "originallink": "https://www.kwnews.co.kr/article/20261217500445",
+      "description": "이번 이벤트에서는 전용 링크로 태백시에 10만원 이상을 기부하고 답례품을 선택한 개인에게 선착순 200명까지 네이버페이 2만포인트를 추가로 지급한다. 특히 10만원을 기부하면 전액 세액공제와 3만원 상당의 답례품에...",
+      "pubDate": "2026-12-17T15:08:00+00:00",
+      "category": "네이버페이",
+      "source": "강원일보"
+    },
+    {
+      "title": "카카오페이, 참여형 금융 학습서 ‘금융 워크북’ 출간",
+      "link": "https://www.lawissue.co.kr/view.php?ud=2026121723391764299817d053b9_12",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=2026121723391764299817d053b9_12",
+      "description": "카카오페이가 금융 기초를 익히고 개인별 자산관리 계획을 세울 수 있는 책 ‘금융 워크북’을 출간했다고 17일 밝혔다. 카카오페이에 따르면 이번 책은 지난해 선보인 ‘오늘의 금융’에 이은 두 번째 브랜드북이다....",
+      "pubDate": "2026-12-17T14:44:00+00:00",
+      "category": "카카오페이",
+      "source": "로이슈"
+    },
+    {
+      "title": "하나은행 자회사 GLN, 방한 외국인 QR결제 서비스 6개국으로 확대",
+      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364635",
+      "originallink": "http://www.biztribune.co.kr/news/articleView.html?idxno=364635",
+      "description": "GLN은 지난해 하반기 하나카드 QR결제 가맹점 연계를 시작으로 토스·네이버 결제 단말기 연동, 서울페이 가맹점 연계 등을 통해 국내 약 150만개의 QR결제 가맹점을 확보했다. 기존 해외결제 서비스가 내국인의 해외...",
+      "pubDate": "2026-12-17T13:18:00+00:00",
+      "category": "간편결제",
+      "source": "비즈트리뷴"
+    },
+    {
+      "title": "네이버페이, 해외 비자 가맹점 NFC 탭결제 사전 신청 받는다",
+      "link": "http://www.breaknews.com/1261423",
+      "originallink": "http://www.breaknews.com/1261423",
+      "description": "네이버페이(Npay)는 해외 비자(VISA) 컨택리스 가맹점에서 쓸 수 있는 NFC(근거리무선통신) 탭결제 서비스의 사전 이용 신청을 시작했다고 17일 밝혔다. 사전 이용은...",
+      "pubDate": "2026-12-17T11:30:00+00:00",
+      "category": "네이버페이",
+      "source": "브레이크뉴스"
+    },
+    {
+      "title": "카카오페이, 공매도 과열종목 지정기간 1일 연장",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303405",
+      "originallink": "https://www.topstarnews.net/news/articleView.html?idxno=16303405",
+      "description": "한국거래소, 카카오페이 2026년 12월 18일 하루 동안 공매도 거래 금지 유지. 한국거래소 유가증권시장 공시에 따르면 카카오페이(377300)는 공매도 과열종목 지정기간이 연장돼 2026년 12월 18일 하루 동안 공매도...",
+      "pubDate": "2026-12-17T11:18:00+00:00",
+      "category": "카카오페이",
+      "source": "톱스타뉴스"
+    },
+    {
+      "title": "네이버페이, 수익성 부담에도…오프라인 영토 확장",
+      "link": "https://www.sentv.co.kr/article/view/sentv202612170106",
+      "originallink": "https://www.sentv.co.kr/article/view/sentv202612170106",
+      "description": "온라인 결제시장에서 입지를 다져온 네이버페이가 국내외 오프라인으로 사업 영역을 넓히고 있습니다. 결제 단말기 보급에 따른 비용 증가로 수익성이 떨어지고 있지만, 오히려 시장 확대에 속도를 내고 있는데요....",
+      "pubDate": "2026-12-17T10:06:00+00:00",
+      "category": "네이버페이",
+      "source": "서울경제TV"
+    },
+    {
+      "title": "카카오페이, 금융 초보자 위한 '금융 워크북'…수익금 전액 기부",
+      "link": "https://www.g-enews.com/view.php?ud=20261217145914687cd0bfacc1c_1",
+      "originallink": "https://www.g-enews.com/view.php?ud=20261217145914687cd0bfacc1c_1",
+      "description": "카카오페이(대표 신원근)가 금융을 처음 접하는 이들이 금융 지식을 익히고 자신만의 자산관리 계획을 세울 수 있도록 돕는 책을 출간했다. 책 판매 수익금 전액은 청소년 금융교육 사업에 기부해 금융 이해도를 높이는...",
+      "pubDate": "2026-12-17T09:46:00+00:00",
+      "category": "카카오페이",
+      "source": "글로벌이코노믹"
+    },
+    {
+      "title": "토스 페이스페이, 누적 가입자 1000만명 돌파",
+      "link": "https://byline.network/?p=9004111222632458",
+      "originallink": "https://byline.network/?p=9004111222632458",
+      "description": "자회사 토스플레이스를 통해 페이스페이를 이용할 수 있는 가맹점을 전국 약 50만곳으로 늘렸다. 재이용률도 높게 나타났다. 페이스페이로 결제한 고객 중 약 65%는 다음 달에도 페이스페이로 결제했다. 자주 방문하는...",
+      "pubDate": "2026-12-17T09:42:00+00:00",
+      "category": "토스페이",
+      "source": "byline"
+    },
+    {
+      "title": "토스, 페이스페이 누적 가입자 1000만 명 돌파",
+      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029274",
+      "originallink": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029274",
+      "description": "이를 바탕으로 자회사 토스플레이스를 통해 사용처를 전국 50만여 가맹점으로 넓혀 온 점이 사업 초기 빠른 확산으로 이어졌다. 쓸 수 있는 곳이 늘면서 한 번 써 본 이용자가 다시 쓰는 흐름도 자리 잡고 있다....",
+      "pubDate": "2026-12-17T09:10:00+00:00",
+      "category": "토스페이",
+      "source": "내외경제TV"
+    },
+    {
+      "title": "[핀테크 NOW] 네이버페이·카카오페이·토스",
+      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196475",
+      "originallink": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196475",
+      "description": "■ 네이버페이, 해외 비자 'NFC 탭결제' 사전 오픈...1만명 모집 네이버페이(Npay)가 실물 카드 없이 스마트폰만으로 전 세계 200여개국의 오프라인 가맹점과 대중교통에서 간편하게 결제할 수 있는 해외 NFC(근거리무선통신)...",
+      "pubDate": "2026-12-17T09:00:00+00:00",
+      "category": "네이버페이",
+      "source": "위키리크스한국"
+    },
+    {
+      "title": "하나은행 자회사 GLN, 베트남·몽골 QR결제 서비스 개시…6개국으로 확대",
+      "link": "https://www.factin.co.kr/news/articleView.html?idxno=7576",
+      "originallink": "https://www.factin.co.kr/news/articleView.html?idxno=7576",
+      "description": "GLN은 지난해 하반기 하나카드 QR결제 가맹점 연계를 시작으로 토스와 네이버의 결제 단말기 연동, 서울페이 가맹점 연계 등을 통해 국내 약 150만개의 QR결제 가맹점을 확보했다. 이를 기반으로 서울과 부산, 제주 등...",
+      "pubDate": "2026-12-17T08:48:00+00:00",
+      "category": "간편결제",
+      "source": "여론과뉴스"
+    },
+    {
+      "title": "해외여행도 스마트폰 하나로… 부산은행, QR결제 서비스",
+      "link": "https://n.news.naver.com/mnews/article/005/0001891940?sid=101",
+      "originallink": "https://www.kmib.co.kr/article/20261217501768",
+      "description": "부산은행은 기존 환전과 해외송금 중심의 외환서비스에 해외 간편결제 기능을 더해 고객 편의를 높이고 모바일 기반 외환서비스 경쟁력을 강화할 계획이다. 부산은행 관계자는 “해외에서도 고객들이 부산은행...",
+      "pubDate": "2026-12-17T08:41:00+00:00",
+      "category": "간편결제",
+      "source": "국민일보"
+    },
+    {
+      "title": "수수료 비교 시대 열린 간편결제…카카오 'AI', 네이버 '손바닥', 토스 ...",
+      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196510",
+      "originallink": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196510",
+      "description": "네이버페이는 생체인증과 멤버십을 오프라인 결제에 연결하고, 카카오는 AI 에이전트 커머스에 카카오페이 결제를 붙였다. 토스는 자체 단말기와 얼굴인식 결제로 매장 결제 인프라를 직접 넓히고 있다. 금융감독원이...",
+      "pubDate": "2026-12-17T08:36:00+00:00",
+      "category": "토스페이",
+      "source": "위키리크스한국"
+    },
+    {
+      "title": "토스 '페이스페이' 가입자, 1년3개월 만에 1000만명",
+      "link": "https://n.news.naver.com/mnews/article/015/0005366988?sid=105",
+      "originallink": "https://www.hankyung.com/article/2026121771391",
+      "description": "모바일 간편결제가 신용카드를 스마트폰으로 대체했다면 얼굴 결제는 스마트폰을 꺼내는 과정마저 없앴다. 토스는 약 3000만 명의 기존 가입자를 확보한 데다 2023년부터 결제 단말기를 보급하며 페이스페이 이용 가능...",
+      "pubDate": "2026-12-17T08:36:00+00:00",
+      "category": "토스페이",
+      "source": "한국경제"
+    },
+    {
+      "title": "네이버페이, 해외서 실물카드 없이 '탭결제'…선착순 1만명 지원",
+      "link": "https://n.news.naver.com/mnews/article/119/0003167778?sid=101",
+      "originallink": "https://www.dailian.co.kr/news/view/1728811/?sc=Naver",
+      "description": "네이버페이가 해외 오프라인 결제 서비스를 확대한다. 실물카드 없이 스마트폰을 결제 단말기에 갖다 대는 것만으로 해외 가맹점과 일부 지역 대중교통에서 결제할 수 있게 된다. 네이버페이는 해외 비자(VISA) 컨택리스...",
+      "pubDate": "2026-12-17T08:33:00+00:00",
+      "category": "네이버페이",
+      "source": "데일리안"
+    },
+    {
+      "title": "[더밸류 브리핑] 오늘의 디지털금융 소식...네이버페이·카카오페이",
+      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204486",
+      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=204486",
+      "description": "네이버페이가 해외 비자 컨택리스 가맹점에서 쓸 수 있는 탭결제 서비스의 사전 이용 신청을 열었다. 또 카카오페이가 처음 금융을 시작하는 이들을 위한 브랜드 서적 ‘금융 워크북’을 출간했다. ◆ 네이버페이, 해외...",
+      "pubDate": "2026-12-17T08:30:00+00:00",
+      "category": "네이버페이",
+      "source": "더밸류뉴스"
+    },
+    {
+      "title": "카카오페이, 금융 초보 위한 '금융 워크북' 출간",
+      "link": "https://www.ajunews.com/view/20261217164501118",
+      "originallink": "https://www.ajunews.com/view/20261217164501118",
+      "description": "오는 23~30일 종로서 '돈 고민 교환소' 팝업 운영 아주경제=김지윤 기자 yoon0930@ajunews.com 카카오페이는 금융 입문자를 위한 두 번째 브랜드 서적 '금융 워크북'을 출간했다고 17일 밝혔다. 금융 워크북은 금융 생활의 기본...",
+      "pubDate": "2026-12-17T08:16:00+00:00",
+      "category": "카카오페이",
+      "source": "아주경제"
+    },
+    {
+      "title": "토스 페이스페이, 출시 1년여 만에 ‘1000만명’ 모았다",
+      "link": "https://www.ekn.kr/web/view.php?key=20261217021414945",
+      "originallink": "https://www.ekn.kr/web/view.php?key=20261217021414945",
+      "description": "자회사 토스플레이스를 통해 사용처를 전국 50만여 가맹점으로 넓히면서 사업 초기 빠른 확산으로 이어졌다. 페이스페이 재사용 이용자도 늘어나고 있다. 페이스페이로 결제한 고객 3명 중 약 2명(65%)는 다음 달 다시...",
+      "pubDate": "2026-12-17T08:16:00+00:00",
+      "category": "토스페이",
+      "source": "에너지경제"
+    },
+    {
+      "title": "BNK부산은행, 해외 14개국 QR결제 서비스 도입",
+      "link": "http://www.finomy.com/news/articleView.html?idxno=270326",
+      "originallink": "http://www.finomy.com/news/articleView.html?idxno=270326",
+      "description": "GLN은 세계 각국의 금융회사와 결제사업자를 연결해 해외 간편결제와 현지 통화 출금 등 글로벌 지급결제 서비스를 제공하는 핀테크 기업이다. 부산은행 고객은 모바일뱅킹 앱 내 결제 메뉴에서 GLN을 선택한 뒤...",
+      "pubDate": "2026-12-17T08:06:00+00:00",
+      "category": "간편결제",
+      "source": "현대경제신문"
+    },
+    {
+      "title": "[IT 투데이] 네이버페이, 해외 비자 NFC 탭결제 사전 신청 外",
+      "link": "https://news.dealsitetv.com/articles/180201",
+      "originallink": "https://news.dealsitetv.com/articles/180201",
+      "description": "◆네이버페이, 해외 비자 NFC 탭결제 사전 신청 네이버페이(Npay)가 해외 비자(VISA) 컨택리스 가맹점에서 쓸 수 있는 NFC(근거리무선통신) 탭결제 서비스 사전 이용 신청을 받는다. 사전 오픈은 선착순 1만명을 대상으로...",
+      "pubDate": "2026-12-17T07:52:00+00:00",
+      "category": "네이버페이",
+      "source": "dealsitetv"
+    },
+    {
+      "title": "토스 '페이스페이' 가입자 1000만명 돌파…전국 50만 가맹점 확보",
+      "link": "https://n.news.naver.com/mnews/article/003/0014390713?sid=101",
+      "originallink": "https://www.newsis.com/view/NISX20261217_0003913735",
+      "description": "지난해 앱 출시 10주년 기자간담회에서 오프라인 결제 경험 혁신을 주요 사업 전략으로 제시한 이후 자회사 토스플레이스를 통해 전국 가맹점으로 서비스 이용처를 넓혀왔다. 현재 페이스페이를 이용할 수 있는...",
+      "pubDate": "2026-12-17T07:49:00+00:00",
+      "category": "토스페이",
+      "source": "뉴시스"
+    },
+    {
+      "title": "토스, 얼굴인식 결제 ‘페이스페이’ 누적 가입자 1000만명 돌파",
+      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/17/2026121780150.html",
+      "originallink": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/17/2026121780150.html",
+      "description": "토스는 자회사 토스플레이스를 통해 페이스페이 사용처를 전국 50만여개 가맹점으로 확대해 왔다. 가맹점 확대와 함께 이용자의 재결제 비율도 높게 나타났다. 페이스페이로 결제한 고객의 약 65%는 다음 달에도 해당...",
+      "pubDate": "2026-12-17T07:32:00+00:00",
+      "category": "토스페이",
+      "source": "dizzo"
+    },
+    {
+      "title": "토스, '페이스페이' 가입자 1000만명 확보…전국 가맹점 50만곳",
+      "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945504",
+      "originallink": "https://sports.hankooki.com/news/articleView.html?idxno=6945504",
+      "description": "자회사 토스플레이스를 통해 확보한 페이스페이 가맹점은 전국 50만여곳에 달한다. 실제 결제 고객 가운데 약 65%는 다음 달에도 같은 서비스를 이용했다. 회사 관계자는 \"앞으로도 지갑 없이 하루를 보낼 수 있는...",
+      "pubDate": "2026-12-17T07:28:00+00:00",
+      "category": "토스페이",
+      "source": "스포츠한국"
+    },
+    {
+      "title": "AI 에이전트에 결제 심는 카카오페이···영토 확장 나선다",
+      "link": "https://n.news.naver.com/mnews/article/014/0005620973?sid=101",
+      "originallink": "https://www.fnnews.com/news/202612171438026895",
+      "description": "카카오페이가 자체 인공지능(AI) 금융 에이전트를 고도화하는 동시에 국내외 AI 플랫폼에 결제 인프라를 공급하며 사업 영역을 넓히고 있다. AI 에이전트 역할이 단순 정보 제공에서 상품 주문·결제 등 실질적 거래...",
+      "pubDate": "2026-12-17T07:26:00+00:00",
+      "category": "카카오페이",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "title": "Npay, 해외 NFC 탭결제 사전 이용자 모집…선착순 1만명",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=155545",
+      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=155545",
+      "description": "네이버페이가 해외 비자(VISA) 컨택리스 가맹점에서 사용할 수 있는 NFC(근거리무선통신) 탭결제 서비스의 사전 이용 신청을 시작했다. 사진=네이버페이  네이버페이(이하 Npay)가 해외에서도 실물카드 없이...",
+      "pubDate": "2026-12-17T07:18:00+00:00",
+      "category": "네이버페이",
+      "source": "비즈월드뉴스"
+    },
+    {
+      "title": "하나은행 자회사 GLN, 베트남·몽골 모바일 앱 국내 QR결제 서비스 개시",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=571875",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=571875",
+      "description": "GLN은 지난해 하반기 하나카드 QR결제 가맹점 연계를 시작으로 토스·네이버 결제 단말기 연동, 서울페이 가맹점 연계 등을 거쳐 국내 약 150만 개 가맹점을 확보했다. 올해 1월부터 10월까지 GLN의 누적 QR결제...",
+      "pubDate": "2026-12-17T07:10:00+00:00",
+      "category": "간편결제",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "카드 없이 해외여행도 거뜬…부산은행, 14개국 QR결제 서비스 출시",
+      "link": "http://www.popcornnews.net/news/articleView.html?idxno=144576",
+      "originallink": "http://www.popcornnews.net/news/articleView.html?idxno=144576",
+      "description": "환전과 해외송금에 이어 해외 간편결제까지 모바일뱅킹을 통한 외환서비스의 영역이 넓어졌다. 17일 부산은행에 따르면 글로벌 결제 네트워크 기업 GLN인터내셔널(이하 GLN)과 제휴를 맺고 해외 QR결제와...",
+      "pubDate": "2026-12-17T07:10:00+00:00",
+      "category": "간편결제",
+      "source": "팝콘뉴스"
+    },
+    {
+      "title": "\"국민 5명 중 1명은 쓴다\"…토스, 페이스페이 1000만명 돌파",
+      "link": "https://n.news.naver.com/mnews/article/119/0003167715?sid=101",
+      "originallink": "https://www.dailian.co.kr/news/view/1728745/?sc=Naver",
+      "description": "오프라인 결제가 일상에서 가장 자주 이뤄지는 금융 활동이라고 보고 자회사 토스플레이스를 통해 페이스페이 사용처를 전국 50만여 가맹점으로 확대했다. 토스는 결제할 수 있는 매장을 늘린 것이 서비스 초기...",
+      "pubDate": "2026-12-17T07:06:00+00:00",
+      "category": "토스페이",
+      "source": "데일리안"
+    },
+    {
+      "title": "'계좌 연동 간편결제' 보안 우려 확산",
+      "link": "http://www.newstomato.com/ReadNews.aspx?no=1324610&inflow=N",
+      "originallink": "http://www.newstomato.com/ReadNews.aspx?no=1324610&inflow=N",
+      "description": "토스 웹결제 서비스에서는 개인정보와 결제 비밀번호 도용으로 이용자 8명이 938만원 상당의 부정결제 피해를 입은 바 있습니다. 최근에는 금융회사뿐 아니라 다양한 플랫폼에서 개인정보 유출 사고가 잇따르면서 간편결...",
+      "pubDate": "2026-12-17T06:56:00+00:00",
+      "category": "간편결제",
+      "source": "뉴스토마토"
+    },
+    {
+      "title": "토스, 페이스페이 가입자 1000만명 돌파...얼굴결제 일상화 시험대",
+      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276630",
+      "originallink": "https://www.asiaa.co.kr/news/articleView.html?idxno=276630",
+      "description": "토스는 자회사 토스플레이스를 통해 페이스페이 이용처를 전국 50만여 가맹점으로 확대했다. 얼굴결제는 이용자가 서비스를 등록하더라도 실제 결제할 수 있는 매장이 부족하면 사용 빈도가 떨어질 수밖에 없다. 토스가...",
+      "pubDate": "2026-12-17T06:46:00+00:00",
+      "category": "토스페이",
+      "source": "아시아A"
+    },
+    {
+      "title": "GLN, 베트남·몽골 모바일 앱 국내 QR결제 서비스 개시",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125592",
+      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125592",
+      "description": "GLN은 지난해 하반기 하나카드 QR결제 가맹점 연계를 시작으로 토스와 네이버 결제 단말기 연동, 서울페이 가맹점 연계 등을 통해 국내 약 150만 개의 QR결제 가맹점을 확보했습니다. 이를 기반으로 서울과 부산, 제주...",
+      "pubDate": "2026-12-17T06:42:00+00:00",
+      "category": "간편결제",
+      "source": "불교방송"
+    },
+    {
+      "title": "토스·네이버페이 오프라인 결제 전쟁…설 자리 좁아지는 카드사",
+      "link": "https://www.ajunews.com/view/20261217131722026",
+      "originallink": "https://www.ajunews.com/view/20261217131722026",
+      "description": "토스·네이버페이 가맹점 60만 곳 확보 카드 기반 간편결제 시장 핀테크 비중 72% 카드사 본업 성장세 둔화 속 결제 주도권 경쟁 부담 아주경제=김윤섭 기자 angks678@ajunews.com [사진=챗GPT] 토스와 네이버페이가 오프라인...",
+      "pubDate": "2026-12-17T06:40:00+00:00",
+      "category": "네이버페이",
+      "source": "아주경제"
+    },
+    {
+      "title": "토스 페이스페이, 가입자 1000만명 돌파…국내 얼굴 결제 '최초'",
+      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91740",
+      "originallink": "https://www.industrynews.co.kr/news/articleView.html?idxno=91740",
+      "description": "토스는 자회사 토스플레이스를 통해 페이스페이 이용처를 전국 50만여개 가맹점으로 확대했다. 사용 가능한 매장이 늘어나면서 서비스 이용자의 재결제율도 높아지고 있다. 페이스페이로 결제한 고객 가운데 약 65%는...",
+      "pubDate": "2026-12-17T06:40:00+00:00",
+      "category": "토스페이",
+      "source": "인더스트리뉴스"
+    },
+    {
+      "title": "토스, 얼굴결제 가입자 1000만명 돌파…오프라인 결제 시장서 존재감 키...",
+      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216713",
+      "originallink": "http://www.thefirstmedia.net/news/articleView.html?idxno=216713",
+      "description": "이를 바탕으로 자회사 토스플레이스를 통해 페이스페이 사용처를 전국 50만여 가맹점으로 확대하며 서비스 확산에 속도를 냈다. 가입자와 가맹점 확대는 실제 서비스의 반복 이용으로도 이어지고 있다. 페이스페이로...",
+      "pubDate": "2026-12-17T06:40:00+00:00",
+      "category": "토스페이",
+      "source": "더퍼스트미디어"
+    },
+    {
+      "title": "해외서 폰만 '탭' 네이버페이·책 쓴 카카오페이·얼굴 1000만 모은 토스...",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2032452",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2032452",
+      "description": "17일 업계에 따르면 네이버페이는 해외 NFC 탭결제 서비스의 사전 이용 신청을 받기 시작했고 카카오페이는 참여형 브랜드 서적 '금융 워크북'을 출간했다. 토스의 얼굴 인식 결제 '페이스페이'는 누적 가입자 1000만명을...",
+      "pubDate": "2026-12-17T06:36:00+00:00",
+      "category": "네이버페이",
+      "source": "매일일보"
+    },
+    {
+      "title": "네이버페이·카카오페이 카드 발급 혜택 15~25만원…조건 따라 실수령 달...",
+      "link": "https://www.viva100.com/article/20261217500897",
+      "originallink": "https://www.viva100.com/article/20261217500897",
+      "description": "네이버페이와 카카오페이가 카드사와 손잡고 신용카드 발급 고객에게 15만~25만원 상당의 기본 혜택을 내걸었다. 다만 카드사와 브랜드, 결제 실적에 따라 실제 받는 금액이 다르고, 일정 기간 안에 탈회하면 혜택을...",
+      "pubDate": "2026-12-17T06:36:00+00:00",
+      "category": "네이버페이",
+      "source": "브릿지경제"
+    },
+    {
+      "title": "국민 5명 중 1명꼴…토스 ‘얼굴결제’ 가입자 1000만명 돌파",
+      "link": "https://n.news.naver.com/mnews/article/009/0005779261?sid=101",
+      "originallink": "https://www.mk.co.kr/article/12236690",
+      "description": "토스 자회사 토스플레이스의 결제 단말기 ‘토스 프론트’를 쓰는 매장은 소프트웨어만 업데이트하면 얼굴 결제를 받을 수 있다. 올해 3월부터 9월까지 6개월간 이 단말기를 설치한 매장은 20만곳 늘었다.",
+      "pubDate": "2026-12-17T06:28:00+00:00",
+      "category": "토스페이",
+      "source": "매일경제"
+    },
+    {
+      "title": "토스 페이스페이 누적 가입자 1000만 명 돌파",
+      "link": "https://n.news.naver.com/mnews/article/011/0004693930?sid=101",
+      "originallink": "https://www.sedaily.com/article/20128009?ref=naver",
+      "description": "토스는 오프라인 결제가 일상에서 가장 자주 이뤄지는 금융 활동이라고 보고 자회사 토스플레이스를 통해 페이스페이 사용처를 전국 50만여 가맹점으로 확대했다. 토스는 결제할 수 있는 매장을 늘린 것이 서비스...",
+      "pubDate": "2026-12-17T06:22:00+00:00",
+      "category": "토스페이",
+      "source": "서울경제"
+    },
+    {
+      "title": "\"해외서도 스마트폰만 있으면 끝\" 네이버페이, 탭결제 도입",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=761302",
+      "originallink": "https://www.econovill.com/news/articleView.html?idxno=761302",
+      "description": "네이버페이가 해외 비자(VISA) 비접촉 결제 가맹점에서 사용할 수 있는 근거리무선통신(NFC) 기반 탭결제 서비스 사전 이용 신청을 시작했다고 17일 밝혔다. 사전 이용 대상은 선착순 1만명이다. 신청 다음 날 오후부터...",
+      "pubDate": "2026-12-17T06:12:00+00:00",
+      "category": "네이버페이",
+      "source": "이코노믹리뷰"
+    },
+    {
+      "title": "네이버페이, 해외 비자 가맹점 탭 결제 지원… 사전 이용 신청 오픈",
+      "link": "https://n.news.naver.com/mnews/article/366/0001212363?sid=101",
+      "originallink": "https://biz.chosun.com/stock/finance/2026/12/17/G45DA6E2LBC2XOD4SBOZYXSJYA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "description": "네이버페이가 해외 비자(VISA) 가맹점에서 이용할 수 있는 근접무선통신(NFC) 탭 결제 서비스 사전 이용 신청을 받고 있다. 이번 사전 신청은 선착순 1만명을 대상으로 진행되며, 신청한 다음 날 오후 5시부터 이용할...",
+      "pubDate": "2026-12-17T06:06:00+00:00",
+      "category": "네이버페이",
+      "source": "조선비즈"
+    },
+    {
+      "title": "네이버페이, 해외 NFC 탭결제 사전 이용…내년 1분기 정식 출시",
+      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246117",
+      "originallink": "https://www.job-post.co.kr/news/articleView.html?idxno=246117",
+      "description": "네이버페이가 해외 오프라인 매장에서 스마트폰을 결제 단말기에 접촉해 결제할 수 있는 근거리무선통신(NFC) 기반 탭결제 서비스의 사전 이용 조건을 17일 공개했다. 사전 이용 대상은 선착순 1만명으로, 신청 다음 날...",
+      "pubDate": "2026-12-17T06:00:00+00:00",
+      "category": "네이버페이",
+      "source": "잡포스트(JOBPOST)"
+    },
+    {
+      "title": "하나은행 GLN, 베트남·몽골 QR결제 서비스 개시… 6개국으로 확대",
+      "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252191",
+      "originallink": "https://www.safetynews.co.kr/news/articleView.html?idxno=252191",
+      "description": "하나은행 자회사 GLN 인터내셔널(이하 GLN)은 베트남과 몽골의 주요 은행 및 간편결제 사업자와 연계한... GLN은 2025년 하반기부터 하나카드 QR결제 가맹점과 토스·네이버 결제 단말기, 서울페이 가맹점 등을 차례로...",
+      "pubDate": "2026-12-17T05:50:00+00:00",
+      "category": "간편결제",
+      "source": "안전신문"
+    },
+    {
+      "title": "카카오페이, 금융 학습서 수익 전액 청소년 교육에",
+      "link": "http://www.newskr.kr/news/articleView.html?idxno=108995",
+      "originallink": "http://www.newskr.kr/news/articleView.html?idxno=108995",
+      "description": "카카오페이가 금융을 처음 시작하는 사람을 위한 학습서를 냈다. 판매 수익은 전부 청소년 금융교육에 기부한다. 카카오페이는 17일 브랜드 도서 금융 워크북을 펴냈다고 밝혔다. 수익금은 '사각사각 페이스쿨...",
+      "pubDate": "2026-12-17T05:46:00+00:00",
+      "category": "카카오페이",
+      "source": "센트럴경제"
+    },
+    {
+      "title": "토스, '페이스페이' 누적 가입자 1천만 명 돌파",
+      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005986156",
+      "originallink": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005986156",
+      "description": "이를 바탕으로 자회사 토스플레이스를 통해 사용처를 전국 50만여 가맹점으로 넓혀 온 점이 사업 초기 빠른 확산으로 이어졌습니다. 쓸 수 있는 곳이 늘면서 한 번 써 본 이용자가 다시 쓰는 흐름도 자리 잡고 있습니다....",
+      "pubDate": "2026-12-17T05:42:00+00:00",
+      "category": "토스페이",
+      "source": "mbnmoney.mbn.co.kr"
+    },
+    {
+      "title": "토스뱅크, 체크카드 캐시백 달러로 자동 환전…애플페이로도 가능",
+      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005986155",
+      "originallink": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005986155",
+      "description": "오프라인 캐시백은 편의점, 다이소 등 지정 영역에서, 온라인 캐시백은 배달앱, 쿠팡, 토스페이 등 지정 영역에서 결제할 때 받고, 어디서나 캐시백은 국내 모든 가맹점 결제에서 받습니다. 애플페이로 결제해도 본인이...",
+      "pubDate": "2026-12-17T05:40:00+00:00",
+      "category": "애플페이",
+      "source": "mbnmoney.mbn.co.kr"
+    },
+    {
+      "title": "GLN 인터내셔널, 방한 베트남·몽골인 대상 국내 QR결제 서비스",
+      "link": "https://www.newspost.kr/news/articleView.html?idxno=228582",
+      "originallink": "https://www.newspost.kr/news/articleView.html?idxno=228582",
+      "description": "GLN은 베트남과 몽골의 주요 은행 및 간편결제 사업자와 연계한 국내 QR결제 서비스를 시작했다고 17일... GLN은 지난해 하반기 하나카드 QR결제 가맹점 연계를 시작으로 토스·네이버 결제 단말기 연동, 서울페이...",
+      "pubDate": "2026-12-17T05:32:00+00:00",
+      "category": "간편결제",
+      "source": "뉴스포스트"
+    },
+    {
+      "title": "카카오페이, 직접 쓰며 자산관리 계획 세우는 '금융 워크북' 출간",
+      "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94499",
+      "originallink": "https://www.insnews.co.kr/news/articleView.html?idxno=94499",
+      "description": "카카오페이가 금융 개념을 익힌 뒤 자신의 소비와 자산관리 계획을 직접 적어볼 수 있는 책을 선보였다. 카카오페이는 참여형 금융 학습 도서 '금융 워크북'을 출간했다고 17일 밝혔다. 출판사 에피케와 함께 제작한 이...",
+      "pubDate": "2026-12-17T05:28:00+00:00",
+      "category": "카카오페이",
+      "source": "한국보험신문"
+    },
+    {
+      "title": "카카오페이, 금융 입문자를 위한 '금융 워크북' 출간",
+      "link": "https://n.news.naver.com/mnews/article/030/0003498039?sid=101",
+      "originallink": "https://www.etnews.com/20261217000310",
+      "description": "카카오페이가 금융 기초 지식을 익히고 자신의 금융 계획을 설계할 수 있는 브랜드 서적 '금융 워크북'을 출간했다. 금융 워크북은 자산관리, 소비, 저축, 부동산, 대출, 투자, 노후 준비 등 7가지 주제로 구성됐다. 금융...",
+      "pubDate": "2026-12-17T05:10:00+00:00",
+      "category": "카카오페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "토스뱅크, 카드 캐시백 달러로 자동 환전...'애플페이'로 가능",
+      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246027",
+      "originallink": "https://www.job-post.co.kr/news/articleView.html?idxno=246027",
+      "description": "애플페이로 결제해도 동일한 혜택을 받을 수 있다. 한 번 신청해 두면 국내 결제로 받은 체크카드 캐시백(어디서나, 온라인, 오프라인)이 통장에 들어올 때마다 자동으로 달러로 환전돼 외화통장에 모인다. 앱에서 직접...",
+      "pubDate": "2026-12-17T05:02:00+00:00",
+      "category": "애플페이",
+      "source": "잡포스트(JOBPOST)"
+    },
+    {
+      "title": "카카오페이, 참여형 도서 '금융 워크북' 출간… 초보 금융생활 길잡이 ...",
+      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46462",
+      "originallink": "https://www.s-journal.co.kr/news/articleView.html?idxno=46462",
+      "description": "카카오페이가 금융을 처음 시작하는 이들을 위한 참여형 학습 도서 '금융 워크북'을 출간했다. 카카오페이는 자산관리와 소비, 저축, 부동산, 대출, 투자, 노후 준비 등 일상에서 꼭 알아야 할 금융 기초를 쉽고 체계적으로...",
+      "pubDate": "2026-12-17T04:44:00+00:00",
+      "category": "카카오페이",
+      "source": "S저널"
+    },
+    {
+      "title": "카카오페이 3만3250원…장중 7.25% 하락",
+      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246019",
+      "originallink": "https://www.job-post.co.kr/news/articleView.html?idxno=246019",
+      "description": "17일 오후 1시 25분 기준 유가증권시장에서 카카오페이는 전일 대비 2,600원(7.25%) 내린 3만 3,250원에 거래됐다. 장중 고가는 3만 5,700원, 저가는 3만 3,000원이었다. 오후 1시 25분 가격은 장중 저가에 가까웠다. 거래대금은...",
+      "pubDate": "2026-12-17T04:44:00+00:00",
+      "category": "카카오페이",
+      "source": "잡포스트(JOBPOST)"
+    },
+    {
+      "title": "카카오페이, 두 번째 브랜드북 '금융 워크북'",
+      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94456",
+      "originallink": "https://www.thereport.co.kr/news/articleView.html?idxno=94456",
+      "description": "카카오페이가 금융 기초 지식과 개인별 자산관리 계획을 함께 다룬 참여형 도서 '금융 워크북'을 출간했다. 지난해 선보인 '오늘의 금융'에 이은 두 번째 브랜드북이다. '금융 워크북'은 자산관리와 소비, 저축, 부동산, 대출...",
+      "pubDate": "2026-12-17T04:38:00+00:00",
+      "category": "카카오페이",
+      "source": "더리포트"
+    },
+    {
+      "title": "네이버페이, 해외 NFC 탭결제 사전 신청…폰 하나로 해외 결제",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372295",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=372295",
+      "description": "카드사별 해외 결제 혜택과 Npay 포인트 뽑기 혜택도 따로 받을 수 있다. 자세한 내용은 네이버에서 '네이버페이 해외결제'를 검색하면 확인할 수 있다. 파이낸셜투데이",
+      "pubDate": "2026-12-17T04:12:00+00:00",
+      "category": "네이버페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "[금융 HOT 뉴스] 토스, 페이스페이 누적 가입자 1000만명 돌파…재결제...",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=155551",
+      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=155551",
+      "description": "이를 바탕으로 자회사 토스플레이스를 통해 페이스페이 사용처를 전국 50만여 가맹점으로 확대하며 서비스 확산에 속도를 냈다. 사용처가 늘어나면서 페이스페이를 경험한 고객이 서비스를 반복적으로 이용하는...",
+      "pubDate": "2026-12-17T04:12:00+00:00",
+      "category": "토스페이",
+      "source": "비즈월드뉴스"
+    },
+    {
+      "title": "토스 '페이스페이', 가입자 1000만 돌파…국민 5명 중 1명",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372293",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=372293",
+      "description": "자회사 토스플레이스를 통해 쓸 수 있는 가맹점을 전국 50만여곳으로 늘린 것이 초반 확산을 이끌었다. 한 번 써 본 이용자가 계속 쓰는 경향도 뚜렷하다. 페이스페이로 결제한 고객 약 65%가 이듬달에도 같은 방식으로...",
+      "pubDate": "2026-12-17T04:12:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "GLN, 베트남·몽골 QR결제 시장 연결 … 방한 관광객 결제 편의 확대",
+      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93966",
+      "originallink": "http://www.worktoday.co.kr/news/articleView.html?idxno=93966",
+      "description": "하나은행 자회사 GLN 인터내셔널(GLN)이 베트남과 몽골의 주요 금융기관 및 간편결제 사업자와 손잡고 방한... GLN은 2025년 하반기 하나카드 QR결제 가맹점과의 연계를 시작으로 토스·네이버 결제 단말기 연동...",
+      "pubDate": "2026-12-17T03:40:00+00:00",
+      "category": "간편결제",
+      "source": "워크투데이"
+    },
+    {
       "title": "AI가 추천하고 결제까지…카카오페이, 에이전트 생태계 확장",
       "link": "https://www.etoday.co.kr/news/view/2662159",
       "originallink": "https://www.etoday.co.kr/news/view/2662159",
@@ -277,7 +1069,7 @@
       "description": "카카오페이가 독자 스스로 소비 습관을 점검하고 자산관리 전략을 세울 수 있는 참여형 금융 도서를 선보였다. 카카오페이는 출판사 에피케와 함께 금융 입문자를 위한 두 번째 브랜드 서적 '금융 워크북'을 출간했다고...",
       "pubDate": "2026-12-17T01:08:00+00:00",
       "category": "카카오페이",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "[Invest]알리페이, 또 카카오페이 EB 발행…골드만삭스의 블록딜 사전공...",
@@ -319,7 +1111,7 @@
       "title": "하나증권 \"네이버 목표주가 하향, 네이버파이낸셜과 두나무 합병 지연 ...",
       "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454678",
       "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=454678",
-      "description": "네이버파이낸셜과 두나무 합병, 디지털자산법 입법 등이 지연되는 점이 반영됐다. 하나증권이 17일 네이버파이낸셜과 두나무 합병이 지연됨에 따라 네이버 목표주가를 내려 잡았다. <네이버> 이준호 하나증권...",
+      "description": "네이버파이낸셜과 두나무 합병, 디지털자산법 입법 등이 지연되는 점이 반영됐다. 하나증권이 17일 네이버파이낸셜과 두나무 합병이 지연됨에 따라 네이버 목표주가를 내려 잡았다.  이준호 하나증권...",
       "pubDate": "2026-12-17T00:52:00+00:00",
       "category": "네이버페이",
       "source": "비즈니스포스트"
@@ -1096,7 +1888,7 @@
       "description": "2017년 4월 NHN엔터테인먼트가 간편결제 사업을 물적분할해 페이코를 설립하면서 티모넷 지분도 페이코로 넘어갔다. 약 6년 뒤인 2023년 NHN은 페이코에 당초 취득가격의 약 2.9배를 지급하고 티모넷 주식 10만 주를...",
       "pubDate": "2026-12-16T00:10:00+00:00",
       "category": "페이코",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "[BDN MZ지수] 카카오페이, 간편결제중 11월 'MZ지수' 1위...네이버페이 ...",
@@ -1447,7 +2239,7 @@
       "description": "네이버페이·카카오페이·토스·페이코 등 외부 간편결제 플랫폼 이용금액을 금리 산정에 반영하는 방식이 웰컴 페이적금의 가장 큰 특징이다. 웰컴저축은행 관계자는 \"간편결제를 이용하는 소비자들은 충전이나 결제에...",
       "pubDate": "2026-12-15T05:02:00+00:00",
       "category": "간편결제",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "네이버·네이버페이, 티오리와 맞손…AI 기반 정보보호 역량 강화",
@@ -2599,7 +3391,7 @@
       "description": "ㅣiM뱅크 iM뱅크가 네이버페이, 대구신용보증재단과 함께 대구 지역 소상공인을 대상으로 100억원 규모 금융지원에 나선다. 네이버페이 오프라인 결제 단말기 'Npay 커넥트'를 설치한 사업자가 대상으로, 업체당 최대...",
       "pubDate": "2026-12-11T06:24:00+00:00",
       "category": "네이버페이",
-      "source": "biztribune"
+      "source": "비즈트리뷴"
     },
     {
       "title": "카카오페이 임직원, 취약계층 아동 위한 크리스마스 선물 제작",
@@ -2815,7 +3607,7 @@
       "description": "토스 운영사 비바리퍼블리카가 오프라인 결제사업을 담당하는 자회사 토스플레이스에 600억원을 추가 출자한다. 지난 9월 1200억원 규모의 영구채 발행을 지원한 지 석 달 만에 직접 자금 수혈에 나서며 완전자본잠식...",
       "pubDate": "2026-12-11T04:10:00+00:00",
       "category": "토스페이",
-      "source": "뉴스톱"
+      "source": "newstopkorea"
     },
     {
       "title": "12월 11일 카카오페이 퀴즈타임 정답…이번 주 미션 게임은?",
@@ -3643,7 +4435,7 @@
       "description": "카카오페이가 소상공인의 판로를 지원하며 붙인 캠페인 이름 '오래오래 함께가게'다. 10일 카카오페이에 따르면 '오래오래 함께가게'는 '2026 올해의 우리말빛'에서 정책·사업·행사 부문 특별기림상을 받았다....",
       "pubDate": "2026-12-10T01:44:00+00:00",
       "category": "카카오페이",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "토스, 서금원과 금융취약계층 지원 확대…휴면예금 33억원 환급",
@@ -4507,7 +5299,7 @@
       "description": "NHN페이코 개인정보 유출 사고를 표현한 AI 생성 이미지 간편결제 서비스 페이코를 운영하는 NHN페이코에서 개인회원 약 570만명과 가맹점회원 약 36만명의 정보가 유출됐다. 일부 개인회원 주민등록번호와 신분증...",
       "pubDate": "2026-12-08T11:14:00+00:00",
       "category": "페이코",
-      "source": "biztribune"
+      "source": "비즈트리뷴"
     },
     {
       "title": "'개인정보 570만건 유출' NHN페이코 해킹, 서울경찰청이 수사",
@@ -5263,7 +6055,7 @@
       "description": "출처=삼성전자 삼성전자 디지털 지갑 서비스 '삼성 월렛'이 국내 간편결제 서비스 최초로 연간 결제액 100조원을 돌파했다. 가입자도 2000만명을 넘어서며 모바일 플랫폼 경쟁력을 강화하고 있다. 삼성전자는 올해...",
       "pubDate": "2026-12-08T06:26:00+00:00",
       "category": "삼성페이",
-      "source": "biztribune"
+      "source": "비즈트리뷴"
     },
     {
       "title": "NHN페이코 회원 570만 명 등 정보 유출...NHN클라우드 해킹 여파",
@@ -5443,7 +6235,7 @@
       "description": "2024년 3월 모바일 신분증 도입에 맞춰 삼성페이를 삼성 월렛으로 개편한 데 이어 지난해 4월에는 민간 애플리케이션 최초로 모바일 주민등록증 서비스를 출시했다. 자동차 디지털 키 등도 지원한다. 이처럼 스마트폰의...",
       "pubDate": "2026-12-08T06:10:00+00:00",
       "category": "삼성페이",
-      "source": "메트로신문"
+      "source": "metroseoul"
     },
     {
       "title": "NHN페이코 해킹에 606만명 정보 유출… 주민번호·계좌번호까지",
@@ -5587,7 +6379,7 @@
       "description": "8일 관련 업계에 따르면 카카오뱅크가 지난달 은행권 최초로 애플페이 서비스를 시작한 데 이어 토스뱅크도 이달 자사 체크카드에 애플페이를 도입했다. 앞서 2023년 3월 현대카드가 국내에 애플페이를 처음 선보인 이후...",
       "pubDate": "2026-12-08T05:02:00+00:00",
       "category": "애플페이",
-      "source": "뉴스톱"
+      "source": "newstopkorea"
     },
     {
       "title": "삼성 월렛, 연간 누적 결제액 100조원 돌파…가입자 수 2000만명 시대 열...",
@@ -5776,7 +6568,7 @@
       "description": "월렛의 결제 규모 확대는 국내 간편결제 시장의 성장과 맞물려 있다. 한국은행에 따르면 국내 간편결제 시장 규모는 2016년 약 23조 5000억 원에서 2025년 약 403조 원으로 약 17배 증가했다. 삼성전자는 2015년 8월 삼성페이...",
       "pubDate": "2026-12-08T00:28:00+00:00",
       "category": "삼성페이",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "[초점] 애플페이, 카뱅 이어 토뱅 확장…삼성페이 유료화 가능성은",
@@ -5821,7 +6613,7 @@
       "description": "BNK부산은행이 토스플레이스와 손잡고 개인사업자 고객을 대상으로 최대 8만 원의 캐시백 혜택을 제공하는 이벤트를 진행한다. BNK부산은행은 오는 24일까지 토스플레이스와 ‘사장님을 위한 크리스마스 캐시백 이벤트’...",
       "pubDate": "2026-12-07T08:37:00+00:00",
       "category": "토스페이",
-      "source": "busan"
+      "source": "부산일보"
     },
     {
       "title": "인터넷은행 비이자이익 키워도 수수료로 버는 곳은 카카오뱅크뿐, 토스...",
@@ -5920,7 +6712,7 @@
       "description": "기술보증기금(이사장 권형택, 이하 ‘기보’)은 7일 경기도 성남시에 위치한 ‘네이버 1784’에서 ‘네이버페이(Npay) 스타트업과 함께하는 제19기 기보벤처캠프 통합 데모데이 및 수료식’을 개최한다고 밝혔다. 이번...",
       "pubDate": "2026-12-07T02:07:00+00:00",
       "category": "네이버페이",
-      "source": "busan"
+      "source": "부산일보"
     },
     {
       "title": "이롬넷, '코리아 핀테크 위크 2026'서 가맹점 맞춤형 결제 솔루션 공개",
@@ -5965,7 +6757,7 @@
       "description": "오는 24일까지 토스 또는 카카오뱅크 앱을 통해 계좌를 신규 개설하면 네이버페이 포인트 2만 원을 지급한다. 내년 1월 31일까지 계좌에 순입금한 금액 구간에 따라 최대 100만 원 상당의 상품권도 제공한다. 이벤트 종료...",
       "pubDate": "2026-12-07T01:12:00+00:00",
       "category": "토스페이",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "네이버페이 커넥트 파트너 '21포스', KIS정보통신 대리점 시상식 최고상...",
@@ -7360,7 +8152,7 @@
       "description": "앞서 현대카드가 2023년 3월 국내 최초로 서비스를 선보였으며, 지난달 카카오뱅크가 은행권 최초로 애플페이를 도입했다. 토스뱅크 고객은 토스뱅크 앱이나 애플 지갑 앱에 체크카드를 등록한 뒤 서비스를 이용할 수...",
       "pubDate": "2026-12-03T04:18:00+00:00",
       "category": "애플페이",
-      "source": "스마트투데이"
+      "source": "smarttoday"
     },
     {
       "title": "현대카드·카카오뱅크 이어 토스뱅크도 애플페이 도입",
@@ -7450,7 +8242,7 @@
       "description": "토스뱅크가 체크카드 고객의 결제수단 선택권을 확대하고 기존 캐시백과 해외 결제 수수료 면제 혜택을 간편결제 서비스까지 연계한다. 3일 토스뱅크에 따르면 은행은 자사 체크카드에 애플페이(Apple Pay)를 도입했다....",
       "pubDate": "2026-12-03T03:38:00+00:00",
       "category": "애플페이",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "현대카드가 열고 인뱅이 키운다…토스뱅크도 애플페이 가세",
@@ -8314,7 +9106,7 @@
       "description": "BNK부산은행이 토스플레이스와 협력해 개인사업자 고객의 결제 단말기 도입과 가맹점 매출대금 입금계좌 신규 이용을 지원한다. 1일 BNK부산은행에 따르면 은행은 오는 24일까지 개인사업자를 대상으로 '사장님을 위한...",
       "pubDate": "2026-12-01T05:00:00+00:00",
       "category": "토스페이",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "연말 소상공인 결제·정산 부담 덜어준다…BNK부산은행·토스플레이스,...",
@@ -9169,7 +9961,7 @@
       "description": "카카오페이(대표 신원근)는 가수 션의 유튜브 채널 '션과 함께'와 공동 개최한 온·오프라인 연계 기부 마라톤 캠페인 '2026 LONG RUN'을 마무리했다고 29일 밝혔다. 이번 캠페인은 소상공인과의 지속적인 상생을 취지로...",
       "pubDate": "2026-11-29T00:22:00+00:00",
       "category": "카카오페이",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "[현장기획] AI가 대출 심사 돕고 손바닥으로 결제…'핀테크 위크'서 만난...",
@@ -9376,7 +10168,7 @@
       "description": "웰컴저축은행이 네이버페이(Npay) 대안신용평가모형을 활용해 금융거래 이력이 부족한 신파일러와 중·저신용자 등을 위한 개인 신용대출 상품을 선보인다. 웰컴저축은행은 'Npay 스코어'를 활용한 '웰컴Npay신용대출...",
       "pubDate": "2026-11-27T07:34:00+00:00",
       "category": "네이버페이",
-      "source": "biztribune"
+      "source": "비즈트리뷴"
     },
     {
       "title": "웰컴저축은행, 네이버페이 점수로 최대 1억 대출",
@@ -11275,7 +12067,7 @@
       "description": "호반그룹의 호반프라퍼티가 지난 24일 서울 서초구 본사에서 네이버페이(Npay)와 디지털 경쟁력 강화를 위한 업무협약(MOU)을 체결했다고 밝혔다. 이날 협약식에는 김윤혜 호반프라퍼티 경영총괄사장과 박상진 네이버페이...",
       "pubDate": "2026-11-25T02:02:00+00:00",
       "category": "네이버페이",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "네이버페이 손바닥으로 진료비 결제부터 보험금 청구까지 잇는다",
@@ -11419,7 +12211,7 @@
       "description": "카카오페이가 '코리아 핀테크 위크 2026'에서 맞춤형 금융관리 서비스 'AI코치'와 스테이블코인 활용 구상을 선보인다. 방문객이 자신의 소비 습관을 진단하고 AI코치와 자산 목표를 세워보는 체험 부스도 운영한다....",
       "pubDate": "2026-11-25T01:32:00+00:00",
       "category": "카카오페이",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "호반프라퍼티, 네이버페이와 업무협약… 디지털 경쟁력 강화",
@@ -12373,7 +13165,7 @@
       "description": "카카오페이가 '굿딜' 결제 제휴처에 스타벅스를 추가했다. 이용자는 전국 스타벅스 매장에서 굿딜로 결제하면 전월 실적이나 할인 한도 제한 없이 매번 결제금액의 3%를 할인받는다. 카카오페이는 스타벅스 입점으로 굿딜...",
       "pubDate": "2026-11-24T00:26:00+00:00",
       "category": "카카오페이",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "[이슈] 카카오페이의 대안신용평가 ··· 금융 문턱 낮출까",
@@ -13210,7 +14002,7 @@
       "description": "카카오페이와 토스가 23일부터 비대면 고객확인 과정에서 주민등록증의 사진정보까지 포함해 신분증 진위를... 윤호중 행안부 장관은 \"간편결제와 송금 환경에서도 은행 수준의 정확한 신분증 진위확인이 가능해진다\"며...",
       "pubDate": "2026-11-22T03:02:00+00:00",
       "category": "카카오페이",
-      "source": "메트로신문"
+      "source": "metroseoul"
     },
     {
       "title": "카카오페이·토스도 주민증 진위 확인한다…은행 수준 보안 적용",
@@ -13606,7 +14398,7 @@
       "description": "2025년 8월 삼성월렛 출시 10주년 관련 이미지./삼성전자 카카오뱅크에 이어 주요 금융사들이 애플페이 도입을 추진하면서 국내 간편결제 시장의 수수료 논란이 재점화되고 있다. 삼성월렛과 달리 카드사에 수수료를...",
       "pubDate": "2026-11-20T07:00:00+00:00",
       "category": "삼성페이",
-      "source": "메트로신문"
+      "source": "metroseoul"
     },
     {
       "title": "네이버페이, 기업 전용 복지몰 출시…중소기업도 구축비 없이 도입",
@@ -14677,7 +15469,7 @@
       "description": "카카오페이는 신 대표가 박상진 네이버페이 대표의 지목을 받아 캠페인에 동참했다고 19일 밝혔다. 서민금융진흥원이 주관하는 이번 캠페인은 지난 7월 시작됐다. 금융회사와 공공기관, 지방자치단체 등이 SNS로 금융...",
       "pubDate": "2026-11-19T01:28:00+00:00",
       "category": "카카오페이",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "카카오페이, 시니어 3833명 금융교육…이용자 의견 서비스 개선에 반영",
@@ -14713,7 +15505,7 @@
       "description": "19일 카카오페이에 따르면 신 대표는 박상진 네이버페이 대표의 지목을 받아 서민금융진흥원이 주관하는 '사람 살리는 금융 캠페인'에 동참했다. 이번 캠페인은 불법사금융으로부터 금융취약계층을 보호하고 금융을 통한...",
       "pubDate": "2026-11-19T01:12:00+00:00",
       "category": "카카오페이",
-      "source": "popcornnews"
+      "source": "팝콘뉴스"
     },
     {
       "title": "네이버페이 스타트업, KB증권과 울산 거점 VC간 출자 연계 첫 성과",
@@ -15028,7 +15820,7 @@
       "description": "카카오뱅크의 애플페이 합류로 카드사들의 연간 수수료 비용이 최대 1조1000억원에 달할 수 있다는 관측이 제기되면서, 수수료 무료 정책을 유지해 온 삼성페이의 입지도 시험대에 올랐다. 애플페이 확산이 간편결제...",
       "pubDate": "2026-11-18T07:56:00+00:00",
       "category": "삼성페이",
-      "source": "뉴스톱"
+      "source": "newstopkorea"
     },
     {
       "title": "카카오뱅크 '선점' vs 토스뱅크 '해외결제'…애플페이 경쟁 본격화",
@@ -15226,7 +16018,7 @@
       "description": "국내 주요 카드사들이 수수료 부담을 이유로 도입을 꺼려온 애플페이를 카카오뱅크가 도입하고 나섰다. 하지만 삼성페이와 달리 애플페이는 카드사에 별도 수수료를 부과하는 만큼 서비스 확산에 따른 비용 부담이 결국...",
       "pubDate": "2026-11-18T03:49:00+00:00",
       "category": "삼성페이",
-      "source": "busan"
+      "source": "부산일보"
     },
     {
       "title": "\"단말기 넘어 가게 운영까지\"…토스플레이스, 소상공인 지원 강화",
@@ -15263,943 +16055,7 @@
       "pubDate": "2026-11-18T02:30:00+00:00",
       "category": "네이버페이",
       "source": "플래텀"
-    },
-    {
-      "title": "카카오뱅크 애플페이 도입에 카드업계 '고심'…수수료 부담·삼성페이 ...",
-      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=748629",
-      "originallink": "https://www.polinews.co.kr/news/articleView.html?idxno=748629",
-      "description": "카카오뱅크가 애플페이 서비스를 도입하면서 국내 간편결제 시장의 경쟁 구도에 변화가 예상된다. 2023년부터 이어진 현대카드 중심의 애플페이 서비스가 다른 금융회사로 확대됐지만, 주요 카드사들은 수익성 악화와...",
-      "pubDate": "2026-11-18T02:08:00+00:00",
-      "category": "삼성페이",
-      "source": "폴리뉴스 Polinews"
-    },
-    {
-      "title": "기보·네이버페이·코드박스, 혁신기업 민간투자 유치 지원 '맞손'",
-      "link": "https://www.g-enews.com/view.php?ud=202611181059417210bb91c46fcd_1",
-      "originallink": "https://www.g-enews.com/view.php?ud=202611181059417210bb91c46fcd_1",
-      "description": "기술보증기금이 네이버페이, 코드박스와 손잡고 혁신 스타트업의 민간투자 유치 지원을 확대한다. 18일 금융권에 따르면 기술보증기금은 지난 17일 경기 성남시 네이버 1784에서 네이버페이, 코드박스와 'Npay 스타트업...",
-      "pubDate": "2026-11-18T02:04:00+00:00",
-      "category": "네이버페이",
-      "source": "글로벌이코노믹"
-    },
-    {
-      "title": "'매달 1일은 사장님 쿠폰 받는 날'…토스플레이스, 무료 혜택 제공",
-      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=301653",
-      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=301653",
-      "description": "토스플레이스는 소상공인의 매장 운영비 부담을 덜기 위한 '사장님 쿠폰팩' 서비스를 선보였다고 18일 밝혔다. 사장님 쿠폰팩은 식자재 구매와 마케팅, 리뷰 관리 등 매장 운영에 필요한 다양한 혜택을 매월 무료로...",
-      "pubDate": "2026-11-18T02:04:00+00:00",
-      "category": "토스페이",
-      "source": "파이낸셜포스트"
-    },
-    {
-      "title": "카뱅 뚫은 애플페이…'0.15% 수수료' 부메랑은 소비자 몫?",
-      "link": "https://www.ziksir.com/news/articleView.html?idxno=153744",
-      "originallink": "https://www.ziksir.com/news/articleView.html?idxno=153744",
-      "description": "[제미나이·손성은 기자]  현대카드 이후 3년 8개월 만에 인터넷전문은행 카카오뱅크도 애플페이를 도입하면서 금융권이 촉각을 곤두세우고 있다. 소비자의 결제 선택권은 넓어졌지만, 체크카드 기반 인터넷은행이 높은...",
-      "pubDate": "2026-11-18T02:00:00+00:00",
-      "category": "애플페이",
-      "source": "직썰"
-    },
-    {
-      "title": "기보, 네이버페이·코드박스와 혁신기업 민간투자 활성화",
-      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1024292",
-      "originallink": "https://www.cnbnews.com/news/articleView.html?idxno=1024292",
-      "description": "기술보증기금은 지난 17일 경기 성남시에 위치한 '네이버 1784'에서 네이버페이(Npay), 코드박스와 '엔페이(Npay) 스타트업 플랫폼 활성화 및 모험자본 생태계 조성을 위한 업무협약'을 체결했다고 밝혔다. 이번 협약은...",
-      "pubDate": "2026-11-18T01:54:00+00:00",
-      "category": "네이버페이",
-      "source": "CNB뉴스"
-    },
-    {
-      "title": "네이버페이, 'Npay 스타트업'으로 기술기업 투자 유치 지원",
-      "link": "https://n.news.naver.com/mnews/article/421/0009295635?sid=105",
-      "originallink": "https://www.news1.kr/it-science/internet-platform/6357813",
-      "description": "네이버페이가 스타트업과 투자기관을 연결하는 플랫폼 'Npay 스타트업'을 통해 유망 기술기업의 투자 유치 지원에 나선다. 기술보증기금, 코드박스와 협력해 우수 기술기업과 민간 투자자 간 접점을 확대한다는...",
-      "pubDate": "2026-11-18T01:53:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스1"
-    },
-    {
-      "title": "기보, 네이버페이·코드박스와 벤처투자 지원",
-      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2493981",
-      "originallink": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2493981",
-      "description": "기술보증기금이 네이버페이, 코드박스와 손잡고 혁신 스타트업의 민간 투자유치 지원에 나선다. 투자 플랫폼을 활용해 기술기업과 기관투자자 간 접점을 넓히고 후속 투자로 이어질 수 있도록 지원한다는 계획이다....",
-      "pubDate": "2026-11-18T01:51:00+00:00",
-      "category": "네이버페이",
-      "source": "이뉴스투데이"
-    },
-    {
-      "title": "네이버페이, 기보·코드박스와 '맞손'…유망 기술기업 투자유치 지원",
-      "link": "https://www.itbiznews.com/news/articleView.html?idxno=231850",
-      "originallink": "https://www.itbiznews.com/news/articleView.html?idxno=231850",
-      "description": "네이버페이(Npay)가 기술보증기금, 코드박스와 업무협약을 맺고 유망 기술 기업의 투자유치를 지원해 모험자본 생태계 활성화에 나선다고 18일 밝혔다. 전날(17일) 경기도 성남시 소재 네이버 1784에서 체결된 다자 간...",
-      "pubDate": "2026-11-18T01:46:00+00:00",
-      "category": "네이버페이",
-      "source": "IT비즈뉴스"
-    },
-    {
-      "title": "기보, 네이버페이·코드박스와 협약… 혁신기업 민간투자 유치 지원",
-      "link": "https://n.news.naver.com/mnews/article/082/0001407724?sid=102",
-      "originallink": "https://www.busan.com/view/busan/view.php?code=2026111810440051133",
-      "description": "기술보증기금(이사장 권형택, 이하 ‘기보’)은 17일(화) 경기 성남시에 위치한 ‘네이버 1784’에서 네이버페이(대표이사 박상진, 이하 ‘Npay’), 코드박스(대표이사 서광열)와 ‘엔페이(Npay) 스타트업 플랫폼 활성화 및...",
-      "pubDate": "2026-11-18T01:45:00+00:00",
-      "category": "네이버페이",
-      "source": "busan"
-    },
-    {
-      "title": "기보, 네이버페이·코드박스와 맞손…'혁신기업 민간투자 유치 지원'",
-      "link": "http://www.paxetv.com/news/articleView.html?idxno=287266",
-      "originallink": "http://www.paxetv.com/news/articleView.html?idxno=287266",
-      "description": "서광열 코드박스 대표이사, 이상창 기보 이사, 조재박 네이버페이 부사장이 업무협약 후 기념촬영을 하고 있다. [사진=기술보증기금] 기술보증기금(기보)이 네이버페이, 코드박스와 손잡고 혁신기업의 민간 후속...",
-      "pubDate": "2026-11-18T01:40:00+00:00",
-      "category": "네이버페이",
-      "source": "팍스경제TV"
-    },
-    {
-      "title": "[이코노미플러스]카카오뱅크 체크카드도 애플페이로···결제 수수료 부...",
-      "link": "https://n.news.naver.com/mnews/article/087/0001231633?sid=101",
-      "originallink": "https://www.kwnews.co.kr/article/20261118500160",
-      "description": "최근 애플에 따르면 카카오뱅크는 지난 16일부터 두 카드에 애플페이 서비스를 적용했다. 2023년 3월 현대카드가 국내에 애플페이를 처음 도입한 지 3년 8개월 만이다. 그동안 국내 카드사들이 애플페이 도입을 망설인 주된...",
-      "pubDate": "2026-11-18T01:36:00+00:00",
-      "category": "애플페이",
-      "source": "강원일보"
-    },
-    {
-      "title": "토스 행운퀴즈 '맥심 커피 구매 혜택' 정답…11월 18일",
-      "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113174",
-      "originallink": "https://www.gametoc.co.kr/news/articleView.html?idxno=113174",
-      "description": "정답은 [ 네이버페이 ]이다. 현재 진행 중인 '카누 호환캡슐 기획전' 관련 문제의 정답은 '바닐라' 또는 '카라멜'이며, '이구위크 한정 이벤트' 문제의 정답은 '마이셀렉션'으로 확인된다. 토스 행운퀴즈는 사용자마다 각기...",
-      "pubDate": "2026-11-18T01:20:00+00:00",
-      "category": "토스페이",
-      "source": "게임톡"
-    },
-    {
-      "title": "토스 행운퀴즈 정답 11월 18일",
-      "link": "https://www.bntnews.co.kr/article/view/bnt202611180051",
-      "originallink": "https://www.bntnews.co.kr/article/view/bnt202611180051",
-      "description": "맥심 커피 구매 혜택 정답 - 네이버페이 카누 호환캡슐 기획전 정답 - 카라멜, 바닐라 이구위크 한정 이벤트 정답 - 마이셀렉션 ■ 토스 행운퀴즈는 앱 이용자마다 무작위로 다른 문제가 나타난다. 문제를 읽고 해당되는...",
-      "pubDate": "2026-11-18T01:02:00+00:00",
-      "category": "토스페이",
-      "source": "bntnews"
-    },
-    {
-      "title": "애플페이 도입한 카뱅, 연회비 없는 체크카드 선택지 넓어져",
-      "link": "https://n.news.naver.com/mnews/article/366/0001205584?sid=101",
-      "originallink": "https://biz.chosun.com/stock/finance/2026/11/18/MQJU4WLVZBBAVFHSGCT7JMHSCM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-      "description": "카카오뱅크가 지난 16일 국내 은행권 최초로 애플페이를 도입하면서 카카오뱅크 체크카드도 애플페이에 등록할 수 있게 됐다. 이전에는 현대카드의 신용카드나 체크카드만 등록이 가능했다. 신용카드를 발급받을 수...",
-      "pubDate": "2026-11-18T01:01:00+00:00",
-      "category": "애플페이",
-      "source": "조선비즈"
-    },
-    {
-      "title": "기보, 네이버페이·코드박스와 혁신기업 민간투자 유치 지원",
-      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=211571",
-      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=211571",
-      "description": "라이센스뉴스 = 김상미 기자 | 기술보증기금이 네이버페이(Npay), 코드박스와 손잡고 혁신창업기업의 민간 후속 투자 유치 지원을 강화한다. 스타트업 투자 플랫폼에 기보 지원기업 전용 공간을 운영하고, 기관투자자와...",
-      "pubDate": "2026-11-18T01:00:00+00:00",
-      "category": "네이버페이",
-      "source": "라이센스뉴스"
-    },
-    {
-      "title": "'삼성은 무료인데' 애플페이 확산에 커진 수수료 부담은 소비자 몫?",
-      "link": "https://n.news.naver.com/mnews/article/648/0000052738?sid=101",
-      "originallink": "https://news.bizwatch.co.kr/article/industry/2026/11/18/0013",
-      "description": "최근 카카오뱅크가 애플페이를 도입하면서 국내 간편결제 시장의 경쟁이 달아오르고 있다. 현대카드가 사실상 독점해 온 애플페이 시장에 새로운 사업자가 가세하면서 소비자 선택권은 넓어졌지만 금융권에서는 수수료...",
-      "pubDate": "2026-11-18T00:57:00+00:00",
-      "category": "애플페이",
-      "source": "bizwatch"
-    },
-    {
-      "title": "[분석] 카카오뱅크 애플페이 수수료…결국 고객 몫 되나",
-      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=301630",
-      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=301630",
-      "description": "주요 카드사들이 비용 부담 때문에 수년째 미뤄온 애플페이를 카카오뱅크가 먼저 들여왔다. 18일 관련업계에 따르면 카카오뱅크는 이달 16일부터 체크카드와 청소년용 mini카드에서 애플페이 결제를 지원하기 시작했다....",
-      "pubDate": "2026-11-18T00:52:00+00:00",
-      "category": "애플페이",
-      "source": "파이낸셜포스트"
-    },
-    {
-      "title": "기보, 네이버페이·코드박스와 혁신기업 민간투자 유치 지원",
-      "link": "https://n.news.naver.com/mnews/article/030/0003486885?sid=101",
-      "originallink": "https://www.etnews.com/20261118000081",
-      "description": "기술보증기금(이사장 권형택)이 네이버페이, 코드박스와 손잡고 혁신 스타트업의 민간 후속 투자유치 지원에 나선다. 기보는 지난 17일 경기 성남시 네이버 1784에서 네이버페이(대표 박상진), 코드박스(대표 서광열)와...",
-      "pubDate": "2026-11-18T00:45:00+00:00",
-      "category": "네이버페이",
-      "source": "전자신문"
-    },
-    {
-      "title": "토스플레이스, 소상공인 운영비 부담 줄이는 '사장님 쿠폰팩' 출시",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=505317",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=505317",
-      "description": "토스의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스가 소상공인의 매장 운영비 부담을 덜어주는 '사장님 쿠폰팩'을 출시했다고 18일 밝혔다. 사장님 쿠폰팩은 식자재 구매부터 마케팅, 리뷰 관리, 매장 예약...",
-      "pubDate": "2026-11-18T00:44:00+00:00",
-      "category": "토스페이",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "네이버페이·기술보증기금·코드박스 맞손…유망 기술기업 투자 유치 지...",
-      "link": "https://www.pointe.co.kr/news/articleView.html?idxno=87961",
-      "originallink": "https://www.pointe.co.kr/news/articleView.html?idxno=87961",
-      "description": "네이버페이(Npay)가 기술보증기금, 코드박스와 손잡고 혁신 역량을 갖춘 스타트업의 민간 투자 유치를 뒷받침하며 모험자본 시장 키우기에 나섰다. 네이버페이는 기술보증기금 및 코드박스와 업무협약(MOU)을 체결하고...",
-      "pubDate": "2026-11-18T00:42:00+00:00",
-      "category": "네이버페이",
-      "source": "포인트경제"
-    },
-    {
-      "title": "네이버페이, 기보 지원기업과 증권사·VC 잇는다...후속 투자 유치 지원",
-      "link": "https://www.insight.co.kr/news/582491",
-      "originallink": "https://www.insight.co.kr/news/582491",
-      "description": "기술보증기금이 발굴·육성한 기술기업들이 네이버페이의 투자 플랫폼 'Npay 스타트업'에서 증권사와 벤처캐피탈(VC)에 투자설명(IR) 자료를 선보인다.18일 네이버페이는 지난 17일 경기 성남시 네이버 1784에서...",
-      "pubDate": "2026-11-18T00:36:00+00:00",
-      "category": "네이버페이",
-      "source": "인사이트"
-    },
-    {
-      "title": "기보, 네이버페이와 혁신 스타트업 투자 유치 지원 확대",
-      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=668301",
-      "originallink": "https://www.kfenews.co.kr/news/articleView.html?idxno=668301",
-      "description": "서광열 코드박스 대표이사, 이상창 기술보증기금 이사, 조재박 네이버페이 부사장이 업무협약 후 기념 촬영을 하고 있다. 사진=기술보증기금 한국금융경제신문=양지훈 기자 | 기술보증기금(기보)이 네이버페이...",
-      "pubDate": "2026-11-18T00:34:00+00:00",
-      "category": "네이버페이",
-      "source": "한국금융경제신문"
-    },
-    {
-      "title": "기보, 네이버페이·코드박스와 MOU… '기보벤처캠프 전용관' 확대",
-      "link": "http://www.newsdream.kr/news/articleView.html?idxno=122396",
-      "originallink": "http://www.newsdream.kr/news/articleView.html?idxno=122396",
-      "description": "기술보증기금(이사장 권형택)은 지난 17일 경기 성남시에 위치한 네이버 1784 사옥에서 네이버페이, 코드박스와 '엔페이(Npay) 스타트업 플랫폼 활성화 및 모험자본 생태계 조성을 위한 업무협약'을 체결했다고 18일 밝혔다....",
-      "pubDate": "2026-11-18T00:28:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스드림"
-    },
-    {
-      "title": "돈 안된다는 애플페이?…카카오뱅크, '젊은 고객 모시기' 승부수",
-      "link": "https://n.news.naver.com/mnews/article/648/0000052735?sid=101",
-      "originallink": "https://news.bizwatch.co.kr/article/finance/2026/11/17/0043",
-      "description": "체크카드와 청소년용 선불카드 '미니(mini)'를 애플 지갑에 등록해 실물 카드 없이 결제할 수 있고, 캐시백 등 기존 혜택도 그대로 적용된다.▷관련기사: 카카오뱅크, '애플페이' 도입…현대카드 이후 처음(2026년...",
-      "pubDate": "2026-11-18T00:24:00+00:00",
-      "category": "애플페이",
-      "source": "bizwatch"
-    },
-    {
-      "title": "기보, 네이버페이·코드박스와 스타트업 후속 투자유치 지원",
-      "link": "https://www.handmk.com/news/articleView.html?idxno=45168",
-      "originallink": "https://www.handmk.com/news/articleView.html?idxno=45168",
-      "description": "기술보증기금(기보)이 네이버페이(Npay), 코드박스와 협력해 혁신창업기업의 민간 투자유치 지원에 나선다. 기보가 육성한 스타트업이 투자 플랫폼을 통해 기관투자자와 접점을 넓히고 후속 투자를 받을 수 있도록...",
-      "pubDate": "2026-11-18T00:14:00+00:00",
-      "category": "네이버페이",
-      "source": "핸드메이커(handmaker)"
-    },
-    {
-      "title": "기보, 네이버페이·코드박스와 협약…혁신기업 민간투자 활성화",
-      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=101466",
-      "originallink": "https://www.newsian.co.kr/news/articleView.html?idxno=101466",
-      "description": "［뉴시안= 박성하 기자］기술보증기금이 네이버페이, 코드박스와 함께 혁신기업의 민간투자 활성화에 나선다. 기보는 17일 경기 성남시 네이버 1784에서 네이버페이, 코드박스와 '엔페이(Npay) 스타트업 플랫폼 활성화 및...",
-      "pubDate": "2026-11-18T00:12:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴시안"
-    },
-    {
-      "title": "기보, 네이버페이·코드박스와 협력…스타트업 민간투자 유치 지원",
-      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1426271",
-      "originallink": "https://daily.hankooki.com/news/articleView.html?idxno=1426271",
-      "description": "서광열 코드박스 대표이사, 이상창 기술보증기금 이사, 조재박 네이버페이 부사장이 업무협약 후 기념촬영을 하고 있다. 사진=기술보증기금  기술보증기금(기보)이 네이버페이, 코드박스와 손잡고 혁신 스타트업의 민간...",
-      "pubDate": "2026-11-18T00:12:00+00:00",
-      "category": "네이버페이",
-      "source": "데일리한국"
-    },
-    {
-      "title": "기보, Npay·코드박스와 스타트업 플랫폼 조성 나서",
-      "link": "https://www.m-i.kr/news/articleView.html?idxno=2019887",
-      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2019887",
-      "description": "매일일보 = 신승엽 기자   |  기술보증기금은 지난 17일 경기 성남시에 위치한 '네이버 1784'에서 네이버페이(Npay), 코드박스와 'Npay 스타트업 플랫폼 활성화 및 모험자본 생태계 조성을 위한 업무협약'을 체결했다고 18일...",
-      "pubDate": "2026-11-18T00:02:00+00:00",
-      "category": "네이버페이",
-      "source": "매일일보"
-    },
-    {
-      "title": "토스플레이스, 사장님 고정비 덜어준다…식자재·마케팅 쿠폰 매달 무료",
-      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=369978",
-      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=369978",
-      "description": "토스플레이스가 소상공인의 매달 고정 비용 부담을 덜어줄 혜택 꾸러미를 내놨다. 비바리퍼블리카(토스)의 결제 단말기·포스 솔루션 공급 자회사 토스플레이스는 소상공인을 위한 '사장님 쿠폰팩' 서비스를 선보였다고...",
-      "pubDate": "2026-11-18T00:02:00+00:00",
-      "category": "토스페이",
-      "source": "파이낸셜투데이"
-    },
-    {
-      "title": "토스플레이스, 식자재 살 때 쓰는 '사장님 쿠폰팩' 매달 무료 배포",
-      "link": "https://www.insight.co.kr/news/582489",
-      "originallink": "https://www.insight.co.kr/news/582489",
-      "description": "토스플레이스가 식자재를 사거나 가게를 홍보할 때 쓸 수 있는 '사장님 쿠폰팩'을 18일 선보였다. 토스 비즈니스앱(비즈앱) 회원이면 누구나 매달 무료로 받을 수 있다.쿠폰팩은 매월 1일 비즈앱에 올라온다. 식자재 구매를...",
-      "pubDate": "2026-11-18T00:00:00+00:00",
-      "category": "토스페이",
-      "source": "인사이트"
-    },
-    {
-      "title": "\"삼성페이는 무료인데\"…카카오뱅크 애플페이 합류에 수수료 도미노 우...",
-      "link": "https://n.news.naver.com/mnews/article/293/0000093423?sid=101",
-      "originallink": "https://www.bloter.net/news/articleView.html?idxno=678948",
-      "description": "2023년 3월 현대카드가 포문을 연 지 3년8개월 만에 인터넷은행 카카오뱅크까지 애플페이 생태계에 전격 합류했기 때문이다. 금융권 안팎에서는 카카오뱅크의 이번 결정이 국내 간편결제 사업자들의 '수수료 도미노 유료화...",
-      "pubDate": "2026-11-17T23:53:00+00:00",
-      "category": "삼성페이",
-      "source": "블로터"
-    },
-    {
-      "title": "트리니티항공, 간편결제 '페이팔'과 맞손…방한객 항공권 할인",
-      "link": "https://n.news.naver.com/mnews/article/421/0009295081?sid=101",
-      "originallink": "https://www.news1.kr/industry/general-industry/6357514",
-      "description": "트리니티항공(091810)은 글로벌 간편결제 서비스 기업인 페이팔과의 협업을 통해 한국 방문 승객을 대상으로 항공권 할인 행사를 진행한다고 18일 밝혔다. 행사는 오는 12월 31일까지 트리니티항공 일본, 대만, 홍콩...",
-      "pubDate": "2026-11-17T23:50:00+00:00",
-      "category": "간편결제",
-      "source": "뉴스1"
-    },
-    {
-      "title": "트리니티항공, 글로벌 결제 플랫폼 '페이팔'과 제휴… 해외 인바운드 여...",
-      "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1107125",
-      "originallink": "https://www.discoverynews.kr/news/articleView.html?idxno=1107125",
-      "description": "이번 제휴는 해외 거주 여행객들이 자국에서 일상적으로 사용하는 간편결제 수단을 활용해 별도의 복잡한 인증 절차 없이 항공권을 예매할 수 있도록 결제 접근성을 개선하기 위해 마련됐다. ■ 7개 주요 해외 권역...",
-      "pubDate": "2026-11-17T23:50:00+00:00",
-      "category": "간편결제",
-      "source": "디스커버리뉴스(DISCOVERYNEWS)"
-    },
-    {
-      "title": "토스플레이스, 매달 1일 가게 운영비 할인쿠폰…비즈앱서 무료 지급",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=564698",
-      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=564698",
-      "description": "|중앙이코노미뉴스 정재혁 기자|토스플레이스 '사장님 쿠폰팩' 안내 이미지. [사진=토스플레이스] 토스플레이스는 소상공인을 위한 혜택 꾸러미 '사장님 쿠폰팩' 서비스를 선보였다고 18일 밝혔다. 사장님 쿠폰팩은 매장을...",
-      "pubDate": "2026-11-17T23:46:00+00:00",
-      "category": "토스페이",
-      "source": "중앙이코노미뉴스"
-    },
-    {
-      "title": "애플, 아이클라우드·애플페이 등 서비스 장애…\"내부 업데이트가 원인...",
-      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=398798",
-      "originallink": "https://www.fntoday.co.kr/news/articleView.html?idxno=398798",
-      "description": "애플페이와 애플뮤직, 애플카드, 앱스토어에서도 서비스 장애가 보고됐다. 애플의 이번 발표는 미국 국가안보국(NSA)과 연방항공청(FAA)의 시스템 장애에 대한 연방정부 당국자들의 설명과도 유사하다. 미 당국은 이날...",
-      "pubDate": "2026-11-17T23:46:00+00:00",
-      "category": "애플페이",
-      "source": "파이낸스투데이"
-    },
-    {
-      "title": "트리니티항공, 간편결제 서비스 '페이팔' 제휴 프로모션",
-      "link": "https://www.slist.kr/news/articleView.html?idxno=782678",
-      "originallink": "https://www.slist.kr/news/articleView.html?idxno=782678",
-      "description": "트리니티항공은 글로벌 간편결제 서비스인 페이팔(PayPal)과 함께 해외 인바운드 고객을 대상으로 항공권 할인 프로모션을 진행한다. 사진=트리니티항공 이번 프로모션은 한국을 방문하는 해외 여행객들이 평소...",
-      "pubDate": "2026-11-17T23:34:00+00:00",
-      "category": "간편결제",
-      "source": "싱글리스트"
-    },
-    {
-      "title": "“MS 다음엔 애플” 내부 업데이트 오류로 아이클라우드·애플페이 장애...",
-      "link": "https://n.news.naver.com/mnews/article/366/0001205520?sid=105",
-      "originallink": "https://biz.chosun.com/it-science/ict/2026/11/18/HUVKBREJZFD3RJGTIJHVXIKDDM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-      "description": "애플 “사이버 공격 아니다” 계정·결제·클라우드 한꺼번에 차질…통합 생태계의 역설 애플의 내부 시스템 업데이트 과정에서 오류가 발생해 아이클라우드(iCloud)와 애플페이(Apple Pay) 등 주요 서비스에 장애가 발생했다....",
-      "pubDate": "2026-11-17T23:27:00+00:00",
-      "category": "애플페이",
-      "source": "조선비즈"
-    },
-    {
-      "title": "토스플레이스, 소상공인 위한 '사장님 쿠폰팩' 출시",
-      "link": "https://n.news.naver.com/mnews/article/018/0006411541?sid=105",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=01941766645647032&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "description": "토스의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스가 소상공인을 위한 혜택 꾸러미 ‘사장님 쿠폰팩’ 서비스를 출시했다. 사장님 쿠폰팩은 매장을 운영하며 매달 빠져나가는 비용을 덜어주는 혜택...",
-      "pubDate": "2026-11-17T23:22:00+00:00",
-      "category": "토스페이",
-      "source": "이데일리"
-    },
-    {
-      "title": "토스플레이스, 사장님 매달 나가는 비용 쿠폰으로 덜어준다",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=757616",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=757616",
-      "description": "비바리퍼블리카(토스)의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스(대표 최재호)는 사장님이 매장을 운영하며 매달 빠져나가는 비용을 덜어주기 위해 혜택 꾸러미 '사장님 쿠폰팩'을 선보였다고 18일...",
-      "pubDate": "2026-11-17T23:04:00+00:00",
-      "category": "토스페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "휴머스온, 카카오페이 대량 메시징 솔루션 구축⋯\"안정적 운영 지원\"",
-      "link": "https://n.news.naver.com/mnews/article/031/0001075976?sid=105",
-      "originallink": "http://www.inews24.com/view/2027386",
-      "description": "통합 채널 메시지 솔루션 기업 휴머스온은 모바일 기반 간편결제·종합 금융 서비스를 제공하는 카카오페이의 대량 메시징 솔루션을 구축해 안정적인 운영을 지원하고 있다고 18일 밝혔다. 카카오톡을 통한 송금·정산...",
-      "pubDate": "2026-11-17T22:40:00+00:00",
-      "category": "카카오페이",
-      "source": "아이뉴스24"
-    },
-    {
-      "title": "현대카드 이어 카카오뱅크도 애플페이 도입…체크카드로 확장",
-      "link": "http://www.bizwnews.com/news/articleView.html?idxno=152195",
-      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=152195",
-      "description": "현대카드에 이어 국내 애플페이에 카카오뱅크가 합류했다. 사진=챗GPT AI 이미지  현대카드가 주도해 온 국내 애플페이에 카카오뱅크가 합류했다. 체크카드와 청소년용 카드로 이용 기반이 넓어지면서 애플페이가...",
-      "pubDate": "2026-11-17T22:18:00+00:00",
-      "category": "애플페이",
-      "source": "비즈월드뉴스"
-    },
-    {
-      "title": "카뱅도 애플페이…토스·네이버 단말기 경쟁, 카드업계 확산 앞당길까",
-      "link": "https://n.news.naver.com/mnews/article/119/0003156406?sid=101",
-      "originallink": "https://www.dailian.co.kr/news/view/1716190/?sc=Naver",
-      "description": "카카오뱅크의 합류로 국내 애플페이 지원 금융사는 두 곳으로 늘었다. 전업 카드사 가운데 서비스를 제공하는 곳은 여전히 현대카드가 유일하다. 신한카드와 KB국민카드 등이 후발 주자로 거론돼 왔으며, 신한카드는...",
-      "pubDate": "2026-11-17T22:05:00+00:00",
-      "category": "토스페이",
-      "source": "데일리안"
-    },
-    {
-      "title": "[BS모닝] 카카오뱅크, 은행권 첫 애플페이 도입…인뱅 ‘페이 경쟁’ 신...",
-      "link": "http://www.segyebiz.com/newsView/20261117517731?OutUrl=naver",
-      "originallink": "http://www.segyebiz.com/newsView/20261117517731?OutUrl=naver",
-      "description": "18일 금융권에 따르면 카카오뱅크는 지난 16일부터 애플페이 서비스를 시작했다. 카카오뱅크 체크카드와 만 14세 이상 청소년 전용 선불카드인 ‘미니(mini)카드’를 애플 지갑에 등록하면 아이폰과 애플워치 등으로 온...",
-      "pubDate": "2026-11-17T22:02:00+00:00",
-      "category": "애플페이",
-      "source": "[BS모닝] 카카오뱅크, 은행권 첫 애플페이 도입…인뱅 ‘페이 경쟁’ 신호탄"
-    },
-    {
-      "title": "애플페이·아이클라우드·앱스토어 동시 장애…이용자 수천 명 불편",
-      "link": "https://www.koreadaily.com/article/20261117133346321",
-      "originallink": "https://www.koreadaily.com/article/20261117133346321",
-      "description": "애플의 모바일 결제 서비스 애플페이와 아이클라우드, 앱스토어 등 주요 서비스에서 17일 접속 및 이용 장애가 발생해 수천 명의 사용자가 불편을 겪었다. KTLA와 IT 전문매체 등에 따르면 이날 오전 애플페이와 애플...",
-      "pubDate": "2026-11-17T21:34:00+00:00",
-      "category": "애플페이",
-      "source": "미주중앙일보"
-    },
-    {
-      "title": "\"중2부터 카뱅 카드로 애플페이\"…아이폰 좋아하는 10대 홀릴까",
-      "link": "https://n.news.naver.com/mnews/article/421/0009294952?sid=101",
-      "originallink": "https://www.news1.kr/finance/insurance-card/6356901",
-      "description": "특히 10대 여성의 절반 이상이 아이폰을 사용할 정도로 젊은 층의 애플 선호도가 높은 만큼, 카카오뱅크가 애플페이를 앞세워 청소년 금융시장에서 영향력을 확대할 것이란 전망이 나온다. 이미 미니 카드로 확보한 275만...",
-      "pubDate": "2026-11-17T21:30:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스1"
-    },
-    {
-      "title": "애플 \"아이클라우드·애플페이 장애는 내부 업데이트 탓…사이버 공격 ...",
-      "link": "https://n.news.naver.com/mnews/article/421/0009294943?sid=104",
-      "originallink": "https://www.news1.kr/world/usa-canada/6357390",
-      "description": "애플이 17일(현지시간) 아이클라우드·애플페이 등 자사 서비스에서 발생한 대규모 장애 원인은 내부 시스템 업데이트 때문이라고 밝혔다. 애플은 이번 장애가 사이버 공격과는 관련이 없다고 설명했다. 로이터통신에...",
-      "pubDate": "2026-11-17T21:22:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스1"
-    },
-    {
-      "title": "애플 페이·앱스토어·아이클라우드 장애 신고 잇따라",
-      "link": "https://www.tokenpost.kr/news/breaking/439969",
-      "originallink": "https://www.tokenpost.kr/news/breaking/439969",
-      "description": "장애가 거론된 서비스는 애플 페이, 애플 스토어, 아이클라우드, 애플 지원, 앱스토어 등 5개다. 왓처구루(Watcher Guru) X 계정은 17일 게시물에서 \"이용자들이 애플의 여러 서비스에 영향을 미치는 장애를 신고하고 있다...",
-      "pubDate": "2026-11-17T18:16:00+00:00",
-      "category": "애플페이",
-      "source": "tokenpost"
-    },
-    {
-      "title": "카카오뱅크 체크·미니카드 애플페이 지원 시작",
-      "link": "https://www.vegannews.co.kr/news/article.html?no=406708",
-      "originallink": "https://www.vegannews.co.kr/news/article.html?no=406708",
-      "description": "이번 서비스는 카카오뱅크 체크카드와 mini카드에 적용된다. 카드별 이용 가능 여부와 세부 조건은 카카오뱅크 공지에서 확인할 수 있다. 카카오뱅크 카드의 애플페이 이용 안내 이미지. (자료=카카오뱅크 공식 블로그)",
-      "pubDate": "2026-11-17T14:10:00+00:00",
-      "category": "애플페이",
-      "source": "vegannews"
-    },
-    {
-      "title": "네이버, K-베이커리 페스티벌 후원…Npay '페이스사인' 인증 제공",
-      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=320654",
-      "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=320654",
-      "description": "예약에 참여한 약 2만명의 관람객은 지갑이나 카드 없이 안면 인식만으로 간편 결제할 수 있는 기능 '페이스사인'을 이용할 수 있다. 이번 K-베이커리 페스티벌에는 김영모과자점과 나폴레옹과자점, 성심당, 쟝블랑제리...",
-      "pubDate": "2026-11-17T12:58:00+00:00",
-      "category": "네이버페이",
-      "source": "월요신문"
-    },
-    {
-      "title": "애플페이 문턱 낮아졌지만…'수수료' 부담에 혜택 축소 우려",
-      "link": "https://www.asiatime.co.kr/article/20261117500454",
-      "originallink": "https://www.asiatime.co.kr/article/20261117500454",
-      "description": "카카오뱅크 합류로 애플페이 도입 확대 수수료 부담에 카드 혜택 축소 우려 해외 결제망 의존·수수료 유출 논란 [아시아타임즈=김빛나 기자] 수수료 부담을 이유로 카드사들이 도입을 망설였던 애플페이가 카카오뱅크까...",
-      "pubDate": "2026-11-17T11:56:00+00:00",
-      "category": "애플페이",
-      "source": "아시아타임즈"
-    },
-    {
-      "title": "애플페이 확산에 삼성페이도 유료화?…카드 혜택 줄어드나",
-      "link": "https://n.news.naver.com/mnews/article/009/0005765209?sid=101",
-      "originallink": "https://www.mk.co.kr/article/12211644",
-      "description": "17일 금융권에 따르면 카카오뱅크는 전날 체크카드와 청소년용 mini카드에 애플페이 서비스를 도입했다. 2023년 3월 현대카드가 국내 최초로 애플페이를 선보인 지 약 3년 8개월 만에 다른 금융사로 서비스가 확대된 것이다....",
-      "pubDate": "2026-11-17T11:42:00+00:00",
-      "category": "삼성페이",
-      "source": "매일경제"
-    },
-    {
-      "title": "토스, 가입자 3000만 명에 이더리움 지갑 푼다…송금은 되고 코인 매수...",
-      "link": "https://www.wikitree.co.kr/articles/1175409",
-      "originallink": "https://www.wikitree.co.kr/articles/1175409",
-      "description": "은행 앱과 토스 앱이 토스 플레이스 가맹점 단말기에 연결됐고 두 회사는 광주·전남 지역 매장에서 추가 시험을 논의하고 있다. 토스뱅크는 11월 16일 솔라나와 USDC를 이용한 해외 송금 실험 1단계를 마쳤다고 밝혔다....",
-      "pubDate": "2026-11-17T11:26:00+00:00",
-      "category": "토스페이",
-      "source": "위키트리"
-    },
-    {
-      "title": "11월 17일 카카오페이 퀴즈타임…연말정산·직잭팟 문항 정답",
-      "link": "https://www.vegannews.co.kr/news/article.html?no=406638",
-      "originallink": "https://www.vegannews.co.kr/news/article.html?no=406638",
-      "description": "문항별 빈칸 정답 구분…참여 가능 여부는 앱에서 확인 11월 17일 카카오페이 퀴즈타임에 연말정산 플래너와 직잭팟 블랙프라이데이 관련 문항이 공개됐다. 문항별 정답은 각각 ‘절세’와 ‘최저가딜’이다. 연말정산...",
-      "pubDate": "2026-11-17T11:18:00+00:00",
-      "category": "카카오페이",
-      "source": "vegannews"
-    },
-    {
-      "title": "애플페이 합류한 카카오뱅크…수수료 부담, 소비자 영향은",
-      "link": "https://www.news2day.co.kr/article/20261117500366",
-      "originallink": "https://www.news2day.co.kr/article/20261117500366",
-      "description": "인터넷은행, 낮은 수수료율·추가 비용 부담 카드 혜택 축소로 소비자 부담 가중 우려도 [뉴스투데이=전소영 기자] 그간 국내 카드사들이 비용 부담을 이유로 애플페이 도입에 신중한 태도를 보여온 가운데 카카오뱅크가...",
-      "pubDate": "2026-11-17T10:50:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스투데이"
-    },
-    {
-      "title": "카카오뱅크까지 확산된 애플페이...\"수수료 부담, 결국 소비자 몫 되나...",
-      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=67937",
-      "originallink": "http://www.newsroad.co.kr/news/articleView.html?idxno=67937",
-      "description": "카카오뱅크가 애플페이 도입 대열에 합류하면서 그간 카드업계가 우려해 온 수수료 부담과 소비자 혜택 축소 논란이 다시 수면 위로 떠올랐다. 카카오뱅크는 16일 체크카드와 청소년용 mini카드에 애플페이 서비스를...",
-      "pubDate": "2026-11-17T10:40:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스로드"
-    },
-    {
-      "title": "\"삼성페이는 무료인데\"… 애플페이 확산에 소비자 부담 우려",
-      "link": "https://www.newscj.com/news/articleView.html?idxno=3449567",
-      "originallink": "https://www.newscj.com/news/articleView.html?idxno=3449567",
-      "description": "수수료가 고객에게 직접 전가되는지뿐 아니라 할인·포인트·무이자할부 등 카드 혜택이 줄어드는 방식으로 간접적인 부담이 발생하는지 살펴볼 필요가 있다는 지적이 나온다. 애플페이,카카오뱅크,삼성페이,수수료",
-      "pubDate": "2026-11-17T10:02:00+00:00",
-      "category": "삼성페이",
-      "source": "여론조사에 강한 신문- 천지일보"
-    },
-    {
-      "title": "이번엔 카뱅…韓 애플페이 확산이 흔드는 간편결제 수수료 '무료'",
-      "link": "https://n.news.naver.com/mnews/article/421/0009294647?sid=105",
-      "originallink": "https://www.news1.kr/it-science/internet-platform/6357237",
-      "description": "현대카드에 이어 카카오뱅크가 애플페이를 도입했다. 애플페이 확산세가 그간 '무료'로 제공돼 온 간편결제 수수료를 유료화할 수 있다는 분석이 나온다. 17일 업계에 따르면 카카오뱅크는 전날 체크카드와 청소년용...",
-      "pubDate": "2026-11-17T09:59:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스1"
-    },
-    {
-      "title": "애플페이, '수수료·데이터' 과다 논란 '재점화'...업계 \"소비자 피해 우...",
-      "link": "https://www.techm.kr/news/articleView.html?idxno=157459",
-      "originallink": "https://www.techm.kr/news/articleView.html?idxno=157459",
-      "description": "17일 업계에 따르면 카카오뱅크는 체크카드 등에 애플페이를 도입했다. 2023년 3월 현대카드가 신용카드를 통해 애플페이를 선보인지 3년 8개월 만이다. 애플페이는 애플의 간편 결제 서비스다. 2023년 국내 도입 당시 애플이...",
-      "pubDate": "2026-11-17T09:40:00+00:00",
-      "category": "애플페이",
-      "source": "테크M"
-    },
-    {
-      "title": "[메가이슈] 카카오뱅크까지 뚫은 애플페이…결제는 편해졌지만 '수수료...",
-      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065605055554863",
-      "originallink": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065605055554863",
-      "description": "애플페이가 카카오뱅크까지 영역을 넓히면서 국내 간편결제 시장에 변화가 예고되고 있는 상황이다. 소비자 입장에서는 결제 수단이 늘어났지만, 금융사에는 새로운 비용 부담이 생겼다. 특히 체크카드를 주력으로 하는...",
-      "pubDate": "2026-11-17T09:40:00+00:00",
-      "category": "애플페이",
-      "source": "megaeconomy"
-    },
-    {
-      "title": "애플페이 확산에 커지는 결제 수수료 부담...해외 사업자 배만 불리나",
-      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=271609",
-      "originallink": "https://www.asiaa.co.kr/news/articleView.html?idxno=271609",
-      "description": "국내 간편결제 시장에서 애플페이의 영향력이 확대되고 있다. 현대카드에 이어 카카오뱅크까지 서비스를 도입하면서 이용자의 결제 선택지가 넓어졌다. 다만 애플페이는 국내 카드사에 별도 수수료를 부과하는 구조여서...",
-      "pubDate": "2026-11-17T09:36:00+00:00",
-      "category": "애플페이",
-      "source": "아시아A"
-    },
-    {
-      "title": "삼성페이는 공짜, 애플페이는 유료…카카오뱅크 가세에 수수료 논란",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=505186",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=505186",
-      "description": "특히 이번에 애플페이를 도입한 카카오뱅크는 체크카드가 중심이라는 점에서 수익성 문제가 제기된다. 체크카드는 신용카드보다 가맹점 수수료율이 낮고 할부금융 등 결제와 연계한 추가 수익을 확보하기도 어렵다....",
-      "pubDate": "2026-11-17T09:32:00+00:00",
-      "category": "삼성페이",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "애플페이, 3년 8개월 만에 문호 넓어졌지만…'수수료 벽' 넘을까",
-      "link": "https://n.news.naver.com/mnews/article/003/0014328318?sid=105",
-      "originallink": "https://www.newsis.com/view/NISX20261117_0003872131",
-      "description": "17일 업계에 따르면 애플페이는 전날 카카오뱅크가 체크카드와 청소년용 미니카드에 서비스를 도입하면서 국내 지원 금융사가 처음으로 늘어났다. 지난 2023년 3월 현대카드가 국내에서 애플페이를 선보인 이후 약...",
-      "pubDate": "2026-11-17T09:27:00+00:00",
-      "category": "애플페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "카카오뱅크로 확산된 애플페이···금융권에선 간편결제 수수료 전가·...",
-      "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=408760",
-      "originallink": "https://www.todaykorea.co.kr/news/articleView.html?idxno=408760",
-      "description": "17일 투데이코리아 취재를 종합하면, 카카오뱅크는 전날(16일)부터 애플페이 연동을 시작했다. 이는 2023년 현대카드가 처음으로 연동한 지 약 3년8개월여 만에 확산으로, 카카오뱅크가 발급한 체크카드와 미니카드 등이...",
-      "pubDate": "2026-11-17T09:24:00+00:00",
-      "category": "애플페이",
-      "source": "투데이코리아"
-    },
-    {
-      "title": "카카오뱅크로 넓어진 애플페이…수수료 부담 소비자 몫 되나",
-      "link": "https://www.newsway.co.kr/news/view?ud=2026111718184882978",
-      "originallink": "https://www.newsway.co.kr/news/view?ud=2026111718184882978",
-      "description": "카카오뱅크가 애플페이 서비스를 도입하면서 국내 금융사의 수수료 부담과 결제 정보의 해외 유출을 둘러싼 우려가 다시 커지고 있다. 체크카드 중심의 인터넷은행까지 애플페이 도입에 나서면서 금융사의 비용 부담이...",
-      "pubDate": "2026-11-17T09:20:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스웨이"
-    },
-    {
-      "title": "삼성페이는 11년째 무료인데…애플페이 확산에 카드사 수수료 부담 커지...",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=564662",
-      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=564662",
-      "description": "|중앙이코노미뉴스 윤남웅 기자|[그래픽=구글 제미나이(Google Gemini) 활용 이미지]  삼성전자가 삼성페이의 국내 카드사 결제 수수료를 11년째 받지 않고 있는 가운데 애플페이가 카카오뱅크까지 서비스를 확대하면서...",
-      "pubDate": "2026-11-17T09:18:00+00:00",
-      "category": "삼성페이",
-      "source": "중앙이코노미뉴스"
-    },
-    {
-      "title": "애플페이 수수료 중국의 5배…카뱅 도입에 카드 혜택 축소 우려",
-      "link": "https://n.news.naver.com/mnews/article/654/0000211785?sid=101",
-      "originallink": "https://www.kado.net/news/articleView.html?idxno=2085374",
-      "description": "17일 애플에 따르면 카카오뱅크는 전날 자사 체크카드와 청소년용 'mini(미니)카드'에 애플페이를 적용했다. 2023년 3월 현대카드가 국내에 처음 선보인 이후 약 3년 8개월 만에 이용 기반이 확대됐다. 그동안 주요 카드사들은...",
-      "pubDate": "2026-11-17T09:05:00+00:00",
-      "category": "애플페이",
-      "source": "강원도민일보"
-    },
-    {
-      "title": "카카오뱅크까지 확산된 애플페이…수수료 부담은 소비자 몫?",
-      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=320646",
-      "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=320646",
-      "description": "국내 주요 카드사들이 수수료 부담을 이유로 도입을 망설여 온 애플페이를 카카오뱅크가 도입했다. 소비자 편의성 확대라는 명분 이면에 금융사의 수익성 악화와 소비자 부담 전가, 해외 결제 인프라 종속 등 국내...",
-      "pubDate": "2026-11-17T09:04:00+00:00",
-      "category": "애플페이",
-      "source": "월요신문"
-    },
-    {
-      "title": "“삼성페이는 수수료 없는데”…애플페이 수수료에 국내 소비자만 봉 되...",
-      "link": "https://www.dizzotv.com/site/data/html_dir/2026/11/17/2026111780189.html",
-      "originallink": "https://www.dizzotv.com/site/data/html_dir/2026/11/17/2026111780189.html",
-      "description": "카카오뱅크가 애플페이 서비스를 시작하면서 국내 간편결제 시장에 수수료 부담을 둘러싼 논란이 다시 불거지고 있다. 카카오뱅크는 지난 16일부터 체크카드와 청소년용 mini카드에 애플페이 서비스를 도입했다....",
-      "pubDate": "2026-11-17T08:50:00+00:00",
-      "category": "삼성페이",
-      "source": "디지틀조선TV"
-    },
-    {
-      "title": "독점 깨진 애플페이…카카오뱅크, 결제 판도 바꿀까",
-      "link": "https://www.sentv.co.kr/article/view/sentv202611170133",
-      "originallink": "https://www.sentv.co.kr/article/view/sentv202611170133",
-      "description": "카카오뱅크가 애플페이 서비스를 시작했습니다. 현대카드만 쓸 수 있었던 국내 애플페이에 3년 8개월 만에 다른 금융사가 들어온 건데요. 체크카드 고객 1133만명을 확보한 카카오뱅크가 현대카드에 쏠렸던 카드 발급과...",
-      "pubDate": "2026-11-17T08:46:00+00:00",
-      "category": "애플페이",
-      "source": "서울경제TV"
-    },
-    {
-      "title": "카카오뱅크 애플페이 도입에 카드업계 ‘눈치보기’...수수료 부담에 주...",
-      "link": "https://www.m-economynews.com/news/article.html?no=73190",
-      "originallink": "https://www.m-economynews.com/news/article.html?no=73190",
-      "description": "현대카드 독점체제 깨졌지만 신한·KB국민카드 도입 미정...삼성페이 유료화 가능성도 부담 카카오뱅크가 애플페이 서비스를 도입하면서 현대카드의 독점체제가 깨졌지만, 카드업계는 추가 도입에 신중한 모습을 보이고...",
-      "pubDate": "2026-11-17T08:42:00+00:00",
-      "category": "애플페이",
-      "source": "m-economynews"
-    },
-    {
-      "title": "(단독)토스뱅크, 애플페이 이르면 이번 주 출시",
-      "link": "http://www.newstomato.com/ReadNews.aspx?no=1320827&inflow=N",
-      "originallink": "http://www.newstomato.com/ReadNews.aspx?no=1320827&inflow=N",
-      "description": "토스뱅크의 애플페이 출시가 가시화하면서 금융사 간 결제 서비스 경쟁에도 관심이 쏠립니다. 앞서 카카오뱅크는 전날 애플페이 결제 지원을 시작했습니다. (사진=토스뱅크)",
-      "pubDate": "2026-11-17T08:42:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스토마토"
-    },
-    {
-      "title": "카드업권, 애플페이 인뱅 진출에도 머뭇…삼성페이 '눈치'",
-      "link": "https://n.news.naver.com/mnews/article/001/0016447248?sid=101",
-      "originallink": "https://www.yna.co.kr/view/AKR20261117137300002?input=1195m",
-      "description": "삼성페이도 수수료 부과할까 우려…은행 법인영업 불똥 걱정도 배영경 강류나 기자 = 카드업계가 카카오뱅크의 애플페이 도입 파장에 촉각을 세우면서도 복잡한 셈법 속에 추가 도입에 속도를 못 내고 있다. 현대카드...",
-      "pubDate": "2026-11-17T08:33:00+00:00",
-      "category": "삼성페이",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "토스·네이버페이 고전…홀로 웃은 카카오페이",
-      "link": "https://n.news.naver.com/mnews/article/015/0005354884?sid=101",
-      "originallink": "https://www.hankyung.com/article/2026111726761",
-      "description": "기존 사업에 집중한 카카오페이는 결제·금융서비스 매출이 고르게 늘면서 호실적을 거뒀다. 17일 금융권에 따르면 토스의 올 3분기 연결 기준 영업이익은 184억원으로 지난해 같은 기간(878억원)보다 79% 급감했다. 핵심...",
-      "pubDate": "2026-11-17T08:28:00+00:00",
-      "category": "네이버페이",
-      "source": "한국경제"
-    },
-    {
-      "title": "카카오뱅크 '애플페이' 합류…'체크카드' 기반 서비스 확인",
-      "link": "https://www.consumuch.com/news/articleView.html?idxno=79587",
-      "originallink": "https://www.consumuch.com/news/articleView.html?idxno=79587",
-      "description": "■카카오뱅크 애플페이 '체크카드' 기반 카카오뱅크 애플페이는 체크카드를 기반으로 한다는 점에서 결제 구조에 차이가 있다. 체크카드는 연결 계좌에 잔액이 부족하면 결제가 거절된다. 특히 여러 계좌와 카드를 보유한...",
-      "pubDate": "2026-11-17T08:28:00+00:00",
-      "category": "애플페이",
-      "source": "컨슈머치"
-    },
-    {
-      "title": "애플페이 확산에 기대와 우려 교차…수수료 부담 변수",
-      "link": "https://n.news.naver.com/mnews/article/001/0016447224?sid=105",
-      "originallink": "https://www.yna.co.kr/view/AKR20261117151000017?input=1195m",
-      "description": "카카오뱅크도 도입…결제 편의성 확대 속 비용 소비자 전가 우려 카드 할인·포인트 적립 혜택 축소 가능성…금융사 수익성 부담 주목 카카오뱅크가 애플페이 서비스를 도입하면서 국내 간편결제 시장 확대에 대한 기대와...",
-      "pubDate": "2026-11-17T08:23:00+00:00",
-      "category": "애플페이",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "카카오뱅크 가세에 애플페이 판도 변화…현대카드 수성 시험대",
-      "link": "https://www.ceoscoredaily.com/page/view/2026111714384106686",
-      "originallink": "https://www.ceoscoredaily.com/page/view/2026111714384106686",
-      "description": "카카오뱅크가 애플페이 서비스를 도입하면서 현대카드가 누려온 국내 독점 체제가 막을 내리게 됐다. 애플페이 도입 이후 개인 신용판매 시장에서 점유율을 높여온 현대카드도 고객 확보와 이용액 유지라는 과제를...",
-      "pubDate": "2026-11-17T08:22:00+00:00",
-      "category": "애플페이",
-      "source": "CEOSCOREDAILY"
-    },
-    {
-      "title": "체크카드로 넓어진 애플페이…수수료 부담에 혜택 축소 우려",
-      "link": "https://www.etoday.co.kr/news/view/2649412",
-      "originallink": "https://www.etoday.co.kr/news/view/2649412",
-      "description": "이투데이=손희정 기자 | 삼성페이는 무료…애플페이 수수료 약 0.15% 간편결제 유료화 확산 땐 금융사 비용 증가 애플페이가 카카오뱅크까지 영역을 넓히면서 국내 간편결제 시장에 미칠 영향에 관심이 쏠린다. 카드사에...",
-      "pubDate": "2026-11-17T08:20:00+00:00",
-      "category": "애플페이",
-      "source": "이투데이"
-    },
-    {
-      "title": "카카오뱅크 애플페이 합류에도 카드사들 '신중'··· 0.15% 수수료 부담",
-      "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308075",
-      "originallink": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308075",
-      "description": "카카오뱅크가 애플페이 서비스를 시작하면서 현대카드가 약 3년 8개월간 유지해 온 국내 애플페이 독점 체제가 막을 내렸다. 하지만 신한카드, KB국민카드 등 주요 카드사들은 여전히 도입을 서두르지 않고 있다....",
-      "pubDate": "2026-11-17T08:14:00+00:00",
-      "category": "애플페이",
-      "source": "그린포스트코리아"
-    },
-    {
-      "title": "애플페이 확산에…간편결제 수수료 소비자 전가 우려",
-      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261117010006702",
-      "originallink": "https://www.asiatoday.co.kr/kn/view.php?key=20261117010006702",
-      "description": "아시아투데이 이지선 기자 = 카카오뱅크가 체크카드에 애플페이를 도입하면서 간편결제 수수료 부담이 소비자에게도 전가될 수 있다는 우려가 제기된다. 국내 카드사에 별도 결제 수수료를 받지 않는 삼성페이와 달리...",
-      "pubDate": "2026-11-17T08:12:00+00:00",
-      "category": "애플페이",
-      "source": "아시아투데이"
-    },
-    {
-      "title": "애플페이 확산에 수수료 부담 부각…소비자 불똥 우려",
-      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1426138",
-      "originallink": "https://daily.hankooki.com/news/articleView.html?idxno=1426138",
-      "description": "사진=애플페이 제공 카카오뱅크가 애플페이를 도입하면서 높은 수수료에 따른 금융사의 비용 부담과 국내 결제 산업에 미칠 영향을 살펴봐야 한다는 지적이 나오고 있다. 특히 체크카드 중심 인터넷은행의 애플페이...",
-      "pubDate": "2026-11-17T08:12:00+00:00",
-      "category": "애플페이",
-      "source": "데일리한국"
-    },
-    {
-      "title": "카카오뱅크, 은행권 최초 애플페이 도입",
-      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=89712",
-      "originallink": "https://www.industrynews.co.kr/news/articleView.html?idxno=89712",
-      "description": "수 있어 10대 이용자들의 결제 편의성도 대폭 높아질 전망이다. 카카오뱅크 관계자는 \"체크카드 시장에서 높은 점유율을 보유한 카카오뱅크의 애플페이 도입으로 고객의 결제 선택권이 한층 넓어지게 됐다\"고 밝혔다.",
-      "pubDate": "2026-11-17T08:04:00+00:00",
-      "category": "애플페이",
-      "source": "인더스트리뉴스"
-    },
-    {
-      "title": "현대카드 3년8개월 독점 애플페이 판 흔든 카카오뱅크, 추가 참전 노렸...",
-      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=452199",
-      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=452199",
-      "description": "카카오뱅크가 애플페이를 도입하면서 현대카드가 사실상 독점하던 국내 애플페이 시장이 흔들릴 가능성이 열렸다. 경쟁 구도가 달라지면서 애플페이 도입 여부를 오랜 기간 저울질해 온 전업계 카드사들의 움직임에도...",
-      "pubDate": "2026-11-17T08:04:00+00:00",
-      "category": "애플페이",
-      "source": "비즈니스포스트"
-    },
-    {
-      "title": "현카 독점 깨진 애플페이…다음 타자는 토스뱅크·KB·신한?",
-      "link": "https://news.mtn.co.kr/article/2026111716055338417",
-      "originallink": "https://news.mtn.co.kr/article/2026111716055338417",
-      "description": "/제공=뉴스1카카오뱅크가 애플페이 서비스를 출시하면서, '다음 타자'가 누가 될 것인지에 소비자 관심이 쏠리고 있다. 애플과 페이 연동 협의를 이어왔던 토스뱅크와 KB국민카드, 신한카드 등이 유력한 후보로 꼽힌다....",
-      "pubDate": "2026-11-17T08:04:00+00:00",
-      "category": "애플페이",
-      "source": "MTN NEWS"
-    },
-    {
-      "title": "카카오뱅크가 넓힌 애플페이 선택지…모바일 결제 경쟁 '새 국면'",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=757548",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=757548",
-      "description": "특히 카카오뱅크는 애플페이를 통해 고객의 계좌 이용을 늘리고 결제 사업도 확대하려는 구상이다. 내년 체크카드 결제액 30조원 돌파를 목표로 애플페이를 활용하는 한편, 향후 신용판매와 가맹점 결제로 사업 범위를...",
-      "pubDate": "2026-11-17T08:02:00+00:00",
-      "category": "애플페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "\"수수료에 삼성페이도 변수\"… 카뱅 애플페이 출시에 고민 빠진 카드사",
-      "link": "https://n.news.naver.com/mnews/article/469/0000966102?sid=101",
-      "originallink": "https://www.hankookilbo.com/news/article/A2026111714240001797?did=NA",
-      "description": "카카오뱅크가 애플페이 서비스를 시작하면서 기존 신용카드사의 고민이 깊어지고 있다. 그동안 대형 카드사들은 애플페이 도입을 준비하고도 수수료 등에 대한 부담으로 서비스 출시를 주저해 왔는데, 인터넷은행이...",
-      "pubDate": "2026-11-17T08:01:00+00:00",
-      "category": "삼성페이",
-      "source": "hankookilbo"
-    },
-    {
-      "title": "삼성페이 11년째 무료인데…애플페이는 유료 수수료 논란",
-      "link": "https://www.newspim.com/news/view/20261117001228",
-      "originallink": "https://www.newspim.com/news/view/20261117001228",
-      "description": "최근에는 애플페이가 카카오뱅크까지 서비스를 확대하면서 수수료 부담이 국내 간편결제 시장 전반으로 번질 수 있다는 우려가 나온다. 금융사들이 늘어나는 비용을 감당하기 위해 카드 할인과 포인트 적립 등 소비자...",
-      "pubDate": "2026-11-17T07:53:00+00:00",
-      "category": "삼성페이",
-      "source": "뉴스핌"
-    },
-    {
-      "title": "카카오뱅크로 확산된 애플페이 … 결제 수수료 부담에 소비자 전가 우려...",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/17/2026111750276.html",
-      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/11/17/2026111750276.html",
-      "description": "뉴데일리 윤아름 기자 = 애플페이가 카카오뱅크까지 영역을 넓히면서 국내 간편 결제 시장에 파장이 예상된다. 결제 편의성을 앞세워 이용처를 확대하고 있지만 삼성페이와 달리 금융사에 수수료를 부과하는 구조라는...",
-      "pubDate": "2026-11-17T07:46:00+00:00",
-      "category": "애플페이",
-      "source": "뉴데일리경제"
-    },
-    {
-      "title": "카카오뱅크까지 번진 애플페이… 수수료 전가·국부 유출 우려 확산",
-      "link": "https://www.mediapen.com/news/view/1138074",
-      "originallink": "https://www.mediapen.com/news/view/1138074",
-      "description": "국내 주요 카드사들이 과도한 수수료 비용을 이유로 도입을 미뤄온 애플페이를 카카오뱅크가 도입하면서, 국내 결제 산업 전반의 수익성 악화와 소비자 혜택 축소, 나아가 데이터 주권 유출을 둘러싼 우려가 커지고 있다....",
-      "pubDate": "2026-11-17T07:42:00+00:00",
-      "category": "애플페이",
-      "source": "미디어펜"
-    },
-    {
-      "title": "카톡도 실패한 코인지갑...테더 송금 앞세운 토스는 다를까 [S마켓 인사...",
-      "link": "https://n.news.naver.com/mnews/article/011/0004683162?sid=101",
-      "originallink": "https://www.sedaily.com/article/20115493?ref=naver",
-      "description": "카카오 클립은 출시 당시 클레이(KLAY) 등 클레이튼 기반 코인과 NFT만을 지원했고 라인 도시 월렛과 네이버페이 월렛 역시 일반 가상화폐보다 NFT에 초점을 맞췄다. 반면 토스는 주요 달러 스테이블코인 USDT·USDC를 지원해...",
-      "pubDate": "2026-11-17T07:36:00+00:00",
-      "category": "토스페이",
-      "source": "서울경제"
-    },
-    {
-      "title": "애플페이 '수수료 나비효과'…소비자 전가 우려 확산",
-      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1732015",
-      "originallink": "https://www.ebn.co.kr/news/articleView.html?idxno=1732015",
-      "description": "카카오뱅크 역시 애플페이 도입으로 신규 고객을 확보하고 계좌 이용을 활성화하면 결제 부문의 비용을 다른 금융서비스 수익으로 상쇄할 여지가 있다. 문제는 이런 효과가 기대에 미치지 못할 경우다. 금융사가 늘어난...",
-      "pubDate": "2026-11-17T07:34:00+00:00",
-      "category": "애플페이",
-      "source": "EBN"
-    },
-    {
-      "title": "카카오뱅크까지 번진 애플페이…수수료 부담에 소비자만 '피해'",
-      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=884237",
-      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=884237",
-      "description": "국내 주요 카드사들이 비용 부담을 이유로 도입을 망설여 온 애플페이를 카카오뱅크가 도입하면서 이목이 쏠리고 있다. 연합뉴스 | 서울=한스경제 김진영 기자 | 국내 주요 카드사들이 비용 부담을 이유로 도입을 망설여...",
-      "pubDate": "2026-11-17T07:18:00+00:00",
-      "category": "애플페이",
-      "source": "한스경제"
-    },
-    {
-      "title": "\"카드 꽂아주세요\" 옛말 될까…3년 8개월 만의 애플페이 확대",
-      "link": "https://n.news.naver.com/mnews/article/008/0005442410?sid=101",
-      "originallink": "https://www.mt.co.kr/finance/2026/11/18/2026111714000270469",
-      "description": "3년 8개월 만의 애플페이 추가 도입으로 국내 결제 인프라에 변화가 생길지 주목된다. 애플페이가 확산하면 신용카드를 꽂는 것이 아닌 대는 방식의 NFC(근거리 무선 통신) 기반 결제가 보편화할 수 있다. 앞서...",
-      "pubDate": "2026-11-17T07:06:00+00:00",
-      "category": "애플페이",
-      "source": "머니투데이"
-    },
-    {
-      "title": "현대카드 없으면 못 썼는데…애플페이 판도 바꾼 '새 주자'",
-      "link": "https://www.wikitree.co.kr/articles/1175312",
-      "originallink": "https://www.wikitree.co.kr/articles/1175312",
-      "description": "카카오뱅크 / 뉴스1카카오뱅크의 참전은 정체되어 있던 국내 간편결제 판도에 불을 지폈다. 금융권에서는 토스뱅크가 연내 서비스 개시를 목표로 시스템 연동을 추진 중인 것으로 파악된다. 신한카드와 KB국민카드 등...",
-      "pubDate": "2026-11-17T06:16:00+00:00",
-      "category": "애플페이",
-      "source": "위키트리"
-    },
-    {
-      "title": "싱가포르에 모인 K핀테크…해외송금·스테이블코인 승부",
-      "link": "https://n.news.naver.com/mnews/article/030/0003486648?sid=101",
-      "originallink": "https://www.etnews.com/20261117000075",
-      "description": "결제를 실행하는 환경에서 필요한 결제·정산 인프라 기술과 현황을 공개한다. 국내에서는 이은미 토스뱅... 지난해보다 부스 규모를 1.5배 확대하고 글로벌 간편결제와 해외송금·정산, 스테이블코인 관련 사업을...",
-      "pubDate": "2026-11-17T06:01:00+00:00",
-      "category": "간편결제",
-      "source": "전자신문"
-    },
-    {
-      "title": "현대카드 독점 깨진 애플페이…카카오뱅크 참전, 결제시장 '요동'",
-      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147176",
-      "originallink": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147176",
-      "description": "신중한 태도를 유지할 것인지에 따라 금융회사들의 대응이 엇갈릴 전망\"이라며 \"향후 토스뱅크를 비롯한 후속 참여사가 얼마나 늘어날지가 국내 간편결제 시장의 경쟁 구도를 가를 주요 변수가 될 것으로 보인다\"고 말했다.",
-      "pubDate": "2026-11-17T05:58:00+00:00",
-      "category": "애플페이",
-      "source": "오피니언뉴스"
-    },
-    {
-      "title": "애플페이 확산에 미소짓는 삼성전자, 왜?",
-      "link": "https://www.newsway.co.kr/news/view?ud=2026111711233653294",
-      "originallink": "https://www.newsway.co.kr/news/view?ud=2026111711233653294",
-      "description": "또다른 인터넷전문은행인 토스뱅크도 연내 애플페이를 도입할 계획인 것으로 알려졌다. 애플페이 생태계가 확산하면서 국내 카드사들의 고심은 더 커졌다. 삼성페이가 국내 간편결제 시장에서 차지하는 영향력이 큰 만큼...",
-      "pubDate": "2026-11-17T05:58:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스웨이"
-    },
-    {
-      "title": "대형사 '텃밭' 노리는 카카오페이·토스證, WM 부문 키운다",
-      "link": "https://www.g-enews.com/view.php?ud=202611171207546549923c501012_1",
-      "originallink": "https://www.g-enews.com/view.php?ud=202611171207546549923c501012_1",
-      "description": "토스증권과 카카오페이증권 등 이른바 '핀테크 증권사'들이 월간활성사용자(MAU)를 앞세워 리테일(위탁매매) 부문에서 가파른 성장세를 이어가고 있다. 다만 개인 투자자의 거래 대금에 의존하는 수익 구조가 한계로...",
-      "pubDate": "2026-11-17T05:02:00+00:00",
-      "category": "카카오페이",
-      "source": "글로벌이코노믹"
-    },
-    {
-      "title": "카카오뱅크 합류로 넓어진 애플페이…수수료 부담은 숙제",
-      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=301447",
-      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=301447",
-      "description": "카카오뱅크의 합류로 국내 애플페이 이용 기반이 넓어지면서 금융사의 결제 수수료 부담에도 관심이 쏠린다. 아이폰을 사용하는 젊은 고객을 확보할 수 있다는 기대와 함께, 결제가 늘어날수록 발생하는 비용을 따져야...",
-      "pubDate": "2026-11-17T05:02:00+00:00",
-      "category": "애플페이",
-      "source": "파이낸셜포스트"
-    },
-    {
-      "title": "카뱅은 뛰어들었는데⋯카드사들 애플페이 도입 '일단 신중'",
-      "link": "https://www.etoday.co.kr/news/view/2649227",
-      "originallink": "https://www.etoday.co.kr/news/view/2649227",
-      "description": "이투데이=전아현 기자 | 현대카드 독점 3년 8개월 만에 종료⋯카뱅, 체크카드 결제 지원 애플페이 수수료 부담⋯삼성페이 유료화 가능성도 변수 카카오뱅크가 애플페이를 도입하면서 현대카드의 독점 구도가 깨졌지만...",
-      "pubDate": "2026-11-17T05:00:00+00:00",
-      "category": "애플페이",
-      "source": "이투데이"
-    },
-    {
-      "title": "[더밸류 브리핑] 오늘의 디지털금융 소식...두나무·네이버페이",
-      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203381",
-      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=203381",
-      "description": "또 네이버페이는 ‘K-베이커리 페스티벌’ 공식 스폰서로 참여해 ‘페이스사인’ 기반 입장과 결제 서비스를 제공한다. ◆ 두나무, 금융 AI 학술대회 ‘ICAIF 2026’ 논문 3편 채택 두나무(대표 오경석)가 세계적인 금융...",
-      "pubDate": "2026-11-17T04:44:00+00:00",
-      "category": "네이버페이",
-      "source": "더밸류뉴스"
-    },
-    {
-      "title": "[초점] 카카오뱅크, 은행권 최초 애플페이 도입…삼성페이 유료화로 번...",
-      "link": "http://www.newswatch.kr/news/articleView.html?idxno=81929",
-      "originallink": "http://www.newswatch.kr/news/articleView.html?idxno=81929",
-      "description": "최근에는 토스플레이스의 '토스 프론트'와 네이버페이의 'Npay 커넥트' 등을 통해 NFC 결제 지원 단말기 보급이 확대되고 있다. 현대카드에 이어 카카오뱅크가 애플페이 서비스를 선보인 가운데 다른 국내 금융사들의...",
-      "pubDate": "2026-11-17T04:26:00+00:00",
-      "category": "삼성페이",
-      "source": "뉴스워치"
-    },
-    {
-      "title": "[테크 NOW] 네이버ㆍ네이버페이",
-      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611171258147910442",
-      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611171258147910442",
-      "description": "▲‘페이스사인’으로 입장부터 결제까지…네이버페이, ‘K-베이커리 페스티벌’ 공식 스폰서 참여 네이버페이가 전국 유명 베이커리와 디저트 브랜드가 한자리에 모이는 ‘K-베이커리 페스티벌’에 공식 스폰서로...",
-      "pubDate": "2026-11-17T04:02:00+00:00",
-      "category": "네이버페이",
-      "source": "대한경제"
-    },
-    {
-      "title": "中 국경 넘는 QR결제 주도한다...네이버·카카오·삼성페이 촉각",
-      "link": "https://dealsite.co.kr/articles/172970",
-      "originallink": "https://dealsite.co.kr/articles/172970",
-      "description": "국내에서는 네이버페이·카카오페이 등 간편결제사뿐 아니라 삼성전자와BC카드,은행들이 해외QR결제 시장을 넓히고 있다. APEC에서의 논의 진전으로 역내 결제망이 연결되면 새 시장에 진출할 때 드는 비용을 줄일...",
-      "pubDate": "2026-11-17T03:32:00+00:00",
-      "category": "삼성페이",
-      "source": "딜사이트"
-    },
-    {
-      "title": "네이버페이, 베이커리 축제서 안면인식 입장·결제 지원",
-      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=93428",
-      "originallink": "https://www.thereport.co.kr/news/articleView.html?idxno=93428",
-      "description": "네이버페이(Npay)는 오는 18~20일 서울 광화문광장에서 열리는 'K-베이커리 페스티벌'에 공식 스폰서로 참여해 간편결제와 입장 서비스를 제공한다고 17일 밝혔다. 이번 행사에는 전국 베이커리·디저트 브랜드 110여...",
-      "pubDate": "2026-11-17T03:22:00+00:00",
-      "category": "네이버페이",
-      "source": "더리포트"
     }
   ],
-  "lastFetch": "2026-12-17T03:13:26.619896+00:00"
+  "lastFetch": "2026-12-18T02:08:13.117969+00:00"
 }
