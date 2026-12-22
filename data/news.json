@@ -1,6 +1,465 @@
 {
   "articles": [
     {
+      "title": "카카오페이와 포스텍이 금융 AI의 신뢰성을 함께 연구하는 이유",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=761861",
+      "originallink": "https://www.econovill.com/news/articleView.html?idxno=761861",
+      "description": "카카오페이가 22일 포항공과대학교(POSTECH·포스텍)와 AI 분야 산학협력을 위한 업무협약(MOU)을 맺고 기술 공동연구와 인재 양성에 나선다고 밝혔다. 디지털·AI 취약계층의 역량을 높이는 사업도 함께 추진한다. 금융 AI...",
+      "pubDate": "2026-12-22T03:36:00+00:00",
+      "category": "카카오페이",
+      "source": "이코노믹리뷰"
+    },
+    {
+      "title": "카카오페이·포스텍, 금융 AI 공동연구 및 인재 양성 협력",
+      "link": "https://www.lawissue.co.kr/view.php?ud=202612221104535879817d053b9_12",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=202612221104535879817d053b9_12",
+      "description": "카카오페이는 포항공과대학교(POSTECH)와 인공지능(AI) 분야 산학협력 업무협약을 맺었다고 22일 밝혔다. 카카오페이에 따르면 포스텍에서 열린 협약식에는 신원근 카카오페이 대표와 김성근 포스텍 총장 등이...",
+      "pubDate": "2026-12-22T03:12:00+00:00",
+      "category": "카카오페이",
+      "source": "로이슈"
+    },
+    {
+      "title": "[단독] 현대카드, 5년 만에 간편결제 '핀페이' 철수한다",
+      "link": "https://n.news.naver.com/mnews/article/374/0000550786?sid=101",
+      "originallink": "https://biz.sbs.co.kr/article_hub/20000354347?division=NAVER",
+      "description": "현대카드가 간편결제 시장에서 5년 만에 철수합니다. 500억원을 투입한 결제 자회사도 적자를 벗어나지 못하면서 정태영 부회장의 신사업 전략에 빨간불이 켜졌습니다. 이민후 기자, 현대카드가 어떤 서비스를 접는...",
+      "pubDate": "2026-12-22T02:56:00+00:00",
+      "category": "간편결제",
+      "source": "SBS Biz"
+    },
+    {
+      "title": "카카오페이, 포스텍과 AI 협력…인재 양성∙산학 프로젝트 추진",
+      "link": "https://www.it-b.co.kr/news/articleView.html?idxno=91237",
+      "originallink": "https://www.it-b.co.kr/news/articleView.html?idxno=91237",
+      "description": "카카오페이가 포항공과대학교(POSTECH)와 인공지능(AI) 분야 산학협력을 위한 업무협약을 체결했다고 22일 밝혔다. 양 기관은 금융 AI 에이전트 및 AI 신뢰성 분야의 공동연구를 비롯해, 현장 기반 AI 인재 양성과 디지털·AI...",
+      "pubDate": "2026-12-22T02:50:00+00:00",
+      "category": "카카오페이",
+      "source": "아이티비즈"
+    },
+    {
+      "title": "지갑 없는 결제에 지갑 여는 토스·네이버 … 생체결제 '쩐의 전쟁'",
+      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250117.html",
+      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250117.html",
+      "description": "뉴데일리 홍지아 기자 = 토스와 네이버페이의 결제 경쟁이 스마트폰을 넘어 얼굴과 손바닥으로 번지고 있다. 오프라인 결제 시장의 주도권을 쥐기 위해 가맹점에는 단말기 무상 설치를 지원하고 소비자에게는 할인...",
+      "pubDate": "2026-12-22T02:30:00+00:00",
+      "category": "토스페이",
+      "source": "뉴데일리경제"
+    },
+    {
+      "title": "화순군, 고향사랑기부제 연말 이벤트…선착순 1000명 네이버페이 지급",
+      "link": "https://n.news.naver.com/mnews/article/382/0001311896?sid=102",
+      "originallink": "https://sports.donga.com/region/article/all/20261222/135245167/1",
+      "description": "행사 기간 화순군에 10만원 이상 기부한 사람 가운데 선착순 1000명에게 네이버페이 1만원 쿠폰을 지급한다. 이번 행사는 기존 고향사랑기부제 혜택에 추가 보상을 더해 기부 참여를 유도하고, 한 해 동안 지역에 관심을...",
+      "pubDate": "2026-12-22T02:18:00+00:00",
+      "category": "네이버페이",
+      "source": "스포츠동아"
+    },
+    {
+      "title": "카카오페이, 포스텍과 금융 AI 공동연구·인재 양성 나선다",
+      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92020",
+      "originallink": "https://www.industrynews.co.kr/news/articleView.html?idxno=92020",
+      "description": "인더스트리뉴스 김은경 기자  카카오페이(대표 신원근)가 포항공과대학교(POSTECH)와 손잡고 금융 인공지능(AI) 기술 공동연구와 전문 인재 양성에 나선다. 카카오페이는 POSTECH과 AI 분야 산학협력을 위한 업무협약(MOU)...",
+      "pubDate": "2026-12-22T02:16:00+00:00",
+      "category": "카카오페이",
+      "source": "인더스트리뉴스"
+    },
+    {
+      "title": "카카오페이 퀴즈타임 정답 12월 22일, 예감 완료하면 알려주는 총 예상...",
+      "link": "https://www.wikitree.co.kr/articles/1185306",
+      "originallink": "https://www.wikitree.co.kr/articles/1185306",
+      "description": "12월 22일 카카오페이 퀴즈타임에는 문제가 1개 나왔다. 둘 중 하나를 골라 참여하는 '예감' 서비스에서 출제됐으며, 예감을 마친 뒤 확인할 수 있는 항목을 묻는 내용이다.카카오페이 예감 총 예상 보상 정답이 문제는 '둘 중...",
+      "pubDate": "2026-12-22T02:12:00+00:00",
+      "category": "카카오페이",
+      "source": "위키트리"
+    },
+    {
+      "title": "카카오페이·포스텍, AI 공동연구·인재양성 협약",
+      "link": "https://n.news.naver.com/mnews/article/277/0005859601?sid=101",
+      "originallink": "https://view.asiae.co.kr/article/2026122211012410303",
+      "description": "카카오페이는 포항공과대(포스텍)와 인공지능(AI) 분야 산학협력을 위한 업무협약(MOU)을 체결했다고 22일 밝혔다. 양측은 금융 AI 에이전트와 개인화 서비스 등 산업용 AI 기술을 비롯해 AI 신뢰성과 사회적 영향에 관한...",
+      "pubDate": "2026-12-22T02:01:00+00:00",
+      "category": "카카오페이",
+      "source": "아시아경제"
+    },
+    {
+      "title": "카카오페이·포스텍, 금융 AI 공동연구 맞손…신뢰성·안전성 강화",
+      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576990938456",
+      "originallink": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576990938456",
+      "description": "카카오페이가 포항공과대학교(POSTECH·포스텍)와 손잡고 금융 인공지능(AI) 기술의 신뢰성과 안전성 확보에 나선다. 금융 AI 에이전트와 개인화 서비스 등 핵심 기술에 대한 공동연구를 추진하고 산업 현장에 필요한...",
+      "pubDate": "2026-12-22T01:38:00+00:00",
+      "category": "카카오페이",
+      "source": "megaeconomy"
+    },
+    {
+      "title": "카카오페이·포스텍, 금융 AI 공동연구…인재 양성·취약계층 교육 협력",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897113",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897113",
+      "description": "| 서울=한스경제 유은주 기자 | 카카오페이가 포항공과대학교(POSTECH)와 금융 인공지능(AI) 기술 공동연구와 전문 인재 양성에 나선다. 금융 AI 에이전트와 개인화 서비스 연구를 비롯해 AI 신뢰성 확보와 디지털...",
+      "pubDate": "2026-12-22T01:18:00+00:00",
+      "category": "카카오페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "카카오페이, 포스텍과 AI 산학협력 협약…금융 에이전트 공동연구 착수",
+      "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89645",
+      "originallink": "https://www.pointe.co.kr/news/articleView.html?idxno=89645",
+      "description": "카카오페이가 포항공과대학교(POSTECH·포스텍)와 인공지능(AI) 분야 산학협력에 나선다. 금융 현장에 특화된 AI 서비스 역량과 대학의 연구 인프라를 결합해 기술 고도화부터 인재 육성, 디지털 취약계층 지원까지...",
+      "pubDate": "2026-12-22T01:12:00+00:00",
+      "category": "카카오페이",
+      "source": "포인트경제"
+    },
+    {
+      "title": "카카오페이, 포항공대와 AI 산학협력…\"금융 AI 고도화\"",
+      "link": "https://www.ajunews.com/view/20261222095840155",
+      "originallink": "https://www.ajunews.com/view/20261222095840155",
+      "description": "금융 AI 에이전트 등 공동연구 추진 인재 양성 및 디지털 취약계층 교육 협력 아주경제=김윤섭 기자 angks678@ajunews.com 카카오페이가 포항공과대학교(POSTECH)와 손잡고 금융 인공지능(AI) 기술 경쟁력 강화와 전문인력...",
+      "pubDate": "2026-12-22T01:12:00+00:00",
+      "category": "카카오페이",
+      "source": "아주경제"
+    },
+    {
+      "title": "카카오페이, POSTECH과 AI 산학협력…금융 AI 에이전트 공동연구",
+      "link": "http://www.popcornnews.net/news/articleView.html?idxno=145073",
+      "originallink": "http://www.popcornnews.net/news/articleView.html?idxno=145073",
+      "description": "카카오페이가 포항공과대학교(POSTECH)와 손잡고 금융 AI 에이전트 연구에 나선다. AI 인재 양성과 디지털·AI 취약계층을 위한 교육도 함께 추진한다. 카카오페이와 POSTECH은 AI 분야 산학협력을 위한 업무협약(MOU)을...",
+      "pubDate": "2026-12-22T01:04:00+00:00",
+      "category": "카카오페이",
+      "source": "팝콘뉴스"
+    },
+    {
+      "title": "카카오페이, 포항공대와 손잡고 금융 AI 공동연구·인재 양성",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372601",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=372601",
+      "description": "카카오페이가 포항공과대학교(POSTECH)와 금융 AI 공동연구와 인재 양성에 나선다. 카카오페이는 포항공대와 AI 분야 산학협력 업무협약을 맺었다고 22일 밝혔다. 포항공대에서 열린 협약식에는 신원근 카카오페이 대표와...",
+      "pubDate": "2026-12-22T01:02:00+00:00",
+      "category": "카카오페이",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "경과원·네이버페이·코드박스, 경기 혁신기업 투자유치 나선다",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156065",
+      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=156065",
+      "description": "김현곤 경기도경제과학진흥원장(가운데)이 지난 18일 성남시 네이버 본사에서 박상진 네이버페이 대표, 서광열 코드박스 대표와 도내 혁신기업의 민간 투자유치 활성화를 위한 업무협약을 체결한 뒤 기념촬영을 하고...",
+      "pubDate": "2026-12-22T00:54:00+00:00",
+      "category": "네이버페이",
+      "source": "비즈월드뉴스"
+    },
+    {
+      "title": "카카오페이·포스텍, 금융 AI 공동 연구·인재 양성 맞손",
+      "link": "https://n.news.naver.com/mnews/article/001/0016513193?sid=105",
+      "originallink": "https://www.yna.co.kr/view/AKR20261222049200017?input=1195m",
+      "description": "AI 신뢰성 연구와 디지털 취약계층 교육도 협력 카카오페이는 포항공과대(포스텍)와 인공지능(AI) 분야 산학협력을 위한 업무협약(MOU)을 체결했다고 22일 밝혔다. 양측은 금융 AI 에이전트와 개인화 서비스 등 산업용 AI...",
+      "pubDate": "2026-12-22T00:52:00+00:00",
+      "category": "카카오페이",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "카카오페이-포스텍, 금융 AI 에이전트 맞손",
+      "link": "https://n.news.naver.com/mnews/article/421/0009358350?sid=105",
+      "originallink": "https://www.news1.kr/it-science/internet-platform/6394719",
+      "description": "카카오페이(377300)와 포항공과대학교(포스텍)가 금융 인공지능(AI) 에이전트 기술 개발에 협력한다. 현장 기반 프로젝트 등 AI 인재 양성을 위한 산학 협력에도 나선다. 카카오페이와 포스텍은 AI 분야의 산학협력을 위한...",
+      "pubDate": "2026-12-22T00:48:00+00:00",
+      "category": "카카오페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "카카오페이, POSTECH과 AI 분야 산학 협력 시동",
+      "link": "https://n.news.naver.com/mnews/article/018/0006429103?sid=105",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=03040566645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "description": "카카오페이(377300)와 포항공대(POSTECH)가 인공지능(AI) 분야 산학협력을 위한 업무협약(MOU)을 체결했다. 이번 협약은 금융 AI 기술·서비스 역량을 보유한 카카오페이와 AI 교육·연구 역량을 갖춘 POSTECH이 AI 기술...",
+      "pubDate": "2026-12-22T00:46:00+00:00",
+      "category": "카카오페이",
+      "source": "이데일리"
+    },
+    {
+      "title": "카카오페이, 포항공대와 금융 AI 에이전트 공동연구…인재 양성",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=572752",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=572752",
+      "description": "|중앙이코노미뉴스 정재혁 기자|신원근 카카오페이 대표(왼쪽)와 김성근 POSTECH 총장(오른쪽)이 AI 분야 산학협력을 위한 업무협약을 체결한 뒤 기념촬영을 하고 있다. [사진=카카오페이] 카카오페이는...",
+      "pubDate": "2026-12-22T00:42:00+00:00",
+      "category": "카카오페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "카카오페이·POSTECH 산학협약...\"상생 AI 생태계 구축\"",
+      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143130",
+      "originallink": "http://www.newslock.co.kr/news/articleView.html?idxno=143130",
+      "description": "카카오페이가 포항공과대학교(이하 POSTECH)와 AI 분야 산학협력을 위한 업무협약(MOU)을 체결했다고 22일 밝혔다. 경상북도 포항시 POSTECH 캠퍼스에서 열린 협약식에는 신원근 대표와 김성근 총장을 비롯한 양측 주요...",
+      "pubDate": "2026-12-22T00:40:00+00:00",
+      "category": "카카오페이",
+      "source": "뉴스락"
+    },
+    {
+      "title": "우리카드 카드의정석2 PAY, 생활 업종 5%·정기결제 30%까지…간편결제...",
+      "link": "https://www.globalepic.co.kr/view.php?ud=2026121609395892594ee4ea3d05_29",
+      "originallink": "https://www.globalepic.co.kr/view.php?ud=2026121609395892594ee4ea3d05_29",
+      "description": "우리 WON 페이, 네이버페이, 카카오페이, 토스페이에서는 기본으로 1% 할인을 받을 수 있다. 전월 실적이 40만 원 이상이면 우리 WON 페이는 15%, 그 밖의 간편결제는 10%의 특별 할인이 붙는다. 생활 업종 할인도 담았다....",
+      "pubDate": "2026-12-22T00:02:00+00:00",
+      "category": "간편결제",
+      "source": "글로벌에픽"
+    },
+    {
+      "title": "[핀테크핫이슈] 금융권 해킹 어디까지 번지나…전자금융업 규제 강화",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724268",
+      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724268",
+      "description": "네이버페이는 실물카드 없이 스마트폰으로 해외 가맹점과 대중교통에서 결제할 수 있는 NFC 탭결제 서비스를 내년 1분기 정식 출시한다. 토스의 얼굴인식 결제 서비스 '페이스페이'는 정식 출시 1년3개월 만에 누적...",
+      "pubDate": "2026-12-21T22:30:00+00:00",
+      "category": "간편결제",
+      "source": "디지털투데이"
+    },
+    {
+      "title": "경과원 'Npay 스타트업'에 '경기 혁신기업 투자유지 전용관' 개설",
+      "link": "https://n.news.naver.com/mnews/article/018/0006428990?sid=100",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=02328806645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "description": "(사진=경기도경제과학진흥원) 22일 경과원에 따르면 김현곤 경과원장과 박상진 네이버페이 대표, 서광열 ㈜코드박스 대표이사는 지난 18일 성남시 네이버 본사에서 도내 혁신기업의 민간 투자유치 활성화를 위한...",
+      "pubDate": "2026-12-21T22:23:00+00:00",
+      "category": "네이버페이",
+      "source": "이데일리"
+    },
+    {
+      "title": "카카오·네이버페이, 에이전트 AI 결제 시장서도 치열한 주도권 경쟁......",
+      "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=770916",
+      "originallink": "https://www.consumernews.co.kr/news/articleView.html?idxno=770916",
+      "description": "카카오페이(대표 신원근)와 네이버페이(대표 박상진)가 간편결제 시장에 이어 인공지능(AI) 에이전트 결제 시장에서도 치열한 주도권 다툼을 벌일 전망이다. 카카오페이는 카카오톡을 비롯해 글로벌 AI 플랫폼으로 결제...",
+      "pubDate": "2026-12-21T21:10:00+00:00",
+      "category": "네이버페이",
+      "source": "소비자가 만드는 신문"
+    },
+    {
+      "title": "경기도경제과학진흥원, 네이버페이와 혁신기업 투자유치 협력",
+      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2425247",
+      "originallink": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2425247",
+      "description": "경기도경제과학진흥원은 18일 네이버페이, ㈜코드박스와 도내 혁신기업의 민간 투자유치 활성화를 위한 협약을 체결했다고 21일 밝혔다. 이번 협약으로 세 기관은 'Npay 스타트업' 플랫폼을 활용해 도내 유망기업의...",
+      "pubDate": "2026-12-21T14:30:00+00:00",
+      "category": "네이버페이",
+      "source": "웹이코노미"
+    },
+    {
+      "title": "카카오페이, 코인베이스와 원화 스테이블코인 개발 타진…발행 주체·출...",
+      "link": "https://www.wikitree.co.kr/articles/1185167",
+      "originallink": "https://www.wikitree.co.kr/articles/1185167",
+      "description": "카카오페이가 미국 가상자산 거래소 코인베이스와 손잡고 해외 시장을 겨냥한 원화 스테이블코인(법정화폐 가치에 맞춰 설계한 가상자산) 개발 가능성을 타진한다. 카카오 그룹은 스테이블코인 협력 상대를 서클...",
+      "pubDate": "2026-12-21T13:10:00+00:00",
+      "category": "카카오페이",
+      "source": "위키트리"
+    },
+    {
+      "title": "네이버페이·경과원, 경기도 혁신기업 투자 유치 협력…기업·투자자 상...",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=332550",
+      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=332550",
+      "description": "네이버페이는 투자 플랫폼 내 전용관 개설을 통해 혁신기업의 상시 투자 유치를 지원할 방침이다. 네이버페이(Npay)가 경기도경제과학진흥원(이하 경과원)·코드박스와 업무협약을 체결하고, 모험자본 투자 플랫폼 'Npay...",
+      "pubDate": "2026-12-21T12:44:00+00:00",
+      "category": "네이버페이",
+      "source": "더퍼블릭"
+    },
+    {
+      "title": "경과원, 네이버페이와 손잡고 도내 혁신기업 투자유치 길 넓힌다",
+      "link": "https://www.globalepic.co.kr/view.php?ud=2026122115555833605f69d33b22_29",
+      "originallink": "https://www.globalepic.co.kr/view.php?ud=2026122115555833605f69d33b22_29",
+      "description": "경기도경제과학진흥원(이하 경과원)이 네이버페이(Npay), 코드박스와 협력해 도내 혁신기업의 민간 투자유치 활성화와 성장 지원에 나선다. 경과원은 지난 18일 성남시 네이버 본사에서 김현곤 경과원장, 박상진...",
+      "pubDate": "2026-12-21T12:36:00+00:00",
+      "category": "네이버페이",
+      "source": "글로벌에픽"
+    },
+    {
+      "title": "카카오페이, 코인베이스와 원화 스테이블코인 손잡았다…글로벌 결제 겨...",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=854061",
+      "originallink": "https://www.jemin.com/news/articleView.html?idxno=854061",
+      "description": "기사 이해를 위해 ai로 제작된 이미지 카카오페이가 21일 미국 가상자산 거래소인 코인베이스와 손잡고 원화 가치에 연동되는 스테이블코인을 함께 키워 보기로 했다. 양사는 이 사업의 과제와 해외 진출 방안을...",
+      "pubDate": "2026-12-21T12:14:00+00:00",
+      "category": "카카오페이",
+      "source": "제민일보"
+    },
+    {
+      "title": "심판이 선수로?…토스 ‘무임승차’ 논란",
+      "link": "https://n.news.naver.com/mnews/article/024/0000110495?sid=102",
+      "originallink": "https://www.mk.co.kr/article/12237770",
+      "description": "앞서 9월 10일 머니무브·모우다·어니스트AI·에잇퍼센트·PFCT·한패스파이낸셜 등 중금리 신용대출을 다루는... 토스가 문을 열면 다음은 네이버·카카오 같은 빅테크와 4대 금융지주 차례라는 게 업계 시각이다. 실제 4대...",
+      "pubDate": "2026-12-21T12:01:00+00:00",
+      "category": "토스페이",
+      "source": "매일경제"
+    },
+    {
+      "title": "네이버페이-경기도경제과학진흥원-코드박스, 혁신기업 투자 유치 협약 ...",
+      "link": "http://www.breaknews.com/1262469",
+      "originallink": "http://www.breaknews.com/1262469",
+      "description": "네이버페이가 경기도경제과학진흥원, 코드박스와 업무협약을 체결하고 투자 플랫폼 'Npay 스타트업'을 활용해 경기도 혁신기업의 투자 유치를 지원한다고 21일...",
+      "pubDate": "2026-12-21T11:42:00+00:00",
+      "category": "네이버페이",
+      "source": "브레이크뉴스"
+    },
+    {
+      "title": "[더밸류 브리핑] 오늘의 금융계 소식...신한라이프·네이버페이·카카오...",
+      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204628",
+      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=204628",
+      "description": "네이버페이가 경기도경제과학진흥원, 코드박스와 업무협약을 체결하고 혁신기업 투자 유치 지원에 나선다. 또 카카오페이가 코인베이스(Coinbase)와 원화 스테이블코인 사업 협력에 나선다. ◆ 신한라이프, 우수 고객 초청...",
+      "pubDate": "2026-12-21T09:34:00+00:00",
+      "category": "네이버페이",
+      "source": "더밸류뉴스"
+    },
+    {
+      "title": "카카오페이, 코인베이스와 스테이블코인 사업 논의…온체인 결제망 모색",
+      "link": "http://www.sisacast.kr/news/articleView.html?idxno=103469",
+      "originallink": "http://www.sisacast.kr/news/articleView.html?idxno=103469",
+      "description": "사진=카카오페이  카카오페이가 미국 가상자산 거래소 코인베이스와 원화 스테이블코인 사업 협력 방안을 논의한다. 사업 전략과 글로벌 접근성 확대 방안을 검토하고, 코인베이스의 관련 기술·운영 경험도 공유할...",
+      "pubDate": "2026-12-21T09:32:00+00:00",
+      "category": "카카오페이",
+      "source": "시사캐스트"
+    },
+    {
+      "title": "[금융 HOT 뉴스] 카카오페이, 코인베이스와 맞손…원화 스테이블코인 사...",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=155925",
+      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=155925",
+      "description": "카카오페이가 미국의 디지털 자산 플랫폼인 코인베이스와 전략적 협력을 추진한다. 사진=카카오페이  카카오페이가 미국 가상자산 거래소 코인베이스와 협력해 원화 스테이블코인의 기술 기반과 글로벌 시장 접근성...",
+      "pubDate": "2026-12-21T09:28:00+00:00",
+      "category": "카카오페이",
+      "source": "비즈월드뉴스"
+    },
+    {
+      "title": "급등한 ‘안랩’ 팔고 ‘카카오페이’ 담았다…상위 1%의 지난주 매매는...",
+      "link": "https://n.news.naver.com/mnews/article/022/0004184730?sid=101",
+      "originallink": "https://www.segye.com/newsView/20261221516473?OutUrl=naver",
+      "description": "국내 증시가 반등에 성공한 지난주 ‘주식고수’들은 카카오페이와 반도체 대형주 등 코스피 주요 종목을 집중적으로 사들였다. 단기 급등세를 보인 코스닥 보안·바이오주와 지수 하락에 베팅하는...",
+      "pubDate": "2026-12-21T09:27:00+00:00",
+      "category": "카카오페이",
+      "source": "세계일보"
+    },
+    {
+      "title": "[핀테크 NOW] 네이버페이·카카오페이·웹케시",
+      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196699",
+      "originallink": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196699",
+      "description": "■ 'Npay 스타트업', 지자체 출연기관 첫 손잡았다...경과원 전용관 오픈 네이버페이(Npay)와 코드박스가 경기도경제과학진흥원(이하 경과원)과 손을 맞잡고 경기도 내 유망 인공지능(AI) 혁신기업들의 상시 투자 유치와...",
+      "pubDate": "2026-12-21T09:26:00+00:00",
+      "category": "네이버페이",
+      "source": "위키리크스한국"
+    },
+    {
+      "title": "스타트업 투자 유치 위한 ‘Npay 스타트업’에 경기 기업 전용관 생긴다",
+      "link": "https://www.kyeongin.com/article/1777242",
+      "originallink": "https://www.kyeongin.com/article/1777242",
+      "description": "경과원·네이버페이·코드박스 협약 경과원 발굴 기업 투자사들에 연계 공동 투자설명회·데모데이 등 개최 잠재력을 가진 스타트업들을 민간 투자기업과 연계하는 플랫폼 ‘네이버페이(Npay) 스타트업’에 ‘경기...",
+      "pubDate": "2026-12-21T08:46:00+00:00",
+      "category": "네이버페이",
+      "source": "경인일보"
+    },
+    {
+      "title": "[카드 뉴스브리핑] 카카오페이, 코인베이스와 스테이블코인 협력",
+      "link": "https://www.asiatime.co.kr/article/20261221500436",
+      "originallink": "https://www.asiatime.co.kr/article/20261221500436",
+      "description": "□ 카카오페이, 코인베이스와 스테이블코인 협력 카카오페이가 미국 가상자산 거래소 코인베이스와 원화 스테이블코인 사업에서 협력하기로 했다고 21일 밝혔다. 양사는 원화 스테이블코인 사업 전략 과제와 글로벌...",
+      "pubDate": "2026-12-21T08:38:00+00:00",
+      "category": "카카오페이",
+      "source": "아시아타임즈"
+    },
+    {
+      "title": "경과원, 네이버페이·코드박스와 혁신기업 투자유치 지원",
+      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506898",
+      "originallink": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506898",
+      "description": "경기도경제과학진흥원(이하 경과원)이 네이버페이, ㈜코드박스와 손잡고 도내 혁신기업의 민간 투자유치 활성화에 나선다. 경과원은 18일 성남시 네이버 본사에서 네이버페이(이하 Npay), ㈜코드박스와 도내 혁신기업의...",
+      "pubDate": "2026-12-21T08:37:00+00:00",
+      "category": "네이버페이",
+      "source": "이뉴스투데이"
+    },
+    {
+      "title": "경과원·네이버페이·코드박스, 도내 혁신기업 투자유치 활성화 협약",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2033708",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2033708",
+      "description": "매일일보 = 강재규 기자  |  경기도경제과학진흥원은 지난 18일 성남시 네이버 본사에서 네이버페이(이하 Npay), ㈜코드박스와 도내 혁신기업의 민간 투자유치 활성화를 위한 업무협약을 체결했다. 경과원은 이번 협약...",
+      "pubDate": "2026-12-21T08:30:00+00:00",
+      "category": "네이버페이",
+      "source": "매일일보"
+    },
+    {
+      "title": "[인뱅·핀테크 풍향계] 토스뱅크, 장외파생상품 인가…기업금융 확장 발...",
+      "link": "https://www.ekn.kr/web/view.php?key=20261221027366198",
+      "originallink": "https://www.ekn.kr/web/view.php?key=20261221027366198",
+      "description": "네이버페이(Npay)가 경기도경제과학진흥원(경과원), 코드박스와 업무협약을 맺고 모험자본 투자 플랫폼 'Npay 스타트업'을 활용해 경기도 혁신기업의 투자 유치 활성화를 지원하기로 약속했다. 21일 네이버페이에 따르면...",
+      "pubDate": "2026-12-21T08:30:00+00:00",
+      "category": "간편결제",
+      "source": "에너지경제"
+    },
+    {
+      "title": "박상진 네이버페이 대표, ‘피클’發 결제 주도권 경쟁에 네이버 쇼핑 ...",
+      "link": "https://www.fntimes.com/html/view.php?ud=202612211636047036ed56b8e1f8_18",
+      "originallink": "https://www.fntimes.com/html/view.php?ud=202612211636047036ed56b8e1f8_18",
+      "description": "박상진 네이버페이 대표가 모회사 네이버의 쇼핑 인프라와 인공지능(AI) 기술을 활용 피클 발 결제 주도권 경쟁에 대응하고 있다. 금융결제원과는 이용자가 사전에 지정한 조건에 따라 AI가 결제를 요청할 수 있도록...",
+      "pubDate": "2026-12-21T08:30:00+00:00",
+      "category": "네이버페이",
+      "source": "한국금융신문"
+    },
+    {
+      "title": "Npay, 경기도 혁신기업 투자 유치 지원…온라인 전용관 개설",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=155927",
+      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=155927",
+      "description": "사진=네이버페이  네이버페이(이하 Npay)가 경기도 유망 스타트업과 기관투자자를 온라인으로 연결해 꾸준한 투자 유치 기회를 마련한다. Npay는 경기도경제과학진흥원(이하 경과원), 코드박스와 경기도 혁신기업의 투자...",
+      "pubDate": "2026-12-21T08:24:00+00:00",
+      "category": "네이버페이",
+      "source": "비즈월드뉴스"
+    },
+    {
+      "title": "경기 혁신기업에 '자본 가교' 놓는다…경과원·네이버페이, 3년간 협력",
+      "link": "https://n.news.naver.com/mnews/article/030/0003499295?sid=102",
+      "originallink": "https://www.etnews.com/20261221000374",
+      "description": "경기도경제과학진흥원(원장 김현곤)은 지난 18일 성남시 네이버 본사에서 네이버페이(Npay), 코드박스와 도내 혁신기업의 민간 투자 유치 활성화를 위한 업무협약을 체결했다고 21일 밝혔다. 세 기관은 경과원의 기업 발굴...",
+      "pubDate": "2026-12-21T08:13:00+00:00",
+      "category": "네이버페이",
+      "source": "전자신문"
+    },
+    {
+      "title": "카카오페이, 코인베이스와 원화 스테이블코인 사업 '맞손'",
+      "link": "https://n.news.naver.com/mnews/article/003/0014397598?sid=101",
+      "originallink": "https://www.newsis.com/view/NISX20261221_0003918008",
+      "description": "카카오페이가 미국 가상자산 거래소 코인베이스와 원화 스테이블코인 사업을 위한 협력에 나선다. 글로벌 디지털자산 시장에서 축적된 기술과 사업 경험을 공유하고 원화 스테이블코인의 해외 활용 가능성을 모색한다는...",
+      "pubDate": "2026-12-21T07:52:00+00:00",
+      "category": "카카오페이",
+      "source": "뉴시스"
+    },
+    {
+      "title": "토스, 네이버 맞수로…'네카오' 대체한다",
+      "link": "https://n.news.naver.com/mnews/article/015/0005368077?sid=105",
+      "originallink": "https://www.hankyung.com/article/2026122120241",
+      "description": "2020년 토스페이먼츠에 이어 2021년 토스증권과 토스뱅크를 잇달아 출범시켰다. 2022년에는 토스플레이스를... 토스는 안면인식 결제와 쇼핑에도 힘을 쏟고 있다. 토스는 지난해 9월 안면인식 결제 서비스 ‘페이스페이’를...",
+      "pubDate": "2026-12-21T07:10:00+00:00",
+      "category": "토스페이",
+      "source": "한국경제"
+    },
+    {
+      "title": "'삼성월렛 머니'로 글로벌 진출 … 분기 순익 사상 첫 1조 돌파",
+      "link": "https://n.news.naver.com/mnews/article/009/0005780743?sid=101",
+      "originallink": "https://www.mk.co.kr/article/12239334",
+      "description": "지난 10월에는 삼성월렛 머니를 통해 해외 결제도 가능해졌다. 우리은행은 중국 내 위챗페이 가맹점에서 QR 결제가 가능하도록 텐센트와 협약을 맺었다. 북미·유럽·일본 등 마스터카드 결제망이 연결된 210개국에서는...",
+      "pubDate": "2026-12-21T07:01:00+00:00",
+      "category": "삼성페이",
+      "source": "매일경제"
+    },
+    {
+      "title": "[페이스페이 체험기] 담배도 깎아준 토스 페이스페이···'할인 제외' 안...",
+      "link": "https://www.smartbizn.com/news/articleView.html?idxno=162944",
+      "originallink": "https://www.smartbizn.com/news/articleView.html?idxno=162944",
+      "description": "토스플레이스는 지난 2일 공식 홈페이지에 게시한 페이스페이 관련 자주 묻는 질문(FAQ)을 통해 주류와 담배는 결제수단이 혜택 적용 조건을 충족하더라도 할인 혜택을 받을 수 없다고 안내했다. 그러나 실제 결제에서는 이...",
+      "pubDate": "2026-12-21T06:28:00+00:00",
+      "category": "토스페이",
+      "source": "스마트비즈"
+    },
+    {
+      "title": "삼성전자에 2조5840억대 거래대금 쏠림…삼성페이 섹터 탄력",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516310",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516310",
+      "description": "네이버 증권. 삼성페이 업종이 21일 상승세를 보이고 있다. 거래대금은 3조 51억 원으로 집계되며 시장의... KG파이낸셜, NHN KCP, 케이사인, 한국정보통신, 라온시큐어, 코나아이가 약세를 나타낸다. 거래량이나 핵심...",
+      "pubDate": "2026-12-21T05:26:00+00:00",
+      "category": "삼성페이",
+      "source": "핀포인트뉴스"
+    },
+    {
+      "title": "토뱅·카뱅, 애플페이 개인정보 국외이전 처리방침 늑장 반영",
+      "link": "https://n.news.naver.com/mnews/article/648/0000053685?sid=101",
+      "originallink": "https://news.bizwatch.co.kr/article/finance/2026/12/18/0041",
+      "description": "토스뱅크와 카카오뱅크가 애플페이를 내놓은 뒤 고객 정보가 애플과 마스터카드로 넘어간다는 내용을 '개인정보 처리방침'에 뒤늦게 반영한 것으로 나타났다. 토스뱅크는 출시 20일 뒤, 카카오뱅크는 10일 뒤다. 두 은행...",
+      "pubDate": "2026-12-21T05:06:00+00:00",
+      "category": "애플페이",
+      "source": "bizwatch"
+    },
+    {
       "title": "경기도경제과학진흥원·네이버페이·코드박스, 경기 혁신기업 투자유치...",
       "link": "https://www.metroseoul.co.kr/article/20261221500256",
       "originallink": "https://www.metroseoul.co.kr/article/20261221500256",
@@ -88,7 +547,7 @@
       "description": "사진=카카오페이 카카오페이가 미국 최대 가상자산 거래소 코인베이스와 손잡고 원화 스테이블코인의 글로벌 유통 기반 확보에 나섰다. 달러 스테이블코인 USDC 발행사인 서클과 디지털자산 인프라 기업 파이어블록스...",
       "pubDate": "2026-12-21T01:32:00+00:00",
       "category": "카카오페이",
-      "source": "techm"
+      "source": "테크M"
     },
     {
       "title": "카카오페이, 코인베이스와 원화 스테이블코인 글로벌 길 찾는다",
@@ -430,7 +889,7 @@
       "description": "경기도경제과학진흥원(경과원)이 18일 네이버페이(이하 Npay), ㈜코드박스와 도내 혁신기업의 민간 투자유치 활성화를 위한 업무협약을 체결했다. 협약은 경과원이 발굴·육성한 도내 우수 혁신기업을 민간 투자시장과...",
       "pubDate": "2026-12-21T00:17:00+00:00",
       "category": "네이버페이",
-      "source": "서울신문"
+      "source": "서울Pn"
     },
     {
       "title": "네이버페이, 경과원과 경기도 AI 스타트업 투자 유치 지원",
@@ -484,7 +943,7 @@
       "description": "쿠팡페이 자금운용에 제한 불가피, 쿠팡 실적에는 설상가상 쿠팡이 전자지급결제대행(PG) 자회사 쿠팡페이를 통해 개정 전자금융거래법(티메프법) 규제를 정면으로 맞닥뜨리게 됐다. 정산자금 외부관리 의무가...",
       "pubDate": "2026-12-20T22:02:00+00:00",
       "category": "쿠팡페이",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "내 돈 결산 뱅크샐러드·상생 결산 카카오페이…케이크 쏜 네이버페이,...",
@@ -3490,7 +3949,7 @@
       "description": "네이버페이·카카오페이·토스·페이코 등 외부 간편결제 플랫폼 이용금액을 금리 산정에 반영하는 방식이 웰컴 페이적금의 가장 큰 특징이다. 웰컴저축은행 관계자는 \"간편결제를 이용하는 소비자들은 충전이나 결제에...",
       "pubDate": "2026-12-15T05:02:00+00:00",
       "category": "간편결제",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "네이버·네이버페이, 티오리와 맞손…AI 기반 정보보호 역량 강화",
@@ -7108,7 +7567,7 @@
       "description": "간편결제 서비스 페이코(PAYCO)를 운영하는 NHN페이코에서 약 606만명 규모의 개인정보가 유출되는 보안 사고가 발생했다. 일부 회원의 주민등록번호와 신분증 사본까지 유출된 가운데 NHN페이코는 추가 피해 방지와 고객...",
       "pubDate": "2026-12-08T06:48:00+00:00",
       "category": "페이코",
-      "source": "newsprime"
+      "source": "프라임경제"
     },
     {
       "title": "NHN페이코, 클라우드 해킹 여파…개인회원 570만명 정보 유출",
@@ -8917,7 +9376,7 @@
       "description": "그래픽=토스뱅크 ◇토스뱅크, 체크카드 애플페이 도입…기존 캐시백·해외 결제 혜택 유지 토스뱅크는 자사 체크카드에 애플의 간편결제 서비스인 '애플페이(Apple Pay)'를 도입한다고 3일 밝혔다. 고객은 국내외 비접촉식...",
       "pubDate": "2026-12-03T06:06:00+00:00",
       "category": "애플페이",
-      "source": "businessplus"
+      "source": "비즈니스플러스"
     },
     {
       "title": "토스뱅크도 애플페이 도입···현대카드·카뱅 이어 세 번째",
@@ -10969,7 +11428,7 @@
       "description": "/ 사진=카카오페이 카카오페이가 온·오프라인 기부 마라톤을 통해 조성한 20억원을 소상공인 지원을 위해 기부했다. 올해 대회에는 지난해보다 약 9만명 많은 35만여명이 참여했다. 카카오페이는 지난 28일 경기...",
       "pubDate": "2026-11-29T14:06:00+00:00",
       "category": "카카오페이",
-      "source": "businessplus"
+      "source": "비즈니스플러스"
     },
     {
       "title": "카카오페이, '2026 LONG RUN' 성료… 35만명 참여·20억원 기부",
@@ -12409,7 +12868,7 @@
       "description": "판교·광명·광교의 프리미엄 복합문화공간인 아브뉴프랑 입점 매장에 ‘페이스사인’(얼굴 결제)을 지원하는 네이버페이 결제 단말기가 들어온다. 호반그룹의 호반프라퍼티는 지난 24일 서울 서초구 본사에서...",
       "pubDate": "2026-11-25T20:04:00+00:00",
       "category": "네이버페이",
-      "source": "서울신문"
+      "source": "서울Pn"
     },
     {
       "title": "롯데카드·아마존이 접은 ‘손바닥 결제’…네이버페이, 다시 도전",
@@ -13039,7 +13498,7 @@
       "description": "인공지능이 자산을 관리하고 디지털 자산이 결제의 미래를 바꾸는 시대, 카카오페이가 AI와 스테이블코인을 앞세워 차세대 금융 혁신에 나섰습니다. 카카오페이는 25일부터 27일까지 서울 양재 aT센터에서 열리는...",
       "pubDate": "2026-11-25T04:18:00+00:00",
       "category": "카카오페이",
-      "source": "newswell"
+      "source": "뉴스웰"
     },
     {
       "title": "네이버페이·카카오페이, 핀테크 위크 참여…미래 금융 기술 선보여",
@@ -13435,7 +13894,7 @@
       "description": "양사는 앞으로 △간편결제 인프라 구축 △결제 데이터 분석 지원 △공동 마케팅 등 다방면에서 협력을 이어갈 예정이다. 우선 호반프라퍼티가 운영하는 복합상업시설 '아브뉴프랑' 입점 매장과 계열사 삼성금거래소...",
       "pubDate": "2026-11-25T01:36:00+00:00",
       "category": "네이버페이",
-      "source": "businessplus"
+      "source": "비즈니스플러스"
     },
     {
       "title": "카카오페이, 핀테크 위크 부스서 AI코치 체험·스테이블코인 설명",
@@ -13741,7 +14200,7 @@
       "description": "판교·광명·광교의 복합문화공간인 아브뉴프랑 입점 매장에 얼굴 인증 결제 ‘페이스사인’ 등 네이버페이 간편결제가 들어오게 됐다. 호반그룹의 호반프라퍼티는 지난 24일 서울 서초구 본사에서 네이버페이와 디지털...",
       "pubDate": "2026-11-25T00:06:00+00:00",
       "category": "네이버페이",
-      "source": "서울신문"
+      "source": "서울Pn"
     },
     {
       "title": "빗썸, 페이코 결제 때 비트코인 적립…전용 카드 최대 3%",
@@ -14308,7 +14767,7 @@
       "description": "네이버페이와 협력, 학생증 없이 출입 AI 서비스 확대 등 디지털 인프라 가속 단국대학교(총장 안순철)는 네이버페이와 국내 대학 최초로 네이버페이의 얼굴 인식 서비스를 활용한 캠퍼스 출입 시스템을 도입한다고...",
       "pubDate": "2026-11-24T01:42:00+00:00",
       "category": "네이버페이",
-      "source": "서울신문"
+      "source": "서울Pn"
     },
     {
       "title": "카카오페이 '굿딜', 스타벅스 입점…결제 시 3% 상시 할인",
@@ -15200,295 +15659,7 @@
       "pubDate": "2026-11-22T03:56:00+00:00",
       "category": "카카오페이",
       "source": "메디컬투데이"
-    },
-    {
-      "title": "카카오페이·토스, 23일부터 주민등록증 사진까지 진위확인",
-      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5086245",
-      "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5086245",
-      "description": "카카오페이와 토스에서도 은행 등 기존 금융회사와 동일한 수준의 신분증 진위확인이 가능해진다.... 윤호중 행안부 장관은 \"이번 서비스 개시는 국민이 매일 이용하는 간편결제와 송금 환경에서도 은행 수준의 안전하고...",
-      "pubDate": "2026-11-22T03:50:00+00:00",
-      "category": "카카오페이",
-      "source": "신아일보"
-    },
-    {
-      "title": "카카오페이·토스에서도 23일부터 주민등록증 위조 여부 확인…네이버페...",
-      "link": "https://n.news.naver.com/mnews/article/023/0004011012?sid=101",
-      "originallink": "https://www.chosun.com/economy/economy_general/2026/11/22/ZQ5IZ26C4JHWDCN4MDF44TD2LM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-      "description": "3줄 요약 ㆍ사진 정보까지 대조해 위·변조 검증 ㆍ위조 신분증 악용한 금융범죄 예방 ㆍ정부, 다른 간편결제·송금 업체로 확대 방침 앞으로 카카오페이와 토스에서도 은행처럼 주민등록증이 위조되거나 변조됐는지...",
-      "pubDate": "2026-11-22T03:37:00+00:00",
-      "category": "카카오페이",
-      "source": "조선일보"
-    },
-    {
-      "title": "카카오페이·토스, 내일부터 주민등록증 진위확인 가능",
-      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005964143",
-      "originallink": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005964143",
-      "description": "내일(23일)부터 카카오페이와 토스에서도 주민등록증 사진정보까지 포함한 신분증 진위확인 서비스를 이용할... 윤호중 행안부 장관은 \"이번 서비스 개시는 국민이 매일 이용하는 간편결제와 송금 환경에서도 은행 수준의...",
-      "pubDate": "2026-11-22T03:14:00+00:00",
-      "category": "카카오페이",
-      "source": "mbnmoney.mbn.co.kr"
-    },
-    {
-      "title": "카카오페이·토스서도 '주민등록증 진위확인'…사진정보까지 검증한다",
-      "link": "https://n.news.naver.com/mnews/article/119/0003158016?sid=102",
-      "originallink": "https://www.dailian.co.kr/news/view/1718058/?sc=Naver",
-      "description": "행정안전부는 오는 23일부터 카카오페이와 토스에서도 정부의 주민등록증 진위확인 서비스를 이용할 수 있다고 밝혔다. 네이버페이는 다음 달 중 서비스 연계를 마치고 개시할 예정이다. 이에 따라 간편결제와 송금 등...",
-      "pubDate": "2026-11-22T03:02:00+00:00",
-      "category": "카카오페이",
-      "source": "데일리안"
-    },
-    {
-      "title": "카카오페이·토스 '주민등록증 진위확인' 가능해진다",
-      "link": "https://www.asiatime.co.kr/article/20261122500018",
-      "originallink": "https://www.asiatime.co.kr/article/20261122500018",
-      "description": "카카오페이와 토스에서도 기존 금융사와 동일한 수준의 신분증 진위확인이 가능해진다. (자료=행정안전부)... 윤호중 행안부 장관은 \"이번 서비스 개시는 국민이 매일 이용하는 간편결제와 송금 환경에서도 은행 수준의...",
-      "pubDate": "2026-11-22T03:02:00+00:00",
-      "category": "카카오페이",
-      "source": "아시아타임즈"
-    },
-    {
-      "title": "카카오페이·토스, 23일부터 주민등록증 사진까지 진위 확인",
-      "link": "http://www.metroseoul.co.kr/article/20261122500005",
-      "originallink": "http://www.metroseoul.co.kr/article/20261122500005",
-      "description": "카카오페이와 토스가 23일부터 비대면 고객확인 과정에서 주민등록증의 사진정보까지 포함해 신분증 진위를... 윤호중 행안부 장관은 \"간편결제와 송금 환경에서도 은행 수준의 정확한 신분증 진위확인이 가능해진다\"며...",
-      "pubDate": "2026-11-22T03:02:00+00:00",
-      "category": "카카오페이",
-      "source": "메트로신문"
-    },
-    {
-      "title": "카카오페이·토스도 주민증 진위 확인한다…은행 수준 보안 적용",
-      "link": "https://n.news.naver.com/mnews/article/018/0006413675?sid=102",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=01538326645648344&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "description": "간편결제·송금 애플리케이션(앱)에서 신분증을 촬영해 본인 확인을 하는 과정에서도 은행과 같은 수준의... 행정안전부 청사(사진=행안부 제공) 행정안전부는 23일부터 카카오페이와 토스에서 정부의 주민등록증 진위확인...",
-      "pubDate": "2026-11-22T03:02:00+00:00",
-      "category": "카카오페이",
-      "source": "이데일리"
-    },
-    {
-      "title": "행안부 신분증 검증망, 카카오페이·토스까지 확대…전자 금융 안전성 ...",
-      "link": "https://n.news.naver.com/mnews/article/030/0003488224?sid=105",
-      "originallink": "https://www.etnews.com/20261121000055",
-      "description": "행안부는 이번 서비스 확대를 통해 간편결제와 송금 등 전자금융서비스의 비대면 본인확인 절차가 한층 강화될 것으로 보고 있다. 카카오페이와 토스에서는 지난해 각각 약 750만건, 1000만건의 비대면 고객확인이 이뤄졌다....",
-      "pubDate": "2026-11-22T03:01:00+00:00",
-      "category": "카카오페이",
-      "source": "전자신문"
-    },
-    {
-      "title": "주민등록증 진위확인 서비스, 23일부터 카카오페이·토스 연계… 네이버...",
-      "link": "https://n.news.naver.com/mnews/article/029/0003060418?sid=105",
-      "originallink": "https://www.dt.co.kr/article/12096493?ref=naver",
-      "description": "정부의 주민등록증 진위확인 서비스가 23일부터 카카오페이와 토스에 연계된다. 네이버페이는 다음달 12월에... 윤호중 행안부 장관은 \"서비스 개시는 국민이 매일 이용하는 간편결제와 송금 환경에서도 은행 수준의...",
-      "pubDate": "2026-11-22T03:01:00+00:00",
-      "category": "카카오페이",
-      "source": "디지털타임스"
-    },
-    {
-      "title": "카카오페이·토스·네이버페이서 주민등록증 변조 잡는다",
-      "link": "https://n.news.naver.com/mnews/article/079/0004212432?sid=103",
-      "originallink": "https://www.nocutnews.co.kr/news/6610599?utm_source=naver&utm_medium=article&utm_campaign=20261122120037",
-      "description": "앞으로 카카오페이와 토스, 네이버페이에서도 주민등록증 진위 여부를 확인할 수 있어 신분증을 위... 윤호중 행안부 장관은 \"이번 서비스 개시는 국민이 매일 이용하는 간편결제와 송금 환경에서도 은행 수준의 안전하고...",
-      "pubDate": "2026-11-22T03:01:00+00:00",
-      "category": "카카오페이",
-      "source": "노컷뉴스"
-    },
-    {
-      "title": "내일부터 카카오페이·토스서 주민등록증 진위확인 가능",
-      "link": "https://n.news.naver.com/mnews/article/001/0016456362?sid=101",
-      "originallink": "https://www.yna.co.kr/view/AKR20261120141900530?input=1195m",
-      "description": "전자금융업계 최초 사진정보까지 확인…12월 네이버페이로 확대 오는 23일부터 카카오페이와 토스에서도... 윤호중 행안부 장관은 \"이번 서비스 개시는 국민이 매일 이용하는 간편결제와 송금 환경에서도 은행 수준의...",
-      "pubDate": "2026-11-22T03:00:00+00:00",
-      "category": "카카오페이",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "카카오페이·토스, '주민등록증 위·변조 확인'…네이버페이는 12월 합류",
-      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=903937",
-      "originallink": "https://www.newsworks.co.kr/news/articleView.html?idxno=903937",
-      "description": "카카오페이와 토스 등 간편결제 서비스에서도 주민등록증 진위확인이 가능해진다. 기존 금융회사 중심으로 운영되던 신분증 검증 체계가 전자금융업계로 확대되면서 비대면 금융거래의 보안성이 강화될 전망이다. 22일...",
-      "pubDate": "2026-11-22T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스웍스"
-    },
-    {
-      "title": "23일부터 카카오페이·토스도 ‘사진 포함’ 주민등록증 진위확인 강화",
-      "link": "https://n.news.naver.com/mnews/article/032/0003484175?sid=101",
-      "originallink": "https://www.khan.co.kr/article/202611221200001",
-      "description": "금융결제원과 함께 기존 금융회사가 이용하는 주민등록증 진위 확인 중계 기반을 활용해 카카오페이·토스와 정부 시스템 간 연계를 마쳤다. 최근 전자금융업자가 제공하는 간편결제와 간편송금을 통한 금융서비스...",
-      "pubDate": "2026-11-22T03:00:00+00:00",
-      "category": "카카오페이",
-      "source": "경향신문"
-    },
-    {
-      "title": "카카오페이·토스서도 주민등록증 진위확인…23일부터 시행",
-      "link": "https://n.news.naver.com/mnews/article/008/0005444566?sid=102",
-      "originallink": "https://www.mt.co.kr/policy/2026/11/22/2026112016245089198",
-      "description": "행정안전부는 오는 23일부터 카카오페이와 토스에서도 정부의 주민등록증 진위확인 서비스를 이용할 수 있게 된다고 22일 밝혔다. 이에 따라 간편결제·송금 등 전자금융서비스의 비대면 고객확인 과정에서도 은행·증권...",
-      "pubDate": "2026-11-22T03:00:00+00:00",
-      "category": "카카오페이",
-      "source": "머니투데이"
-    },
-    {
-      "title": "카카오페이·토스도 주민증 사진까지 진위확인…금융범죄 예방 기대",
-      "link": "https://www.etoday.co.kr/news/view/2651044",
-      "originallink": "https://www.etoday.co.kr/news/view/2651044",
-      "description": "간편결제·송금 등 전자금융서비스에서도 기존 은행·증권·보험사와 동일한 수준의 신분증 진위확인이 가능해지는 것이다. 서비스 확대는 7월 9일 행안부가 카카오페이·토스·네이버페이, 금융감독원, 금융결제원과...",
-      "pubDate": "2026-11-22T03:00:00+00:00",
-      "category": "카카오페이",
-      "source": "이투데이"
-    },
-    {
-      "title": "카카오페이·토스도 주민등록증 진위확인 가능…네이버페이는 다음 달부...",
-      "link": "https://n.news.naver.com/mnews/article/421/0009303265?sid=101",
-      "originallink": "https://www.news1.kr/finance/general-finance/6361899",
-      "description": "박재찬 보험전문기자 = 카카오페이와 토스에서도 은행과 동일한 수준의 주민등록증 진위확인이 가능해진다. 간편결제와 송금 등 전자금융서비스의 비대면 고객확인 과정에서 위·변조 신분증을 이용한 금융범죄를...",
-      "pubDate": "2026-11-22T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스1"
-    },
-    {
-      "title": "카카오페이·토스·네이버페이에서 주민등록증 위·변조 가려낸다",
-      "link": "https://www.public25.com/news/articleView.html?idxno=58790",
-      "originallink": "https://www.public25.com/news/articleView.html?idxno=58790",
-      "description": "이번에 간편결제와 송금 서비스를 제공하는 전자금융업계로 적용 범위가 확대되면서 비대면 금융거래의 신분확인 체계도 한층 강화될 것으로 보인다. 서비스 확대는 지난 7월 9일 행안부가 카카오페이·토스·네이버페이...",
-      "pubDate": "2026-11-22T03:00:00+00:00",
-      "category": "네이버페이",
-      "source": "퍼블릭타임스"
-    },
-    {
-      "title": "카카오페이·토스 본인인증 더 깐깐해진다…주민등록증 사진까지 대조",
-      "link": "https://n.news.naver.com/mnews/article/009/0005767128?sid=101",
-      "originallink": "https://www.mk.co.kr/article/12215463",
-      "description": "우선 카카오페이와 토스부터 시작하고 다음 달에는 네이버페이로 확대한다. 전자금융업자의 간편결제와 송금을 통한 금융거래가 늘면서 위·변조 주민등록증을 이용한 간편송금 악용 악용이나 범죄수익 은닉 등 금융 범죄...",
-      "pubDate": "2026-11-22T02:54:00+00:00",
-      "category": "카카오페이",
-      "source": "매일경제"
-    },
-    {
-      "title": "네이버페이로 항공권 결제하면 포인트 적립…트리니티항공 할인 행사",
-      "link": "https://n.news.naver.com/mnews/article/468/0001282579?sid=101",
-      "originallink": "https://www.sportsseoul.com/news/read/1651404?ref=naver",
-      "description": "트리니티항공이 네이버페이 결제 고객을 대상으로 포인트 적립 프로모션을 진행한다. 트리니티항공은 이달 30일까지 공식 홈페이지와 모바일 앱·웹에서 ‘이달의 결제 할인 혜택’을 운영한다고. 네이버페이로...",
-      "pubDate": "2026-11-22T02:34:00+00:00",
-      "category": "네이버페이",
-      "source": "스포츠서울"
-    },
-    {
-      "title": "[마켓+] 카뱅發 애플페이 경쟁체제에도···관망하는 카드업계, 왜?",
-      "link": "https://www.seoulfn.com/news/articleView.html?idxno=643514",
-      "originallink": "https://www.seoulfn.com/news/articleView.html?idxno=643514",
-      "description": "카카오뱅크가 애플페이 서비스를 시작하면서 3년 8개월간 이어진 현대카드의 독점 구조가 깨졌다. 토스뱅크도 연내 합류를 준비하는 등 인터넷전문은행이 먼저 시장 진입에 나섰지만, 수수료 부담과 삼성페이와의 관계...",
-      "pubDate": "2026-11-22T01:00:00+00:00",
-      "category": "애플페이",
-      "source": "서울파이낸스"
-    },
-    {
-      "title": "네이버페이, 대한안경사협회와 맞손…\"Npay 커넥트로 안경원 DX 지원\"",
-      "link": "https://www.thepublic.kr/news/articleView.html?idxno=327879",
-      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=327879",
-      "description": "골목상권 가맹점의 결제 편의성을 높이고 온라인 고객 유입을 지원하기 위해 네이버페이가 전용 단말기 보급에 나선다. 네이버페이(Npay)는 대한안경사협회와 '안경원 디지털 결제 환경 개선 및 상생 발전을 위한...",
-      "pubDate": "2026-11-22T00:36:00+00:00",
-      "category": "네이버페이",
-      "source": "더퍼블릭"
-    },
-    {
-      "title": "\"Npay 포인트로 복지몰 쇼핑\"…네이버페이, 기업 전용 'Npay 복지마켓' 오...",
-      "link": "https://www.thepublic.kr/news/articleView.html?idxno=327884",
-      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=327884",
-      "description": "네이버페이(Npay)는 Npay 복지포인트 서비스를 이용 중인 기업을 대상으로 전용 복지몰 'Npay 복지마켓'을 출시했다고 밝혔다. 자체 복지 시스템 구축이 어렵거나 기존 서비스 이용 기준을 맞추기 힘든 중소·중견기업도...",
-      "pubDate": "2026-11-22T00:36:00+00:00",
-      "category": "네이버페이",
-      "source": "더퍼블릭"
-    },
-    {
-      "title": "트리니티항공, 네이버페이 결제 고객에 포인트 적립…30일까지",
-      "link": "http://www.kdfnews.com/news/articleView.html?idxno=191223",
-      "originallink": "http://www.kdfnews.com/news/articleView.html?idxno=191223",
-      "description": "트리니티항공이 네이버페이로 항공권을 구매하는 고객에게 결제금액에 따른 포인트 적립 혜택을 제공한다. 기존 항공권 할인과 여행 관련 제휴 혜택에 결제수단별 프로모션을 더해 고객의 항공권 구매 부담을 낮춘다는...",
-      "pubDate": "2026-11-21T21:06:00+00:00",
-      "category": "네이버페이",
-      "source": "한국면세뉴스"
-    },
-    {
-      "title": "카뱅이 먼저 탄 애플페이…토뱅은 '연내', 카드사들 '아직'",
-      "link": "https://n.news.naver.com/mnews/article/079/0004212376?sid=101",
-      "originallink": "https://www.nocutnews.co.kr/news/6610369?utm_source=naver&utm_medium=article&utm_campaign=20261122095336",
-      "description": "인뱅, 체크카드로 계좌 거래·젊은 고객 노려카드사들은 수수료·삼성페이 변수 카카오뱅크가 3년 8개월 만에 현대카드의 애플페이 독점을 깨면서 애플페이 도입을 준비해 온 금융사들도 새 국면에 들어섰다. 토스뱅크는...",
-      "pubDate": "2026-11-21T20:01:00+00:00",
-      "category": "애플페이",
-      "source": "노컷뉴스"
-    },
-    {
-      "title": "네이버페이, 기업 전용 복지몰 'Npay 복지마켓' 열어",
-      "link": "http://www.bizwnews.com/news/articleView.html?idxno=152563",
-      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=152563",
-      "description": "네이버페이가 기업 고객 전용 복지몰 'Npay 복지마켓'을 열었다. 사진=네이버페이  네이버페이(이하 Npay)가 기업 고객 전용 복지몰 'Npay 복지마켓'을 열고 기업복지 서비스를 확대한다고 밝혔다. 22일 Npay에 따르면 Npay...",
-      "pubDate": "2026-11-21T17:34:00+00:00",
-      "category": "네이버페이",
-      "source": "비즈월드뉴스"
-    },
-    {
-      "title": "트리니티항공, 네이버페이 결제 혜택 제공",
-      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065543187027020",
-      "originallink": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065543187027020",
-      "description": "트리니티항공은 이달 30일까지 공식 홈페이지와 모바일 앱·웹에서 네이버페이 결제 프로모션을 운영한다고 22일 밝혔다. 네이버페이로 항공권을 결제하면 금액에 따라 포인트가 적립된다. ▲ [사진...",
-      "pubDate": "2026-11-21T16:16:00+00:00",
-      "category": "네이버페이",
-      "source": "megaeconomy"
-    },
-    {
-      "title": "네이버페이 및 네이버×Apple, 예비 새내기 대상 이벤트 소식 외",
-      "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=62480",
-      "originallink": "https://www.gamevu.co.kr/news/articleView.html?idxno=62480",
-      "description": "■ 네이버페이(Npay), 기술보증기금-코드박스와 'Npay 스타트업' 기반 모험자본 생태계 활성화 나서 네이버페이(Npay, 대표이사 박상진)가 기술보증기금(이사장 권형택), 코드박스(대표이사 서광열)와 업무협약을 맺고...",
-      "pubDate": "2026-11-21T12:02:00+00:00",
-      "category": "네이버페이",
-      "source": "게임뷰"
-    },
-    {
-      "title": "Npay, 대한안경사협회와 안경원 디지털 전환 지원",
-      "link": "http://www.bizwnews.com/news/articleView.html?idxno=152559",
-      "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=152559",
-      "description": "사진=네이버페이  네이버페이(대표 박상진, 이하 Npay)가 대한안경사협회(회장 허봉현)와 '안경원 디지털 결제 환경 개선·상생 발전을 위한 업무협약'을 체결했다고 밝혔다. 협약식은 지난 17일 경기도 성남시 네이버...",
-      "pubDate": "2026-11-21T06:54:00+00:00",
-      "category": "네이버페이",
-      "source": "비즈월드뉴스"
-    },
-    {
-      "title": "제도권 편입 기대에도 힘 못 쓴 스테이블코인주…카카오페이·다날 '휘...",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506607",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506607",
-      "description": "네이버 증권. 스테이블코인 테마주는 20일 최근 단기 반등에 따른 차익실현 매물이 출회되면서 전반적인... 뱅크웨어글로벌과 카카오페이, 헥토파이낸셜이 하락했고, 헥토이노베이션과 KG파이낸셜도 내림세를 보였다....",
-      "pubDate": "2026-11-21T06:46:00+00:00",
-      "category": "카카오페이",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "트리니티항공, 네이버페이로 결제하면 포인트 지급",
-      "link": "https://n.news.naver.com/mnews/article/003/0014337242?sid=102",
-      "originallink": "https://www.newsis.com/view/NISX20261121_0003877668",
-      "description": "트리니티항공권을 네이버페이로 결제하면 포인트를 적립받을 수 있다. 이는 트리니티항공에서 마련한 '이달의 결제 할인 혜택' 프로모션이다. 21일 트리니티항공에 따르면 이 프로모션은 오는 30일까지 트리니티항공...",
-      "pubDate": "2026-11-21T03:53:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "트리니티항공, 국제선 최대 25% 할인 & 네이버페이 혜택으로 여행 물가...",
-      "link": "https://www.travie.com/news/articleView.html?idxno=56229",
-      "originallink": "https://www.travie.com/news/articleView.html?idxno=56229",
-      "description": "11월부터 내년 1월까지 출발하는 국제선 항공권은 최대 25% 할인하고, 11월 말까지 네이버페이로 결제하면 금액에 따라 포인트도 적립해준다. 트리니티항공은 11월 30일까지 공식 홈페이지와 모바일 앱, 웹에서 '11월~1월...",
-      "pubDate": "2026-11-21T02:54:00+00:00",
-      "category": "네이버페이",
-      "source": "트래비 매거진"
-    },
-    {
-      "title": "[쓰고 씀] 카카오뱅크 체크카드로 애플페이 써보니…발급부터 결제까지...",
-      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=101724",
-      "originallink": "https://www.newsian.co.kr/news/articleView.html?idxno=101724",
-      "description": "애플페이 등록도 간단했다. 카카오뱅크 앱의 '내 카드' 메뉴에서 'Apple Pay에 카드 추가'를 누른 뒤 안내에 따라 인증을 마치자 1분 남짓 만에 지갑 앱에 카드가 등록됐다. 실제 카드번호는 휴대전화나 애플 서버에 저장되지...",
-      "pubDate": "2026-11-21T02:08:00+00:00",
-      "category": "애플페이",
-      "source": "뉴시안"
     }
   ],
-  "lastFetch": "2026-12-21T02:02:26.334398+00:00"
+  "lastFetch": "2026-12-22T03:51:48.325401+00:00"
 }
