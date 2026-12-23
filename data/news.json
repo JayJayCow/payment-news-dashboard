@@ -1,6 +1,663 @@
 {
   "articles": [
     {
+      "title": "삼성물산, 토스페이먼츠와 스마트빌딩 결제 서비스 도입",
+      "link": "https://www.lawissue.co.kr/view.php?ud=20261223115503700467191f6c6e_12",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=20261223115503700467191f6c6e_12",
+      "description": "삼성물산 건설부문이 토스페이먼츠와 협력해 스마트빌딩 통합 플랫폼에 결제 기능을 도입하고 핀테크 연계... 이번 협력으로 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 플랫폼 구독료와 전기·수도요금 등...",
+      "pubDate": "2026-12-23T02:56:00+00:00",
+      "category": "토스페이",
+      "source": "로이슈"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 스마트빌딩 혁신…공간·핀테크 융합 서비스...",
+      "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160469",
+      "originallink": "https://www.koreaittimes.com/news/articleView.html?idxno=160469",
+      "description": "이번 토스페이먼츠와의 협력을 통해 바인드의 서비스 범위는 공간 이용에서 금융·결제 영역으로 확대된다. 입주 기업 관리자는 바인드 앱에서 토스페이를 활용해 플랫폼 구독료와 전기·수도요금 등 각종 공과금을...",
+      "pubDate": "2026-12-23T02:36:00+00:00",
+      "category": "토스페이",
+      "source": "Korea IT Times"
+    },
+    {
+      "title": "건설업계, 스마트빌딩 플랫폼 '바인드' 토스페이먼츠와 공간-핀테크 서...",
+      "link": "https://www.wsobi.com/news/articleView.html?idxno=400794",
+      "originallink": "https://www.wsobi.com/news/articleView.html?idxno=400794",
+      "description": "삼성물산 건설부문은 토스페이먼츠와 함께 스마트빌딩 플랫폼 '바인드'에 결제기능을 도입하고 공간-핀테크... 이번 협력을 계기로 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등...",
+      "pubDate": "2026-12-23T02:34:00+00:00",
+      "category": "토스페이",
+      "source": "여성소비자신문"
+    },
+    {
+      "title": "삼성물산 '바인드', 토스페이먼츠와 손잡고 빌딩 결제 기능 도입",
+      "link": "https://www.businessplus.kr/news/articleView.html?idxno=121963",
+      "originallink": "https://www.businessplus.kr/news/articleView.html?idxno=121963",
+      "description": "/사진=삼성물산 삼성물산 건설부문이 토스페이먼츠와 협력해 상업용 스마트빌딩 플랫폼 '바인드'에 온... 기업 관리자는 바인드 앱에서 토스페이를 이용해 플랫폼 구독료와 전기·수도요금 등 각종 공과금을 납부할 수...",
+      "pubDate": "2026-12-23T02:32:00+00:00",
+      "category": "토스페이",
+      "source": "비즈니스플러스"
+    },
+    {
+      "title": "카카오페이 퀴즈타임 정답(12월23일)",
+      "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114264",
+      "originallink": "https://www.gametoc.co.kr/news/articleView.html?idxno=114264",
+      "description": "'카카오페이 퀴즈타임'는 많은 관심을 받고 있는 이벤트로, 사용자들이 퀴즈에 참여하여 카카오페이 퀴즈타임 정답을 맞히면 다양한 보상을 받을 수 있는 퀴즈이다. 카카오페이 퀴즈타임 정답을 공개한다. 23일 출제된...",
+      "pubDate": "2026-12-23T02:20:00+00:00",
+      "category": "카카오페이",
+      "source": "게임톡"
+    },
+    {
+      "title": "삼성물산, 스마트빌딩에 간편결제 도입…토스와 서비스 확장",
+      "link": "https://n.news.naver.com/mnews/article/003/0014401921?sid=101",
+      "originallink": "https://www.newsis.com/view/NISX20261223_0003920704",
+      "description": "삼성물산 건설부문이 토스페이먼츠와 손잡고 스마트빌딩 플랫폼에 간편결제 기능을 도입한다. 빌딩 관리와 공간 이용에 결제 서비스를 결합해 입주사 임직원의 편의성을 높이고 건물 내 상업시설과 연계한 서비스도...",
+      "pubDate": "2026-12-23T02:18:00+00:00",
+      "category": "토스페이",
+      "source": "뉴시스"
+    },
+    {
+      "title": "삼성물산 스마트빌딩 플랫폼 '바인드', 토스페이먼츠와 손잡고 공간-핀...",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2034500",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2034500",
+      "description": "매일일보 = 홍주석 기자   |   삼성물산 건설부문(이하 삼성물산)이 토스페이먼츠와 협력해 스마트빌딩 플랫폼... 이번 협력을 통해 바인드 이용 기업의 관리자는 앱에서 '토스페이'를 통해 구독료와 전기·수도요금 등 각종...",
+      "pubDate": "2026-12-23T02:16:00+00:00",
+      "category": "토스페이",
+      "source": "매일일보"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠 손 잡았다…스마트빌딩에 결제기능 융합",
+      "link": "https://n.news.naver.com/mnews/article/016/0002740824?sid=101",
+      "originallink": "https://biz.heraldcorp.com/article/10978318?ref=naver",
+      "description": "삼성물산 건설부문이 토스페이먼츠와 손잡고 스마트빌딩 플랫폼에 결제 기능을 도입한다. 빌딩 출입과 공간... 이번 협력으로 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 각종...",
+      "pubDate": "2026-12-23T02:16:00+00:00",
+      "category": "토스페이",
+      "source": "헤럴드경제"
+    },
+    {
+      "title": "사무실 출입부터 결제까지 앱 하나로…삼성물산, 토스페이먼츠와 맞손",
+      "link": "https://n.news.naver.com/mnews/article/008/0005459346?sid=101",
+      "originallink": "https://www.mt.co.kr/estate/2026/12/23/2026122309423953470",
+      "description": "삼성물산 건설부문(이하 삼성물산)이 토스페이먼츠와 손잡고 스마트빌딩 플랫폼 '바인드'(Bynd)에 결제... 이번 협업으로 바인드 이용 기업의 관리자는 앱에서 토스페이로 플랫폼 구독료와 전기·수도요금 등 각종...",
+      "pubDate": "2026-12-23T02:14:00+00:00",
+      "category": "토스페이",
+      "source": "머니투데이"
+    },
+    {
+      "title": "삼성물산·토스페이먼츠, 출입부터 결제까지 앱 하나로…스마트빌딩의...",
+      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142959",
+      "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=142959",
+      "description": "삼성물산 건설부문은 토스페이먼츠와 협력해 스마트빌딩 플랫폼 '바인드(Bind)'에 결제 기능을 접목한 공간... 이번 핀테크 기술 접목으로 입주기업 관리자는 바인드 앱에서 토스페이를 이용해 서비스 구독료와 전기...",
+      "pubDate": "2026-12-23T02:14:00+00:00",
+      "category": "토스페이",
+      "source": "이코노미사이언스"
+    },
+    {
+      "title": "삼성물산, 토스 손잡고 공간·핀테크 융합서비스 개발",
+      "link": "https://n.news.naver.com/mnews/article/029/0003065971?sid=101",
+      "originallink": "https://www.dt.co.kr/article/12102115?ref=naver",
+      "description": "토스페이먼츠와 이번 협업으로 바인드 이용 기업 관리자는 앱에서 토스페이를 통해 구독료, 전기·수도요금 등 각종 공과금을 결제할 수 있다. 오프라인 매장에서는 이용 기업 임직원이 토스 결제 단말기와 바인드의...",
+      "pubDate": "2026-12-23T02:13:00+00:00",
+      "category": "토스페이",
+      "source": "디지털타임스"
+    },
+    {
+      "title": "12월 23일 캐시워크 돈버는퀴즈 정답 ‘영양까지’…KB Pay·카카오페이...",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=428405",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=428405",
+      "description": "카카오페이 퀴즈타임에서는 LG유플러스 요금제 이름의 빈칸을 채우는 문제가 나왔다. 정답은 ‘너겟’이다. 퀴즈별 참여 여부와 보상 지급 조건은 앱에서 확인할 수 있다. 같은 상품의 문항이 바뀌거나 혜택이 소진될 수...",
+      "pubDate": "2026-12-23T02:12:00+00:00",
+      "category": "카카오페이",
+      "source": "vegannews"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 스마트빌딩 플랫폼에 결제 기능 도입",
+      "link": "https://www.newspim.com/news/view/20261223000305",
+      "originallink": "https://www.newspim.com/news/view/20261223000305",
+      "description": "삼성물산 건설부문은 토스페이먼츠와 스마트빌딩 플랫폼 '바인드'에 결제기능을 도입하며 공간과 핀테크를... 바인드를 이용하는 기업 관리자는 앱에서 토스페이로 구독료와 전기·수도요금 등 공과금을 결제할 수 있다....",
+      "pubDate": "2026-12-23T02:06:00+00:00",
+      "category": "토스페이",
+      "source": "뉴스핌"
+    },
+    {
+      "title": "출입부터 공과금 결제까지 한 번에…삼성물산 바인드에 토스페이 도입",
+      "link": "https://n.news.naver.com/mnews/article/009/0005781645?sid=101",
+      "originallink": "https://www.mk.co.kr/article/12241062",
+      "description": "삼성물산이 토스페이먼츠와 손잡고 자사의 스마트 빌딩 플랫폼 ‘바인드’(Bynd)에 결제 기능을 도입해 공간... 이번 협업으로 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 플랫폼 구독료와 전기·수도요금 등...",
+      "pubDate": "2026-12-23T01:45:00+00:00",
+      "category": "토스페이",
+      "source": "매일경제"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 스마트빌딩 결제 서비스 구축…'바인드' 적용",
+      "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=243186",
+      "originallink": "https://www.ezyeconomy.com/news/articleView.html?idxno=243186",
+      "description": "삼성물산 건설부문이 토스페이먼츠와 손잡고 스마트빌딩 플랫폼에 결제 기능을 도입한다. 빌딩 내 시설... 이번 협력으로 바인드를 이용하는 기업 관리자는 앱에서 토스페이를 통해 플랫폼 구독료와 전기·수도요금 등...",
+      "pubDate": "2026-12-23T01:44:00+00:00",
+      "category": "토스페이",
+      "source": "이지경제"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 공간·핀테크 융합서비스 개발 '맞손'",
+      "link": "https://www.public25.com/news/articleView.html?idxno=60748",
+      "originallink": "https://www.public25.com/news/articleView.html?idxno=60748",
+      "description": "퍼블릭타임스=삼성물산 건설부문(이하 삼성물산)이 토스페이먼츠와 협력해 자체 스마트빌딩 플랫폼 '바인드... 이번 협업으로 바인드 이용 기업 관리자는 앱에서 토스페이를 통해 구독료, 전기·수도요금 등 각종...",
+      "pubDate": "2026-12-23T01:44:00+00:00",
+      "category": "토스페이",
+      "source": "퍼블릭타임스"
+    },
+    {
+      "title": "삼성물산 토스페이먼츠 협업, 대화형 AI로 빌딩 공과금 결제하고 상점 ...",
+      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455132",
+      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=455132",
+      "description": "김상국 삼성물산 건설부문 국내사업부장 부사장(왼쪽)이 임한욱 토스페이먼츠 대표와 11월17일 협약을... 입주사 관리자는 앱에서 토스페이를 이용해 플랫폼 구독료와 전기·수도 요금 등 각종 공과금을 결제할 수 있다....",
+      "pubDate": "2026-12-23T01:44:00+00:00",
+      "category": "토스페이",
+      "source": "비즈니스포스트"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 스마트빌딩 결제 서비스 도입",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331082",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331082",
+      "description": "삼성물산은 여기에 토스페이먼츠의 결제 기능을 연계해 입주 기업과 임직원의 편의를 높일 계획이다. 바인드를 이용하는 기업의 관리자는 앱에서 토스페이로 플랫폼 구독료와 전기·수도요금 등 공과금을 결제할 수 있다....",
+      "pubDate": "2026-12-23T01:32:00+00:00",
+      "category": "토스페이",
+      "source": "포인트데일리"
+    },
+    {
+      "title": "더벤티, 네이버페이 결제 고객 대상 분식 세트 50% 할인",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126634",
+      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126634",
+      "description": "커피 프랜차이즈 더벤티가 네이버페이 결제 고객을 대상으로 '더벤티네 분식 세트' 50% 할인 프로모션을 진행합니다. 더벤티는 간편 결제를 이용하는 고객에게 추가 할인 혜택을 제공하고 분식 메뉴를 합리적인 가격에...",
+      "pubDate": "2026-12-23T01:30:00+00:00",
+      "category": "네이버페이",
+      "source": "불교방송"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 맞손…스마트빌딩에 핀테크 접목",
+      "link": "https://www.viva100.com/article/20261223500311",
+      "originallink": "https://www.viva100.com/article/20261223500311",
+      "description": "삼성물산이 토스페이먼츠와 손잡고 스마트빌딩에 핀테크를 접목한 융합 서비스 개발에 착수한다. 빌딩 내... 이번 협력으로 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 플랫폼 구독료와 전기·수도요금 등 각종...",
+      "pubDate": "2026-12-23T01:30:00+00:00",
+      "category": "토스페이",
+      "source": "브릿지경제"
+    },
+    {
+      "title": "삼성물산, 빌딩 관리 플랫폼에 토스 결제 탑재",
+      "link": "https://sateconomy.co.kr/news/view/1065574045851418",
+      "originallink": "https://sateconomy.co.kr/news/view/1065574045851418",
+      "description": "토스페이먼츠와 협력...공과금 결제부터 임직원 할인까지 ▲ 바인드와 토스 결제 기능이 연계된 서비스... 이번 결제 기능 도입으로 입주 기업은 플랫폼 구독료와 전기·수도요금 등을 토스페이로 납부할 수 있다. 임직원...",
+      "pubDate": "2026-12-23T01:20:00+00:00",
+      "category": "토스페이",
+      "source": "위성경제신문"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 맞손…'바인드'에 결제 기능 탑재",
+      "link": "https://www.mediapen.com/news/view/1146659",
+      "originallink": "https://www.mediapen.com/news/view/1146659",
+      "description": "삼성물산이 토스페이먼츠와 스마트빌딩·핀테크 융합 플랫폼 협력모델 구축을 위한 업무협약을 체결했다.... 바인드 이용 기업의 관리자는 앱을 통해 토스페이로 구독료와 전기·수도요금 등 공과금을 납부할 수 있다....",
+      "pubDate": "2026-12-23T01:20:00+00:00",
+      "category": "토스페이",
+      "source": "미디어펜"
+    },
+    {
+      "title": "삼성물산, 스마트빌딩 플랫폼 '바인드'에 토스페이 결제 기능 도입",
+      "link": "https://www.ppss.kr/news/articleView.html?idxno=328191",
+      "originallink": "https://www.ppss.kr/news/articleView.html?idxno=328191",
+      "description": "토스페이먼츠와 협력해 건물 내 유료 서비스와 공과금 납부 등에 결제 기능을 연계한다. 바인드는... 이번 협력으로 바인드를 이용하는 기업 고객은 앱 내 토스페이 결제를 통해 구독료와 전기·수도요금 등 각종 공과금을...",
+      "pubDate": "2026-12-23T01:15:00+00:00",
+      "category": "토스페이",
+      "source": "ㅍㅍㅅㅅ PPSS"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 손잡고 스마트빌딩에 결제기능 도입…뉴로메...",
+      "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=320160",
+      "originallink": "https://www.updownnews.co.kr/news/articleView.html?idxno=320160",
+      "description": "업다운뉴스=유영훈 기자 / 삼성물산 건설부문이 토스페이먼츠와 협력해 스마트빌딩 플랫폼 '바인드'에 결제... 이번 협력을 통해 바인드에 결제 기능이 추가되면서 빌딩 관리자는 토스페이를 이용해 플랫폼 구독료와 전기...",
+      "pubDate": "2026-12-23T01:14:00+00:00",
+      "category": "토스페이",
+      "source": "업다운뉴스"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 업무협약…'바인드'에 결제 기능 도입",
+      "link": "https://n.news.naver.com/mnews/article/277/0005860091?sid=101",
+      "originallink": "https://view.asiae.co.kr/article/2026122309512923130",
+      "description": "삼성물산 건설부문은 토스페이먼츠와 협력해 스마트빌딩 플랫폼 '바인드'에 결제기능을 도입한다고 23일... 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 각종 공과금을 결제할 수도...",
+      "pubDate": "2026-12-23T01:12:00+00:00",
+      "category": "토스페이",
+      "source": "아시아경제"
+    },
+    {
+      "title": "삼성물산 '바인드', 토스페이먼츠와 공간-핀테크 서비스 개발",
+      "link": "https://n.news.naver.com/mnews/article/014/0005623536?sid=101",
+      "originallink": "https://www.fnnews.com/news/202612230943185422",
+      "description": "토스페이먼츠와 '스마트빌딩·핀테크 융합 플랫폼 협력모델 구축을 위한 업무협약(MOU)'을 체결하고 서비스 개발에 착수했다고 23일 밝혔다. 이번 협력으로 '바인드' 이용 기업 관리자는 앱 내에서 토스페이를 통해 플랫폼...",
+      "pubDate": "2026-12-23T01:11:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 스마트빌딩 결제 서비스 도입",
+      "link": "http://www.finomy.com/news/articleView.html?idxno=270845",
+      "originallink": "http://www.finomy.com/news/articleView.html?idxno=270845",
+      "description": "현대경제신문 강동현 기자 | 삼성물산이 토스페이먼츠와 협력해 스마트빌딩 플랫폼에 결제 기능을... 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 각종 공과금을 결제할 수 있다....",
+      "pubDate": "2026-12-23T01:10:00+00:00",
+      "category": "토스페이",
+      "source": "현대경제신문"
+    },
+    {
+      "title": "삼성물산, 스마트빌딩 플랫폼 '바인드'에 토스페이 결제 기능 도입",
+      "link": "https://www.ziksir.com/news/articleView.html?idxno=158130",
+      "originallink": "https://www.ziksir.com/news/articleView.html?idxno=158130",
+      "description": "김상국 삼성물산 국내사업부장(부사장), 임한욱 토스페이먼츠 대표가 지난달 17일 '스마트빌딩·핀테크 융합... 바인드를 도입한 기업의 관리자는 앱에서 토스페이를 이용해 구독료와 전기·수도요금 등 공과금을 납부할...",
+      "pubDate": "2026-12-23T01:04:00+00:00",
+      "category": "토스페이",
+      "source": "직썰"
+    },
+    {
+      "title": "삼성물산, 스마트빌딩 플랫폼 '바인드'에 토스페이먼츠 결제기능 도입",
+      "link": "http://www.newsdream.kr/news/articleView.html?idxno=125036",
+      "originallink": "http://www.newsdream.kr/news/articleView.html?idxno=125036",
+      "description": "삼성물산 건설부문은 스마트빌딩 플랫폼 '바인드'에 토스페이먼츠의 결제기능을 도입하고 공간-핀테크 융합... 이번 협력으로 바인드 이용 업체는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 각종 공과금을...",
+      "pubDate": "2026-12-23T01:02:00+00:00",
+      "category": "토스페이",
+      "source": "뉴스드림"
+    },
+    {
+      "title": "삼성물산·토스페이먼츠, 스마트빌딩에 결제 기능 도입",
+      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56333",
+      "originallink": "https://www.koreareport.co.kr/news/articleView.html?idxno=56333",
+      "description": "앞서 삼성물산은 지난달 17일 토스페이먼츠와 스마트빌딩·핀테크 융합 플랫폼 협력모델 구축을 위한 업무협약을 체결했다. 이번 협력으로 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금...",
+      "pubDate": "2026-12-23T01:02:00+00:00",
+      "category": "토스페이",
+      "source": "코리아리포트"
+    },
+    {
+      "title": "출입·결제 한 번에…삼성물산·토스페이먼츠, 스마트빌딩 서비스 협업",
+      "link": "https://www.g-enews.com/view.php?ud=2026122309360647583d402397f_1",
+      "originallink": "https://www.g-enews.com/view.php?ud=2026122309360647583d402397f_1",
+      "description": "삼성물산 건설부문이 토스페이먼츠와 손잡고 스마트빌딩 플랫폼에 결제 기능을 도입하는 등 관련 서비스... 삼성물산에 따르면, 이번 협력으로 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기...",
+      "pubDate": "2026-12-23T00:54:00+00:00",
+      "category": "토스페이",
+      "source": "글로벌이코노믹"
+    },
+    {
+      "title": "삼성물산, 토스와 '스마트빌딩 결제' 서비스 도입…뉴로메카 판교 사옥...",
+      "link": "https://www.socialvalue.kr/news/view/1065573167969531",
+      "originallink": "https://www.socialvalue.kr/news/view/1065573167969531",
+      "description": "하고 공간과 핀테크를 융합한 서비스 개발에 착수한다고 삼성물산 건설부문은 토스페이먼츠와 협력해... 바인드를 이용하면 앱에서 토스페이로 구독료와 전기·수도요금 등 각종 공과금을 결제할 수 있다. 또 오프라인...",
+      "pubDate": "2026-12-23T00:50:00+00:00",
+      "category": "토스페이",
+      "source": "socialvalue"
+    },
+    {
+      "title": "삼성물산 스마트빌딩 플랫폼 ‘바인드’, 토스페이먼츠와 손잡고 공간-...",
+      "link": "https://www.globalepic.co.kr/view.php?ud=20261223094813334ee4ea3d05_29",
+      "originallink": "https://www.globalepic.co.kr/view.php?ud=20261223094813334ee4ea3d05_29",
+      "description": "삼성물산이 스마트빌딩 플랫폼 ‘바인드’에 토스페이먼츠의 결제 기능을 붙이며 공간과 핀테크를 잇는... 이번 협업으로 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 각종...",
+      "pubDate": "2026-12-23T00:50:00+00:00",
+      "category": "토스페이",
+      "source": "글로벌에픽"
+    },
+    {
+      "title": "올해 인기 체크카드 1위는 '20대 전용'…여행·간편결제 특화카드도 강...",
+      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725726",
+      "originallink": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725726",
+      "description": "6위 '네이버페이 머니카드'는 국내외 결제액의 일정 비율을 적립해 주는 상품이다. 10위 하나카드 '네이버페이 머니 하나 체크카드'는 전용 통장에 연결해 쓰면 네이버페이 포인트가 쌓인다. 7위는 군마트(PX)와 쿠팡...",
+      "pubDate": "2026-12-23T00:48:00+00:00",
+      "category": "간편결제",
+      "source": "뉴스프리존"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 스마트빌딩 결제 서비스 개발",
+      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127257",
+      "originallink": "https://www.delighti.co.kr/news/articleView.html?idxno=127257",
+      "description": "뉴로메카 판교 오피스에 적용된 '바인드' (사진=삼성물산) 삼성물산 건설부문이 토스페이먼츠와 손잡고... 바인드 이용 기업 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 각종 공과금을 결제할 수 있다....",
+      "pubDate": "2026-12-23T00:48:00+00:00",
+      "category": "토스페이",
+      "source": "딜라이트닷넷"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 협업 '바인드'에 결제 기능 도입",
+      "link": "https://n.news.naver.com/mnews/article/119/0003169654?sid=101",
+      "originallink": "https://www.dailian.co.kr/news/view/1730881/?sc=Naver",
+      "description": "삼성물산 건설부문(이하 삼성물산)은 토스페이먼츠와 협력해 스마트빌딩 플랫폼 '바인드'에 결제 기능을... 이번 협력을 계기로 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 각종...",
+      "pubDate": "2026-12-23T00:36:00+00:00",
+      "category": "토스페이",
+      "source": "데일리안"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 스마트빌딩 결제 서비스 개발",
+      "link": "https://www.seoultimes.news/news/article.html?no=2000103908",
+      "originallink": "https://www.seoultimes.news/news/article.html?no=2000103908",
+      "description": "‘바인드’ 앱서 토스페이로 구독료·공과금 납부 임직원 인증하면 매장서 할인 등 복지혜택 적용 뉴로메카 판교 사옥 시작으로 단계적 확대 [서울타임즈뉴스 = 서연옥 기자] 삼성물산 건설부문은 토스페이먼츠와 손잡고...",
+      "pubDate": "2026-12-23T00:36:00+00:00",
+      "category": "토스페이",
+      "source": "seoultimes"
+    },
+    {
+      "title": "한신평 '토스 운영사' 비바리퍼블리카 신용등급 상향, 금융 계열사 성장...",
+      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455126",
+      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=455126",
+      "description": "앞으로 광고 수익 성장, 간편결제 등 신규 사업의 이익 창출 폭, 기업공개(IPO) 추진 여부, 토스증권으로부터의 추가 자금 유입 규모 등을 중점적으로 살펴볼 계획이라고 덧붙였다.",
+      "pubDate": "2026-12-23T00:32:00+00:00",
+      "category": "토스페이",
+      "source": "비즈니스포스트"
+    },
+    {
+      "title": "건설과 핀테크의 만남…삼성물산, 스마트빌딩 서비스 확장",
+      "link": "https://n.news.naver.com/mnews/article/629/0000564526?sid=101",
+      "originallink": "https://news.tf.co.kr/read/economy/2404567.htm",
+      "description": "삼성물산 건설부문은 토스페이먼츠와 협력해 스마트빌딩 플랫폼 '바인드'에 결제 기능을 도입하고 공간과... 이번 협력으로 바인드를 이용하는 기업 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 각종...",
+      "pubDate": "2026-12-23T00:26:00+00:00",
+      "category": "간편결제",
+      "source": "더팩트"
+    },
+    {
+      "title": "삼성물산, 빌딩 플랫폼 '바인드'에 토스페이 결제 기능 도입",
+      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318367",
+      "originallink": "https://www.straightnews.co.kr/news/articleView.html?idxno=318367",
+      "description": "삼성물산 건설부문은 토스페이먼츠와 협력해 스마트빌딩 플랫폼 '바인드'에 결제기능을 도입하고 공간에... 이번 협력을 계기로 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 각종...",
+      "pubDate": "2026-12-23T00:20:00+00:00",
+      "category": "토스페이",
+      "source": "스트레이트뉴스"
+    },
+    {
+      "title": "출입·예약에 공과금 결제까지…삼성물산 ‘바인드’, 토스페이먼츠와...",
+      "link": "https://n.news.naver.com/mnews/article/468/0001289448?sid=101",
+      "originallink": "https://www.sportsseoul.com/news/read/1658272?ref=naver",
+      "description": "이번 토스페이먼츠와의 협업으로 결제와 임직원 복지 기능이 강화된다. 바인드를 이용하는 기업의 관리자는 앱에서 토스페이를 통해 플랫폼 구독료와 전기·수도요금 등 공과금을 결제할 수 있다. 빌딩 내 오프라인...",
+      "pubDate": "2026-12-23T00:19:00+00:00",
+      "category": "토스페이",
+      "source": "스포츠서울"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 스마트빌딩 ‘바인드’ 결제 서비스 첫 적용",
+      "link": "https://www.inthenews.co.kr/news/article.html?no=96284",
+      "originallink": "https://www.inthenews.co.kr/news/article.html?no=96284",
+      "description": "건설부문은 토스페이먼츠와 손잡고 스마트빌딩 플랫폼 ‘바인드’에 결제 기능을 도입하고 공간과 핀테크를... 바인드를 이용하는 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 각종 공과금을...",
+      "pubDate": "2026-12-23T00:18:00+00:00",
+      "category": "토스페이",
+      "source": "inthenews"
+    },
+    {
+      "title": "사옥 출입부터 결제까지 앱 하나로…삼성물산, 토스와 맞손",
+      "link": "https://n.news.naver.com/mnews/article/018/0006429740?sid=101",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=02935606645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "description": "(사진=삼성물산) 삼성물산 건설부문은 토스페이먼츠와 협력해 스마트빌딩 플랫폼 ‘바인드’에 결제 기능을... 바인드를 이용하는 기업의 관리자는 앱에서 토스페이를 통해 플랫폼 구독료와 전기·수도요금 등 각종...",
+      "pubDate": "2026-12-23T00:18:00+00:00",
+      "category": "토스페이",
+      "source": "이데일리"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠 손잡고 공간·핀테크 융합서비스 개발",
+      "link": "https://n.news.naver.com/mnews/article/001/0016515589?sid=101",
+      "originallink": "https://www.yna.co.kr/view/AKR20261223036900003?input=1195m",
+      "description": "토스페이먼츠와 이번 협업으로 바인드 이용 기업 관리자는 앱에서 토스페이를 통해 구독료, 전기·수도요금 등 각종 공과금을 결제할 수 있다. 오프라인 매장에서는 이용 기업 임직원이 토스 결제 단말기와 바인드의...",
+      "pubDate": "2026-12-23T00:15:00+00:00",
+      "category": "토스페이",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 맞손…스마트빌딩 ‘바인드’에 결제기능 도...",
+      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570876780001",
+      "originallink": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570876780001",
+      "description": "삼성물산 건설부문은 토스페이먼츠와 협력해 스마트빌딩 플랫폼 ‘바인드(Bynd)’에 결제기능을 도입하고... 이번 협력을 통해 바인드 이용 기업의 관리자는 앱에서 토스페이로 구독료와 전기·수도요금 등 각종 공과금을...",
+      "pubDate": "2026-12-23T00:08:00+00:00",
+      "category": "토스페이",
+      "source": "megaeconomy"
+    },
+    {
+      "title": "우리카드, '카드의정석2 페이' 간편결제 최대 15% 할인",
+      "link": "https://www.news2day.co.kr/article/20261223500061",
+      "originallink": "https://www.news2day.co.kr/article/20261223500061",
+      "description": "네이버·카카오·토스페이는 10% OTT·멤버십 구독료는 30% 절감 올리브영·다이소 매장서도 5%↓ [사진=우리카드] [뉴스투데이=김태규 기자] 우리카드의 간편결제 특화 신용카드 '카드의정석2 PAY(페이)'가 결제 수단과...",
+      "pubDate": "2026-12-23T00:06:00+00:00",
+      "category": "간편결제",
+      "source": "뉴스투데이"
+    },
+    {
+      "title": "삼성물산 바인드, 토스페이먼츠와 빌딩 결제 서비스 확대",
+      "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82937",
+      "originallink": "http://www.issuenbiz.com/news/articleView.html?idxno=82937",
+      "description": "/사진=삼성물산  삼성물산 건설부문이 토스페이먼츠와 손잡고 스마트빌딩 플랫폼에 결제 기능을 도입한다.... 이번 결제 기능 도입으로 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등...",
+      "pubDate": "2026-12-23T00:06:00+00:00",
+      "category": "토스페이",
+      "source": "이슈앤비즈"
+    },
+    {
+      "title": "삼성물산, 스마트빌딩에 토스페이먼츠 결제 연동",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308311",
+      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=308311",
+      "description": "토스페이먼츠와 스마트빌딩·핀테크(금융기술) 융합 플랫폼 구축을 위한 업무협약을 맺었다. 이번 협력으로 입주 기업의 관리자는 바인드 전용 앱에서 토스페이로 플랫폼 구독료와 전기·수도요금 등 공과금을 납부할 수...",
+      "pubDate": "2026-12-23T00:06:00+00:00",
+      "category": "토스페이",
+      "source": "파이낸셜포스트"
+    },
+    {
+      "title": "삼성물산, '바인드'에 토스 결제 도입…공간·핀테크 결합",
+      "link": "https://www.cstimes.com/news/articleView.html?idxno=733074",
+      "originallink": "https://www.cstimes.com/news/articleView.html?idxno=733074",
+      "description": "뉴로메카 판교 오피스에 적용된 '바인드' 컨슈머타임스=정용규 기자 | 삼성물산 건설부문이 토스페이먼츠와... 바인드를 이용하는 기업의 관리자는 앱에서 토스페이로 결제할 수 있다. 바인드 구독료와 전기·수도요금 등...",
+      "pubDate": "2026-12-23T00:02:00+00:00",
+      "category": "토스페이",
+      "source": "컨슈머타임스(Consumertimes)"
+    },
+    {
+      "title": "삼성물산 스마트빌딩 플랫폼 ‘바인드’, 토스 결제 품는다",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612230846256290517",
+      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612230846256290517",
+      "description": "삼성물산 건설부문은 토스페이먼츠와 협력해 스마트빌딩 플랫폼 ‘바인드’에 결제 기능을 도입하고... 이번 협력으로 바인드 이용 기업의 관리자는 앱에서 토스페이로 구독료와 전기ㆍ수도요금 등 공과금을 결제할...",
+      "pubDate": "2026-12-23T00:02:00+00:00",
+      "category": "토스페이",
+      "source": "대한경제"
+    },
+    {
+      "title": "[결산 2026 카드·핀테크⑨] 흔들린 카드, 판 넓힌 핀테크...결제 주도권...",
+      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=277273",
+      "originallink": "https://www.asiaa.co.kr/news/articleView.html?idxno=277273",
+      "description": "카드사들이 보안 사고와 비용 압박, 대출 부실 우려에 맞서 내실을 다지는 사이 네이버페이·카카오페이·토스는 단말기와 얼굴결제, 인공지능(AI)을 앞세워 오프라인과 생활금융으로 보폭을 넓혔다. 결제 주도권을...",
+      "pubDate": "2026-12-23T00:00:00+00:00",
+      "category": "간편결제",
+      "source": "아시아A"
+    },
+    {
+      "title": "삼성물산, 토스페이먼츠와 스마트빌딩 플랫폼 '바인드'에 결제 기능 도...",
+      "link": "https://hbnpress.com/news/view/1065570110071145",
+      "originallink": "https://hbnpress.com/news/view/1065570110071145",
+      "description": "삼성물산이 토스페이먼츠와 업무협약식을 진행했다. [사진=삼성물산] 삼성물산에 따르면 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 각종 공과금을 결제할 수 있다. 오프라인...",
+      "pubDate": "2026-12-22T23:46:00+00:00",
+      "category": "토스페이",
+      "source": "hbnpress"
+    },
+    {
+      "title": "네이버 AI일상에이전트 '버드', 친구초대하면 '네이버페이' 쏜다",
+      "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114254",
+      "originallink": "https://www.gametoc.co.kr/news/articleView.html?idxno=114254",
+      "description": "기존 이용자가 이벤트 페이지에서 초대 링크를 공유하고, 초대받은 친구가 앱 설치 후 프로필 저장을 마치면 양쪽에 '네이버페이(Npay)' 2000포인트를 각각 지급한다. 1인당 최대 10명까지 초대할 수 있어 최대 2만 원의...",
+      "pubDate": "2026-12-22T23:38:00+00:00",
+      "category": "네이버페이",
+      "source": "게임톡"
+    },
+    {
+      "title": "삼성물산, 스마트빌딩에 핀테크 결합…바인드 결제 서비스 도입",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517031",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517031",
+      "description": "삼성물산은 토스페이먼츠와 협력해 스마트빌딩 플랫폼 '바인드(BIND)'에 결제 기능을 도입했다고 23일 밝혔다.... 이번 협력으로 이용 기업 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 공과금을 결제할 수...",
+      "pubDate": "2026-12-22T23:34:00+00:00",
+      "category": "간편결제",
+      "source": "핀포인트뉴스"
+    },
+    {
+      "title": "다방, 월세 카드 결제 서비스… 집주인 동의 없어도 최대 6개월 무이자...",
+      "link": "https://n.news.naver.com/mnews/article/366/0001213448?sid=101",
+      "originallink": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/23/BNLOKUBDUVGZTGNQWVLBLVUXGY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "description": "적립된 다방포인트로는 네이버페이 충전권, 배달의민족 충전권, 스타벅스 제품교환권 등을 구매할 수 있다. 이와 함께 다방 앱에서는 23일부터 내년 1월 18일까지 경품을 제공하는 ‘어떤 카드로 월세를 낼까?’...",
+      "pubDate": "2026-12-22T23:22:00+00:00",
+      "category": "간편결제",
+      "source": "조선비즈"
+    },
+    {
+      "title": "더벤티, 네이버페이 제휴 ‘분식 세트’ 할인 행사 진행",
+      "link": "http://www.beyondpost.co.kr/view.php?ud=20261223080956948946a9e4dd7f_30",
+      "originallink": "http://www.beyondpost.co.kr/view.php?ud=20261223080956948946a9e4dd7f_30",
+      "description": "커피 프랜차이즈 더벤티가 네이버페이와 제휴해 오는 24일부터 30일까지 ‘더벤티네 분식 세트’ 할인 프로모션을 진행한다고 밝혔다. 이번 행사는 간편결제 서비스와 연계해 고객의 외식비 부담을 낮추고 커피와 음료...",
+      "pubDate": "2026-12-22T23:14:00+00:00",
+      "category": "네이버페이",
+      "source": "비욘드포스트"
+    },
+    {
+      "title": "年 최대 74만원 할인…'카드의정석2 PAY' 간편결제족에 인기",
+      "link": "https://www.newsway.co.kr/news/view?ud=2026121816151197834",
+      "originallink": "https://www.newsway.co.kr/news/view?ud=2026121816151197834",
+      "description": "우리WON페이, 네이버페이, 카카오페이, 토스페이에서 기본으로 1% 할인을 받을 수 있고 전월 실적 40만원 이상 이용 시 우리WON페이 15%, 그 외 간편결제는 10% 특별할인을 제공한다. 일상적으로 이용하는 생활 업종...",
+      "pubDate": "2026-12-22T23:08:00+00:00",
+      "category": "간편결제",
+      "source": "뉴스웨이"
+    },
+    {
+      "title": "집주인 동의 없이 월세도 카드로 낸다…다방, 주거비 결제 시장 공략",
+      "link": "https://www.venturesquare.net/1139549/",
+      "originallink": "https://www.venturesquare.net/1139549/",
+      "description": "적립한 포인트는 네이버페이 충전권과 배달의민족 충전권, 스타벅스 제품교환권 등 모바일 상품권을 구매하는 데 사용할 수 있다. 카드사별 조건에 따라 월세 결제금액을 카드 이용 실적에 반영하거나 포인트를...",
+      "pubDate": "2026-12-22T23:07:00+00:00",
+      "category": "간편결제",
+      "source": "벤처스퀘어"
+    },
+    {
+      "title": "더벤티, 네이버페이 QR 결제 시 '더벤티네 분식 세트' 50% 할인",
+      "link": "https://www.slist.kr/news/articleView.html?idxno=791824",
+      "originallink": "https://www.slist.kr/news/articleView.html?idxno=791824",
+      "description": "사진=더벤티 행사 기간 더벤티 매장에서 네이버페이(Npay) QR 결제로 세트를 구매하면 할인받을 수 있다. 세트는 더벤티가 간편 식사 메뉴를 확대하기 위해 지난 6월 출시한 '떡볶이'와 '소보로밥'으로 구성했다....",
+      "pubDate": "2026-12-22T23:04:00+00:00",
+      "category": "네이버페이",
+      "source": "싱글리스트"
+    },
+    {
+      "title": "토스·네이버 '얼굴결제' 해지해도 원본정보 3개월 보관...정보 유출땐 ...",
+      "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=770918",
+      "originallink": "https://www.consumernews.co.kr/news/articleView.html?idxno=770918",
+      "description": "현재 주요 얼굴결제 서비스로는 토스 '페이스 페이'와 네이버페이의 '페이스 사인' 등이 대표적으로 페이스 페이의 경우 누적 가입자 수 1000만 명을 돌파한 상황이다. ▲ 토스 페이스페이를 사용 중인 소비자(사진제공...",
+      "pubDate": "2026-12-22T21:10:00+00:00",
+      "category": "토스페이",
+      "source": "소비자가 만드는 신문"
+    },
+    {
+      "title": "핀테크 인프라주 엇갈린 주가… KG이니시스·NHN KCP 수혜 볼까",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516947",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516947",
+      "description": "헥토파이낸셜은 전자금융 및 간편결제 관련 서비스를 제공해 온라인 결제 시장의 성장과 연결된다. 다날과 갤럭시아머니트리 역시 결제와 디지털 금융 서비스 확대라는 측면에서 관련성을 갖는다. 다날은 휴대전화...",
+      "pubDate": "2026-12-22T19:58:00+00:00",
+      "category": "간편결제",
+      "source": "핀포인트뉴스"
+    },
+    {
+      "title": "카카오페이 충전 잔액 23.2% 늘 때 거래소 원화 예치금 35% 감소…코인베...",
+      "link": "https://www.wikitree.co.kr/articles/1185556",
+      "originallink": "https://www.wikitree.co.kr/articles/1185556",
+      "description": "코인베이스가 카카오페이 이용자 4300만 명에게 스테이블코인(법정화폐 가치에 맞춰 설계한 가상자산)을 닿게 하려고 꼭 고객을 가상자산 보유자로 만들 필요는 없다. 결제 사업자가 정산 단계에서만 스테이블코인을...",
+      "pubDate": "2026-12-22T16:26:00+00:00",
+      "category": "카카오페이",
+      "source": "위키트리"
+    },
+    {
+      "title": "카카오페이, 포항공대와 AI 산학협력 협약… 금융 AI 에이전트·인재 양...",
+      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46665",
+      "originallink": "https://www.s-journal.co.kr/news/articleView.html?idxno=46665",
+      "description": "카카오페이가 포항공과대학교와 손잡고 금융 인공지능 에이전트 공동연구와 산업 맞춤형 인재 양성에 나선다. 카카오페이는 경북 포항시 포항공대에서 신원근 카카오페이 대표와 김성근 포항공대 총장이 참석한...",
+      "pubDate": "2026-12-22T12:12:00+00:00",
+      "category": "카카오페이",
+      "source": "S저널"
+    },
+    {
+      "title": "카카오페이와 포스텍, 산학협력 맞손",
+      "link": "http://www.technoa.co.kr/news/articleView.html?idxno=101789",
+      "originallink": "http://www.technoa.co.kr/news/articleView.html?idxno=101789",
+      "description": "카카오페이와 포항공과대학교는 AI 분야 산학협력을 위한 업무협약을 체결했다고 밝혔다. 협약식은 경북 포항시 POSTECH 캠퍼스에서 열렸으며, 신원근 카카오페이 대표와 김성근 POSTECH 총장을 비롯한 양측 주요...",
+      "pubDate": "2026-12-22T09:36:00+00:00",
+      "category": "카카오페이",
+      "source": "technoa"
+    },
+    {
+      "title": "카카오페이, AI 인재 키우고 취약계층 교육 지원…포스텍과 협약",
+      "link": "http://www.sisacast.kr/news/articleView.html?idxno=103535",
+      "originallink": "http://www.sisacast.kr/news/articleView.html?idxno=103535",
+      "description": "신원근 카카오페이 대표(왼쪽)와 김성근 POSTECH 총장(오른쪽)이 AI 분야 산학협력을 위한 업무협약을 체결한 뒤 기념촬영을 진행하고 있다. 사진=카카오페이  카카오페이가 포항공과대학교(POSTECH)와 금융 인공지능(AI)...",
+      "pubDate": "2026-12-22T08:50:00+00:00",
+      "category": "카카오페이",
+      "source": "시사캐스트"
+    },
+    {
+      "title": "[페이인바운드②] 네이버페이 vs 토스, '외국인 지갑' 쟁탈전",
+      "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261884",
+      "originallink": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261884",
+      "description": "오프라인 결제시장 주도권을 두고 경쟁하는 토스와 네이버페이도 해외 결제수단 지원을 확대하며 외국인 고객 확보에 속도를 내고 있다.  토스와 네이버페이의 사업 전략을 살펴봤다.  오프라인 결제시장 주도권을 놓고...",
+      "pubDate": "2026-12-22T08:48:00+00:00",
+      "category": "네이버페이",
+      "source": "인사이트코리아"
+    },
+    {
+      "title": "[마켓인] 영업적자 1760억에도…토스 운영사 비바리퍼블리카, 단기등급...",
+      "link": "https://n.news.naver.com/mnews/article/018/0006429504?sid=101",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=05143046645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "description": "토스페이먼츠는 내년 3월 비바리퍼블리카에 흡수합병된다. 한신평은 “커머스·페이스페이 관련 프로모션 지출과 최근 인력 충원 등으로 증가한 고정비 규모 등을 감안할 때 당분간 별도기준 영업적자가 지속될...",
+      "pubDate": "2026-12-22T08:48:00+00:00",
+      "category": "토스페이",
+      "source": "이데일리"
+    },
+    {
+      "title": "메타 '뮤즈', 오늘부터 카카오페이 결제 지원",
+      "link": "https://n.news.naver.com/mnews/article/421/0009359844?sid=105",
+      "originallink": "https://www.news1.kr/it-science/internet-platform/6395464",
+      "description": "메타의 개인 인공지능(AI) 에이전트 '뮤즈'(Muse)와 국내 간편결제 서비스 카카오페이가 22일 연동을 시작한다. 국내 이용자들도 뮤즈에 상품 추천부터 구매까지 맡길 수 있게 됐다. 정보기술(IT) 업계에 따르면 메타는...",
+      "pubDate": "2026-12-22T07:22:00+00:00",
+      "category": "카카오페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "그린재킷, 캐디피 간편결제 앱·홈페이지 새단장",
+      "link": "https://www.gokorea.kr/news/articleView.html?idxno=890157",
+      "originallink": "https://www.gokorea.kr/news/articleView.html?idxno=890157",
+      "description": "골프 테크 기업 ㈜그린재킷(대표 임시아)이 캐디피 비대면 결제 기능을 중심으로 앱 화면과 이용 환경을 개선하고, 홈페이지를 개편했다고 밝혔다. 이번 개편은 골퍼의 결제 편의성을 높이고 캐디와 골프장의 디지털 결제...",
+      "pubDate": "2026-12-22T07:16:00+00:00",
+      "category": "간편결제",
+      "source": "공감신문"
+    },
+    {
+      "title": "그린재킷, 캐디피 간편결제 앱 리뉴얼…골프 콘텐츠 강화 [골프브리핑]",
+      "link": "https://m.sports.naver.com/golf/article/015/0005368519",
+      "originallink": "https://www.hankyung.com/article/202612225727i",
+      "description": "골프 테크 기업 그린재킷은 캐디피 간편결제 앱 ‘그린재킷’과 홈페이지를 리뉴얼해 공개했다고 22일 밝혔다. 이번 개편은 골퍼의 결제 과정을 단순화하고 캐디와 골프장의 디지털 결제 환경을 확대하는 데 초점을...",
+      "pubDate": "2026-12-22T06:51:00+00:00",
+      "category": "간편결제",
+      "source": "한국경제"
+    },
+    {
+      "title": "온라인 강자 네이버페이, 오프라인 공략…숙제는 '선점된 계산대'",
+      "link": "https://www.meconomynews.com/news/articleView.html?idxno=205135",
+      "originallink": "https://www.meconomynews.com/news/articleView.html?idxno=205135",
+      "description": "온라인 결제 시장에서 몸집을 키워 온 네이버페이가 오프라인으로 판을 넓히고 있다. 오프라인 통합 결제 단말기 'Npay 커넥트'를 앞세워 가맹점 확보에 속도를 내면서다. 후발주자임에도 밴(VAN·부가가치통신망)...",
+      "pubDate": "2026-12-22T05:40:00+00:00",
+      "category": "네이버페이",
+      "source": "시장경제신문"
+    },
+    {
+      "title": "[핀테크 라이징] ①토스, 오프라인 결제 혁신에 포트폴리오 확장까지",
+      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=277165",
+      "originallink": "https://www.asiaa.co.kr/news/articleView.html?idxno=277165",
+      "description": "그룹 페이먼츠 네트워크 부문의 매출 확대에 기여했으며, 국내 금융·IT 업계 처음으로 양자내성암호를 전면 도입하는 등 미래 보안 기술 확보에도 나섰다. 토스플레이스는 페이스페이 결제를 지원하는 단말기 '토스...",
+      "pubDate": "2026-12-22T05:14:00+00:00",
+      "category": "토스페이",
+      "source": "아시아A"
+    },
+    {
+      "title": "현대카드, 간편결제 '핀페이' 서비스 종료…블루월넛 사업 재정비",
+      "link": "https://www.ajunews.com/view/20261222134639194",
+      "originallink": "https://www.ajunews.com/view/20261222134639194",
+      "description": "출시 약 5년 만 아주경제=김지윤 기자 yoon0930@ajunews.com 현대카드가 자체 간편결제 서비스 '핀페이'를 출시한 지 약 5년 만에 종료한다. 전자지급결제대행(PG) 자회사 블루월넛의 적자가 장기화하면서 수익성을...",
+      "pubDate": "2026-12-22T04:54:00+00:00",
+      "category": "간편결제",
+      "source": "아주경제"
+    },
+    {
       "title": "카카오페이와 포스텍이 금융 AI의 신뢰성을 함께 연구하는 이유",
       "link": "https://www.econovill.com/news/articleView.html?idxno=761861",
       "originallink": "https://www.econovill.com/news/articleView.html?idxno=761861",
@@ -80,6 +737,15 @@
       "pubDate": "2026-12-22T02:01:00+00:00",
       "category": "카카오페이",
       "source": "아시아경제"
+    },
+    {
+      "title": "춘천 고향사랑기부제…네이버페이 5만p 지급",
+      "link": "https://n.news.naver.com/mnews/article/056/0012318147?sid=101",
+      "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745163&ref=A",
+      "description": "춘천시는 온라인 '고향사랑e음'이나 '위기브(Wegive)'를 통해 10만 원 이상 춘천시에 기부한 사람 중 10명을 추첨해 네이버페이 5만 포인트를 지급합니다. 당첨자에게는 오는 31일 문자메시지로 개별 통보합니다.",
+      "pubDate": "2026-12-22T01:52:00+00:00",
+      "category": "네이버페이",
+      "source": "KBS 뉴스"
     },
     {
       "title": "카카오페이·포스텍, 금융 AI 공동연구 맞손…신뢰성·안전성 강화",
@@ -7963,7 +8629,7 @@
       "description": "공격 시작 일주일 뒤에야 인지…NHN페이코 \"결제 비밀번호·카드 정보·해독 키는 노출 안 돼\" 간편결제 서비스 '페이코' 운영사 NHN페이코가 해킹 공격을 받아 개인회원과 가맹점회원 약 606만명의 개인정보가 빠져나갔다....",
       "pubDate": "2026-12-08T06:06:00+00:00",
       "category": "페이코",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "NHN페이코, 회원 600여만명 개인정보 유출…주민번호·신분증 사본까지",
@@ -8206,7 +8872,7 @@
       "description": "지난해 경기도 성남시에 위치한 네이버 1784에서 진행된 네이버-네이버파이낸셜-두나무 3사 공동 기자간담회에서 3사 경영진들이 발표를 진행하고 있다. (네이버 제공)) 네이버파이낸셜과 가상자산거래소 업비트를...",
       "pubDate": "2026-12-08T01:20:00+00:00",
       "category": "네이버페이",
-      "source": "queen"
+      "source": "Queen 이코노미퀸"
     },
     {
       "title": "카카오페이 퀴즈 정답(12월8일)",
@@ -8323,7 +8989,7 @@
       "description": "BNK부산은행이 토스플레이스와 손잡고 개인사업자 고객을 대상으로 최대 8만 원의 캐시백 혜택을 제공하는 이벤트를 진행한다. BNK부산은행은 오는 24일까지 토스플레이스와 ‘사장님을 위한 크리스마스 캐시백 이벤트’...",
       "pubDate": "2026-12-07T08:37:00+00:00",
       "category": "토스페이",
-      "source": "부산일보"
+      "source": "busan"
     },
     {
       "title": "인터넷은행 비이자이익 키워도 수수료로 버는 곳은 카카오뱅크뿐, 토스...",
@@ -8422,7 +9088,7 @@
       "description": "기술보증기금(이사장 권형택, 이하 ‘기보’)은 7일 경기도 성남시에 위치한 ‘네이버 1784’에서 ‘네이버페이(Npay) 스타트업과 함께하는 제19기 기보벤처캠프 통합 데모데이 및 수료식’을 개최한다고 밝혔다. 이번...",
       "pubDate": "2026-12-07T02:07:00+00:00",
       "category": "네이버페이",
-      "source": "부산일보"
+      "source": "busan"
     },
     {
       "title": "이롬넷, '코리아 핀테크 위크 2026'서 가맹점 맞춤형 결제 솔루션 공개",
@@ -10429,7 +11095,7 @@
       "description": "결제 늘수록 수수료 부담도 커져…체크카드 중심 인뱅, 주거래 고객 확보 관건 애플페이를 바라보는 인터넷전문은행 3사의 셈법이 엇갈리고 있다. 카카오뱅크가 은행권 최초로 서비스를 출시한 데 이어 토스뱅크도 연내...",
       "pubDate": "2026-12-01T23:22:00+00:00",
       "category": "애플페이",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "[코인거래소 지배구조 빅뱅] 업비트 품으려는 네이버파이낸셜…15조 빅...",
@@ -10438,7 +11104,7 @@
       "description": "③ 두나무 100% 편입 추진에도 지배력 약화 가능성…원화코인 사업 주도권도 변수 두나무를 완전자회사로 품기 위해 15조원 규모의 신주 발행을 추진하는 네이버파이낸셜의 기업결합 셈법이 복잡해졌다. 정부가...",
       "pubDate": "2026-12-01T22:04:00+00:00",
       "category": "네이버페이",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "아이폰 결제 선택권 넓어지나…금융권 애플페이 도입 ‘고심’",
@@ -12220,7 +12886,7 @@
       "description": "GLN은 말레이시아 국가 표준 QR결제 시스템인 'DuitNow QR'과의 연동을 완료하고 현지 전역에서 간편결제... 비롯해 토스, 하나원큐, 하나머니, 하나페이 등 국내 주요 제휴 앱을 통해 현지 QR코드를 스캔해 즉시 결제할 수...",
       "pubDate": "2026-11-27T01:40:00+00:00",
       "category": "간편결제",
-      "source": "queen"
+      "source": "Queen 이코노미퀸"
     },
     {
       "title": "대출심사 맡는 네이버페이, 케이뱅크·웰컴저축은행과 상품 3종 출시",
@@ -13462,7 +14128,7 @@
       "description": "빗썸이 NHN페이코와 손잡고 페이코 포인트 결제 실적에 따라 비트코인(BTC) 리워드를 제공하는 ‘PAYCO X 빗썸... 헥토파이낸셜은 간편현금결제, 가상계좌, PG, 펌뱅킹 등 결제 인프라 전반을 갖춘 전자금융 기업으로...",
       "pubDate": "2026-11-25T04:42:00+00:00",
       "category": "페이코",
-      "source": "딜사이트"
+      "source": "dealsite"
     },
     {
       "title": "네이버페이 손바닥, 카카오페이 코인, 뱅크샐러드·토스 AI…양재 달군 ...",
@@ -15191,475 +15857,7 @@
       "pubDate": "2026-11-23T03:25:00+00:00",
       "category": "카카오페이",
       "source": "뉴스1"
-    },
-    {
-      "title": "[카카오페이:D의 의지⑥] 소비습관으로 AI한테 탈탈 털린 '썰'",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=758156",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=758156",
-      "description": "카카오페이가 23일 서울 센트로폴리스에서 2026 카카오페이 Pay Talk를 연 가운데 현장에서 스마트한 소비습관을 알려주는 AI 코치를 만났다. 시작. 그리고 나는 나를 안다. 나는 절대 말로 해서는 안될 놈이라는 것을. 주변인....",
-      "pubDate": "2026-11-23T03:06:00+00:00",
-      "category": "카카오페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "선물·축의금도 신용평가에…카카오페이, 데이터 사업 확대",
-      "link": "https://www.sentv.co.kr/article/view/sentv202611230112",
-      "originallink": "https://www.sentv.co.kr/article/view/sentv202611230112",
-      "description": "카카오페이가 송금·결제 내역과 마이데이터를 결합한 대안신용평가 사업을 확대한다. 금융거래 이력이 부족한 소비자의 상환 능력을 생활 속 금융 행동으로 살피고, 제휴 금융사와 전용 대출상품도 선보일 계획이다....",
-      "pubDate": "2026-11-23T03:02:00+00:00",
-      "category": "카카오페이",
-      "source": "서울경제TV"
-    },
-    {
-      "title": "카카오페이 \"2027년까지 신용평가 모형 고도화…포용금융 확대\"",
-      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446028",
-      "originallink": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446028",
-      "description": "카카오페이가 오는 2027년까지 카카오페이 스코어를 고도화해 씬파일러, 개인사업자 등 취약계층 대상 신용평가를 강화하고 전용 여신 상품을 선보이겠다는 목표를 제시했다. 이민수 크레딧사업부문장[카카오페이 제공]...",
-      "pubDate": "2026-11-23T02:54:00+00:00",
-      "category": "카카오페이",
-      "source": "연합인포맥스"
-    },
-    {
-      "title": "카카오페이, 전세대출보증 문턱 낮춰…거절 고객 50.4% 추가 승인",
-      "link": "https://n.news.naver.com/mnews/article/003/0014339521?sid=101",
-      "originallink": "https://www.newsis.com/view/NISX20261123_0003879120",
-      "description": "카카오페이가 자체 결제·송금 데이터와 마이데이터를 결합한 대안신용평가모형으로 금융 사각지대 해소에 나섰다. 기존 신용평가에서 대출 심사를 통과하지 못했던 고객 가운데 절반 이상을 추가 승인하는 성과를...",
-      "pubDate": "2026-11-23T02:47:00+00:00",
-      "category": "카카오페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "[현장] “더치페이 속도도 신용평가에”…카카오페이가 찾은 새로운 신...",
-      "link": "https://n.news.naver.com/mnews/article/117/0004127307?sid=103",
-      "originallink": "https://www.mydaily.co.kr/page/view/2026112311364602105",
-      "description": "카카오페이가 4400만명에 달하는 누적 가입자를 기반으로 금융 서비스 개인화에 속도를 낸다. 결제·송금 내역과 마이데이터를 결합해 맞춤형 금융 서비스를 강화하고, 인공지능(AI)과 대안신용평가를 활용한 사업...",
-      "pubDate": "2026-11-23T02:46:00+00:00",
-      "category": "카카오페이",
-      "source": "마이데일리"
-    },
-    {
-      "title": "위조 신분증 걸러낸다…카카오페이·네이버페이·토스, 주민등록증 진위...",
-      "link": "https://www.thepublic.kr/news/articleView.html?idxno=327976",
-      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=327976",
-      "description": "이번 서비스는 지난 7월 행안부가 카카오페이·토스·네이버페이, 금융감독원, 금융결제원과 체결한 업무협약에 따라 추진됐다. 행안부는 이후 '주민등록증 진위확인시스템 이용에 관한 고시'를 마련해 서비스 이용 대상과...",
-      "pubDate": "2026-11-23T02:40:00+00:00",
-      "category": "네이버페이",
-      "source": "더퍼블릭"
-    },
-    {
-      "title": "[카카오페이:D의 의지⑤] 카카오페이 \"남들은 클로드 잘만 쓰는데 우리...",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=758170",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=758170",
-      "description": "카카오페이가 23일 서울 센트로폴리스에서 미디어 세미나 '2026 카카오페이 페이톡(Pay Talk)'을 열어 초개인화 금융 AI 에이전트가 활성화되려면 해외 프런티어 AI 모델을 적법하게 활용할 수 있는 제도적 장치가 필요하다고...",
-      "pubDate": "2026-11-23T02:40:00+00:00",
-      "category": "카카오페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "캐나다까지 간 토스 … 국내외 동시 확장에 투자 부담 가중",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/23/2026112350137.html",
-      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/11/23/2026112350137.html",
-      "description": "토스플레이스는 결제 단말기 '토스프론트' 보급 확대를 위해 신규 설치 점주와 추천인에게 각각 현금 5만원을 지급하는 행사를 꾸준히 진행해왔다. 그 결과 토스프론트 설치 가맹점은 지난 3월 30만곳에서 9월 50만곳으로...",
-      "pubDate": "2026-11-23T02:36:00+00:00",
-      "category": "토스페이",
-      "source": "뉴데일리경제"
-    },
-    {
-      "title": "카카오페이 “4400만 사용자 데이터로 초개인화…금융 AI 에이전트로 진...",
-      "link": "https://n.news.naver.com/mnews/article/021/0002834727?sid=101",
-      "originallink": "https://www.munhwa.com/article/11633272?ref=naver",
-      "description": "카카오페이가 결제·송금 등 자체 데이터와 업계 최대 규모의 마이데이터를 결합한 데이터 사업 전략을 23일 공개했다. 초개인화 마케팅과 대안신용평가에서 거둔 성과를 바탕으로, 앞으로 사용자 한 명 한 명에게 맞춘...",
-      "pubDate": "2026-11-23T02:30:00+00:00",
-      "category": "카카오페이",
-      "source": "문화일보"
-    },
-    {
-      "title": "경조사 송금도 신용평가에…카카오페이, 전세대출 보증 문턱 낮춘다",
-      "link": "https://n.news.naver.com/mnews/article/016/0002727070?sid=101",
-      "originallink": "https://biz.heraldcorp.com/article/10945986?ref=naver",
-      "description": "카카오페이가 대안신용평가모형을 적용한 결과, 기존 전월세대출 보증 심사에서 거절된 고객의 절반가량이 추가 승인 대상이 될 수 있는 것으로 나타났다. 카드·대출 이용 이력이 부족한 고객도 생활 속 금융거래를...",
-      "pubDate": "2026-11-23T02:23:00+00:00",
-      "category": "카카오페이",
-      "source": "헤럴드경제"
-    },
-    {
-      "title": "\"4400만 가입자 데이터로 금융 확장\"…카카오페이, 초개인화 승부수",
-      "link": "https://www.ajunews.com/view/20261123110341565",
-      "originallink": "https://www.ajunews.com/view/20261123110341565",
-      "description": "2400만 마이데이터 기반 AI코치 고도화 대안신용평가 확대…고객 대출 문턱 낮춰 아주경제=김윤섭 기자 angks678@ajunews.com 박정호 카카오페이 서비스 총괄 부사장(CPO)가 23일 열린 미디어 세미나 '카카오페이 페이톡'에서...",
-      "pubDate": "2026-11-23T02:22:00+00:00",
-      "category": "카카오페이",
-      "source": "아주경제"
-    },
-    {
-      "title": "[카카오페이:D의 의지④] \"카톡 선물하기로 대출 신용도 파악\"",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=758152",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=758152",
-      "description": "카카오페이는 이 지점에서 새로운 가능성을 타진하는 중이다. 일상의 송금과 결제에서 그 해법을 찾고 있다. 카카오페이가 23일 서울 센트로폴리스에서 미디어 세미나 '2026 카카오페이 페이톡(Pay Talk)'을 열어 송금과 결제...",
-      "pubDate": "2026-11-23T02:20:00+00:00",
-      "category": "카카오페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "\"데이터 활용해 초개인화\"…카카오페이, 맞춤형 자산관리 강화",
-      "link": "https://n.news.naver.com/mnews/article/374/0000545253?sid=101",
-      "originallink": "https://biz.sbs.co.kr/article_hub/20000348142?division=NAVER",
-      "description": "카카오페이가 개최한 미디어 세미나 ‘페이톡(Paytalk)’에서 데이터 비즈니스 전략을 밝혔습니다. 오늘(23일) 카카오페이는 데이터 사업 현황과 전략을 주제로 서비스 총괄 부사장, 유미 마케팅실장, 이민수...",
-      "pubDate": "2026-11-23T02:19:00+00:00",
-      "category": "카카오페이",
-      "source": "SBS Biz"
-    },
-    {
-      "title": "박정호 카카오페이 CPO \"송금·결제 데이터 압도적…AI로 숨겨진 혜택 찾...",
-      "link": "https://www.newsway.co.kr/news/view?ud=2026112310510089023",
-      "originallink": "https://www.newsway.co.kr/news/view?ud=2026112310510089023",
-      "description": "\"압도적인 데이터를 기반으로 일상과 가족의 숨은 인사이트를 발견하고 이를 액션으로 연결할 수 있는 여러 서비스를 만들겠습니다\" 박정호 카카오페이 최고제품책임자(CPO·부사장)는 23일 열린 '카카오페이 데이터...",
-      "pubDate": "2026-11-23T02:18:00+00:00",
-      "category": "카카오페이",
-      "source": "뉴스웨이"
-    },
-    {
-      "title": "경조사 송금도 신용평가에…카카오페이, 전세대출 보증 문턱 낮춘다",
-      "link": "https://n.news.naver.com/mnews/article/016/0002727039?sid=101",
-      "originallink": "https://biz.heraldcorp.com/article/10945888?ref=naver",
-      "description": "카카오페이가 대안신용평가모형을 적용한 결과, 기존 전월세대출 보증 심사에서 거절된 고객의 절반가량이 추가 승 인 대상이 될 수 있는 것으로 나타났다. 카드·대출 이용 이력이 부족한 고객도 생활 속 금융거래를...",
-      "pubDate": "2026-11-23T02:01:00+00:00",
-      "category": "카카오페이",
-      "source": "헤럴드경제"
-    },
-    {
-      "title": "[카카오페이:D의 의지①] 4400만 일상 데이터로 신용평가 판 흔든다",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=758139",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=758139",
-      "description": "당장 네이버페이는 결제·송금 데이터를 활용한 '네이버페이 스코어'를 케이뱅크와 한국투자저축은행 등의 신용대출에 적용하며 SGI서울보증과 함께 사잇돌대출 심사로까지 쓰임새를 넓혔다. 토스는 소상공인을 위한...",
-      "pubDate": "2026-11-23T02:00:00+00:00",
-      "category": "카카오페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "[카카오페이:D의 의지②] 송금ㆍ결제ㆍ마이데이터 엮어 생활금융 '맥락...",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=758141",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=758141",
-      "description": "토스는 송금에서 출발해 은행과 증권까지 품은 금융 슈퍼앱으로 몸집을 키웠으며 네이버페이는 쇼핑 결제를 기반으로 자산관리 서비스를 넓히고 있다. 시중은행과 금융지주도 자체 앱에 마이데이터 기능을 붙이며 이용자...",
-      "pubDate": "2026-11-23T02:00:00+00:00",
-      "category": "카카오페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "[카카오페이:D의 의지③] \"한 사람 단위 초개인화로 리텐션 잡는다\"",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=758144",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=758144",
-      "description": "특히 토스와 네이버페이 등 주요 플랫폼이 이미 대규모 이용자를 확보한 상황에서 이용자는 혜택에 따라 언제든 다른 앱으로 옮겨갈 수 있다. 실제로 토스는 앱 안의 광고와 혜택 서비스를 키우고 있으며 네이버페이는...",
-      "pubDate": "2026-11-23T02:00:00+00:00",
-      "category": "카카오페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "카카오페이, 4400만 데이터 무기로 초개인화 승부…금융 AI·신용평가 확...",
-      "link": "https://www.newsway.co.kr/news/view?ud=2026112310351825070",
-      "originallink": "https://www.newsway.co.kr/news/view?ud=2026112310351825070",
-      "description": "카카오페이가 4400만 가입자 기반의 결제·송금 데이터와 2400만 마이데이터를 앞세워 데이터 사업 확장에 나섰다. 고객의 금융·소비 패턴을 분석해 맞춤형 마케팅 성과를 높이는 한편, 대안신용평가와 금융 인공지능...",
-      "pubDate": "2026-11-23T02:00:00+00:00",
-      "category": "카카오페이",
-      "source": "뉴스웨이"
-    },
-    {
-      "title": "카카오페이·토스, 은행 수준 신분증 검증 적용…네이버페이는 12월부터",
-      "link": "https://www.kukinews.com/article/view/kuk202611230069",
-      "originallink": "https://www.kukinews.com/article/view/kuk202611230069",
-      "description": "네이버페이도 다음 달부터 서비스를 도입한다. 행정안전부는 23일부터 카카오페이와 토스의 비대면 고객확인 과정에 정부의 주민등록증 진위확인 서비스를 적용한다고 밝혔다. 이번 서비스는 간편결제와 송금 등...",
-      "pubDate": "2026-11-23T01:54:00+00:00",
-      "category": "네이버페이",
-      "source": "kukinews"
-    },
-    {
-      "title": "카카오페이·토스, 오늘부터 '주민등록증 진위확인'",
-      "link": "https://news.skbroadband.com/news/articleView.html?idxno=243917",
-      "originallink": "https://news.skbroadband.com/news/articleView.html?idxno=243917",
-      "description": "행정안전부는 지난 7월 9일 카카오페이·토스·네이버페이, 금융감독원, 금융결제원과 업무협약을 맺고 전자금융업계로 진위확인 서비스를 넓히는 작업을 진행해 왔습니다. 7월 27일에는 '주민등록증 진위확인시스템...",
-      "pubDate": "2026-11-23T01:38:00+00:00",
-      "category": "카카오페이",
-      "source": "B tv news"
-    },
-    {
-      "title": "카카오페이·토스, 주민등록증 사진까지 진위확인…23일부터 적용",
-      "link": "https://idsn.co.kr/news/view/1065575433789010",
-      "originallink": "https://idsn.co.kr/news/view/1065575433789010",
-      "description": "네이버페이는 오는 12월 중 시스템 연계를 마치고 서비스를 시작할 예정이다. 이번 조치로 카카오페이와 토스는 간편결제·송금 등 전자금융서비스의 비대면 고객확인 과정에서 주민등록증에 기재된 성명, 주민등록번호...",
-      "pubDate": "2026-11-23T01:14:00+00:00",
-      "category": "카카오페이",
-      "source": "idsn"
-    },
-    {
-      "title": "카카오페이·토스, 23일부터 주민등록증 사진 대조해 신분 확인",
-      "link": "https://ditoday.com/%ec%b9%b4%ec%b9%b4%ec%98%a4%ed%8e%98%ec%9d%b4%c2%b7%ed%86%a0%ec%8a%a4-23%ec%9d%bc%eb%b6%80%ed%84%b0-%ec%a3%bc%eb%af%bc%eb%93%b1%eb%a1%9d%ec%a6%9d-%ec%82%ac%ec%a7%84-%eb%8c%80%ec%a1%b0%ed%95%b4/",
-      "originallink": "https://ditoday.com/%ec%b9%b4%ec%b9%b4%ec%98%a4%ed%8e%98%ec%9d%b4%c2%b7%ed%86%a0%ec%8a%a4-23%ec%9d%bc%eb%b6%80%ed%84%b0-%ec%a3%bc%eb%af%bc%eb%93%b1%eb%a1%9d%ec%a6%9d-%ec%82%ac%ec%a7%84-%eb%8c%80%ec%a1%b0%ed%95%b4/",
-      "description": "네이버페이는 다음 달 중 서비스를 도입할 예정이다. 그동안 전자금융업자는 고객확인 때 주민등록증에 적힌 성명과 주민등록번호, 발급일자가 유효한지만 확인할 수 있었다. 앞으로는 사진정보를 포함해 신분증의 위...",
-      "pubDate": "2026-11-23T01:10:00+00:00",
-      "category": "카카오페이",
-      "source": "ditoday"
-    },
-    {
-      "title": "토스, 캐나다 법인 설립…해외 진출 5개 권역으로 확대",
-      "link": "https://n.news.naver.com/mnews/article/011/0004685003?sid=101",
-      "originallink": "https://www.sedaily.com/article/20117587?ref=naver",
-      "description": "토스는 국내에서 간편송금으로 고객을 모은 뒤 서비스를 넓힌 경험을 살려, 현지에서도 자주 찾는... 송금·결제까지 넓힐 기회를 모색할 것으로 보인다. 올 3분기 누적 순이익은 2380억 원으로 전년 동기보다 47.3...",
-      "pubDate": "2026-11-23T00:56:00+00:00",
-      "category": "토스페이",
-      "source": "서울경제"
-    },
-    {
-      "title": "카카오페이·토스, 비대면 신분확인 때 주민등록증 사진까지 대조",
-      "link": "https://www.kizmom.com/news/articleView.html?idxno=114140",
-      "originallink": "https://www.kizmom.com/news/articleView.html?idxno=114140",
-      "description": "카카오페이와 토스가 23일부터 비대면으로 고객 신원을 확인할 때 주민등록증의 사진 정보까지 대조해 위·변조 여부를 확인한다. 기존 은행·증권·보험사 등이 이용해 온 정부의 주민등록증 진위확인 서비스가...",
-      "pubDate": "2026-11-23T00:29:00+00:00",
-      "category": "카카오페이",
-      "source": "키즈맘"
-    },
-    {
-      "title": "네이버파이낸셜·두나무, 공정위 심의 이후 금융당국 관문 주목",
-      "link": "https://www.sentv.co.kr/article/view/sentv202611230015",
-      "originallink": "https://www.sentv.co.kr/article/view/sentv202611230015",
-      "description": "네이버파이낸셜·두나무 기업결합에 대한 공정거래위원회 심의가 시작되면서 이후 금융당국 관문에도 관심이 모인다. 외형상 대주주 변경 승인·신고가 첫 고비지만, 업권 안팎에서는 조만간 발표될 디지털자산법상...",
-      "pubDate": "2026-11-23T00:20:00+00:00",
-      "category": "네이버페이",
-      "source": "서울경제TV"
-    },
-    {
-      "title": "카카오페이·토스, 주민등록증 사진까지 진위 확인…비대면 보안 강화",
-      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=885982",
-      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=885982",
-      "description": "| 서울=한스경제 유은주 기자 | 카카오페이와 토스가 비대면 고객확인 과정에서 주민등록증 사진정보까지 검증하는 서비스를 도입한다. 기존 은행·증권·보험사 중심이던 주민등록증 진위확인 체계가 간편결제와 송금 등...",
-      "pubDate": "2026-11-22T23:52:00+00:00",
-      "category": "카카오페이",
-      "source": "한스경제"
-    },
-    {
-      "title": "네이버파이낸셜·두나무, 공정위 넘어도 금융당국 '관문'",
-      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1732621",
-      "originallink": "https://www.ebn.co.kr/news/articleView.html?idxno=1732621",
-      "description": "네이버 금융 계열사 네이버파이낸셜과 가상자산거래소 업비트 운영사 두나무의 기업결합이 공정거래위원회 심의에 들어간 가운데, 금융당국의 대주주 변경 절차와 향후 디지털자산법상 지분 규제가 또 다른 변수로...",
-      "pubDate": "2026-11-22T23:50:00+00:00",
-      "category": "네이버페이",
-      "source": "EBN"
-    },
-    {
-      "title": "네이버파이낸셜·두나무 결합···스테이블코인 규제·가상자산 약세에...",
-      "link": "https://www.globale.co.kr/news/articleView.html?idxno=41782",
-      "originallink": "https://www.globale.co.kr/news/articleView.html?idxno=41782",
-      "description": "네이버파이낸셜과 두나무의 기업결합을 위한 공정거래위원회 심의가 시작된 가운데, 결합 성사 이후에도 가상자산 시세 하락과 스테이블코인 발행 규제라는 이중 파고가 양사 시너지의 핵심 변수로 떠올랐다. 거대...",
-      "pubDate": "2026-11-22T23:16:00+00:00",
-      "category": "네이버페이",
-      "source": "글로벌E"
-    },
-    {
-      "title": "오늘부터 카카오페이·토스서 주민등록증 진위확인 가능",
-      "link": "https://www.tfmedia.co.kr/news/article.html?no=209112",
-      "originallink": "https://www.tfmedia.co.kr/news/article.html?no=209112",
-      "description": "전자금융업계 최초 사진정보까지 확인…12월 네이버페이로 확대  오늘부터 카카오페이와 토스에서도... 윤호중 행안부 장관은 \"국민이 매일 이용하는 간편결제와 송금 환경에서도 은행 수준의 안전하고 정확한 신분증...",
-      "pubDate": "2026-11-22T23:06:00+00:00",
-      "category": "카카오페이",
-      "source": "더팩트"
-    },
-    {
-      "title": "[N2 포커스] 애플페이 문 연 인터넷은행…지주계 카드사는 '관망'",
-      "link": "https://www.news2day.co.kr/article/20261120500308",
-      "originallink": "https://www.news2day.co.kr/article/20261120500308",
-      "description": "토스의 '토스프론트'와 네이버페이의 'Npay 커넥트' 등 간편결제 사업자가 깐 단말기 상당수가 근거리무선통신(NFC)을 지원한다. 토스는 올해 들어 9월까지 토스프론트 보급처를 50만곳으로 늘렸다. [표=뉴스투데이] ■ 삼성...",
-      "pubDate": "2026-11-22T21:48:00+00:00",
-      "category": "애플페이",
-      "source": "뉴스투데이"
-    },
-    {
-      "title": "네이버파이낸셜과 두나무 합병, 디지털자산법 규제가 변수될까",
-      "link": "https://www.gokorea.kr/news/articleView.html?idxno=886789",
-      "originallink": "https://www.gokorea.kr/news/articleView.html?idxno=886789",
-      "description": "네이버파이낸셜과 두나무의 기업 결합을 둘러싼 공정거래위원회의 심의가 시작되며, 금융 당국의 규제 절차에도 큰 관심이 쏠리고 있다. 특히 디지털자산법에 따른 대주주 지분 규제가 주요한 경영 변수로 작용할...",
-      "pubDate": "2026-11-22T21:38:00+00:00",
-      "category": "네이버페이",
-      "source": "공감신문"
-    },
-    {
-      "title": "[위기의 핀테크 ①] 혁신금융이라더니… 돈도 못벌고, 고사 직전",
-      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000000566",
-      "originallink": "https://it.chosun.com/news/articleView.html?idxno=3000000000566",
-      "description": "간편결제, 대출비교, 마이데이터... 핀테크가 지난 10여년 동안 금융 소비자 일상을 바꿔놓았지만, 정작 다수의 1세대 핀테크 업체들은 당장 생존을 걱정해야 하는 처지다. 투자 시장은 얼어붙었고, 보안 사고와 규제...",
-      "pubDate": "2026-11-22T21:30:00+00:00",
-      "category": "간편결제",
-      "source": "IT조선"
-    },
-    {
-      "title": "현대카드·카뱅은 '진격'하는데…신한·KB국민카드, 애플페이 도입 주저...",
-      "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=768682",
-      "originallink": "http://www.consumernews.co.kr/news/articleView.html?idxno=768682",
-      "description": "국내 주요 카드사들이 '애플페이' 도입을 위한 기술적 준비를 수 년 전에 마치고도 실제 도입은 주저하고 있는 것으로 나타났다. 애플페이 결제 수수료 부과와 상대적으로 적은 가맹점으로 도입시 수익성 부담 요인이...",
-      "pubDate": "2026-11-22T21:10:00+00:00",
-      "category": "애플페이",
-      "source": "소비자가 만드는 신문"
-    },
-    {
-      "title": "[간편결제신분증확인] 카카오페이·토스도 '은행급' 본인확인… 사진정...",
-      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=629570",
-      "originallink": "https://www.cbci.co.kr/news/articleView.html?idxno=629570",
-      "description": "카카오페이·토스, 23일부터 주민등록증 진위확인…사진정보까지 확인 [행안부 제공. 재판매 및 DB 금지]... 윤호중 행정안전부 장관은 국민이 자주 사용하는 간편결제와 송금 환경에서도 은행과 같은 수준의 안전하고...",
-      "pubDate": "2026-11-22T15:30:00+00:00",
-      "category": "카카오페이",
-      "source": "CBC뉴스"
-    },
-    {
-      "title": "카카오페이·토스도 23일부터 주민증 사진 활용 신분 확인",
-      "link": "https://n.news.naver.com/mnews/article/032/0003484300?sid=101",
-      "originallink": "https://www.khan.co.kr/article/202611222045005",
-      "description": "금융결제원과 함께 기존 금융회사가 이용하는 주민등록증 진위 확인 중계 기반을 활용해 카카오페이·토스와 정부 시스템 간 연계도 마쳤다. 최근 전자금융업자가 제공하는 간편결제와 간편송금을 통한 금융서비스...",
-      "pubDate": "2026-11-22T11:45:00+00:00",
-      "category": "카카오페이",
-      "source": "경향신문"
-    },
-    {
-      "title": "카카오페이·토스, 주민등록증 '사진까지' 진위확인…은행 수준 신원검...",
-      "link": "https://www.ppss.kr/news/articleView.html?idxno=322255",
-      "originallink": "https://www.ppss.kr/news/articleView.html?idxno=322255",
-      "description": "배경에는 간편결제와 송금 서비스의 성장에 따른 비대면 금융거래 확대가 있다. 행안부에 따르면 지난해 카카오페이와 토스에서 이뤄진 비대면 고객확인은 각각 약 750만건과 1000만건으로, 두 플랫폼을 합쳐 약 1750만건에...",
-      "pubDate": "2026-11-22T10:33:00+00:00",
-      "category": "카카오페이",
-      "source": "ㅍㅍㅅㅅ PPSS"
-    },
-    {
-      "title": "[단독]유럽·남미 이어 북미까지…토스, 전세계인 쓰는 ‘금융 슈퍼앱’...",
-      "link": "https://n.news.naver.com/mnews/article/011/0004684817?sid=101",
-      "originallink": "https://www.sedaily.com/article/20117415?ref=naver",
-      "description": "금융계의 한 관계자는 “토스는 국내에서 간편송금으로 이용자를 모으고 결제·투자로 서비스를 넓혀 수익성을 확보한 경험을 갖췄다”며 “디지털 금융 인프라가 갖춰진 시장을 중심으로 진출하는 만큼 국내에서...",
-      "pubDate": "2026-11-22T08:32:00+00:00",
-      "category": "토스페이",
-      "source": "서울경제"
-    },
-    {
-      "title": "23일부터 토스·카카오페이에서 신분증 진위 확인… 비대면 거래 안정성...",
-      "link": "https://n.news.naver.com/mnews/article/469/0000967062?sid=101",
-      "originallink": "https://www.hankookilbo.com/news/article/A2026112215280002856?did=NA",
-      "description": "앞으로 카카오페이와 토스, 네이버페이에서 비대면 금융거래를 할 때 주민등록증 사진정보를 포함한 신분증... 윤호중 행안부 장관은 \"국민이 매일 이용하는 간편결제와 송금 환경에서도 은행 수준의 안전하고 정확한...",
-      "pubDate": "2026-11-22T07:52:00+00:00",
-      "category": "카카오페이",
-      "source": "hankookilbo"
-    },
-    {
-      "title": "[위클리 뱅크이슈] 은행권 첫 애플페이 연 카뱅… 인터넷銀 '결제 판' 키...",
-      "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=731735",
-      "originallink": "http://www.the-biz.co.kr/news/articleView.html?idxno=731735",
-      "description": "토스뱅크도 연내 출시를 목표로 막바지 준비에 한창이다. 올해 초 금융감독원 약관 심사를 마쳤으며 결제... 애플페이 도입 금융사가 늘어나면 다른 간편결제 사업자들도 형평성을 이유로 유료화를 검토할 수 있기...",
-      "pubDate": "2026-11-22T07:00:00+00:00",
-      "category": "애플페이",
-      "source": "THE Biz(더비즈)"
-    },
-    {
-      "title": "카카오페이도 토스도…내일부터 주민등록증 사진까지 확인",
-      "link": "https://n.news.naver.com/mnews/article/374/0000545137?sid=101",
-      "originallink": "https://biz.sbs.co.kr/article_hub/20000348029?division=NAVER",
-      "description": "그동안 은행과 증권사, 보험사 등에서 이용하던 정부의 신분증 진위확인 서비스가 간편결제·송금업체로 확대되는 것입니다. 행정안전부는 오늘(22일) 카카오페이와 토스에 정부의 주민등록증 진위확인 서비스를...",
-      "pubDate": "2026-11-22T05:48:00+00:00",
-      "category": "카카오페이",
-      "source": "SBS Biz"
-    },
-    {
-      "title": "카카오페이·토스서 주민등록증 진위확인 가능",
-      "link": "https://n.news.naver.com/mnews/article/656/0000193198?sid=101",
-      "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2315521",
-      "description": "카카오페이와 토스에서도 은행·증권·보험사 등 금융회사와 동일한 수준의 신분증 진위확인이 가능해진다.... 윤호중 행안부 장관은 \"매일 이용하는 간편결제와 송금 환경에서도 은행 수준의 안전하고 정확한 신분증...",
-      "pubDate": "2026-11-22T05:31:00+00:00",
-      "category": "카카오페이",
-      "source": "대전일보"
-    },
-    {
-      "title": "늘어나는 애플페이 도입 비용…대안으로 떠오른 '한국형 결제표준 규격...",
-      "link": "https://n.news.naver.com/mnews/article/030/0003488248?sid=101",
-      "originallink": "https://www.etnews.com/20261120000219",
-      "description": "토스플레이스 단말기가 설치된 가맹점은 9월 기 약 50만 곳 이상, 네이버페이 커넥트 단말기가 설치된 가맹점은 6월 기준 10만 곳 이상이다. 현재 협회에서 준비하고 있는 결제표준 규격은 보안을 강화하는 등 저스터치를...",
-      "pubDate": "2026-11-22T05:01:00+00:00",
-      "category": "애플페이",
-      "source": "전자신문"
-    },
-    {
-      "title": "[르포]스테이블코인 충전하니 원화 나온다…싱가포르서 만난 K핀테크",
-      "link": "https://n.news.naver.com/mnews/article/030/0003488252?sid=101",
-      "originallink": "https://www.etnews.com/20261122000066",
-      "description": "국내 간편결제뿐 아니라 현지 결제수단도 연결한다. 스테이블코인 USDC를 활용한 국가 간 자금 이동과 정산도 사업 영역에 포함했다. AI 기반 금융기술도 눈길을 끌었다. PFCT는 금융기관의 대출 심사와 신용평가를...",
-      "pubDate": "2026-11-22T05:01:00+00:00",
-      "category": "간편결제",
-      "source": "전자신문"
-    },
-    {
-      "title": "현대카드, 해외 결제 점유율 28%...애플페이 기반 장악력 '굳건'",
-      "link": "https://n.news.naver.com/mnews/article/293/0000093638?sid=101",
-      "originallink": "https://www.bloter.net/news/articleView.html?idxno=679282",
-      "description": "국내 카드사 중 첫 애플페이 사업자로서 결제 편의성을 높이고 해외 특화 프리미엄 시장 공략을 병행한 성과다. 22일 여신금융협회에 따르면 현대카드의 10월 누적 기준 개인의 해외 신용카드 결제액은 3조6243억원으로...",
-      "pubDate": "2026-11-22T05:00:00+00:00",
-      "category": "애플페이",
-      "source": "블로터"
-    },
-    {
-      "title": "내일부터 카카오페이·토스서 주민등록증 진위 확인 가능",
-      "link": "https://n.news.naver.com/mnews/article/055/0001404883?sid=101",
-      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008857676&plink=ORI&cooper=NAVER",
-      "description": "▲ 토스 내일부터 카카오페이와 토스에서도 주민등록증 사진정보를 포함한 신분증 진위확인 서비스를... 윤호중 행안부 장관은 \"이번 서비스 개시는 국민이 매일 이용하는 간편결제와 송금 환경에서도 은행 수준의...",
-      "pubDate": "2026-11-22T04:57:00+00:00",
-      "category": "카카오페이",
-      "source": "SBS"
-    },
-    {
-      "title": "애플페이 쓰면 카드 혜택 줄어드나?… 카카오뱅크 도입에 커지는 수수료...",
-      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1194000",
-      "originallink": "https://www.ggilbo.com/news/articleView.html?idxno=1194000",
-      "description": "애플페이.사진=연합 카카오뱅크가 애플페이 서비스를 시작하면서 아이폰 이용자들의 결제 선택지가 넓어졌다. 그러나 서비스 확대에 따른 금융사의 수수료 부담이 카드 할인이나 포인트 적립 등 소비자 혜택에 영향을 줄...",
-      "pubDate": "2026-11-22T04:46:00+00:00",
-      "category": "애플페이",
-      "source": "금강일보"
-    },
-    {
-      "title": "정부 주민증 진위확인 민간 확대… 카카오페이·쿠콘·알체라 수혜 가능...",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506707",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506707",
-      "description": "금융감독원은 서비스 개시를 앞두고 카카오페이와 토스, 네이버페이를 대상으로 신분증 진위확인 기술과 운영·관리 체계에 대한 보안점검을 진행했다. 이번 서비스 확대는 간편결제와 송금 시장의 성장에 맞춰 비대면...",
-      "pubDate": "2026-11-22T04:44:00+00:00",
-      "category": "카카오페이",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "카카오페이·토스도 주민증 사진 진위 검증…23일부터 은행 수준 적용",
-      "link": "https://www.raonnews.com/news/article.html?no=62966",
-      "originallink": "https://www.raonnews.com/news/article.html?no=62966",
-      "description": "카카오페이와 토스에서도 23일부터 은행과 같은 수준의 주민등록증 진위 검증이 가능해진다. 성명과... 윤호중 행안부 장관은 \"이번 서비스 개시는 국민이 매일 이용하는 간편결제와 송금 환경에서도 은행 수준의...",
-      "pubDate": "2026-11-22T04:34:00+00:00",
-      "category": "카카오페이",
-      "source": "raonnews"
-    },
-    {
-      "title": "카카오페이·토스, 23일부터 주민등록증 사진까지 진위확인",
-      "link": "https://n.news.naver.com/mnews/article/138/0002249481?sid=101",
-      "originallink": "https://www.ddaily.co.kr/page/view/2026112213150893790",
-      "description": "오는 23일부터 카카오페이와 토스에서도 주민등록증 진위확인 서비스가 도입된다. 네이버페이는 12월 중 서비스를 시작할 예정이다. 행정안전부는 22일 간편결제·송금 등 전자금융서비스의 비대면 고객확인 과정에...",
-      "pubDate": "2026-11-22T04:16:00+00:00",
-      "category": "카카오페이",
-      "source": "디지털데일리"
-    },
-    {
-      "title": "카카오페이·토스서도 주민등록증 진위확인…23일부터 시행",
-      "link": "https://n.news.naver.com/mnews/article/092/0002446356?sid=105",
-      "originallink": "https://zdnet.co.kr/view/?no=20261122130203",
-      "description": "카카오페이와 토스에서도 은행과 동일한 수준의 주민등록증 진위확인이 가능해진다. 간편결제와 송금 서비스의 비대면 고객확인 과정에서 신분증 사진정보까지 검증해 위·변조 신분증을 악용한 금융범죄를 예방한다는...",
-      "pubDate": "2026-11-22T04:04:00+00:00",
-      "category": "카카오페이",
-      "source": "ZDNet"
-    },
-    {
-      "title": "카카오페이·토스, 23일부터 주민등록증 진위확인 서비스",
-      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=626867",
-      "originallink": "https://www.mdtoday.co.kr/news/articleView.html?idxno=626867",
-      "description": "간편결제나 송금 앱에서 신분증을 촬영해 본인을 확인할 때도 같은 수준의 확인을 거치게 되는 것이다. 전자금융업계에서 이를 처음 도입하는 곳은 카카오페이와 토스다. 확인 대상에는 주민등록증의 발급일자와 성명...",
-      "pubDate": "2026-11-22T03:56:00+00:00",
-      "category": "카카오페이",
-      "source": "메디컬투데이"
     }
   ],
-  "lastFetch": "2026-12-22T03:51:48.325401+00:00"
+  "lastFetch": "2026-12-23T03:19:53.562653+00:00"
 }
