@@ -1,6 +1,276 @@
 {
   "articles": [
     {
+      "title": "카카오페이 퀴즈타임 정답(12월25일)",
+      "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114309",
+      "originallink": "https://www.gametoc.co.kr/news/articleView.html?idxno=114309",
+      "description": "'카카오페이 퀴즈타임'는 많은 관심을 받고 있는 이벤트로, 사용자들이 퀴즈에 참여하여 카카오페이 퀴즈타임 정답을 맞히면 다양한 보상을 받을 수 있는 퀴즈이다. 카카오페이 퀴즈타임 정답을 공개한다. 25일 출제된...",
+      "pubDate": "2026-12-25T01:42:00+00:00",
+      "category": "카카오페이",
+      "source": "게임톡"
+    },
+    {
+      "title": "해외서도 스마트폰 대면 결제… 네이버페이, 내년 1분기 '탭 결제' 출시",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=333058",
+      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=333058",
+      "description": "네이버페이가 내년 1분기 해외에서 스마트폰을 카드 단말기에 대기만 하면 결제할 수 있는 '탭 결제' 서비스를 정식 출시한다. 네이버페이는 24일 탭 결제를 비롯한 국내외 오프라인 결제 서비스를 소개하는 현장결제...",
+      "pubDate": "2026-12-25T00:20:00+00:00",
+      "category": "네이버페이",
+      "source": "더퍼블릭"
+    },
+    {
+      "title": "카카오페이, 연 5조원 동대문종합시장 결제망 디지털화…스테이블코인...",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=333109",
+      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=333109",
+      "description": "카카오페이가 연간 거래 규모 5조원에 달하는 동대문종합시장의 결제 인프라 디지털화에 나선다. 현금과 계좌이체 중심의 도매 거래에 간편결제를 도입하고, 스테이블코인을 활용한 결제·정산 체계 구축 가능성도...",
+      "pubDate": "2026-12-25T00:20:00+00:00",
+      "category": "카카오페이",
+      "source": "더퍼블릭"
+    },
+    {
+      "title": "카카오페이, 동대문시장 결제 디지털화…스테이블코인 활용도 검토",
+      "link": "https://www.ajunews.com/view/20261224150721386",
+      "originallink": "https://www.ajunews.com/view/20261224150721386",
+      "description": "4000개 점포 결제 환경 개선…내년 2월 통합결제망 적용 아주경제=이서영 기자 2s0@ajunews.com 24일 경기도 판교 카카오페이 오피스에서 열린 동승과 카카오페이 간 업무협약식에서 정종환 주식회사 동승 대표(왼쪽)와...",
+      "pubDate": "2026-12-24T23:06:00+00:00",
+      "category": "카카오페이",
+      "source": "아주경제"
+    },
+    {
+      "title": "대출 비교도 챗GPT로…핀테크 중개시장 판도 바뀌나",
+      "link": "https://n.news.naver.com/mnews/article/119/0003170636?sid=101",
+      "originallink": "https://www.dailian.co.kr/news/view/1731859/?sc=Naver",
+      "description": "인공지능(AI)이 단순한 금융 상담을 넘어 금융상품 비교·추천과 신청까지 지원하는 단계로 진화하면서 토스·카카오페이·네이버페이 등 금융 중개 플랫폼의 수익모델에도 변화가 예상된다. 소비자가 별도의 금융...",
+      "pubDate": "2026-12-24T22:11:00+00:00",
+      "category": "간편결제",
+      "source": "데일리안"
+    },
+    {
+      "title": "카카오페이, 동대문종합시장 4000개 점포 디지털 전환 추진…스테이블코...",
+      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213630",
+      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=213630",
+      "description": "라이센스뉴스 = 김상미 기자 | 카카오페이가 동대문종합시장 4000개 입점 점포의 결제 디지털 전환에 나선다. 오프라인 중심의 현금·계좌이체 거래를 모바일 간편결제와 카드결제로 전환하고, 해외 간편결제 서비스까지...",
+      "pubDate": "2026-12-24T21:00:00+00:00",
+      "category": "카카오페이",
+      "source": "라이센스뉴스"
+    },
+    {
+      "title": "현금 오가던 동대문시장에 카카오페이 뜬다…5조원 상권 디지털화",
+      "link": "https://www.ekn.kr/web/view.php?key=20261224024208038",
+      "originallink": "https://www.ekn.kr/web/view.php?key=20261224024208038",
+      "description": "카카오페이가 연간 거래 규모 5조원에 달하는 동대문종합시장의 결제 디지털 전환에 나선다. 간편결제 인프라를 구축하고 스테이블코인을 활용 방안도 모색한다. 카카오페이는 동대문종합시장 운영사인 동승과 결제...",
+      "pubDate": "2026-12-24T10:16:00+00:00",
+      "category": "카카오페이",
+      "source": "에너지경제"
+    },
+    {
+      "title": "12월 24일 카카오페이 퀴즈타임 오후 정답 ‘금융사’",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=429349",
+      "originallink": "https://www.vegannews.co.kr/news/article.html?no=429349",
+      "description": "24일 오후 카카오페이 퀴즈타임에서 금융상품 비교 서비스와 관련된 빈칸 문제의 정답은 ‘금융사’로 확인됐다. ◆ 카카오페이 퀴즈타임 ‘신용점수 영향 없이 80개 □□□ 비교’라는 문구에서 빈칸에 들어갈 세 글자를...",
+      "pubDate": "2026-12-24T09:10:00+00:00",
+      "category": "카카오페이",
+      "source": "vegannews"
+    },
+    {
+      "title": "카카오페이 동대문시장 운영사와 디지털 결제 업무협약, 신원근 \"새 금융...",
+      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455323",
+      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=455323",
+      "description": "카카오페이가 동대문종합시장의 디지털 결제 환경 조성에 힘을 보탠다. 카카오페이는 24일 경기 성남시 판교 본사에서 동대문종합시장 운영사 동승과 결제 디지털 전환 및 스테이블코인 활용 방안을 찾기 위한 업무협약을...",
+      "pubDate": "2026-12-24T08:54:00+00:00",
+      "category": "카카오페이",
+      "source": "비즈니스포스트"
+    },
+    {
+      "title": "네이버페이 현장결제 확대 위해 '대면 된다' 캠페인 : 해외 NFC 탭 결제는...",
+      "link": "https://www.huffingtonpost.kr/article/263258",
+      "originallink": "https://www.huffingtonpost.kr/article/263258",
+      "description": "네이버페이가 국내외 오프라인 매장에서 엔페이(Npay) 이용을 늘리기 위해 브랜드 캠페인에 나섰다. 캠페인을 통해 엔페이 앱으로 다양한 방식의 결제가 가능하다는 점을 알리고 현장결제 이용을 확대하려는 행보다....",
+      "pubDate": "2026-12-24T08:32:00+00:00",
+      "category": "네이버페이",
+      "source": "허프포스트코리아"
+    },
+    {
+      "title": "[더밸류 브리핑] 오늘의 디지털금융 소식...네이버페이·카카오페이·한...",
+      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204752",
+      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=204752",
+      "description": "네이버페이가 현장결제 브랜드 캠페인 ‘대면 된다’를 공개했다. 카카오페이가 동승과 동대문종합시장 디지털 전환을 위한 MOU를 체결했다. 또 한국예탁결제원 KSD나눔재단이 꿈성장 장학증서 수여식을 열고 전국...",
+      "pubDate": "2026-12-24T08:30:00+00:00",
+      "category": "네이버페이",
+      "source": "더밸류뉴스"
+    },
+    {
+      "title": "동대문종합시장서 알리페이 쓴다…카카오페이·동승 MOU 체결",
+      "link": "https://www.cnet.co.kr/view/?no=20261224170319",
+      "originallink": "https://www.cnet.co.kr/view/?no=20261224170319",
+      "description": "카카오페이가 동대문종합시장 운영사 주식회사 동승과 결제 디지털 전환 및 스테이블코인 기반 협력 방안을 모색하는 업무협약(MOU)을 체결했다고 24일 밝혔다. 이번 협약식은 24일 경기도 판교 카카오페이 오피스에서...",
+      "pubDate": "2026-12-24T08:10:00+00:00",
+      "category": "카카오페이",
+      "source": "cnet"
+    },
+    {
+      "title": "네이버페이, 현장결제 브랜드 캠페인 '대면 된다' 시작 소식 외",
+      "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63497",
+      "originallink": "https://www.gamevu.co.kr/news/articleView.html?idxno=63497",
+      "description": "추첨을 통해 네이버페이 포인트와 MYBOX 이용권을 증정한다. 이번 리캡은 지난 8월 선보인 '비디오 하이라이트'를 1년 단위로 넓힌 것이다. 비디오 하이라이트는 여행이나 기념일처럼 특별한 순간의 사진과 영상을 한...",
+      "pubDate": "2026-12-24T08:02:00+00:00",
+      "category": "네이버페이",
+      "source": "게임뷰"
+    },
+    {
+      "title": "카카오페이, 내년 2월 동대문시장에 앱 결제 도입",
+      "link": "https://n.news.naver.com/mnews/article/001/0016519801?sid=105",
+      "originallink": "https://www.yna.co.kr/view/PYH20261224142400017?input=1196m",
+      "description": "신원근 카카오페이 대표(오른쪽)가 24일 경기도 판교 카카오페이 오피스에서 정종환 동승 대표와 동대문종합시장 결제 환경 개선을 위한 업무협약을 체결한 뒤 기념 촬영하고 있다. 2026.12.24 [카카오페이 제공....",
+      "pubDate": "2026-12-24T07:50:00+00:00",
+      "category": "카카오페이",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "GALAX SNS 팔로우 이벤트, 10명에 네이버페이 1만 원",
+      "link": "https://m.sports.naver.com/esports/article/439/0000035577",
+      "originallink": "https://www.thisisgame.com/articles/434748",
+      "description": "참여자 중 10명에게 네이버페이 포인트 1만 원권을 증정한다. 이벤트는 2026년 12월 24일부터 2027년 1월 6일까지 진행된다. GALAX 공식 채널인 인스타그램, 페이스북, 스레드(Threads), 네이버 블로그 4곳 중 1곳 이상을...",
+      "pubDate": "2026-12-24T07:19:00+00:00",
+      "category": "네이버페이",
+      "source": "thisisgame"
+    },
+    {
+      "title": "더벤티, 네이버페이 결제 '분식 세트' 50% 할인…30일까지",
+      "link": "https://www.cstimes.com/news/articleView.html?idxno=733348",
+      "originallink": "https://www.cstimes.com/news/articleView.html?idxno=733348",
+      "description": "컨슈머타임스=김동역 기자 | 커피 프랜차이즈 더벤티가 네이버페이 이용 고객을 대상으로 '더벤티네 분식 세트'를 반값에 제공하는 할인 프로모션을 펼친다. 이번 행사는 간편결제 이용객에게 가격 혜택을 제공하는 한편...",
+      "pubDate": "2026-12-24T07:16:00+00:00",
+      "category": "네이버페이",
+      "source": "컨슈머타임스(Consumertimes)"
+    },
+    {
+      "title": "카카오페이, 동대문종합시장에 스테이블코인 도입 검토",
+      "link": "https://n.news.naver.com/mnews/article/011/0004696377?sid=101",
+      "originallink": "https://www.sedaily.com/article/20130830?ref=naver",
+      "description": "카카오페이가 연간 거래 규모 5조 원에 달하는 동대문종합시장에서 스테이블코인을 활용한 결제·정산 방안을 검토한다. 해외 바이어들의 방문이 잦은 국내 대표 패션 도매시장을 중심으로 환전과 해외송금에 따른 비용을...",
+      "pubDate": "2026-12-24T07:16:00+00:00",
+      "category": "카카오페이",
+      "source": "서울경제"
+    },
+    {
+      "title": "[테크스냅] 카카오페이, 내년 2월 동대문시장에 앱 결제 도입",
+      "link": "https://n.news.naver.com/mnews/article/001/0016519652?sid=105",
+      "originallink": "https://www.yna.co.kr/view/AKR20261224130300017?input=1195m",
+      "description": "내년 1월 10일까지 영상을 소셜미디어에 올리고 게시글 주소를 제출하면 추첨을 통해 네이버페이 포인트와 마이박스 이용권을 준다. ▲ 한국인공지능·소프트웨어산업협회(KOSA)는 인공지능(AI)이 기업 업무 방식과...",
+      "pubDate": "2026-12-24T07:04:00+00:00",
+      "category": "카카오페이",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "네이버페이, 현장결제 홍보 캠페인 돌입..해외 결제 10% 적립",
+      "link": "http://www.breaknews.com/1263850",
+      "originallink": "http://www.breaknews.com/1263850",
+      "description": "네이버페이(Npay)가 국내외 어디서나 Npay 앱으로 간편하게 결제할 수 있는 현장결제 서비스를 알리기 위한 신규 브랜드 캠페인 '대면 된다'를 시작했다고 24일 밝혔다....",
+      "pubDate": "2026-12-24T07:02:00+00:00",
+      "category": "네이버페이",
+      "source": "브레이크뉴스"
+    },
+    {
+      "title": "네이버페이, 현장결제 브랜드 캠페인 '대면 된다' 시작",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127040",
+      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127040",
+      "description": "네이버페이, Npay가 국내외 오프라인 매장에서 앱으로 간편하게 결제할 수 있는 현장결제 서비스를 알리기 위한 신규 브랜드 캠페인 '대면 된다'를 시작했습니다. Npay는 QR과 삼성페이, NFC, 페이스사인 등 다양한 결제...",
+      "pubDate": "2026-12-24T06:28:00+00:00",
+      "category": "네이버페이",
+      "source": "불교방송"
+    },
+    {
+      "title": "네이버페이, 휴대전화 대면 해외서도 결제…NFC 서비스 확대",
+      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099140",
+      "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099140",
+      "description": "네이버페이(Npay)는 해외 오프라인 결제 수단을 넓히고 있다. QR 결제에 이어 비자 컨택리스 가맹점에서 휴대전화를 단말기에 대는 NFC(근거리무선통신) 탭 결제를 도입하고 국내외 현장결제 서비스 알리기에도 나섰다....",
+      "pubDate": "2026-12-24T06:24:00+00:00",
+      "category": "네이버페이",
+      "source": "신아일보"
+    },
+    {
+      "title": "클릭나라, GALAX 팔로우 이벤트 2탄… 네이버페이 10명 증정",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898150",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898150",
+      "description": "이벤트는 2026년 12월 24일부터 2027년 1월 6일까지 열리며, 추첨을 통해 총 10명에게 네이버페이 포인트 1만원권을 증정한다. 참여 가능한 공식채널은 인스타그램, 페이스북, 스레드(Threads), 네이버 블로그 등 네 곳이다....",
+      "pubDate": "2026-12-24T06:08:00+00:00",
+      "category": "네이버페이",
+      "source": "한스경제"
+    },
+    {
+      "title": "카카오페이, 동대문종합시장에 앱 결제 도입…해외 간편결제 연동",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=573398",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=573398",
+      "description": "|중앙이코노미뉴스 정재혁 기자|24일 경기도 판교 카카오페이 오피스에서 열린 동승과 카카오페이 간 업무협약식에서 정종환 동승 대표(왼쪽)와 신원근 카카오페이 대표(오른쪽)가 기념사진을 촬영하고 있다. [사진...",
+      "pubDate": "2026-12-24T05:54:00+00:00",
+      "category": "카카오페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "카카오페이, 동승과 동대문종합시장 점포 디지털 결제 환경 개선 협력",
+      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143420",
+      "originallink": "http://www.newslock.co.kr/news/articleView.html?idxno=143420",
+      "description": "카카오페이가 동승과 손잡아 디지털 자산 역량을 활용해 동대문종합시장의 결제 환경을 변화시킨다. 카카오페이(대표 신원근)는 동대문종합시장 운영사 동승(대표 정종환)과 결제 디지털 전환 및 스테이블코인 기반 협력...",
+      "pubDate": "2026-12-24T05:32:00+00:00",
+      "category": "카카오페이",
+      "source": "뉴스락"
+    },
+    {
+      "title": "카카오페이·동승, 동대문시장 4000개 점포 디지털화",
+      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94702",
+      "originallink": "https://www.thereport.co.kr/news/articleView.html?idxno=94702",
+      "description": "카카오페이는 동대문종합시장 운영사 동승과 결제 환경의 디지털 전환 및 스테이블코인 기반 협력 방안을 모색하기 위한 업무협약(MOU)을 했다고 24일 밝혔다. 양사는 결제 디지털 전환과 스테이블코인 기반 결제·정산...",
+      "pubDate": "2026-12-24T05:26:00+00:00",
+      "category": "카카오페이",
+      "source": "더리포트"
+    },
+    {
+      "title": "현금 오가던 5조 동대문 도매시장 바뀐다 : 카카오페이 내년 2월 앱 결제...",
+      "link": "https://www.huffingtonpost.kr/article/263238",
+      "originallink": "https://www.huffingtonpost.kr/article/263238",
+      "description": "카카오페이가 시장 통합결제망에 결제 인프라를 연결하면 구매자는 앱에서 카드와 간편결제를 쓰고, 해외 방문객은 환전 없이 알리페이나 페이페이로 물건값을 치를 수 있다. 카카오페이는 24일 경기 성남시 카카오페이...",
+      "pubDate": "2026-12-24T05:06:00+00:00",
+      "category": "카카오페이",
+      "source": "허프포스트코리아"
+    },
+    {
+      "title": "카카오페이, 동대문 도매상권 뚫었다…4000개 점포 앱 결제 추진",
+      "link": "https://www.etoday.co.kr/news/view/2665093",
+      "originallink": "https://www.etoday.co.kr/news/view/2665093",
+      "description": "이투데이=박민석 기자 | 계좌이체·현금 위주 도매시장, 내년 2월부터 간편결제 도입 카카오페이가 국내 패션 도매상권인 동대문종합시장에 진출한다. 시장 운영사 동승과 손잡고 현금과 계좌이체 위주인 점포 거래를 앱...",
+      "pubDate": "2026-12-24T04:32:00+00:00",
+      "category": "카카오페이",
+      "source": "이투데이"
+    },
+    {
+      "title": "\"대면 된다\" 외친 네이버페이·동대문시장 결제 바꾸는 카카오페이 [핀...",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2035147",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2035147",
+      "description": "24일 업계에 따르면 네이버페이는 현장결제 브랜드 캠페인 '대면 된다'를 시작했고 카카오페이는 동대문종합시장 운영사 동승과 결제 디지털 전환 및 스테이블코인 협력 업무협약을 맺었다. 네이버페이, 신규 캠페인...",
+      "pubDate": "2026-12-24T04:24:00+00:00",
+      "category": "네이버페이",
+      "source": "매일일보"
+    },
+    {
+      "title": "성동구청 1층에 '기부 키오스크'…1천원부터 카드·간편결제",
+      "link": "https://n.news.naver.com/mnews/article/001/0016519007?sid=102",
+      "originallink": "https://www.yna.co.kr/view/AKR20261224087000004?input=1195m",
+      "description": "이 키오스크는 카드 또는 간편 결제를 통해 1천원부터 기부할 수 있다. 또한 기부 인증 사진 촬영 기능을 갖춰 기부자는 사진을 찍은 뒤 본인 휴대전화로 기부증서를 받아볼 수 있다. 휴대전화 메시지(알림톡)를 통해...",
+      "pubDate": "2026-12-24T04:22:00+00:00",
+      "category": "간편결제",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "카카오페이, 동대문종합시장 결제 시스템 디지털 전환 추진",
+      "link": "https://www.lawissue.co.kr/view.php?ud=2026122411572189539817d053b9_12",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=2026122411572189539817d053b9_12",
+      "description": "카카오페이는 동대문종합시장 운영사 동승과 결제 시스템 디지털 전환 및 스테이블코인 활용 방안 검토를 위한 업무협약을 체결했다고 24일 밝혔다. 카카오페이에 따르면 동대문종합시장은 약 4000개 점포가 입점한...",
+      "pubDate": "2026-12-24T03:46:00+00:00",
+      "category": "카카오페이",
+      "source": "로이슈"
+    },
+    {
       "title": "카카오페이, 동대문종합시장 결제 디지털 전환 추진…4천개 점포에 간편...",
       "link": "https://www.cnbizm.com/news/articleView.html?idxno=326019",
       "originallink": "https://www.cnbizm.com/news/articleView.html?idxno=326019",
@@ -1627,7 +1897,7 @@
       "description": "■ 'Npay 스타트업', 지자체 출연기관 첫 손잡았다...경과원 전용관 오픈 네이버페이(Npay)와 코드박스가 경기도경제과학진흥원(이하 경과원)과 손을 맞잡고 경기도 내 유망 인공지능(AI) 혁신기업들의 상시 투자 유치와...",
       "pubDate": "2026-12-21T09:26:00+00:00",
       "category": "네이버페이",
-      "source": "ikileaks-kr"
+      "source": "위키리크스한국"
     },
     {
       "title": "스타트업 투자 유치 위한 ‘Npay 스타트업’에 경기 기업 전용관 생긴다",
@@ -8863,7 +9133,7 @@
       "description": "간편결제 서비스 페이코(PAYCO)를 운영하는 NHN페이코에서 약 606만명 규모의 개인정보가 유출되는 보안 사고가 발생했다. 일부 회원의 주민등록번호와 신분증 사본까지 유출된 가운데 NHN페이코는 추가 피해 방지와 고객...",
       "pubDate": "2026-12-08T06:48:00+00:00",
       "category": "페이코",
-      "source": "프라임경제"
+      "source": "newsprime"
     },
     {
       "title": "NHN페이코, 클라우드 해킹 여파…개인회원 570만명 정보 유출",
@@ -9259,7 +9529,7 @@
       "description": "공격 시작 일주일 뒤에야 인지…NHN페이코 \"결제 비밀번호·카드 정보·해독 키는 노출 안 돼\" 간편결제 서비스 '페이코' 운영사 NHN페이코가 해킹 공격을 받아 개인회원과 가맹점회원 약 606만명의 개인정보가 빠져나갔다....",
       "pubDate": "2026-12-08T06:06:00+00:00",
       "category": "페이코",
-      "source": "dealsite"
+      "source": "딜사이트"
     },
     {
       "title": "NHN페이코, 회원 600여만명 개인정보 유출…주민번호·신분증 사본까지",
@@ -11725,7 +11995,7 @@
       "description": "결제 늘수록 수수료 부담도 커져…체크카드 중심 인뱅, 주거래 고객 확보 관건 애플페이를 바라보는 인터넷전문은행 3사의 셈법이 엇갈리고 있다. 카카오뱅크가 은행권 최초로 서비스를 출시한 데 이어 토스뱅크도 연내...",
       "pubDate": "2026-12-01T23:22:00+00:00",
       "category": "애플페이",
-      "source": "dealsite"
+      "source": "딜사이트"
     },
     {
       "title": "[코인거래소 지배구조 빅뱅] 업비트 품으려는 네이버파이낸셜…15조 빅...",
@@ -11734,7 +12004,7 @@
       "description": "③ 두나무 100% 편입 추진에도 지배력 약화 가능성…원화코인 사업 주도권도 변수 두나무를 완전자회사로 품기 위해 15조원 규모의 신주 발행을 추진하는 네이버파이낸셜의 기업결합 셈법이 복잡해졌다. 정부가...",
       "pubDate": "2026-12-01T22:04:00+00:00",
       "category": "네이버페이",
-      "source": "dealsite"
+      "source": "딜사이트"
     },
     {
       "title": "아이폰 결제 선택권 넓어지나…금융권 애플페이 도입 ‘고심’",
@@ -14758,7 +15028,7 @@
       "description": "빗썸이 NHN페이코와 손잡고 페이코 포인트 결제 실적에 따라 비트코인(BTC) 리워드를 제공하는 ‘PAYCO X 빗썸... 헥토파이낸셜은 간편현금결제, 가상계좌, PG, 펌뱅킹 등 결제 인프라 전반을 갖춘 전자금융 기업으로...",
       "pubDate": "2026-11-25T04:42:00+00:00",
       "category": "페이코",
-      "source": "dealsite"
+      "source": "딜사이트"
     },
     {
       "title": "네이버페이 손바닥, 카카오페이 코인, 뱅크샐러드·토스 AI…양재 달군 ...",
@@ -14921,1015 +15191,7 @@
       "pubDate": "2026-11-25T03:16:00+00:00",
       "category": "네이버페이",
       "source": "더리포트"
-    },
-    {
-      "title": "네이버페이, 손바닥 인증 결제 기술 '핸드사인' 공개",
-      "link": "https://www.itdaily.kr/news/articleView.html?idxno=243188",
-      "originallink": "https://www.itdaily.kr/news/articleView.html?idxno=243188",
-      "description": "(사진: 네이버페이)  네이버페이(Npay)가 손바닥 혈관을 이용한 생체인증 결제 기술을 공개했다. 기존 안면인식에 이어 인증 수단을 다변화하고, 카드나 스마트폰 없이 병원 진료비를 결제한 뒤 실손보험금 청구까지...",
-      "pubDate": "2026-11-25T03:02:00+00:00",
-      "category": "네이버페이",
-      "source": "아이티데일리"
-    },
-    {
-      "title": "금감원·네이버페이 모험자본 플랫폼 첫 성과…KB증권, 지역 벤처펀드 ...",
-      "link": "https://n.news.naver.com/mnews/article/014/0005609512?sid=101",
-      "originallink": "https://www.fnnews.com/news/202611251043217333",
-      "description": "금융감독원과 네이버페이가 구축한 모험자본 투자 플랫폼을 통해 종합금융투자사업자가 실제 출자에 나선 첫 사례가 나왔다. 금감원은 KB증권이 모험자본 투자 플랫폼을 활용해 울산 소재 유니스트기술지주의...",
-      "pubDate": "2026-11-25T03:01:00+00:00",
-      "category": "네이버페이",
-      "source": "파이낸셜뉴스"
-    },
-    {
-      "title": "손바닥으로 결제하고 AI 금융코치도…핀테크 3사 신기술 총출동",
-      "link": "https://n.news.naver.com/mnews/article/001/0016462460?sid=101",
-      "originallink": "https://www.yna.co.kr/view/AKR20261125073000017?input=1195m",
-      "description": "'핀테크 위크'에 네이버페이·카카오페이·토스 참가 네이버페이와 카카오페이, 토스가 25일 개막한 '코리아 핀테크 위크 2026'에서 손바닥 인증 결제와 인공지능(AI) 자산관리, 금리인하요구권 자동 신청 등 금융 기술과...",
-      "pubDate": "2026-11-25T02:40:00+00:00",
-      "category": "간편결제",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 맞손...오프라인 결제 환경 개선",
-      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1732940",
-      "originallink": "https://www.ebn.co.kr/news/articleView.html?idxno=1732940",
-      "description": "네이버페이의 결제 인프라와 데이터 분석 기술을 활용해 쇼핑 편의성을 높이고 입점 사업자의 경쟁력 확보를 지원한다는 구상이다. 호반프라퍼티는 지난 24일 서울 서초구 호반그룹 본사에서 네이버페이와 업무협약(MOU)...",
-      "pubDate": "2026-11-25T02:34:00+00:00",
-      "category": "네이버페이",
-      "source": "EBN"
-    },
-    {
-      "title": "카카오페이, 오프라인 가맹점 우대수수료 인하…연매출 30억원까지 확대",
-      "link": "https://www.newsinside.kr/news/articleView.html?idxno=5056148",
-      "originallink": "https://www.newsinside.kr/news/articleView.html?idxno=5056148",
-      "description": "카카오페이가 오프라인 가맹점의 우대수수료 적용 대상을 확대하고 일부 매출 구간의 수수료율을 인하한다. 변경된 수수료 체계는 오는 12월 9일부터 카카오페이머니·상품권·포인트를 이용한 오프라인 결제...",
-      "pubDate": "2026-11-25T02:28:00+00:00",
-      "category": "카카오페이",
-      "source": "뉴스인사이드"
-    },
-    {
-      "title": "[더밸류 브리핑] 오늘의 금융계 소식...카카오뱅크·토스",
-      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203636",
-      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=203636",
-      "description": "관람객은 토스플레이스의 올인원 결제 단말기 '토스 프론트'에 설치된 '토스철학관'에서 얼굴을 비춰 간단한 관상과 돈과의 궁합을 볼 수 있다. 인식한 얼굴 정보는 저장하지 않으며, 참여자에게는 기념품과 함께...",
-      "pubDate": "2026-11-25T02:24:00+00:00",
-      "category": "토스페이",
-      "source": "더밸류뉴스"
-    },
-    {
-      "title": "토스, '코리아 핀테크 위크 2026' 참가…생활금융 서비스 선보여",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=507878",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=507878",
-      "description": "토스플레이스의 올인원 결제 단말기 '토스 프론트'를 활용한 '토스철학관'에서는 얼굴 인식을 통해 관상과 돈의 궁합을 확인할 수 있다. 인식된 얼굴 정보는 저장하지 않으며, 참여자에게는 기념품과 추첨을 통한...",
-      "pubDate": "2026-11-25T02:22:00+00:00",
-      "category": "토스페이",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "[세이브택스 횡포②] '정부 환급금'으로 소비자 낚는 카카오페이…수익...",
-      "link": "https://n.news.naver.com/mnews/article/629/0000555351?sid=101",
-      "originallink": "https://news.tf.co.kr/read/economy/2392841.htm",
-      "description": "카카오페이라는 대형 금융 플랫폼의 신뢰도에 '정부 환급금'이라는 공적 표현까지 더해지면서 소비자의 합리적인 판단을 흐릴 수 있다는 지적이 나온다. 환급액의 최대 44%를 수수료로 청구하고 미납 고객의 은행 계좌까지...",
-      "pubDate": "2026-11-25T02:21:00+00:00",
-      "category": "카카오페이",
-      "source": "더팩트"
-    },
-    {
-      "title": "카카오페이, 핀테크위크서 AI코치·스테이블코인 신금융 생태계 전략 공...",
-      "link": "https://sateconomy.co.kr/news/view/1065575469152524",
-      "originallink": "https://sateconomy.co.kr/news/view/1065575469152524",
-      "description": "디지털자산 지갑·AI 결제기술 실증 등 차세대 금융서비스 부각 스테이블코인 제도화 움직임에 맞춰 관련 사업 기반 구축 추진 ▲ 카카오페이가 코리아 핀테크 위크 2026에 참가한다 [카카오페이] 카카오페이가 인공지능...",
-      "pubDate": "2026-11-25T02:20:00+00:00",
-      "category": "카카오페이",
-      "source": "위성경제신문"
-    },
-    {
-      "title": "카카오페이, 핀테크 위크서 'AI코치' 체험 부스",
-      "link": "http://www.newskr.kr/news/articleView.html?idxno=108292",
-      "originallink": "http://www.newskr.kr/news/articleView.html?idxno=108292",
-      "description": "카카오페이가 출시 석 달 만에 45만명이 찾은 인공지능(AI) 금융 에이전트 'AI코치'를 앞세워 핀테크 박람회에 나섰다. 스테이블코인 사업 구상도 함께 내놨다. 카카오페이는 25일 개막한 '코리아 핀테크 위크 2026'에 체험...",
-      "pubDate": "2026-11-25T02:18:00+00:00",
-      "category": "카카오페이",
-      "source": "센트럴경제"
-    },
-    {
-      "title": "카카오페이, '코리아 핀테크 위크 2026'서 AI코치·스테이블코인 청사진...",
-      "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88424",
-      "originallink": "https://www.pointe.co.kr/news/articleView.html?idxno=88424",
-      "description": "카카오페이가 25일 개막한 '코리아 핀테크 위크 2026'에 참가해 자체 인공지능(AI) 금융 서비스와 스테이블코인 기반 차세대 금융 구상을 공개한다. 금융위원회가 주최하는 이번 박람회는 오는 27일까지 서울 양재...",
-      "pubDate": "2026-11-25T02:18:00+00:00",
-      "category": "카카오페이",
-      "source": "포인트경제"
-    },
-    {
-      "title": "핀테크, 코인 발행 준비하고 저축은행 인수…금융중개 틀 깬다",
-      "link": "http://www.seouleconews.com/news/articleView.html?idxno=95238",
-      "originallink": "http://www.seouleconews.com/news/articleView.html?idxno=95238",
-      "description": "25일 핀테크 업계에 따르면 네이버페이와 토스, 카카오페이를 비롯해 KG이니시스·NHN KCP·헥토파이낸셜·쿠콘·다날 등이 국내외 금융회사 및 블록체인 기업과 협력해 스테이블코인 사업을 추진하고 있다. 정부가 지난...",
-      "pubDate": "2026-11-25T02:16:00+00:00",
-      "category": "간편결제",
-      "source": "서울이코노미뉴스"
-    },
-    {
-      "title": "네이버페이, 호반 상업시설 디지털화 지원...결제·마케팅 등 협력",
-      "link": "https://www.dizzotv.com/site/data/html_dir/2026/11/25/2026112580083.html",
-      "originallink": "https://www.dizzotv.com/site/data/html_dir/2026/11/25/2026112580083.html",
-      "description": "네이버페이는 호반프라퍼티와 ‘오프라인 상업시설 결제 혁신 및 상권 활성화를 위한 업무협약’을 체결했다고 25일 밝혔다. 양사는 네이버페이의 핀테크 기술과 호반프라퍼티의 상업시설 운영 역량을 결합해 방문객의...",
-      "pubDate": "2026-11-25T02:14:00+00:00",
-      "category": "네이버페이",
-      "source": "디지틀조선TV"
-    },
-    {
-      "title": "네이버파이낸셜, 두나무 지분 100% 인수해도 금융위 '20% 상한'에 의결권...",
-      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516055",
-      "originallink": "https://www.newsworker.co.kr/news/articleView.html?idxno=516055",
-      "description": "네이버파이낸셜이 업비트의 운영사 두나무를 완전자회사로 편입하기 위해 공정거래위원회의 심의를 받는 사이, 금융위원회가 거래소 대주주의 지분을 20%로 제한하는 법안을 내놨다. 공정위가 결합을 승인해 두나무...",
-      "pubDate": "2026-11-25T02:14:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스워커"
-    },
-    {
-      "title": "네이버페이, 얼굴 이어 손바닥 정맥…오프라인 사업 영토 넓힌다",
-      "link": "https://n.news.naver.com/mnews/article/293/0000093791?sid=101",
-      "originallink": "https://www.bloter.net/news/articleView.html?idxno=679637",
-      "description": "네이버페이(Npay)가 얼굴 인식에 이어 손바닥 정맥을 활용한 생체인증 기술을 개발하며 오프라인 사업 영역을 넓히고 있다. 결제 단말기를 중심으로 생체인증과 보험금 청구, 소상공인 경영 지원 서비스를 연결하는...",
-      "pubDate": "2026-11-25T02:07:00+00:00",
-      "category": "네이버페이",
-      "source": "블로터"
-    },
-    {
-      "title": "네이버페이, 손바닥으로 병원비 결제하고 실손보험 청구까지 시연",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=566463",
-      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=566463",
-      "description": "[사진=네이버페이] 네이버페이(Npay)는 25일 개막한 '코리아 핀테크 위크 2026'에서 장정맥 인증기술 'Npay 핸드사인' 등 혁신기술을 선보인다고 밝혔다. '결제를 넘어선 확장'을 주제로 한 Npay 부스에서는 오프라인 통합...",
-      "pubDate": "2026-11-25T02:06:00+00:00",
-      "category": "네이버페이",
-      "source": "중앙이코노미뉴스"
-    },
-    {
-      "title": "호반프라퍼티-네이버페이, 디지털 경쟁력 강화 MOU 체결",
-      "link": "http://www.popcornnews.net/news/articleView.html?idxno=141451",
-      "originallink": "http://www.popcornnews.net/news/articleView.html?idxno=141451",
-      "description": "호반그룹의 호반프라퍼티가 지난 24일 서울 서초구 본사에서 네이버페이(Npay)와 디지털 경쟁력 강화를 위한 업무협약(MOU)을 체결했다고 밝혔다. 이날 협약식에는 김윤혜 호반프라퍼티 경영총괄사장과 박상진 네이버페이...",
-      "pubDate": "2026-11-25T02:02:00+00:00",
-      "category": "네이버페이",
-      "source": "팝콘뉴스"
-    },
-    {
-      "title": "네이버페이 손바닥으로 진료비 결제부터 보험금 청구까지 잇는다",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=758455",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=758455",
-      "description": "네이버페이(Npay)가 11월 25일 서울 서초구 양재 aT센터에서 개막한 코리아 핀테크 위크 2026에 참여해 장정맥 인증기술인 Npay 핸드사인 등 다양한 혁신기술을 선보인다고 밝혔다. 오프라인 통합 단말기 Npay 커넥트를...",
-      "pubDate": "2026-11-25T02:02:00+00:00",
-      "category": "네이버페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "네이버페이, 장정맥 인증 '핸드사인' 시제품 공개",
-      "link": "https://www.smartbizn.com/news/articleView.html?idxno=160551",
-      "originallink": "https://www.smartbizn.com/news/articleView.html?idxno=160551",
-      "description": "| 스마트비즈 = 신동현 기자 | 네이버페이가 안면인식에 이어 손바닥 정맥을 활용한 생체인증 기술을 개발한다. 기존 '페이스사인'은 매장 결제와 대학 출입인증으로 적용처를 넓히고 장정맥 인증 '핸드사인'은 사내...",
-      "pubDate": "2026-11-25T02:00:00+00:00",
-      "category": "네이버페이",
-      "source": "스마트비즈"
-    },
-    {
-      "title": "네이버페이, 손바닥으로 여는 결제 세상",
-      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316167",
-      "originallink": "https://www.straightnews.co.kr/news/articleView.html?idxno=316167",
-      "description": "[사진=네이버페이] 네이버페이(Npay)가 장정맥(손바닥 정맥) 인증을 활용한 차세대 생체인증 기술과 결제·보험을 연계한 서비스를 선보이며 오프라인 금융 생태계 확장에 나섰다. 네이버페이는 25일부터 27일까지 서울...",
-      "pubDate": "2026-11-25T02:00:00+00:00",
-      "category": "네이버페이",
-      "source": "스트레이트뉴스"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 맞손…결제 편의·매장 경쟁력 강화",
-      "link": "https://www.g-enews.com/view.php?ud=2026112510561351092aa6f4cdad_1",
-      "originallink": "https://www.g-enews.com/view.php?ud=2026112510561351092aa6f4cdad_1",
-      "description": "호반그룹 계열사 호반프라퍼티가 네이버페이(Npay)와 손잡고 상업시설의 디지털 경쟁력 강화에 나선다. 간편결제 서비스를 확대하고 결제 데이터 분석을 통해 입점 매장의 운영 효율과 매출 증대를 지원한다는 계획이다....",
-      "pubDate": "2026-11-25T02:00:00+00:00",
-      "category": "네이버페이",
-      "source": "글로벌이코노믹"
-    },
-    {
-      "title": "카카오페이, 핀테크 위크서 AI코치·스테이블코인 앞세워 다음 금융 주...",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=758449",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=758449",
-      "description": "2025년에는 네이버페이와 토스가 얼굴 인식 결제 등 오프라인 결제 서비스를 부스 전면에 내세웠다. 올해 카카오페이는 결제 접점보다 사용자의 소비 데이터를 분석해 조언하는 에이전트, 그리고 차세대 결제 인프라로...",
-      "pubDate": "2026-11-25T01:56:00+00:00",
-      "category": "카카오페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "카카오페이, '핀테크 위크' 참가... AI 및 스테이블코인 관련 핵심 서비...",
-      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=140893",
-      "originallink": "http://www.newslock.co.kr/news/articleView.html?idxno=140893",
-      "description": "카카오페이가 인공지능 기반 금융 서비스와 스테이블코인을 앞세워 미래 금융 시장 선점에 나선다. 카카오페이(대표 신원근)가 오늘 개막한 '코리아 핀테크 위크 2026'에서 카카오페이만의 앞선 AI 서비스와 스테이블코인...",
-      "pubDate": "2026-11-25T01:52:00+00:00",
-      "category": "카카오페이",
-      "source": "뉴스락"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 손잡고 상업시설 디지털 전환 추진",
-      "link": "http://www.beyondpost.co.kr/view.php?ud=202611251047159103205868f676_30",
-      "originallink": "http://www.beyondpost.co.kr/view.php?ud=202611251047159103205868f676_30",
-      "description": "호반프라퍼티가 네이버페이와 손잡고 상업시설의 디지털 전환과 입점 매장의 경쟁력 강화에 나선다. 호반그룹의 호반프라퍼티는 지난 24일 서울 서초구 본사에서 네이버페이(Npay)와 디지털 경쟁력 강화를 위한 업무협약...",
-      "pubDate": "2026-11-25T01:50:00+00:00",
-      "category": "네이버페이",
-      "source": "비욘드포스트"
-    },
-    {
-      "title": "네이버페이, 호반프라퍼티와 상업시설 결제 혁신 나선다",
-      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=887045",
-      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=887045",
-      "description": "네이버페이와 호반프라퍼티는 '오프라인 상업시설 결제 혁신 및 상권 활성화를 위한 업무협약(MOU)'을 체결했다.  24일 서울 서초구 호반프라퍼티 본사에서 호반프라퍼티 김윤혜 경영총괄사장(왼쪽)과 Npay 박상진 대표가...",
-      "pubDate": "2026-11-25T01:48:00+00:00",
-      "category": "네이버페이",
-      "source": "한스경제"
-    },
-    {
-      "title": "NHN페이코, ‘빗썸 더블적립 카드 by PAYCO’ 출시",
-      "link": "https://news.mtn.co.kr/article/2026112510242727156",
-      "originallink": "https://news.mtn.co.kr/article/2026112510242727156",
-      "description": "NHN페이코(NHN PAYCO)는 2017년 NHN에서 분사한 핀테크 기업으로, 간편결제 플랫폼 페이코(PAYCO)를 중심으로 B2C 결제·포인트 서비스와 B2B 기업복지 솔루션을 운영하는 회사다.NHN페이코 관계자는 “페이코 포인트 결제라는...",
-      "pubDate": "2026-11-25T01:46:00+00:00",
-      "category": "페이코",
-      "source": "MTN NEWS"
-    },
-    {
-      "title": "호반프라퍼티 네이버페이와 디지털 경쟁력 강화 맞손, 김윤혜 \"입점 매...",
-      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=452860",
-      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=452860",
-      "description": "김윤혜 호반프라퍼티 경영총괄사장(왼쪽)과 박상진 네이버페이 대표가 24일 서울 서초구 호반그룹 본사에서 열린 업무협약식에서 기념사진을 찍고 있다.  호반프라퍼티가 네이버페이와 손잡고 결제 인프라...",
-      "pubDate": "2026-11-25T01:38:00+00:00",
-      "category": "네이버페이",
-      "source": "비즈니스포스트"
-    },
-    {
-      "title": "토스, '코리아 핀테크 위크 2026' 참가…생활금융 서비스 선봬",
-      "link": "https://www.ajunews.com/view/20261125101930624",
-      "originallink": "https://www.ajunews.com/view/20261125101930624",
-      "description": "토스플레이스의 결제 단말기 '토스 프론트'를 활용한 '토스철학관'을 운영하고 참여자에게 기념품과 추첨을 통한 토스포인트를 제공한다. 토스 관계자는 \"이번 부스는 토스가 이용자의 돈을 실제로 찾아주고 챙겨주는...",
-      "pubDate": "2026-11-25T01:36:00+00:00",
-      "category": "토스페이",
-      "source": "아주경제"
-    },
-    {
-      "title": "NHN페이코, 빗썸 제휴 '더블적립' 서비스·전용 카드 출시",
-      "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50892",
-      "originallink": "http://www.smarttimes.co.kr/news/articleView.html?idxno=50892",
-      "description": "한편 NHN페이코는 지난 9월 배달의민족 앱에 페이코 간편결제와 모바일 식권 서비스를 도입했다. 페이코 카드·쿠폰·포인트 결제에 이어 모바일 식권까지 연동해 페이코 식권 이용 범위를 배달의민족 가맹점으로...",
-      "pubDate": "2026-11-25T01:36:00+00:00",
-      "category": "페이코",
-      "source": "스마트타임스"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 손잡고 오프라인 결제·데이터 협력 추진",
-      "link": "https://www.businessplus.kr/news/articleView.html?idxno=120455",
-      "originallink": "https://www.businessplus.kr/news/articleView.html?idxno=120455",
-      "description": "양사는 앞으로 △간편결제 인프라 구축 △결제 데이터 분석 지원 △공동 마케팅 등 다방면에서 협력을 이어갈 예정이다. 우선 호반프라퍼티가 운영하는 복합상업시설 '아브뉴프랑' 입점 매장과 계열사 삼성금거래소...",
-      "pubDate": "2026-11-25T01:36:00+00:00",
-      "category": "네이버페이",
-      "source": "비즈니스플러스"
-    },
-    {
-      "title": "카카오페이, 핀테크 위크 부스서 AI코치 체험·스테이블코인 설명",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=566452",
-      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=566452",
-      "description": "|중앙이코노미뉴스 정재혁 기자|카카오페이가 '코리아 핀테크 위크 2026'에서 AI코치와 스테이블코인 구상을 선보인다. [사진=카카오페이] 카카오페이는 25일 개막한 '코리아 핀테크 위크 2026'에서 AI 금융 에이전트...",
-      "pubDate": "2026-11-25T01:34:00+00:00",
-      "category": "카카오페이",
-      "source": "중앙이코노미뉴스"
-    },
-    {
-      "title": "카카오뱅크 '애플페이' 전격 합류…현대카드 독점 깨고 삼성페이와 본격...",
-      "link": "https://www.widedaily.com/news/articleView.html?idxno=304670",
-      "originallink": "https://www.widedaily.com/news/articleView.html?idxno=304670",
-      "description": "카카오뱅크가 애플페이 서비스를 본격적으로 시작하면서 그동안 현대카드가 단독으로 지원해 온 국내 아이폰 간편결제 시장의 경쟁 구도가 한층 뜨거워지고 있다. 지난 23일 뉴시스 공식 유튜브 채널 'tv 뉴시스' 보도에...",
-      "pubDate": "2026-11-25T01:34:00+00:00",
-      "category": "삼성페이",
-      "source": "와이드경제"
-    },
-    {
-      "title": "내 소비 습관에 맞는 AI코치는? 카카오페이, 핀테크 위크 체험 부스 운영",
-      "link": "http://www.popcornnews.net/news/articleView.html?idxno=141431",
-      "originallink": "http://www.popcornnews.net/news/articleView.html?idxno=141431",
-      "description": "카카오페이가 '코리아 핀테크 위크 2026'에서 맞춤형 금융관리 서비스 'AI코치'와 스테이블코인 활용 구상을 선보인다. 방문객이 자신의 소비 습관을 진단하고 AI코치와 자산 목표를 세워보는 체험 부스도 운영한다....",
-      "pubDate": "2026-11-25T01:32:00+00:00",
-      "category": "카카오페이",
-      "source": "팝콘뉴스"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 업무협약… 디지털 경쟁력 강화",
-      "link": "http://www.ikld.kr/news/articleView.html?idxno=344821",
-      "originallink": "http://www.ikld.kr/news/articleView.html?idxno=344821",
-      "description": "양사는 간편결제 서비스 도입, 데이터 분석, 공동 프로모션 등 다양한 분야에서 협력할 계획이다. 먼저 호반프라퍼티가 운영하는 아브뉴프랑의 입점 매장을 비롯해 삼성금거래소 대리점 등을 대상으로 오프라인 통합...",
-      "pubDate": "2026-11-25T01:30:00+00:00",
-      "category": "네이버페이",
-      "source": "국토일보"
-    },
-    {
-      "title": "카카오페이, 핀테크 위크서 AI 금융 에이전트·스테이블코인 선보여",
-      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=211975",
-      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=211975",
-      "description": "라이센스뉴스 = 김상미 기자 | 카카오페이가 '코리아 핀테크 위크 2026'에서 마이데이터 기반 인공지능(AI) 금융 에이전트와 스테이블코인 관련 사업 구상을 선보인다. AI를 활용한 개인 자산관리 서비스와 디지털 자산...",
-      "pubDate": "2026-11-25T01:28:00+00:00",
-      "category": "카카오페이",
-      "source": "라이센스뉴스"
-    },
-    {
-      "title": "“카드 쓰면 비트코인 쌓인다”…NHN페이코·빗썸, 적립카드 출시",
-      "link": "https://n.news.naver.com/mnews/article/018/0006415226?sid=105",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=02328806645649328&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "description": "간편결제 업체와 가상자산 거래소가 일상 소비에 가상자산 적립 혜택을 결합하며 고객 확보에 나서고 있다. NHN페이코(대표 정승규)는 가상자산 거래소 빗썸(대표 이재원)과 제휴해 ‘페이코 X 빗썸 더블적립’ 서비스와...",
-      "pubDate": "2026-11-25T01:28:00+00:00",
-      "category": "페이코",
-      "source": "이데일리"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 손잡고 디지털 경쟁력 강화",
-      "link": "https://www.public25.com/news/articleView.html?idxno=59013",
-      "originallink": "https://www.public25.com/news/articleView.html?idxno=59013",
-      "description": "양사는 간편결제 서비스 확대와 데이터 기반 매장 운영 지원, 공동 프로모션 등을 중심으로 협력할 계획이다. 우선 호반프라퍼티가 운영하는 아브뉴프랑 입점 매장과 삼성금거래소 대리점 등에 오프라인 통합 단말기 'Npay...",
-      "pubDate": "2026-11-25T01:28:00+00:00",
-      "category": "네이버페이",
-      "source": "퍼블릭타임스"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 협약...아브뉴프랑에 간편결제 도입",
-      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=140888",
-      "originallink": "http://www.newslock.co.kr/news/articleView.html?idxno=140888",
-      "description": "호반프라퍼티가 네이버페이와 협력해 아브뉴프랑과 삼성금거래소 대리점 등에 간편결제 서비스를 도입하고 입점 매장의 운영 효율 개선을 추진한다. 호반그룹 계열사 호반프라퍼티는 지난 24일 서울 서초구 본사에서...",
-      "pubDate": "2026-11-25T01:24:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스락"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 협약…아브뉴프랑 3곳에 간편결제 도입",
-      "link": "https://n.news.naver.com/mnews/article/015/0005357920?sid=101",
-      "originallink": "https://www.hankyung.com/article/202611258911i",
-      "description": "운영 중인 상업시설 입점 매장에 네이버페이 간편결제를 도입한다. 결제 데이터를 활용해 매장 운영도 돕는다. 호반프라퍼티는 지난 24일 서울 서초구 본사에서 네이버페이와 디지털 경쟁력 강화를 위한 업무협약을...",
-      "pubDate": "2026-11-25T01:23:00+00:00",
-      "category": "네이버페이",
-      "source": "한국경제"
-    },
-    {
-      "title": "토스, 핀테크 위크서 보험금 청구·금리인하 자동 신청 서비스 선보여",
-      "link": "https://www.thepowernews.co.kr/view.php?ud=202611251018169334de3f0aa1be_7",
-      "originallink": "https://www.thepowernews.co.kr/view.php?ud=202611251018169334de3f0aa1be_7",
-      "description": "토스플레이스의 통합 결제 단말기 '토스 프론트'를 활용한 체험 프로그램 '토스철학관'도 운영한다. 방문객이 얼굴을 비추면 관상과 금전 관련 궁합을 확인할 수 있으며, 인식한 얼굴 정보는 저장하지 않는다....",
-      "pubDate": "2026-11-25T01:20:00+00:00",
-      "category": "토스페이",
-      "source": "더파워"
-    },
-    {
-      "title": "카카오페이, 핀테크 위크서 AI 금융관리·스테이블코인 로드맵 공개",
-      "link": "https://n.news.naver.com/mnews/article/138/0002249830?sid=101",
-      "originallink": "https://www.ddaily.co.kr/page/view/2026112510171014150",
-      "description": "카카오페이가 인공지능(AI) 기반 자산관리 서비스와 스테이블코인 사업 구상을 공개한다. 금융 데이터를 활용한 맞춤형 자산관리와 디지털자산 결제 기술을 중심으로 사업을 확대한다는 계획이다. 25일 카카오페이에...",
-      "pubDate": "2026-11-25T01:18:00+00:00",
-      "category": "카카오페이",
-      "source": "디지털데일리"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 손잡고 상업시설 디지털 전환",
-      "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1107788",
-      "originallink": "https://www.discoverynews.kr/news/articleView.html?idxno=1107788",
-      "description": "간편결제 이용 환경을 확대하고 매장 안내와 홍보를 통해 고객 접근성을 높일 계획이다. 결제 데이터 분석을 통한 매장별 맞춤형 정보 제공도 추진한다. 입점 업체가 소비 흐름과 운영 현황을 파악하고 이를 경영 전략에...",
-      "pubDate": "2026-11-25T01:18:00+00:00",
-      "category": "네이버페이",
-      "source": "디스커버리뉴스(DISCOVERYNEWS)"
-    },
-    {
-      "title": "'코리아 핀테크 위크 2026' 참가하는 토스...빅테크존에 독립 부스 마련",
-      "link": "https://n.news.naver.com/mnews/article/109/0005644891?sid=105",
-      "originallink": "http://www.osen.co.kr/article/G1112914654",
-      "description": "관람객은 토스플레이스의 올인원 결제 단말기 '토스 프론트'에 설치된 '토스철학관'에서 얼굴을 비춰 간단한 관상과 돈과의 궁합을 볼 수 있다. 행사 기간에는 별도 프로그램도 마련된다. 26일에는 '토스는 왜...",
-      "pubDate": "2026-11-25T01:17:00+00:00",
-      "category": "토스페이",
-      "source": "osen"
-    },
-    {
-      "title": "카카오페이, 핀테크 위크서 AI 자산관리·스테이블코인 선보여",
-      "link": "https://n.news.naver.com/mnews/article/018/0006415215?sid=105",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=02282886645649328&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "description": "카카오페이(377300)가 인공지능(AI)을 활용한 맞춤형 자산관리 서비스와 스테이블코인 기반의 미래 금융 사업 구상을 선보인다. 카카오페이(대표 신원근)는 25일부터 27일까지 서울 양재 aT센터에서 열리는 ‘코리아...",
-      "pubDate": "2026-11-25T01:14:00+00:00",
-      "category": "카카오페이",
-      "source": "이데일리"
-    },
-    {
-      "title": "카카오페이, 핀테크 위크서 AI 자산관리 체험…스테이블코인 청사진 소...",
-      "link": "https://www.socialvalue.kr/news/view/1065575541935670",
-      "originallink": "https://www.socialvalue.kr/news/view/1065575541935670",
-      "description": "카카오페이가 맞춤형 인공지능(AI) 금융 서비스를 체험하고 스테이블코인 기반의 미래 금융 환경을 살펴볼 수 있는 전시 공간을 마련했다. 카카오페이는 25일부터 오는 27일까지 서울 양재 aT센터에서 열리는 ‘코리아...",
-      "pubDate": "2026-11-25T01:14:00+00:00",
-      "category": "카카오페이",
-      "source": "socialvalue"
-    },
-    {
-      "title": "카카오페이, AI 자산관리·디지털자산 구상 공개..핀테크 위크 참가",
-      "link": "https://kpenews.com/View.aspx?No=4328287",
-      "originallink": "https://kpenews.com/View.aspx?No=4328287",
-      "description": "한국정경신문 정주희 기­자 zooey0805@gmail.com [한국정경신문=정주희 기자] 카카오페이가 맞춤형 AI 자산관리 서비스와 스테이블코인 구상을 앞세워 미래 금융 경험을 제시한다. 소비 분석부터 자산 목표 설정까지 돕는...",
-      "pubDate": "2026-11-25T01:12:00+00:00",
-      "category": "카카오페이",
-      "source": "한국정경신문"
-    },
-    {
-      "title": "토스, ‘코리아 핀테크 위크 2026’ 참가…“혜택 대신 챙겨주는 서비스...",
-      "link": "https://n.news.naver.com/mnews/article/020/0003765005?sid=101",
-      "originallink": "https://www.donga.com/news/Economy/article/all/20261125/135086062/1",
-      "description": "방문자는 토스플레이스의 올인원 결제 단말기 ‘토스 프론트’ 내 토스 철학관에 얼굴을 비춰 간단한 관상, 돈과의 궁합을 볼 수 있다. 얼굴 정보는 저장되지 않는다. 토스는 참여자에게 기념품뿐 아니라 추첨을 통해...",
-      "pubDate": "2026-11-25T01:11:00+00:00",
-      "category": "토스페이",
-      "source": "동아일보"
-    },
-    {
-      "title": "토스, 코리아 핀테크 위크 참가…실손보험 청구·금리인하 자동 신청 소...",
-      "link": "https://n.news.naver.com/mnews/article/018/0006415208?sid=105",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=02256646645649328&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "description": "토스플레이스의 결제 단말기 ‘토스 프론트’를 활용해 얼굴을 인식하고 재물운 등을 보여주는 ‘토스철학관’을 운영한다. 회사 측은 인식한 얼굴 정보는 저장하지 않는다고 설명했다. 26일에는 ‘토스는 왜...",
-      "pubDate": "2026-11-25T01:10:00+00:00",
-      "category": "토스페이",
-      "source": "이데일리"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 디지털 경쟁력 강화 업무협약 체결",
-      "link": "https://www.news2day.co.kr/article/20261125500058",
-      "originallink": "https://www.news2day.co.kr/article/20261125500058",
-      "description": "양사는 상업시설 운영 노하우와 결제·데이터 기술을 결합해 간편결제 도입, 데이터 분석, 공동 프로모션 등을 추진한다. 우선 호반프라퍼티가 운영하는 아브뉴프랑 입점 매장과 삼성금거래소 대리점에 오프라인 통합...",
-      "pubDate": "2026-11-25T01:06:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스투데이"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 '맞손'…간편결제 도입",
-      "link": "https://n.news.naver.com/mnews/article/003/0014343579?sid=101",
-      "originallink": "https://www.newsis.com/view/NISX20261125_0003882245",
-      "description": "호반프라퍼티가 네이버페이(Npay)와 손잡고 아브뉴프랑 등 매장에 간편결제 기능을 도입한다. 호반그룹 호반프라퍼티는 지난 24일 서울 서초구 본사에서 네이버페이와 디지털 경쟁력 강화를 위한 업무협약(MOU)을...",
-      "pubDate": "2026-11-25T00:48:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 맞손 … 상업시설 디지털 전환 속도",
-      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92624",
-      "originallink": "http://www.worktoday.co.kr/news/articleView.html?idxno=92624",
-      "description": "간편결제 시스템을 확대하고 결제 데이터를 활용한 매장 운영 지원에 나서 고객 편의와 입점 업체의 사업 경쟁력을 함께 높인다는 구상이다. 호반프라퍼티는 지난 24일 서울 서초구 본사에서 네이버페이와 디지털 경쟁력...",
-      "pubDate": "2026-11-25T00:46:00+00:00",
-      "category": "네이버페이",
-      "source": "워크투데이"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 맞손…아브뉴프랑에 간편결제 도입",
-      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327322",
-      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327322",
-      "description": "사진=호반프라퍼티 호반프라퍼티가 네이버페이와 손잡고 아브뉴프랑 입점 매장과 삼성금거래소 대리점 등에 오프라인 간편결제를 도입한다. 결제 데이터를 활용해 입점 매장의 운영과 매출 확대도 지원할 계획이다....",
-      "pubDate": "2026-11-25T00:44:00+00:00",
-      "category": "네이버페이",
-      "source": "포인트데일리"
-    },
-    {
-      "title": "토스, 핀테크 위크서 '놓친 돈 찾기' 승부수...금융 혜택 서비스 공개",
-      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=272722",
-      "originallink": "https://www.asiaa.co.kr/news/articleView.html?idxno=272722",
-      "description": "토스플레이스의 결제 단말기 '토스 프론트'를 활용한 '토스철학관'에서는 얼굴을 인식해 간단한 관상과 돈과의 궁합을 확인할 수 있다. 얼굴 정보는 저장하지 않으며, 참여자에게 기념품과 토스포인트 추첨 기회를...",
-      "pubDate": "2026-11-25T00:38:00+00:00",
-      "category": "토스페이",
-      "source": "아시아A"
-    },
-    {
-      "title": "토스, '코리아 핀테크 위크 2026' 협력기관 첫 참가",
-      "link": "http://www.press9.kr/news/articleView.html?idxno=86976",
-      "originallink": "http://www.press9.kr/news/articleView.html?idxno=86976",
-      "description": "토스플레이스의 결제 단말기 '토스 프론트'를 활용한 '토스철학관'에서는 얼굴 인식을 통해 관상과 돈과의 궁합을 확인할 수 있다. 얼굴 정보는 별도로 저장하지 않으며 참여자에게 기념품과 추첨을 통한...",
-      "pubDate": "2026-11-25T00:32:00+00:00",
-      "category": "토스페이",
-      "source": "PRESS9"
-    },
-    {
-      "title": "호반프라퍼티, 아브뉴프랑·삼성금거래소에 'Npay 커넥트' 도입",
-      "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421138",
-      "originallink": "https://www.bizwork.co.kr/news/articleView.html?idxno=421138",
-      "description": "양사는 상업시설 운영 역량과 결제·데이터 기술을 결합해 간편결제 도입과 데이터 분석, 공동 프로모션을 추진한다. 아브뉴프랑 입점 매장과 삼성금거래소 대리점 등에 오프라인 통합 단말기 'Npay 커넥트'를 도입한다....",
-      "pubDate": "2026-11-25T00:30:00+00:00",
-      "category": "네이버페이",
-      "source": "비즈워크"
-    },
-    {
-      "title": "잠자는 금융 혜택 찾아주는 생활 밀착형 기술 전면 배치…토스, '코리아...",
-      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95424",
-      "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95424",
-      "description": "제1전시장 1층에 자리한 전시 공간은 11개의 미디어 화면을 통해 토스의 일상 금융 장면을 입체 아이콘으로 시각화했으며 토스플레이스의 올인원 결제 단말기 '토스 프론트'에 구현된 '토스철학관'에서는 관람객이 화면에...",
-      "pubDate": "2026-11-25T00:26:00+00:00",
-      "category": "토스페이",
-      "source": "더페어"
-    },
-    {
-      "title": "호반프라퍼티·네이버페이, 디지털 경쟁력 강화 업무협약 체결",
-      "link": "http://www.newsdream.kr/news/articleView.html?idxno=122958",
-      "originallink": "http://www.newsdream.kr/news/articleView.html?idxno=122958",
-      "description": "양사는 호반프라퍼티의 상업시설 운영 역량에 네이버페이의 결제·데이터 기술을 결합해 간편결제 서비스 구축, 데이터 분석, 공동 마케팅 등을 추진할 계획이다. 우선 판교·광명·광교 등 3개 지점으로 운영되는...",
-      "pubDate": "2026-11-25T00:26:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스드림"
-    },
-    {
-      "title": "호반프라퍼티·네이버페이, 상업시설 디지털 전환에 '맞손'",
-      "link": "https://www.fntimes.com/html/view.php?ud=202611250849236751b372994c95_18",
-      "originallink": "https://www.fntimes.com/html/view.php?ud=202611250849236751b372994c95_18",
-      "description": "간편결제 서비스와 데이터 분석을 접목해 고객 편의를 높이고 입점 매장의 운영 효율과 매출 확대를 지원한다. 호반그룹의 호반프라퍼티는 지난 24일 서울 서초구 본사에서 네이버페이와 디지털 경쟁력 강화를 위한...",
-      "pubDate": "2026-11-25T00:14:00+00:00",
-      "category": "네이버페이",
-      "source": "한국금융신문"
-    },
-    {
-      "title": "카이아, 헥토 손잡고 스테이블코인 기업 결제 시장 공략",
-      "link": "https://n.news.naver.com/mnews/article/018/0006415150?sid=101",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=01981126645649328&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "description": "헥토월렛원은 가상자산사업자(VASP) 신고를 마친 블록체인 지갑 인프라 기업이며, 헥토파이낸셜은 간편현금결제, 가상계좌, PG, 펌뱅킹 등 결제 인프라 전반을 갖춘 전자금융 기업이다. 현재 헥토이노베이션은 카이아...",
-      "pubDate": "2026-11-25T00:13:00+00:00",
-      "category": "간편결제",
-      "source": "이데일리"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 업무협약…간편결제·데이터 활용 확대",
-      "link": "https://www.asiatime.co.kr/article/20261125500030",
-      "originallink": "https://www.asiatime.co.kr/article/20261125500030",
-      "description": "함께 간편결제 서비스를 도입하고 결제 데이터 활용을 확대한다. 이를 바탕으로 고객 편의와 상업시설 입점 매장의 디지털 경쟁력을 강화하겠다는 구상이다. (왼쪽부터) 김윤혜 호반프라퍼티 경영총괄사장과 박상진...",
-      "pubDate": "2026-11-25T00:10:00+00:00",
-      "category": "네이버페이",
-      "source": "아시아타임즈"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 손잡고 쇼핑 편의 높인다",
-      "link": "https://n.news.naver.com/mnews/article/421/0009308436?sid=101",
-      "originallink": "https://www.news1.kr/realestate/general/6365083",
-      "description": "네이버페이는 네이버파이낸셜이 운영하는 간편결제 서비스다. 이용자가 카드나 계좌를 등록해 온라인 쇼핑몰과 오프라인 매장에서 결제할 수 있다. 네이버페이 포인트를 적립하거나 쓸 수도 있다. 김윤혜 호반프라퍼티...",
-      "pubDate": "2026-11-25T00:09:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴스1"
-    },
-    {
-      "title": "네이버페이, 호반프라퍼티와 오프라인 상업시설 공략 결제부터 상권 분...",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=758426",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=758426",
-      "description": "토스가 자체 결제 단말기로 오프라인 매장을 공략하는 등 간편결제 기업들이 앞다퉈 계산대 확보에 나선 가운데 상업시설 단위의 제휴는 다수의 매장을 한 번에 확보할 수 있는 효과적인 방법이기 때문이다. 상업시설...",
-      "pubDate": "2026-11-25T00:08:00+00:00",
-      "category": "네이버페이",
-      "source": "이코노믹리뷰"
-    },
-    {
-      "title": "오프라인 상권에 심는 핀테크 인프라…네이버페이, 호반프라퍼티와 결...",
-      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95419",
-      "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95419",
-      "description": "간편결제 플랫폼들이 온라인 중심의 결제 생태계를 넘어 대형 복합상업시설과 오프라인 가맹점 현장에 통합 단말기와 데이터 분석 솔루션을 직접 보급하며 현장 점유율 확대에 속도를 내는 가운데 네이버페이(Npay)가...",
-      "pubDate": "2026-11-25T00:08:00+00:00",
-      "category": "네이버페이",
-      "source": "더페어"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 손잡고 고객 편의·디지털 경쟁력 강화",
-      "link": "https://n.news.naver.com/mnews/article/081/0003702920?sid=101",
-      "originallink": "https://www.seoul.co.kr/news/economy/industry/2026/11/25/20261125500017?wlog_tag3=naver",
-      "description": "판교·광명·광교의 복합문화공간인 아브뉴프랑 입점 매장에 얼굴 인증 결제 ‘페이스사인’ 등 네이버페이 간편결제가 들어오게 됐다. 호반그룹의 호반프라퍼티는 지난 24일 서울 서초구 본사에서 네이버페이와 디지털...",
-      "pubDate": "2026-11-25T00:06:00+00:00",
-      "category": "네이버페이",
-      "source": "서울Pn"
-    },
-    {
-      "title": "빗썸, 페이코 결제 때 비트코인 적립…전용 카드 최대 3%",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=566360",
-      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=566360",
-      "description": "혜택은 빗썸 회원가입과 고객확인(KYC)을 마치고 페이코 앱에서 제휴를 연동한 뒤 받을 수 있다. 평소 쓰던 간편결제로 소액 비트코인을 모을 수 있어 가상자산 입문자의 진입 문턱을 낮춘 셈이다. NHN페이코 관계자는...",
-      "pubDate": "2026-11-25T00:04:00+00:00",
-      "category": "페이코",
-      "source": "중앙이코노미뉴스"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 맞손…상업시설에 'Npay 커넥트' 도입",
-      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7195573",
-      "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7195573",
-      "description": "양사는 호반프라퍼티의 상업시설 운영 역량에 네이버페이의 결제·데이터 기술을 접목해 간편결제 도입, 데이터 분석, 공동 프로모션 등에서 협력한다. 우선 아브뉴프랑 입점 매장과 삼성금거래소 대리점에 오프라인...",
-      "pubDate": "2026-11-25T00:02:00+00:00",
-      "category": "네이버페이",
-      "source": "주간한국"
-    },
-    {
-      "title": "호반프라퍼티, 네이버페이와 손잡고 얼굴결제 확대",
-      "link": "http://www.4th.kr/news/articleView.html?idxno=2122622",
-      "originallink": "http://www.4th.kr/news/articleView.html?idxno=2122622",
-      "description": "호반프라퍼티는 11월 24일 서울 서초구 호반그룹 본사에서 네이버페이와 간편결제 도입과 입점 매장 지원을... 오프라인 얼굴결제 시장에서는 네이버페이와 토스가 이용처를 넓히고 있다. 네이버페이는 네이버 지도에서...",
-      "pubDate": "2026-11-24T23:52:00+00:00",
-      "category": "네이버페이",
-      "source": "포쓰저널"
-    },
-    {
-      "title": "호반프라퍼티-네이버페이, 업무협약… 아브뉴프랑 매장에 Npay 커넥트 도...",
-      "link": "https://n.news.naver.com/mnews/article/366/0001207126?sid=101",
-      "originallink": "https://biz.chosun.com/real_estate/real_estate_general/2026/11/25/6634QMAURRDC7PKHHANZBQSCDE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-      "description": "양사는 간편결제 서비스 도입, 데이터 분석, 공동 프로모션 등 다양한 분야에서 협력할 계획이다. 먼저 호반프라퍼티가 운영하는 아브뉴프랑의 입점 매장을 비롯해 삼성금거래소 대리점 등을 대상으로 오프라인 통합...",
-      "pubDate": "2026-11-24T23:50:00+00:00",
-      "category": "네이버페이",
-      "source": "조선비즈"
-    },
-    {
-      "title": "빗썸·NHN페이코, 결제 시 비트코인 주는 '더블적립 카드' 출시",
-      "link": "http://www.newsdream.kr/news/articleView.html?idxno=122940",
-      "originallink": "http://www.newsdream.kr/news/articleView.html?idxno=122940",
-      "description": "가상자산 거래소 빗썸이 간편결제 기업 NHN페이코와 제휴해 결제 실적에 따라 비트코인(BTC)을 지급하는 리워드 서비스와 전용 선불카드를 출시한다고 25일 밝혔다. 양사가 선보인 'PAYCO X 빗썸 더블적립'은 페이코...",
-      "pubDate": "2026-11-24T23:46:00+00:00",
-      "category": "페이코",
-      "source": "뉴스드림"
-    },
-    {
-      "title": "빗썸·NHN페이코, 결제하면 비트코인 적립 … 최대 3% 리워드 제공",
-      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=92609",
-      "originallink": "http://www.worktoday.co.kr/news/articleView.html?idxno=92609",
-      "description": "혜택을 받으려면 빗썸 회원가입과 고객확인(KYC) 절차를 마치고 페이코 앱에서 제휴 연동을 완료해야 한다. 양사의 이번 협력은 간편결제와 가상자산을 연결해 고객 접점을 확대하려는 전략으로 풀이된다. 페이코는...",
-      "pubDate": "2026-11-24T23:44:00+00:00",
-      "category": "페이코",
-      "source": "워크투데이"
-    },
-    {
-      "title": "\"페이코 결제하면 비트코인이 쌓인다\"…빗썸, 전용 선불카드·더블적립...",
-      "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88400",
-      "originallink": "https://www.pointe.co.kr/news/articleView.html?idxno=88400",
-      "description": "가상자산 거래소 빗썸이 간편결제 플랫폼 NHN페이코와 손을 맞잡고 결제 실적에 따라 비트코인(BTC)을 보상하는 'PAYCO X 빗썸 더블적립' 서비스와 전용 선불 포인트카드 '빗썸 더블적립 카드 by PAYCO'를 출시한다. 결제 한...",
-      "pubDate": "2026-11-24T23:12:00+00:00",
-      "category": "페이코",
-      "source": "포인트경제"
-    },
-    {
-      "title": "일상 결제 영역으로 확장된 가상자산 생태계…빗썸·NHN페이코, '더블적...",
-      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95396",
-      "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95396",
-      "description": "가상자산 거래소들이 투자 중심의 거래 플랫폼을 넘어 간편결제 및 선불카드 등 일상 소비 영역과의 제휴를 통해 신규 이용자 유입과 실생활 접점 넓히기에 속도를 내는 가운데 빗썸이 NHN페이코와 손잡고 결제 연동형...",
-      "pubDate": "2026-11-24T23:06:00+00:00",
-      "category": "페이코",
-      "source": "더페어"
-    },
-    {
-      "title": "현대카드만 되던 '애플페이', 카뱅도 뚫었다…삼성페이와 경쟁 본격화",
-      "link": "https://n.news.naver.com/mnews/article/003/0014343313?sid=102",
-      "originallink": "https://www.newsis.com/view/NISX20261124_0003880603",
-      "description": "장인혜 인턴 기자 = 카카오뱅크가 애플페이 서비스를 시작하면서 현대카드가 단독으로 지원해 온 국내 아이폰 간편결제 시장에 경쟁이 본격화하고 있다. 지난 23일 뉴시스 공식 유튜브 채널 'tv 뉴시스'에 따르면...",
-      "pubDate": "2026-11-24T23:00:00+00:00",
-      "category": "삼성페이",
-      "source": "뉴시스"
-    },
-    {
-      "title": "핀테크, 원화 스테이블코인 발행 주역?…네이버·두나무 재편 주목",
-      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370495",
-      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=370495",
-      "description": "디지털자산 산업의 제도화가 본격화하면서 네이버파이낸셜과 두나무의 지배구조 재편 가능성도 다시 주목받고 있다. 금융위원회는 24일 '디지털자산업의 혁신과 이용자 보호에 관한 법률' 제정안을 공개했다. 제정안은...",
-      "pubDate": "2026-11-24T22:58:00+00:00",
-      "category": "간편결제",
-      "source": "파이낸셜투데이"
-    },
-    {
-      "title": "[위기의 핀테크 ③] 스테이블코인 새 시장 개척… 발행·결제·송금 연결",
-      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000000806",
-      "originallink": "https://it.chosun.com/news/articleView.html?idxno=3000000000806",
-      "description": "25일 핀테크 업계에 따르면 네이버페이와 토스, 카카오페이를 비롯해 KG이니시스·NHN KCP·헥토파이낸셜·쿠콘·다날 등이 국내외 금융사 및 블록체인 기업과 스테이블코인 사업을 추진하고 있다. 지난 24일 정부가...",
-      "pubDate": "2026-11-24T21:30:00+00:00",
-      "category": "간편결제",
-      "source": "IT조선"
-    },
-    {
-      "title": "카카오, 자체 AI 기술 활용 '쬬르디타운' 운영 / 카카오페이 '굿딜' 스타...",
-      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2388328",
-      "originallink": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2388328",
-      "description": "카카오페이는 할인 결제 서비스 '굿딜'에 스타벅스를 추가해 제휴 브랜드를 111개로 확대했다. 카카오, AI 기반 '쬬르디타운' 이벤트 진행 카카오는 24일부터 30일까지 자체 AI 이미지 생성 기술 'Kanana-Kollage'로 이용자...",
-      "pubDate": "2026-11-24T14:50:00+00:00",
-      "category": "카카오페이",
-      "source": "웹이코노미"
-    },
-    {
-      "title": "안창국 금융위 상임위원 \"간편결제 서비스 확산, 여전업권에 도전이자 ...",
-      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7195544",
-      "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7195544",
-      "description": "사진=여신금융협회 \"간편결제 서비스 확산과 스테이블코인 등장은 여신전문금융업권(여전업권)에 도전임과 동시에 역할을 확대할 수 있는 기회이기도 하다.\" 여신금융협회가 24일 오후 서울 중구 은행연합회서 '여신금융...",
-      "pubDate": "2026-11-24T10:58:00+00:00",
-      "category": "간편결제",
-      "source": "주간한국"
-    },
-    {
-      "title": "11월 24일 카카오페이 퀴즈타임 정답…삿포로 할인·내 보험 탐험",
-      "link": "https://www.vegannews.co.kr/news/article.html?no=410585",
-      "originallink": "https://www.vegannews.co.kr/news/article.html?no=410585",
-      "description": "결제 할인액과 보험 탐험 이름을 묻는 빈칸 두 문항 11월 24일 카카오페이 퀴즈타임에 일본 삿포로 드럭스토어 결제 할인과 ‘내 보험 탐험’을 주제로 한 빈칸 문제가 나왔다. ◆ 삿포로 드럭스토어 결제 할인 삿포로...",
-      "pubDate": "2026-11-24T10:10:00+00:00",
-      "category": "카카오페이",
-      "source": "vegannews"
-    },
-    {
-      "title": "[핀테크 NOW] 네이버페이·카카오페이·더존비즈온",
-      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195178",
-      "originallink": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195178",
-      "description": "■ 카카오페이 굿딜, 스타벅스 제휴로 브랜드 111개로 확대 카카오페이가 독보적인 상시 할인 결제 서비스의 가맹 생태계를 대폭 확장하며 일상 생활 속 포용적 금융 혜택 강화에 박차를 가하고 있다. 카카오페이는 조건...",
-      "pubDate": "2026-11-24T08:52:00+00:00",
-      "category": "네이버페이",
-      "source": "위키리크스한국"
-    },
-    {
-      "title": "카카오페이, 스타벅스까지 '굿딜' 확대…상시 할인 제휴 브랜드 111개 확...",
-      "link": "https://sateconomy.co.kr/news/view/1065597538852058",
-      "originallink": "https://sateconomy.co.kr/news/view/1065597538852058",
-      "description": "지난해 3월 37개에서 3배 성장…8월 이후 13개 브랜드 추가 스타벅스 결제 시 매일 3% 할인…생활 밀착형 가맹점 중심으로 결제 접점 확대 ▲ 카카오페이가 스타벅스를 상시 할인 결제 서비스 '굿딜'에 추가했다...",
-      "pubDate": "2026-11-24T08:36:00+00:00",
-      "category": "카카오페이",
-      "source": "위성경제신문"
-    },
-    {
-      "title": "카카오페이·토스도 '주민등록증 진위확인' 가능···네이버페이는 12월...",
-      "link": "https://www.koscaj.com/news/articleView.html?idxno=327620",
-      "originallink": "https://www.koscaj.com/news/articleView.html?idxno=327620",
-      "description": "카카오페이와 토스에서도 비대면 고객확인 과정에서 주민등록증의 기재정보와 사진정보를 검증하는 '주민등록증 진위확인' 서비스를 이용할 수 있다. 이에 따라 간편결제·송금 등 전자금융서비스에서도 은행·증권...",
-      "pubDate": "2026-11-24T08:12:00+00:00",
-      "category": "네이버페이",
-      "source": "대한전문건설신문"
-    },
-    {
-      "title": "인뱅 뛰어드는데 카드사는 관망···애플페이 뒤에 숨은 '삼성페이 딜레...",
-      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425280",
-      "originallink": "https://www.sisajournal-e.com/news/articleView.html?idxno=425280",
-      "description": "카카오뱅크의 애플페이 도입에 이어 토스뱅크가 연내 서비스 출시를 추진하면서 국내 간편결제 시장의 경쟁 구도가 달라지고 있다. 현대카드의 독점 체제가 깨졌지만 신한카드와 KB국민카드 등 주요 전업 카드사들은...",
-      "pubDate": "2026-11-24T08:00:00+00:00",
-      "category": "삼성페이",
-      "source": "시사저널e"
-    },
-    {
-      "title": "AX 바람 타고 IT서비스주 강세…핀테크·보안주까지 온기 번졌다",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=507606",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=507606",
-      "description": "핀테크와 간편결제, 전자지급결제대행(PG) 분야에서는 카카오페이와 NHN, 헥토파이낸셜이 주요 종목으로 꼽혔다. 카카오페이는 모바일 금융·결제 플랫폼을 운영하며, NHN은 게임과 클라우드, 커머스 및 IT서비스 사업을...",
-      "pubDate": "2026-11-24T07:54:00+00:00",
-      "category": "간편결제",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "\"스타벅스도 조건 없이 3% 할인\"... 카카오페이, 굿딜 영토 확장",
-      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=140849",
-      "originallink": "http://www.newslock.co.kr/news/articleView.html?idxno=140849",
-      "description": "카카오페이가 조건 없는 할인 결제 서비스의 외연을 국내 대표 커피 프랜차이즈로 넓히며 일상 결제 시장 공략에 속도를 낸다. 카카오페이(대표 신원근)가 상시 할인 결제 수단인 '굿딜'에 스타벅스가 새롭게 합류해 전체...",
-      "pubDate": "2026-11-24T07:46:00+00:00",
-      "category": "카카오페이",
-      "source": "뉴스락"
-    },
-    {
-      "title": "고향사랑기부제 추천하면 네이버페이 포인트",
-      "link": "http://www.cctimes.kr/news/articleView.html?idxno=938848",
-      "originallink": "http://www.cctimes.kr/news/articleView.html?idxno=938848",
-      "description": "가족·친구·지인 등 주변 사람에게 영동군 고향사랑기부제를 추천해 실제 기부로 이어질 경우 추천인에게 네이버페이 포인트 1만원을 지급하는 행사다. 추천인이 네이버폼을 통해 추천받은 사람(피추천자)의 정보를...",
-      "pubDate": "2026-11-24T06:54:00+00:00",
-      "category": "네이버페이",
-      "source": "충청타임즈"
-    },
-    {
-      "title": "카카오페이 굿딜, 스타벅스서 매일 3% 할인…제휴 브랜드 111개",
-      "link": "https://n.news.naver.com/mnews/article/119/0003158908?sid=101",
-      "originallink": "https://www.dailian.co.kr/news/view/1718965/?sc=Naver",
-      "description": "카카오페이의 할인 결제 서비스 '굿딜'이 스타벅스로 사용처를 확대한다. 별도의 실적 조건이나 할인 한도 없이 결제할 때마다 3% 할인받을 수 있다. 카카오페이는 스타벅스가 굿딜 제휴 브랜드에 새롭게 합류했다고 24일...",
-      "pubDate": "2026-11-24T06:31:00+00:00",
-      "category": "카카오페이",
-      "source": "데일리안"
-    },
-    {
-      "title": "스타벅스에서도 3% 할인···카카오페이 굿딜 입점",
-      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=93677",
-      "originallink": "https://www.thereport.co.kr/news/articleView.html?idxno=93677",
-      "description": "카카오페이가 상시 할인 결제 서비스 '굿딜'에 스타벅스를 추가했다. 이에 따라 전국 스타벅스 매장에서 전월 실적이나 할인 한도, 기간 제한 없이 결제할 때마다 3% 할인받을 수 있다. 이용자는 카카오페이 결제...",
-      "pubDate": "2026-11-24T06:12:00+00:00",
-      "category": "카카오페이",
-      "source": "더리포트"
-    },
-    {
-      "title": "학생증 지운 네이버페이, 스타벅스 품은 카카오페이 [핀테크 톡톡]",
-      "link": "https://www.m-i.kr/news/articleView.html?idxno=2022633",
-      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2022633",
-      "description": "24일 업계에 따르면 네이버페이는 단국대학교와 손잡고 얼굴 인증 '페이스사인' 기반 도서관 출입 서비스를 열었고 카카오페이는 조건 없는 할인 결제 '굿딜'에 스타벅스를 새로 입점시켰다. 네이버페이, 단국대...",
-      "pubDate": "2026-11-24T06:04:00+00:00",
-      "category": "네이버페이",
-      "source": "매일일보"
-    },
-    {
-      "title": "스테이블코인, 은행권 과반·핀테크 최대주주 허용…거래소 지분 최대 ...",
-      "link": "https://n.news.naver.com/mnews/article/016/0002727802?sid=101",
-      "originallink": "https://biz.heraldcorp.com/article/10947548?ref=naver",
-      "description": "코인원(차명훈 대표·지분율 30.36%)을 제외하면, 네이버파이낸셜과의 합병을 추진 중인 두나무와 빗썸·디지털엑스 등 국내 원화거래소는 대주주 지분율이 예외 한도인 34%를 웃돌아 유예기간 내 지분 구조를 손봐야 할...",
-      "pubDate": "2026-11-24T06:01:00+00:00",
-      "category": "간편결제",
-      "source": "헤럴드경제"
-    },
-    {
-      "title": "\"얼굴이 곧 학생증\"…네이버페이, 단국대 출입인증 시장 진출",
-      "link": "https://n.news.naver.com/mnews/article/215/0001273782?sid=101",
-      "originallink": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611240124&t=NN",
-      "description": "네이버페이가 단국대학교와 협력해 캠퍼스 내 '페이스사인(Facesign)' 기반의 출입 인증 서비스를 오픈했다고 24일 밝혔다. 단국대학교 학생과 교직원은 Npay 앱에서 '페이스사인' 출입 정보를 간편하게 등록하면...",
-      "pubDate": "2026-11-24T05:53:00+00:00",
-      "category": "네이버페이",
-      "source": "owtv"
-    },
-    {
-      "title": "\"빠른 결제가 먼저\"···간편결제 선택한 소비자, 절반은 오류 경험",
-      "link": "https://www.smartbizn.com/news/articleView.html?idxno=160410",
-      "originallink": "https://www.smartbizn.com/news/articleView.html?idxno=160410",
-      "description": "최근 토스와 네이버페이는 각각 안면인식결제 서비스인 '페이스페이'와 '페이스사인'을 앞세워 오프라인 결제 시장 공략에 나서고 있다. 여기에 카카오뱅크의 애플페이 도입과 카드사들의 자체 결제 플랫폼 강화까지...",
-      "pubDate": "2026-11-24T05:50:00+00:00",
-      "category": "간편결제",
-      "source": "스마트비즈"
-    },
-    {
-      "title": "[MD포커스] 카드사도 망설이는 애플페이…카카오뱅크가 뛰어든 이유는",
-      "link": "https://n.news.naver.com/mnews/article/117/0004127633?sid=103",
-      "originallink": "https://www.mydaily.co.kr/page/view/2026112414215999063",
-      "description": "그럼에도 카카오뱅크가 애플페이 도입에 나선 것은 지급결제가 은행의 다른 금융서비스로 고객을 끌어들이는 주요 접점이기 때문이다. 체크카드 이용을 활성화해 고객 자금을 자사 계좌에 머물게 하고 앱 이용 빈도를...",
-      "pubDate": "2026-11-24T05:45:00+00:00",
-      "category": "애플페이",
-      "source": "마이데일리"
-    },
-    {
-      "title": "\"얼굴 인증만으로 도서관 출입\"…네이버페이 '페이스사인', 단국대 캠퍼...",
-      "link": "https://www.thepublic.kr/news/articleView.html?idxno=328237",
-      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=328237",
-      "description": "네이버페이(Npay)가 단국대학교와 협력해 캠퍼스 내 '페이스사인(Facesign)' 기반의 출입인증 서비스를 오픈했다. 이번 도입으로 단국대 죽전·천안캠퍼스 학생과 교직원은 Npay 앱에서 페이스사인 출입정보를 등록하면...",
-      "pubDate": "2026-11-24T05:40:00+00:00",
-      "category": "네이버페이",
-      "source": "더퍼블릭"
-    },
-    {
-      "title": "카카오페이, '굿딜' 스타벅스 입점…상시 3% 할인",
-      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327188",
-      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327188",
-      "description": "이미지=카카오페이  카카오페이의 무제한 상시 할인 결제 서비스 '굿딜'이 국내 대표 커피 프랜차이즈 스타벅스를 신규 가맹점으로 확보하며 제휴처 110곳 시대를 열었다. 카카오페이는 조건 없는 할인 결제 서비스 '굿딜...",
-      "pubDate": "2026-11-24T05:28:00+00:00",
-      "category": "카카오페이",
-      "source": "포인트데일리"
-    },
-    {
-      "title": "“카카오페이 개인정보 4319만건 팝니다”…알고 보니 가짜 해커 광고",
-      "link": "https://n.news.naver.com/mnews/article/025/0003567538?sid=102",
-      "originallink": "https://www.joongang.co.kr/article/25481478",
-      "description": "24일 정보통신기술 업계에 따르면 최근 엑스(X·옛 트위터)에는 ‘tet’라는 이름의 위협행위자가 카카오페이 관련 데이터베이스 4319만건을 판매한다는 게시글이 올라왔다. 게시자는 자신이 보유한 데이터에 고객 이름과...",
-      "pubDate": "2026-11-24T05:19:00+00:00",
-      "category": "카카오페이",
-      "source": "중앙일보"
-    },
-    {
-      "title": "카카오페이 '굿딜', 스타벅스 입점…상시 3% 할인 결제처 확대",
-      "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45587",
-      "originallink": "https://www.s-journal.co.kr/news/articleView.html?idxno=45587",
-      "description": "카카오페이(대표 신원근)의 조건 없는 할인 결제 서비스 '굿딜'에 스타벅스가 새롭게 입점했다. 이번 입점으로 굿딜 제휴 브랜드는 총 111개로 늘어나며 일상 속 할인 결제 혜택이 한층 확대됐다. 이제 전국 스타벅스...",
-      "pubDate": "2026-11-24T05:16:00+00:00",
-      "category": "카카오페이",
-      "source": "S저널"
-    },
-    {
-      "title": "단국대, 대학 최초 네이버페이 얼굴 인식 출입 시스템 도입",
-      "link": "https://www.jbnews.com/news/articleView.html?idxno=1516768",
-      "originallink": "https://www.jbnews.com/news/articleView.html?idxno=1516768",
-      "description": "［중부매일 송문용 기자］ 단국대(총장 안순철)가 네이버페이와 협력해 얼굴 인식 서비스 'Npay 페이스사인'을 활용한 캠퍼스 출입 시스템을 도입한다. 일부 대학이 페이스사인을 캠퍼스 내 결제 수단으로 쓰고 있지만...",
-      "pubDate": "2026-11-24T05:12:00+00:00",
-      "category": "네이버페이",
-      "source": "중부매일 - 충청권 대표 뉴스 플랫폼"
-    },
-    {
-      "title": "11월 24일 카카오페이 퀴즈타임 정답…파라타항공 첫 미국 취항지는?",
-      "link": "https://www.vegannews.co.kr/news/article.html?no=410460",
-      "originallink": "https://www.vegannews.co.kr/news/article.html?no=410460",
-      "description": "2027년 5월 취항 예정 도시를 묻는 빈칸 문항 24일 카카오페이 퀴즈타임에 나온 파라타항공 문항의 정답은 ‘LA’다. ◆ 첫 미국 취항지 문항 문제는 파라타항공이 2027년 5월 처음 취항할 미국 도시를 묻는다. 빈칸에는...",
-      "pubDate": "2026-11-24T05:10:00+00:00",
-      "category": "카카오페이",
-      "source": "vegannews"
-    },
-    {
-      "title": "카카오페이 고객 정보 4300만건이 다크웹에?… 허위 정보 기승",
-      "link": "https://n.news.naver.com/mnews/article/366/0001206964?sid=101",
-      "originallink": "https://biz.chosun.com/stock/finance/2026/11/24/S2WEFHNUTFEQXNZ4YZNIALKWBY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-      "description": "최근 금융권을 상대로 해킹 공격이 잇따라 발생하는 가운데, 다크웹(일반 검색으로는 찾을 수 없는 비공개 인터넷 공간)에서 카카오페이 고객의 개인 정보를 판매한다는 글이 확인됐다. 카카오페이는 다크웹에 올라온...",
-      "pubDate": "2026-11-24T05:08:00+00:00",
-      "category": "카카오페이",
-      "source": "조선비즈"
-    },
-    {
-      "title": "네이버페이, 단국대 도서관에 얼굴 인증 출입 서비스 도입",
-      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4120554",
-      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4120554",
-      "description": "네이버페이가 단국대학교와 협력해 캠퍼스 내 페이스사인 기반 출입인증 서비스를 시작했습니다. 네이버페이는 학생과 교직원이 Npay 앱에 출입정보를 등록하면 실물이나 모바일 학생증 없이 얼굴 인증만으로 도서관에...",
-      "pubDate": "2026-11-24T05:02:00+00:00",
-      "category": "네이버페이",
-      "source": "불교방송"
-    },
-    {
-      "title": "\"단국대는 학생 얼굴 본다\"…국내 대학 첫 'Npay 페이스사인' 도입",
-      "link": "https://n.news.naver.com/mnews/article/008/0005445596?sid=102",
-      "originallink": "https://www.mt.co.kr/policy/2026/11/24/2026112413233939652",
-      "description": "단국대학교가 네이버페이와 협력해 국내 대학 가운데 처음으로 네이버페이 얼굴 인식 서비스 'Npay 페이스사인' 기반의 캠퍼스 출입 시스템을 정식 도입한다고 24일 밝혔다. 이번에 적용하는 Npay 페이스사인은 Npay 앱에...",
-      "pubDate": "2026-11-24T04:46:00+00:00",
-      "category": "네이버페이",
-      "source": "머니투데이"
-    },
-    {
-      "title": "스타벅스도 카카오페이로 조건 없이 3% 할인…카카오페이 굿딜 제휴 확...",
-      "link": "https://n.news.naver.com/mnews/article/448/0000653069?sid=101",
-      "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/11/24/2026112490165.html",
-      "description": "카카오페이 굿딜 제휴 브랜드로 스타벅스가 합류했다. 24일 카카오페이는 ‘굿딜’에 스타벅스가 새롭게 입점했다고 밝혔다. 이번 입점으로 전국 스타벅스 매장에서 굿딜로 결제하면 매일 결제할 때마다 3% 상시 할인...",
-      "pubDate": "2026-11-24T04:43:00+00:00",
-      "category": "카카오페이",
-      "source": "tvchosun"
-    },
-    {
-      "title": "더즌, 인도네시아 간편결제 플랫폼 다나와 전략적 파트너십",
-      "link": "https://magazine.hankyung.com/money/article/202611246798c",
-      "originallink": "https://magazine.hankyung.com/money/article/202611246798c",
-      "description": "디지털 금융 서비스 기업 더즌이 인도네시아 간편결제 플랫폼 다나(DANA)와 전략적 파트너십을 체결했다. 양사는 다나의 현지 사업 네트워크와 더즌의 금융 인프라 구축 경험을 바탕으로 인도네시아 은행과 기업을...",
-      "pubDate": "2026-11-24T04:38:00+00:00",
-      "category": "간편결제",
-      "source": "hankyung"
-    },
-    {
-      "title": "네이버페이 '페이스사인', 단국대 도서관 출입 인증 도입",
-      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327170",
-      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327170",
-      "description": "사진=네이버페이  네이버페이(Npay)가 단국대학교와 협력해 캠퍼스 내 얼굴인식 기반 출입인증 서비스 '페이스사인(Facesign)'을 도입했다고 24일 밝혔다. 단국대 학생과 교직원은 Npay 앱에서 출입정보를 등록하면...",
-      "pubDate": "2026-11-24T04:32:00+00:00",
-      "category": "네이버페이",
-      "source": "포인트데일리"
-    },
-    {
-      "title": "경산시, 고향사랑기부 10만 원 이상 참여자 500명에 네이버페이 증정",
-      "link": "http://www.breaknews.com/1253439",
-      "originallink": "http://www.breaknews.com/1253439",
-      "description": "시는 추첨을 통해 총 500명에게 네이버페이 쿠폰을 제공할 예정이다. 경품은 5만 원권 10명, 3만 원권 30명, 1만 원권 460명에게 각각 돌아간다. 당첨자에게는 12월 24일 이후...",
-      "pubDate": "2026-11-24T04:24:00+00:00",
-      "category": "네이버페이",
-      "source": "브레이크뉴스"
-    },
-    {
-      "title": "학생증 없이 얼굴로 도서관 출입…단국대, 대학 최초 Npay 연동",
-      "link": "https://n.news.naver.com/mnews/article/656/0000193396?sid=102",
-      "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2315997",
-      "description": "단국대학교는 네이버페이와 협력해 국내 대학 최초로 얼굴 인식 서비스 'Npay 페이스사인'을 학내 출입 시스템에 도입했다고 24일 밝혔다. Npay 페이스사인은 Npay 앱에 얼굴과 출입정보를 등록하면 별도의 학생증 없이 얼굴...",
-      "pubDate": "2026-11-24T04:21:00+00:00",
-      "category": "네이버페이",
-      "source": "대전일보"
-    },
-    {
-      "title": "\"얼굴이 곧 학생증\" … 단국대, 국내 대학 최초 도서관에 네이버페이 '페...",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/24/2026112450208.html",
-      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/11/24/2026112450208.html",
-      "description": "뉴데일리 임정환 = 단국대학교가 국내 대학 최초로 네이버페이의 얼굴 인식 서비스를 활용한 캠퍼스 출입 시스템을 도입했다고 24일 밝혔다. 이번에 도입한 ‘Npay 페이스사인’은 Npay 앱에 얼굴과 출입정보를 등록하면...",
-      "pubDate": "2026-11-24T04:18:00+00:00",
-      "category": "네이버페이",
-      "source": "뉴데일리경제"
-    },
-    {
-      "title": "경산시, 고향사랑기부제 연말 특별이벤트…최대 5만 원 네이버페이 혜택",
-      "link": "https://www.kbsm.net/news/view.php?idx=543072",
-      "originallink": "https://www.kbsm.net/news/view.php?idx=543072",
-      "description": "행사 기간 경산시에 10만 원 이상 기부한 사람 가운데 500명을 추첨해 네이버페이 쿠폰을 제공한다.경품은 5만 원권 10명, 3만 원권 30명, 1만 원권 460명으로 구성되며 당첨자에게는 12월 24일 이후 문자메시지로 발송할...",
-      "pubDate": "2026-11-24T04:06:00+00:00",
-      "category": "네이버페이",
-      "source": "경북신문"
-    },
-    {
-      "title": "더즌, 인니 대표 간편결제 '다나'와 전략적 파트너십 체결",
-      "link": "https://www.widedaily.com/news/articleView.html?idxno=304544",
-      "originallink": "https://www.widedaily.com/news/articleView.html?idxno=304544",
-      "description": "디지털 금융 서비스 전문기업 더즌이 싱가포르 엑스포에서 개최된 '싱가포르 핀테크 페스티벌(SFF) 2026' 현장에서 인도네시아 간편결제 플랫폼 다나(DANA)와 전략적 파트너십을 맺었다고 24일 밝혔다. 다나는 온·오프라인...",
-      "pubDate": "2026-11-24T04:02:00+00:00",
-      "category": "간편결제",
-      "source": "와이드경제"
-    },
-    {
-      "title": "단국대, 국내 대학 최초 'Npay 페이스사인' 도입…\"학생증 없이 얼굴로 ...",
-      "link": "http://www.beyondpost.co.kr/view.php?ud=2026112412440718792e75d13a3_30",
-      "originallink": "http://www.beyondpost.co.kr/view.php?ud=2026112412440718792e75d13a3_30",
-      "description": "단국대(총장 안순철)가 네이버페이와 협력해 국내 대학 최초로 얼굴 인식 기술을 연동한 캠퍼스 출입 시스템을 도입한다고 24일 밝혔다. 이번에 적용된 ‘Npay 페이스사인’은 네이버페이(Npay) 앱에 얼굴과 출입 정보를...",
-      "pubDate": "2026-11-24T03:48:00+00:00",
-      "category": "네이버페이",
-      "source": "비욘드포스트"
-    },
-    {
-      "title": "[담양 소식] 고향사랑기부자 700명에 네이버페이 2만원 지급",
-      "link": "https://n.news.naver.com/mnews/article/417/0001165423?sid=102",
-      "originallink": "https://www.sidae.com/article/2026112412292015108",
-      "description": "이번 행사는 담양군에 10만원 이상 기부한 참여자 중 선착순 700명에게 네이버페이 2만원권을 지급한다. 기존 세액공제와 답례품 혜택에 추가 혜택을 제공해 기부 참여를 유도할 계획이다. 이벤트는 예산 소진 시까지...",
-      "pubDate": "2026-11-24T03:38:00+00:00",
-      "category": "네이버페이",
-      "source": "동행미디어 시대"
-    },
-    {
-      "title": "\"학생증 깜빡해도 얼굴로 쓱\"…단국대, 대학 최초 'Npay 페이스사인' 출...",
-      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133043",
-      "originallink": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133043",
-      "description": "단국대학교(총장 안순철)가 네이버페이와 협력해 국내 대학 가운데 처음으로 네이버페이의 얼굴 인식 서비스를 활용한 캠퍼스 출입 체계를 도입한다고 24일 밝혔다. 새롭게 선보이는 'Npay 페이스사인'은 Npay 앱에 얼굴...",
-      "pubDate": "2026-11-24T03:12:00+00:00",
-      "category": "네이버페이",
-      "source": "스마트경제"
     }
   ],
-  "lastFetch": "2026-12-24T03:11:50.738047+00:00"
+  "lastFetch": "2026-12-25T03:02:39.379445+00:00"
 }
