@@ -1,6 +1,672 @@
 {
   "articles": [
     {
+      "title": "간편결제 2026년 12월 브랜드평판...네이버페이, 삼성페이, 토스페이 順",
+      "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=231062",
+      "originallink": "https://www.energy-news.co.kr/news/articleView.html?idxno=231062",
+      "description": "간편결제 브랜드평판 2026년 12월 빅데이터 분석결과, 1위 네이버페이 2위 삼성페이 3위 토스페이 순으로 분석됐다. 한국기업평판연구소는 2026년 11월 30일부터 2026년 12월 31일까지의 간편결제 브랜드에...",
+      "pubDate": "2026-12-31T03:32:00+00:00",
+      "category": "네이버페이",
+      "source": "에너지신문"
+    },
+    {
+      "title": "전자결제 상장기업 2026년 12월 브랜드평판...카카오페이, 카페24, NHN 順",
+      "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=231060",
+      "originallink": "https://www.energy-news.co.kr/news/articleView.html?idxno=231060",
+      "description": "전자결제 상장기업 브랜드평판 2026년 12월 빅데이터 분석결과, 1위 카카오페이 2위 카페24 3위 NHN 순으로 분석됐다. 한국기업평판연구소는 전자결제 상장기업 13개 브랜드에 대해 2026년 11월 30일부터...",
+      "pubDate": "2026-12-31T03:26:00+00:00",
+      "category": "카카오페이",
+      "source": "에너지신문"
+    },
+    {
+      "title": "골프장 캐디피 현금결제 관행 손본다…신용카드·간편결제 도입 유도",
+      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104235",
+      "originallink": "https://www.newsian.co.kr/news/articleView.html?idxno=104235",
+      "description": "공정위는 골프장 이용자가 경기보조자(캐디)에게 서비스 이용료인 캐디피를 지급할 때 현금 외에도 신용카드와 간편결제 등 다양한 결제수단을 이용할 수 있도록 '골프장이용 표준약관'을 개정했다고 31일 밝혔다....",
+      "pubDate": "2026-12-31T03:18:00+00:00",
+      "category": "간편결제",
+      "source": "뉴시안"
+    },
+    {
+      "title": "더벤티, 네이버페이와 신년 제휴 프로모션…고객 50명에 경품 증정",
+      "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134803",
+      "originallink": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134803",
+      "description": "더벤티는 내년 1월 4일부터 31일까지 네이버페이(Npay) QR 결제 고객을 대상으로 경품 증정 프로모션을 진행한다고 31일 밝혔다. 네이버페이 이벤트 페이지에서 제3자 정보 제공에 동의한 뒤 더벤티 오프라인 매장에서...",
+      "pubDate": "2026-12-31T02:56:00+00:00",
+      "category": "네이버페이",
+      "source": "스마트경제"
+    },
+    {
+      "title": "네이버파이낸셜 IPO 불투명해지자…미래에셋 8000억 투자금 회수 구상에...",
+      "link": "https://bizhankook.com/articles/ftc-blocks-naver-dunamu-share-swap.html",
+      "originallink": "https://bizhankook.com/articles/ftc-blocks-naver-dunamu-share-swap.html",
+      "description": "공정거래위원회(공정위)가 네이버파이낸셜과 두나무의 주식교환을 불허했다. 네이버파이낸셜은 주식교환을 통해 두나무를 인수하고, 이후 기업공개(IPO·상장)를 추진할 예정이었다. 네이버파이낸셜의 기업 규모를...",
+      "pubDate": "2026-12-31T02:34:00+00:00",
+      "category": "네이버페이",
+      "source": "비즈한국"
+    },
+    {
+      "title": "쿠팡 로켓페이, 편의점 3사 품고 오프라인 확장…생활 결제 시장 정조준",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519579",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519579",
+      "description": "국내 간편결제 시장에서는 네이버페이·카카오페이·토스페이 등 주요 사업자들도 외부 가맹점과 오프라인 결제 접점을 확대하고 있다. 쿠팡 역시 기존 플랫폼에서 확보한 회원 기반과 결제 인프라를 활용해 외부 결제...",
+      "pubDate": "2026-12-31T02:24:00+00:00",
+      "category": "간편결제",
+      "source": "핀포인트뉴스"
+    },
+    {
+      "title": "“골프장 캐디피, 카드·간편결제도 가능하게”… 공정위, 표준약관 개...",
+      "link": "https://n.news.naver.com/mnews/article/081/0003713803?sid=101",
+      "originallink": "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500072?wlog_tag3=naver",
+      "description": "현금 지급이 관행이었던 골프장 캐디피를 신용카드, 간편결제 등으로 지급할 수 있도록 하는 표준약관이 마련됐다. 공정거래위원회는 캐디피 결제수단을 다양화하도록 ‘골프장 이용 표준약관’을 개정했다고 31일...",
+      "pubDate": "2026-12-31T02:23:00+00:00",
+      "category": "간편결제",
+      "source": "서울신문"
+    },
+    {
+      "title": "[사설] 네이버·두나무 결합 불허, K-핀테크 글로벌 경쟁력 ‘제동’",
+      "link": "https://n.news.naver.com/mnews/article/016/0002743858?sid=110",
+      "originallink": "https://biz.heraldcorp.com/article/10985175?ref=naver",
+      "description": "두 회사는 국내 1위 간편 결제(네이버파이낸셜), 검색(네이버), 비상장 주식 거래 플랫폼(네이버페이비상장)과 국내 1위 디지털 자산 거래 플랫폼(업비트 운영사 두나무)의 결합으로 주목을 받았다. 네이버와 두나무는...",
+      "pubDate": "2026-12-31T02:18:00+00:00",
+      "category": "간편결제",
+      "source": "헤럴드경제"
+    },
+    {
+      "title": "현금으로 주던 골프장 캐디피, 카드·간편결제로",
+      "link": "https://n.news.naver.com/mnews/article/023/0004018559?sid=101",
+      "originallink": "https://www.chosun.com/economy/economy_general/2026/12/31/RFGOKRVQCNCNLIFPPJPYFWJQCA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "description": "공정위, 표준약관 개정 골프장 캐디(경기보조원)에게 통상 현금으로 지급해온 캐디피를 신용카드·간편결제 등 다른 결제수단으로 지불할 수 있도록 하는 내용의 새 표준약관을 마련했다고 공정거래위원회가 31일 밝혔다....",
+      "pubDate": "2026-12-31T02:14:00+00:00",
+      "category": "간편결제",
+      "source": "조선일보"
+    },
+    {
+      "title": "더벤티, 네이버페이 QR 결제 연계…오프라인 고객 접점 확대",
+      "link": "http://www.kdfnews.com/news/articleView.html?idxno=192999",
+      "originallink": "http://www.kdfnews.com/news/articleView.html?idxno=192999",
+      "description": "커피 프랜차이즈 더벤티는 내년 1월 4일부터 31일까지 네이버페이(Npay) QR 결제 고객을 대상으로 경품 증정 프로모션을 진행한다고 31일 밝혔다. 이번 행사는 간편결제를 이용하는 고객에게 추가 혜택을 제공하고...",
+      "pubDate": "2026-12-31T02:04:00+00:00",
+      "category": "네이버페이",
+      "source": "한국면세뉴스"
+    },
+    {
+      "title": "골프장 캐디피 현금 결제 관행 손본다…카드·간편결제 선택 폭 확대",
+      "link": "https://www.namdonews.com/news/articleView.html?idxno=933594",
+      "originallink": "https://www.namdonews.com/news/articleView.html?idxno=933594",
+      "description": "신용카드와 간편결제 등으로 지급할 수 있도록 관련 표준약관이 바뀌면서 현금 중심의 결제 관행에도 변화가 예상된다. 공정거래위원회는 골프장 이용자의 결제수단 선택권을 넓히는 내용으로 '골프장이용 표준약관'을...",
+      "pubDate": "2026-12-31T01:54:00+00:00",
+      "category": "간편결제",
+      "source": "남도일보"
+    },
+    {
+      "title": "신원근 카카오페이 대표, 증권·손보 자회사로 고객 370만 늘렸다",
+      "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262558",
+      "originallink": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262558",
+      "description": "같은 기간 국내 전체 앱 가운데 챗GPT와 네이버플러스 스토어에 이어 세 번째로 많았다. 금융 앱 중에서는 1위다. 그동안 카카오톡에 대한 의존도가 높았던 카카오페이의 사업구조를 고려하면 자체 앱의 가파른...",
+      "pubDate": "2026-12-31T01:46:00+00:00",
+      "category": "카카오페이",
+      "source": "인사이트코리아"
+    },
+    {
+      "title": "골프장 캐디피도 카드·간편결제로…공정위, 표준약관 개정",
+      "link": "https://n.news.naver.com/mnews/article/055/0001414409?sid=101",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917937&plink=ORI&cooper=NAVER",
+      "description": "현금 지급이 관행이던 골프장 캐디피를 신용카드나 간편결제 등으로도 지급할 수 있도록 결제수단 다양화를 유도하는 표준약관이 마련됐습니다. 현금을 별도로 준비해야 하는 골프장 이용자의 불편을 줄이고 거래...",
+      "pubDate": "2026-12-31T01:46:00+00:00",
+      "category": "간편결제",
+      "source": "SBS"
+    },
+    {
+      "title": "간편결제 브랜드평판 2026년 12월 빅데이터…1위 네이버페이·2위 삼성페...",
+      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640303",
+      "originallink": "https://www.cbci.co.kr/news/articleView.html?idxno=640303",
+      "description": "한국기업평판연구소가 2026년 12월 간편결제 브랜드평판 빅데이터를 분석한 결과, 1위 네이버페이, 2위 삼성페이, 3위 토스페이 순으로 나타났다고 밝혔다. 한국기업평판연구소는 국내에서 서비스중인 17개...",
+      "pubDate": "2026-12-31T01:40:00+00:00",
+      "category": "네이버페이",
+      "source": "CBC뉴스"
+    },
+    {
+      "title": "골프장 캐디피, 현금 외 카드·간편결제도 가능해진다",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128035",
+      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128035",
+      "description": "공정거래위원회는 골프장 이용자가 경기보조원, 캐디에게 지급하는 서비스 이용료인 캐디피를 신용카드와 간편결제 등 다양한 수단으로 낼 수 있도록 '골프장이용 표준약관'을 개정했다고 밝혔습니다. 그동안 상당수...",
+      "pubDate": "2026-12-31T01:38:00+00:00",
+      "category": "간편결제",
+      "source": "불교방송"
+    },
+    {
+      "title": "카카오페이, 12월 전자결제 상장기업 브랜드평판 빅데이터 1위",
+      "link": "https://www.thebigdata.co.kr/view.php?ud=202612311030515334d0a8833aad_23",
+      "originallink": "https://www.thebigdata.co.kr/view.php?ud=202612311030515334d0a8833aad_23",
+      "description": "카카오페이가 최근 한 달간 국내 전자결제 상장기업을 대상으로 실시한 브랜드평판 빅데이터 분석에서 1위를 차지했다. 직전 조사인 지난 7월보다 평판지수가 136% 넘게 뛰면서 상위권 기업 간 순위가...",
+      "pubDate": "2026-12-31T01:34:00+00:00",
+      "category": "카카오페이",
+      "source": "빅데이터뉴스"
+    },
+    {
+      "title": "골프장 캐디피도 카드·간편결제 된다…표준약관 개정",
+      "link": "https://n.news.naver.com/mnews/article/028/0002839347?sid=101",
+      "originallink": "https://www.hani.co.kr/arti/economy/economy_general/1294467.html",
+      "description": "공정거래위원회가 골프장 캐디피를 현금으로만 지급하던 관행을 개선하고 신용카드나 간편결제 등 다양한 결제수단을 이용할 수 있도록 표준약관을 개정한다. 공정위는 31일 ‘골프장이용 표준약관’을 개정해 캐디피...",
+      "pubDate": "2026-12-31T01:32:00+00:00",
+      "category": "간편결제",
+      "source": "한겨레"
+    },
+    {
+      "title": "골프장 캐디피 카드·간편결제 유도…표준약관 개정",
+      "link": "https://n.news.naver.com/mnews/article/119/0003172754?sid=101",
+      "originallink": "https://www.dailian.co.kr/news/view/1734321/?sc=Naver",
+      "description": "공정거래위원회는 골프장 이용자가 캐디피를 지급할 때 신용카드·간편결제 등 다양한 결제수단을 이용할 수 있도록 ‘골프장이용 표준약관’을 개정했다고 31일 밝혔다. 그간 상당수 골프장은 캐디피를 현금으로만...",
+      "pubDate": "2026-12-31T01:30:00+00:00",
+      "category": "간편결제",
+      "source": "데일리안"
+    },
+    {
+      "title": "전자결제 상장기업 브랜드평판 2026년 12월 빅데이터…1위 카카오페이·...",
+      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640299",
+      "originallink": "https://www.cbci.co.kr/news/articleView.html?idxno=640299",
+      "description": "한국기업평판연구소가 2026년 12월 전자결제 상장기업 브랜드평판 빅데이터를 분석한 결과, 1위 카카오페이, 2위 카페24, 3위 NHN 순으로 나타났다고 밝혔다. 한국기업평판연구소는 전자결제 상장기업 13개...",
+      "pubDate": "2026-12-31T01:26:00+00:00",
+      "category": "카카오페이",
+      "source": "CBC뉴스"
+    },
+    {
+      "title": "현금만 받던 골프장 캐디피, 카드·간편결제도 가능",
+      "link": "https://www.tjb.co.kr/news05/bodo/view/id/107834",
+      "originallink": "https://www.tjb.co.kr/news05/bodo/view/id/107834",
+      "description": "공정위, 표준약관에 규정 신설…골프장이 캐디와 협의해 결제수단 확대 노력 현금 인출 수수료 부담·지출 증빙 어려움 등 이용자 불편 반영 현금 지급이 관행화돼있는 골프장 캐디피를 신용카드나 간편결제로도 낼 수...",
+      "pubDate": "2026-12-31T01:18:00+00:00",
+      "category": "간편결제",
+      "source": "TJB 티제이비"
+    },
+    {
+      "title": "현금만 받던 골프장 캐디피…카드·간편결제로 가능",
+      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452061",
+      "originallink": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452061",
+      "description": "골프장 전경[출처: 연합뉴스 자료 사진] 골프장 이용자가 캐디피를 현금 외에 신용카드나 간편결제로도 낼 수 있도록 골프장 사업자가 노력해야 한다는 규정이 표준약관에 신설됐다. 공정거래위원회는 이런 내용으로...",
+      "pubDate": "2026-12-31T01:02:00+00:00",
+      "category": "간편결제",
+      "source": "연합인포맥스"
+    },
+    {
+      "title": "캐디피도 카드·간편결제로…공정위, 골프장 표준약관 개정",
+      "link": "https://n.news.naver.com/mnews/article/015/0005371780?sid=101",
+      "originallink": "https://www.hankyung.com/article/202612312965i",
+      "description": "골프장 이용자가 경기보조자(캐디)에게 주는 서비스 이용료(캐디피)를 신용카드나 간편결제 등 현금 외 결제수단으로도 낼 수 있게 바뀐다. 공정거래위원회는 이런 내용을 담은 ‘골프장이용 표준약관’을 개정했다고 31일...",
+      "pubDate": "2026-12-31T01:02:00+00:00",
+      "category": "간편결제",
+      "source": "한국경제"
+    },
+    {
+      "title": "골프장 캐디피, 카드·간편결제 길 열린다…공정위 표준약관 개정",
+      "link": "https://www.newspim.com/news/view/20261231000227",
+      "originallink": "https://www.newspim.com/news/view/20261231000227",
+      "description": "앞으로 골프장 캐디피(경기보조자 서비스 이용료)를 낼 때 현금뿐 아니라 신용카드와 간편결제 등 다양한 결제수단을 이용할 길이 열린다. 공정거래위원회는 31일 이용자가 캐디피를 지급할 때 현금 외 결제수단도 선택할...",
+      "pubDate": "2026-12-31T01:02:00+00:00",
+      "category": "간편결제",
+      "source": "뉴스핌"
+    },
+    {
+      "title": "골프장 캐디피 현금결제 관행 바뀐다…카드·간편결제 확대 추진",
+      "link": "https://www.ajunews.com/view/20261231090839954",
+      "originallink": "https://www.ajunews.com/view/20261231090839954",
+      "description": "공정거래위원회가 캐디피를 현금으로만 지급해 온 관행을 개선하기 위해 신용카드와 간편결제 등으로 결제수단을 다양화하도록 표준약관을 손질했다. 공정위는 31일 이 같은 내용의 '골프장이용 표준약관'을...",
+      "pubDate": "2026-12-31T01:02:00+00:00",
+      "category": "간편결제",
+      "source": "아주경제"
+    },
+    {
+      "title": "골프장 캐디피 카드·간편결제 확대…현금결제 관행 개선",
+      "link": "https://n.news.naver.com/mnews/article/629/0000566850?sid=101",
+      "originallink": "https://news.tf.co.kr/read/economy/2407434.htm",
+      "description": "공정거래위원회는 골프장 이용자가 경기보조자(캐디)에게 서비스 이용료를 지급할 때 현금 외에도 신용카드, 간편결제 등 다양한 결제수단을 이용할 수 있도록 '골프장이용 표준약관'을 개정했다고 31일 밝혔다. 그동안...",
+      "pubDate": "2026-12-31T01:01:00+00:00",
+      "category": "간편결제",
+      "source": "더팩트"
+    },
+    {
+      "title": "캐디피도 카드·간편결제로…공정위, 골프장 표준약관 개정",
+      "link": "https://n.news.naver.com/mnews/article/003/0014416673?sid=101",
+      "originallink": "https://www.newsis.com/view/NISX20261231_0003930692",
+      "description": "골프장 캐디피를 현금뿐 아니라 신용카드나 간편결제로도 낼 수 있도록 유도하는 표준약관이 마련됐다. 공정거래위원회는 31일 골프장 사업자가 경기보조자(캐디)와 협의해 이용자에게 다양한 결제수단을 제공하도록...",
+      "pubDate": "2026-12-31T01:00:00+00:00",
+      "category": "간편결제",
+      "source": "뉴시스"
+    },
+    {
+      "title": "현금만 받던 골프장 캐디피…신용카드·간편결제도 가능해진다",
+      "link": "https://m.sports.naver.com/golf/article/008/0005462344",
+      "originallink": "https://www.mt.co.kr/sports/2026/12/31/2026123107590318199",
+      "description": "골프장 캐디에게 주는 서비스 이용료(캐디피)를 현금 외에 신용카드나 간편결제 등으로 할 수 있는 길이 열린다. 공정거래위원회는 이같은 내용을 골자로 '골프장 이용 표준약관'을 개정했다고 31일 밝혔다. 그동안 상당수...",
+      "pubDate": "2026-12-31T01:00:00+00:00",
+      "category": "간편결제",
+      "source": "머니투데이"
+    },
+    {
+      "title": "골프장 캐디피도 카드·간편결제 가능해진다…현금관행 개선",
+      "link": "https://www.mediapen.com/news/view/1148168",
+      "originallink": "https://www.mediapen.com/news/view/1148168",
+      "description": "골프장에서 경기보조자(캐디)에게 지급하는 캐디피를 현금뿐 아니라 신용카드와 간편결제 등으로도 낼 수 있는 길이 열렸다. 그동안 골프장 이용객에게 사실상 현금결제를 요구해 온 관행을 개선하고, 소비자의 결제수단...",
+      "pubDate": "2026-12-31T01:00:00+00:00",
+      "category": "간편결제",
+      "source": "미디어펜"
+    },
+    {
+      "title": "골프장 캐디 비용도 현금 외 카드·간편결제 가능해진다",
+      "link": "https://www.etoday.co.kr/news/view/2667221",
+      "originallink": "https://www.etoday.co.kr/news/view/2667221",
+      "description": "이투데이=세종=정호영 기자 | 골프장이용 표준약관 개정 골프장에서 이른바 '캐디피'를 현금뿐 아니라 신용카드나 간편결제로도 지급할 수 있도록 표준약관이 개정됐다. 캐디피 지급을 위해 별도로 현금을 준비해야 했던...",
+      "pubDate": "2026-12-31T01:00:00+00:00",
+      "category": "간편결제",
+      "source": "이투데이"
+    },
+    {
+      "title": "골프장 캐디피도 카드·간편결제로…공정위, 표준약관 개정",
+      "link": "https://n.news.naver.com/mnews/article/001/0016529387?sid=101",
+      "originallink": "https://www.yna.co.kr/view/AKR20261231030200002?input=1195m",
+      "description": "현금 지급 관행 개선…골프장 사업자에 결제수단 다양화 노력 규정 현금 준비·지출 증빙 불편 해소 기대 현금 지급이 관행이던 골프장 캐디피를 신용카드나 간편결제 등으로도 지급할 수 있도록 결제수단 다양화를...",
+      "pubDate": "2026-12-31T01:00:00+00:00",
+      "category": "간편결제",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "‘포스트 반도체’ 서비스업 키운다더니…핀테크 빅딜 불허 ‘정책 엇박...",
+      "link": "https://n.news.naver.com/mnews/article/018/0006433191?sid=101",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=02168086645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "description": "“한쪽선 성장 가속페달, 다른 쪽선 규제 브레이크” 공정위는 30일 간편결제 ‘네이버페이’를 운영하는 네이버파이낸셜이 국내 1위 디지털자산거래소 ‘업비트’ 운영사 두나무의 지분 100%를 취득하는 기업결합을...",
+      "pubDate": "2026-12-31T00:55:00+00:00",
+      "category": "간편결제",
+      "source": "이데일리"
+    },
+    {
+      "title": "간편결제 브랜드평판, 네이버페이 선두…삼성·토스페이 추격",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331909",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331909",
+      "description": "사진=네이버페이 네이버페이가 2026년 12월 간편결제 브랜드평판 조사에서 1위를 차지했다. 삼성페이와 토스페이는 각각 2위와 3위에 올랐다. 한국기업평판연구소는 국내에서 서비스하는 간편결제 브랜드...",
+      "pubDate": "2026-12-31T00:04:00+00:00",
+      "category": "네이버페이",
+      "source": "포인트데일리"
+    },
+    {
+      "title": "간편결제 브랜드평판 1위 네이버페이…삼성페이·토스페이 뒤이어",
+      "link": "https://n.news.naver.com/mnews/article/123/0002397231?sid=101",
+      "originallink": "http://www.joseilbo.com/news/news_read.php?uid=582914&class=18&grp=",
+      "description": "국내 간편결제 서비스의 브랜드평판 조사에서 네이버페이가 삼성페이와 토스페이를 제치고 1위를 차지했다. 주요 간편결제 브랜드의 평판지수가 동반 하락한 가운데 네이버페이는 2위 삼성페이보다 두 배...",
+      "pubDate": "2026-12-31T00:01:00+00:00",
+      "category": "네이버페이",
+      "source": "조세일보"
+    },
+    {
+      "title": "전자결제 상장기업 평판, 카카오페이 선두…카페24·NHN 2·3위",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331906",
+      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331906",
+      "description": "사진=카카오페이 전자결제 상장기업 브랜드평판 조사에서 카카오페이가 1위를 차지했다. 카페24와 NHN은 각각 2위와 3위에 올랐다. 한국기업평판연구소는 2026년 11월 30일부터 12월 31일까지 전자결제...",
+      "pubDate": "2026-12-30T23:52:00+00:00",
+      "category": "카카오페이",
+      "source": "포인트데일리"
+    },
+    {
+      "title": "네이버페이, 간편결제 브랜드평판 2026년 12월...1위",
+      "link": "http://www.beyondpost.co.kr/view.php?ud=20261231081714967946a9e4dd7f_30",
+      "originallink": "http://www.beyondpost.co.kr/view.php?ud=20261231081714967946a9e4dd7f_30",
+      "description": "2026년 12월 국내 간편결제 브랜드평판 조사에서 네이버페이가 1위를 차지했다. 삼성페이와 토스페이가 각각 2위와 3위에 오른 가운데 상위 5개 브랜드의 평판지수는 모두 지난 7월 조사보다 하락한 것으로...",
+      "pubDate": "2026-12-30T23:20:00+00:00",
+      "category": "네이버페이",
+      "source": "비욘드포스트"
+    },
+    {
+      "title": "더벤티, 네이버페이 결제 실적 기준 경품 행사 마련",
+      "link": "https://www.lawissue.co.kr/view.php?ud=202612310816408185204ead0791_12",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=202612310816408185204ead0791_12",
+      "description": "더벤티가 2027년 1월 네이버페이 QR 결제 고객을 대상으로 결제 실적에 따라 경품을 제공하는 행사를 진행한다. 경품 대상은 행사 기간 더벤티 오프라인 매장에서 네이버페이 포인트나 머니로 QR 결제한 고객 가운데...",
+      "pubDate": "2026-12-30T23:18:00+00:00",
+      "category": "네이버페이",
+      "source": "로이슈"
+    },
+    {
+      "title": "더벤티, 네이버페이 QR 결제 상위 50명에 맥북·아이패드 증정",
+      "link": "https://www.slist.kr/news/articleView.html?idxno=793802",
+      "originallink": "https://www.slist.kr/news/articleView.html?idxno=793802",
+      "description": "커피 프랜차이즈 더벤티가 2027년 1월 4일부터 31일까지 매장에서 네이버페이(Npay) QR로 결제한 고객 중 누적 결제액이 가장 많은 50명에게 경품을 준다. 사진=더벤티 참여하려면 먼저 네이버페이 이벤트 페이지에서...",
+      "pubDate": "2026-12-30T23:04:00+00:00",
+      "category": "네이버페이",
+      "source": "싱글리스트"
+    },
+    {
+      "title": "카카오 AI 비서 '하츠' 수익 모델은… 선물하기와 카카오페이 연동?",
+      "link": "https://www.economytalk.kr/news/articleView.html?idxno=426178",
+      "originallink": "https://www.economytalk.kr/news/articleView.html?idxno=426178",
+      "description": "메타 '뮤즈'와 네이버 '버드'는 별도 앱을 통해 외부 서비스나 자체 플랫폼을 연동한다. 하츠는 별도 앱 없이... 카카오페이 송금과 카카오톡 선물하기 추천 기능도 기본으로 포함됐다. 정식 출시 이후 유료 요금제 도입...",
+      "pubDate": "2026-12-30T23:02:00+00:00",
+      "category": "카카오페이",
+      "source": "이코노미톡뉴스"
+    },
+    {
+      "title": "네이버파이낸셜·두나무 기업결합 불허…공정위 \"경쟁 제한 우려\"[1분 브...",
+      "link": "https://n.news.naver.com/mnews/article/277/0005862855?sid=101",
+      "originallink": "https://view.asiae.co.kr/article/2026123016004634011",
+      "description": "MARKET INDEX : Year to date TOP 3 NEWS ■ 공정위, 네이버파이낸셜·두나무 기업결합 불허…20조 '빅딜' 제동 ○기업결합 신고 13개월 만에 금지 결정 ○8개 관련 시장서 실질적 경쟁제한 우려 ○올해 SK렌터카...",
+      "pubDate": "2026-12-30T23:00:00+00:00",
+      "category": "네이버페이",
+      "source": "아시아경제"
+    },
+    {
+      "title": "네이버페이, 간편결제 브랜드평판 1위…삼성페이·토스페이 順",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519449",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519449",
+      "description": "국내 간편결제 시장에서 네이버페이가 브랜드평판 1위를 지켰다. 삼성페이와 토스페이가 뒤를 이었고 카카오페이는 4위에 올랐다. 다만 주요 간편결제 브랜드에 대한 소비자 빅데이터는 지난 7월보다 18% 넘게...",
+      "pubDate": "2026-12-30T21:58:00+00:00",
+      "category": "네이버페이",
+      "source": "핀포인트뉴스"
+    },
+    {
+      "title": "전자결제 빅데이터 36% 증가…카카오페이 브랜드지수 두 배 넘게 뛰었다",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519445",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519445",
+      "description": "전자결제 시장에서 카카오페이가 브랜드평판 1위에 올랐다. 카페24와 NHN이 각각 2위와 3위를 차지하며 상위권을 형성했다. 전자상거래와 모바일 결제, 온라인 플랫폼을 둘러싼 소비자들의 관심이 커지면서 관련...",
+      "pubDate": "2026-12-30T21:52:00+00:00",
+      "category": "카카오페이",
+      "source": "핀포인트뉴스"
+    },
+    {
+      "title": "[브랜드평판] 네이버페이, 간편결제 12월 1위···삼성페이·토스페이 ...",
+      "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57981",
+      "originallink": "https://www.enetnews.co.kr/news/articleView.html?idxno=57981",
+      "description": "간편결제 브랜드 빅데이터가 7월 대비 18%대 줄어든 가운데, 네이버페이가 14.92% 하락했지만 1위를 차지했다. 삼성페이는 30.31% 하락해 2위를, 토스페이는 7.77% 하락해 3위를 기록했다. 상위 3개 브랜드가 모두...",
+      "pubDate": "2026-12-30T21:12:00+00:00",
+      "category": "네이버페이",
+      "source": "이넷뉴스"
+    },
+    {
+      "title": "[브랜드평판] 카카오페이, 전자결제 상장기업 12월 1위···카페24·NHN 뒤...",
+      "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57979",
+      "originallink": "https://www.enetnews.co.kr/news/articleView.html?idxno=57979",
+      "description": "전자결제 상장기업 브랜드 빅데이터가 7월 대비 36%대 늘어난 가운데, 카카오페이가 7월 대비 136.27% 급등하며 1위에 올랐다. 카페24는 94.84% 상승해 2위를, NHN은 13.85% 상승해 3위를 차지했다. 상위 3개...",
+      "pubDate": "2026-12-30T21:12:00+00:00",
+      "category": "카카오페이",
+      "source": "이넷뉴스"
+    },
+    {
+      "title": "네이버파이낸셜·두나무 결합 불허…하나은행 '1조원 투자' 셈법 복잡",
+      "link": "https://n.news.naver.com/mnews/article/421/0009373774?sid=101",
+      "originallink": "https://www.news1.kr/finance/general-finance/6403594",
+      "description": "네이버페이 비상장에 따르면 전날 오후 4시 기준 두나무 주가는 전날보다 25.49% 떨어진 11만 4000원을 기록했다. 당초 주식매수청구권 매수예정가격보다 74%가량 낮은 수준이다. 하나은행은 지난 6월...",
+      "pubDate": "2026-12-30T20:30:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴스1"
+    },
+    {
+      "title": "핀테크 혁신 위축 우려… 지분 투자 금융권도 ‘비상’",
+      "link": "https://n.news.naver.com/mnews/article/081/0003713651?sid=101",
+      "originallink": "https://www.seoul.co.kr/news/economy/finance/2026/12/31/20261231002002?wlog_tag3=naver",
+      "description": "이날 오후 2시 기준 네이버페이 비상장에서 두나무 주식은 전장보다 28.1% 떨어진 11만원에 거래됐다. 장외가격으로 단순 계산하면 지분 가치가 약 75%(7500억원) 줄어든 셈이다. 업계는 평가손실이 그대로 반영되면...",
+      "pubDate": "2026-12-30T20:02:00+00:00",
+      "category": "간편결제",
+      "source": "서울신문"
+    },
+    {
+      "title": "공정위, 초대형 빅딜 불허…'네이버페이+업비트' 1조원대 빅딜 무산",
+      "link": "https://www.pennmike.com/news/articleView.html?idxno=135703",
+      "originallink": "https://www.pennmike.com/news/articleView.html?idxno=135703",
+      "description": "국내 최대 간편결제 플랫폼 네이버페이와 가상자산거래소 업비트를 한 지붕 아래 묶으려던 네이버와 두나무의 구상이 무산됐다. 공정거래위원회가 두 회사의 결합이 기존 시장의 경쟁을 제한할 뿐 아니라 앞으로 형성될...",
+      "pubDate": "2026-12-30T16:44:00+00:00",
+      "category": "네이버페이",
+      "source": "펜앤마이크"
+    },
+    {
+      "title": "네이버·두나무 합병 무산… K핀테크 미래에 ‘찬물’",
+      "link": "https://n.news.naver.com/mnews/article/023/0004018440?sid=105",
+      "originallink": "https://www.chosun.com/economy/tech_it/2026/12/31/PMG7OQ2MCFB35IPFW6PHS2TT5Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "description": "공정위는 왜 이런 결정을 내렸나 이번 결합은 국내 1위 간편 결제(네이버파이낸셜), 검색(네이버), 비상장 주식 거래 플랫폼(네이버페이비상장)과 국내 1위 디지털 자산 거래 플랫폼(업비트) 간의 결합이다. 공정위는...",
+      "pubDate": "2026-12-30T15:32:00+00:00",
+      "category": "간편결제",
+      "source": "조선일보"
+    },
+    {
+      "title": "쿠팡 로켓페이, 온·오프라인 간편결제 시범 운영 시작",
+      "link": "https://www.lawissue.co.kr/view.php?ud=202612302002575483204ead0791_12",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=202612302002575483204ead0791_12",
+      "description": "로켓페이는 기존 쿠팡 계정으로 로그인하면 등록된 결제수단을 연동하는 방식으로 운영된다. 별도의 결제수단 등록 절차 없이 쿠팡에서 사용하던 결제 환경을 외부 가맹점에서도 이용할 수 있도록 했다. 현재...",
+      "pubDate": "2026-12-30T11:06:00+00:00",
+      "category": "간편결제",
+      "source": "로이슈"
+    },
+    {
+      "title": "공정위 \"개인정보 유출·서비스 장애, 포털·간편결제 사업자 책임 있으...",
+      "link": "http://www.breaknews.com/1265608",
+      "originallink": "http://www.breaknews.com/1265608",
+      "description": "공정거래위원회(이하 공정위)는 네이버·카카오·다음·구글 등 포털 사업자와 네이버파이낸셜·카카오페이·구글페이먼트코리아 등 간편결제 사업자 7곳의...",
+      "pubDate": "2026-12-30T08:54:00+00:00",
+      "category": "간편결제",
+      "source": "브레이크뉴스"
+    },
+    {
+      "title": "디지털 금융 미래전략 좌초 … 韓 핀테크 산업 '외딴섬' 될 우려",
+      "link": "https://n.news.naver.com/mnews/article/009/0005784918?sid=105",
+      "originallink": "https://www.mk.co.kr/article/12246309",
+      "description": "이미 글로벌 기업인 코인베이스, 마스터카드, 페이팔 등은 전통금융과 디지털 금융을 아우르면서 시장... 올해 하나은행, 한화투자증권, 삼성증권·삼성카드·삼성SDS 등 5개사가 카카오 계열사에서 사들인 두나무 지분은...",
+      "pubDate": "2026-12-30T08:45:00+00:00",
+      "category": "간편결제",
+      "source": "매일경제"
+    },
+    {
+      "title": "핀테크·블록체인 관련업계, 네이버-두나무 불발에 실망…\"벤처투자 빙...",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309596",
+      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=309596",
+      "description": "한국인터넷기업협회는 30일 입장문을 내고, 이번 결정은 개별 기업 간 인수합병(M&A) 무산을 넘어 간편결제와... 경쟁사(카카오페이·토스·빗썸·코인원) 배제와 자사우대 가능성도 근거로 제시했다. 네이버...",
+      "pubDate": "2026-12-30T07:36:00+00:00",
+      "category": "간편결제",
+      "source": "파이낸셜포스트"
+    },
+    {
+      "title": "공정위, 네이버파이낸셜·두나무 결합 불허…\"스테이블코인 독점 우려\"",
+      "link": "https://www.greened.kr/news/articleView.html?idxno=359059",
+      "originallink": "https://www.greened.kr/news/articleView.html?idxno=359059",
+      "description": "공정위는 양사의 이용자 기반과 데이터가 합쳐지면 쏠림이 심해져 카카오페이·토스 같은 간편결제 경쟁사와 빗썸·코인원 같은 경쟁 거래소가 밀려나고 신규 사업자의 진입도 막힐 수 있다고 판단했다. 업비트 거래에...",
+      "pubDate": "2026-12-30T06:27:00+00:00",
+      "category": "네이버페이",
+      "source": "녹색경제신문"
+    },
+    {
+      "title": "[테크M 이슈] 쿠팡, '로켓페이' 꺼내 들었다...네·카·토 간편결제 3강...",
+      "link": "https://www.techm.kr/news/articleView.html?idxno=158791",
+      "originallink": "https://www.techm.kr/news/articleView.html?idxno=158791",
+      "description": "온·오프라인을 아우르는 간편결제 서비스 '로켓페이' 시범 운영에 돌입하며, 네이버페이·카카오페이·토스페이가 주도해 온 국내 간편결제 시장에 본격적인 도전장을 내민 것입니다. 쇼핑 플랫폼을 넘어 소비자의 일상...",
+      "pubDate": "2026-12-30T06:20:00+00:00",
+      "category": "간편결제",
+      "source": "테크M"
+    },
+    {
+      "title": "공정위, 네이버파이낸셜·두나무 결합 불허…13개월 심사 끝 '구조적 조...",
+      "link": "https://www.gokorea.kr/news/articleView.html?idxno=891003",
+      "originallink": "https://www.gokorea.kr/news/articleView.html?idxno=891003",
+      "description": "네이버는 간편결제·검색포털·온라인 광고에서 52~62% 점유율로 1위이고, 두나무는 디지털자산거래소 점유율이 약 70%다. 공정위는 데이터 결합으로 네트워크 효과가 커져 카카오페이·토스·빗썸 등 경쟁사가 배제될 수...",
+      "pubDate": "2026-12-30T06:14:00+00:00",
+      "category": "네이버페이",
+      "source": "공감신문"
+    },
+    {
+      "title": "공정위, 네이버파이낸셜·두나무 기업결합 불허…간편결제·가상자산 시...",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127943",
+      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127943",
+      "description": "경쟁 사업자인 카카오페이와 토스, 빗썸, 코인원 등이 시장에서 배제되거나 잠재적 경쟁 사업자의 신규 진입이 어려워질 수 있다는 이유에서입니다. 공정위에 따르면 네이버는 국내 온라인 간편결제와 온라인 검색포털...",
+      "pubDate": "2026-12-30T06:04:00+00:00",
+      "category": "네이버페이",
+      "source": "불교방송"
+    },
+    {
+      "title": "[인뱅 출범 10년] [토스뱅크] 흑자전환 2년…토스 IPO는 여전히 '안갯속...",
+      "link": "https://dealsite.co.kr/articles/175475",
+      "originallink": "https://dealsite.co.kr/articles/175475",
+      "description": "비바리퍼블리카는 지난해 하반기부터 안면인식 간편결제 서비스인 페이스페이와 커머스 서비스인 토스쇼핑을 확대하기 위해 인력 충원과 프로모션을 진행하고 있다. 이에 비바리퍼블리카의 별도 기준 인건비는...",
+      "pubDate": "2026-12-30T06:02:00+00:00",
+      "category": "토스페이",
+      "source": "dealsite"
+    },
+    {
+      "title": "쿠팡, 온·오프라인서 간편결제 ‘로켓페이’ 시범 운영",
+      "link": "https://n.news.naver.com/mnews/article/016/0002743493?sid=101",
+      "originallink": "https://biz.heraldcorp.com/article/10984302?ref=naver",
+      "description": "로켓페이 관계자는 “로켓페이는 쿠팡의 빠르고 직관적인 결제 경험을 더 넓은 일상으로 확장하는 출발점”이라며 “앞으로 더욱 혁신적인 기능을 더해 결제 경험의 차원을 높이고 고객이 머무는 일상 어디서나...",
+      "pubDate": "2026-12-30T06:00:00+00:00",
+      "category": "간편결제",
+      "source": "헤럴드경제"
+    },
+    {
+      "title": "[이슈 직썰] 네이버파이낸셜·두나무 빅딜 무산…독과점 우려에 막힌 디...",
+      "link": "https://www.ziksir.com/news/articleView.html?idxno=159061",
+      "originallink": "https://www.ziksir.com/news/articleView.html?idxno=159061",
+      "description": "공정위는 간편결제, 디지털자산거래소, 검색포털, 광고, 쇼핑, 금융 마이데이터, 비상장주식 중개거래, 원화... 네이버페이 포인트와 업비트의 디지털자산 거래를 연계하면 카카오페이·토스·빗썸 등 경쟁사업자의 입지가...",
+      "pubDate": "2026-12-30T05:44:00+00:00",
+      "category": "네이버페이",
+      "source": "직썰"
+    },
+    {
+      "title": "'20조 핀테크 공룡' 불발...'합병 무산' 네이버·두나무 \"깊은 유감\"",
+      "link": "https://n.news.naver.com/mnews/article/437/0000528042?sid=101",
+      "originallink": "https://news.jtbc.co.kr/article/NB12335491?influxDiv=NAVER",
+      "description": "간편결제와 가상자산 거래소 등 기존 사업 분야뿐 아니라 두 기업이 결합 이후 진출할 계획인 원화... 경쟁 사업자인 카카오페이나 토스 등이 시장에서 배제되거나 잠재적 경쟁사업자의 신규 진입이 어려워질 수 있다는...",
+      "pubDate": "2026-12-30T05:37:00+00:00",
+      "category": "간편결제",
+      "source": "jtbc"
+    },
+    {
+      "title": "공정위, 간편결제·가상자산 1위 결합 불허…네이버·두나무 '유감'",
+      "link": "https://n.news.naver.com/mnews/article/586/0000145363?sid=101",
+      "originallink": "https://www.sisajournal.com/news/articleView.html?idxno=399211",
+      "description": "온라인 간편결제 1위 사업자인 네이버파이낸셜과 국내 1위 가상자산 거래소 업비트 운영사인 두나무의... 이로 인해 카카오페이·토스·빗썸·코인원 등 기존 경쟁사업자의 입지가 위축되고 신규 사업자의 시장 진입도...",
+      "pubDate": "2026-12-30T05:35:00+00:00",
+      "category": "간편결제",
+      "source": "시사저널"
+    },
+    {
+      "title": "공정위, 네이버파이낸셜·두나무 기업결합 불허…시장 경쟁제한 우려",
+      "link": "https://www.newsverse.kr/news/articleView.html?idxno=12428",
+      "originallink": "https://www.newsverse.kr/news/articleView.html?idxno=12428",
+      "description": "공정위는 이 경우 빗썸·코인원 등 경쟁 거래소뿐 아니라 카카오페이·토스 등 경쟁 간편결제 업체도 고객 확보에 어려움을 겪을 수 있다고 봤다. 네이버가 검색과 광고에서 업비트를 우대할 가능성도 제기됐다. 네이버는...",
+      "pubDate": "2026-12-30T05:32:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴스버스"
+    },
+    {
+      "title": "\"공룡 탄생 안 된다\"…공정위, 네이버파이낸셜·두나무 빅딜 '전격 불허...",
+      "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307985",
+      "originallink": "https://www.newsquest.co.kr/news/articleView.html?idxno=307985",
+      "description": "두나무는 독자 생존 혹은 느슨한 제휴라는 새로운 전략 수정이 불가피해졌다. 반면 시장 퇴출 위기감에 휩싸였던 카카오페이·토스 등 간편결제 업계와 빗썸·코인원 등 가상자산 거래소 업계는 일단 한숨을 돌리게 됐다.",
+      "pubDate": "2026-12-30T05:28:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴스퀘스트"
+    },
+    {
+      "title": "공정위, 네이버파이낸셜-두나무 기업결합 불허",
+      "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94858",
+      "originallink": "https://www.thereport.co.kr/news/articleView.html?idxno=94858",
+      "description": "네이버페이 포인트 보유자(2800만여 명)와 업비트 이용자(1300만여 명)가 상호 유입되거나, 네이버 회원체계·맞춤형 광고·멤버십 혜택이 업비트와 연계될 경우 카카오페이·토스 등 경쟁 간편결제 사업자와 빗썸·코인원...",
+      "pubDate": "2026-12-30T05:16:00+00:00",
+      "category": "네이버페이",
+      "source": "더리포트"
+    },
+    {
+      "title": "쿠팡 간편결제 '로켓페이', 온·오프라인 시범 운영 개시",
+      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=373197",
+      "originallink": "http://www.ftoday.co.kr/news/articleView.html?idxno=373197",
+      "description": "로켓페이는 쿠팡 회원이 전용 애플리케이션(앱)을 설치한 뒤 기존 쿠팡 계정으로 로그인하면 쿠팡에 등록된 계좌나 신용·체크카드를 별도 등록 절차 없이 연동해 사용할 수 있는 결제 서비스다. 시범 운영 단계의...",
+      "pubDate": "2026-12-30T05:12:00+00:00",
+      "category": "간편결제",
+      "source": "파이낸셜투데이"
+    },
+    {
+      "title": "공정위, 네이버파이낸셜·두나무 합병 불허...원화 스테이블코인 시장 ...",
+      "link": "https://www.livebiz.today/news/articleView.html?idxno=208222",
+      "originallink": "https://www.livebiz.today/news/articleView.html?idxno=208222",
+      "description": "반대로 카카오페이와 토스 등 간편결제 사업자, 빗썸·코인원 등 가상자산 거래소, 은행과 증권사 등은 시장 주도권 확보를 위한 컨소시엄 구성과 제휴 등에 적극 나설 것으로 예상된다. 이와 함께 아직 국회 문턱을 넘지...",
+      "pubDate": "2026-12-30T05:08:00+00:00",
+      "category": "네이버페이",
+      "source": "생생비즈"
+    },
+    {
+      "title": "네이버파이낸셜·두나무 결합 불허…심사관 조건부 승인 의견을 공정위...",
+      "link": "https://www.wikitree.co.kr/articles/1187705",
+      "originallink": "https://www.wikitree.co.kr/articles/1187705",
+      "description": "간편결제 1위와 가상자산 거래소 1위가 한 울타리로 묶이면 기존 시장은 물론 아직 열리지 않은 원화... 이렇게 되면 빗썸·코인원, 카카오페이·토스 같은 경쟁사가 밀려날 수 있다고 봤다.아직 없는 원화 스테이블코인...",
+      "pubDate": "2026-12-30T05:08:00+00:00",
+      "category": "네이버페이",
+      "source": "위키트리"
+    },
+    {
+      "title": "공정위, 네이버파이낸셜·두나무 합병 제동…\"간편결제·거래소·스테이...",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574267",
+      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=574267",
+      "description": "국내 온라인 간편결제 1위와 가상자산 거래소 1위가 한 몸이 되면 기존 시장은 물론 두 회사가 결합 뒤 노리던... 카카오페이, 토스, 빗썸, 코인원 같은 경쟁사가 배제되거나 신규 진입이 막힐 수 있다는 우려다. 원화...",
+      "pubDate": "2026-12-30T05:04:00+00:00",
+      "category": "네이버페이",
+      "source": "중앙이코노미뉴스"
+    },
+    {
+      "title": "공정위, 네이버파이낸셜·두나무 기업결합에 '제동'",
+      "link": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7733",
+      "originallink": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7733",
+      "description": "국내 간편결제와 디지털자산거래소 시장에서 각각 1위를 차지하고 있는 두 기업이 결합할 경우 기존 플랫폼... 카카오페이와 토스, 빗썸과 코인원 등 경쟁사업자가 불리해질 수 있다는 것이다. 네이버가 검색 결과에서...",
+      "pubDate": "2026-12-30T05:00:00+00:00",
+      "category": "네이버페이",
+      "source": "데일리브리프"
+    },
+    {
+      "title": "네이버파이낸셜·두나무 합병 무산...공정위, 기업결합 불허",
+      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127612",
+      "originallink": "https://www.delighti.co.kr/news/articleView.html?idxno=127612",
+      "description": "(자료사진=연합뉴스) 국내 온라인 간편결제 1위 사업자인 네이버파이낸셜과 가상자산 거래소 업비트 운영사... 양사의 이용자 기반이 결합하면 경쟁사업자인 카카오페이와 토스, 빗썸, 코인원 등이 시장에서 배제되거나...",
+      "pubDate": "2026-12-30T04:32:00+00:00",
+      "category": "네이버페이",
+      "source": "딜라이트닷넷"
+    },
+    {
+      "title": "쿠팡 밖으로 나온 로켓페이…간편결제 시장 판 흔드나",
+      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011792",
+      "originallink": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011792",
+      "description": "선점한 간편결제 시장에 도전장을 내밀었다.30일 유통업계에 따르면 쿠팡의 결제 자회사 쿠팡페이는 최근... 토스는 스마트폰을 꺼낼 필요 없이 얼굴로 결제하는 '페이스페이'를 앞세워 정식 출시 1년 3개월 만에 가입자...",
+      "pubDate": "2026-12-30T04:18:00+00:00",
+      "category": "간편결제",
+      "source": "아시아투데이"
+    },
+    {
+      "title": "공정위, 네이버파이낸셜·두나무 기업결합 불허…네이버 등 3사 \"깊은 유...",
+      "link": "https://www.newsinside.kr/news/articleView.html?idxno=5082759",
+      "originallink": "https://www.newsinside.kr/news/articleView.html?idxno=5082759",
+      "description": "공정위는 30일 양사의 기업결합이 국내 온라인 간편결제와 디지털자산거래소 등 8개 관련 시장에서 경쟁을... 공정위는 각 플랫폼의 이용자와 데이터가 통합될 경우 카카오페이와 토스, 빗썸, 코인원 등 경쟁사업자의 시장...",
+      "pubDate": "2026-12-30T04:06:00+00:00",
+      "category": "네이버페이",
+      "source": "뉴스인사이드"
+    },
+    {
+      "title": "공정위, 네이버파이낸셜·두나무 결합 불허…'스테이블코인까지 쏠림 우...",
+      "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7201266",
+      "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7201266",
+      "description": "네이버는 간편결제와 검색포털, 온라인 광고 등에서 점유율 52~62%로 1위다. 두나무는 디지털자산거래소 시장의 약 70%를 차지하고 있다. 공정위는 두 회사의 이용자와 데이터가 합쳐지면 쏠림이 심해져 카카오페이와 토스...",
+      "pubDate": "2026-12-30T03:40:00+00:00",
+      "category": "네이버페이",
+      "source": "주간한국"
+    },
+    {
+      "title": "공정위, 네이버파이낸셜·두나무 기업결합 불허…'1위+1위' 제동",
+      "link": "https://n.news.naver.com/mnews/article/088/0001048600?sid=101",
+      "originallink": "https://www.imaeil.com/page/view/2026123012342087346",
+      "description": "국내 온라인 간편결제 1위 사업자인 네이버파이낸셜과 국내 가상자산 거래소 1위인 업비트 운영사 두나무의... 카카오페이와 토스, 빗썸, 코인원 등 경쟁 사업자를 배제할 가능성도 있다고 판단했다. ◆원화 스테이블코인...",
+      "pubDate": "2026-12-30T03:35:00+00:00",
+      "category": "네이버페이",
+      "source": "매일신문"
+    },
+    {
+      "title": "공정위, 네이버파이낸셜·두나무 결합 불허…원화 스테이블코인 시장 선...",
+      "link": "http://www.popcornnews.net/news/articleView.html?idxno=145953",
+      "originallink": "http://www.popcornnews.net/news/articleView.html?idxno=145953",
+      "description": "국내 최대 간편결제 플랫폼 네이버페이와 가상자산(디지털자산) 거래소 업비트를 하나의 기업집단으로... 카카오페이와 토스, 빗썸, 코인원 등 경쟁사업자의 입지를 좁힐 수 있다는 판단이다. 공정위는 네이버가 가상자산...",
+      "pubDate": "2026-12-30T03:30:00+00:00",
+      "category": "네이버페이",
+      "source": "팝콘뉴스"
+    },
+    {
       "title": "네이버파이낸셜-두나무 기업결합 불허…\"독점력 남용 우려 중대\"",
       "link": "https://n.news.naver.com/mnews/article/656/0000197002?sid=101",
       "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2324119",
@@ -25,7 +691,7 @@
       "description": "이용자의 경우 네이버페이 포인트 보유자는 2800만 여명, 네이버 포털 회원 3700만 여명 등이며 업비트는 1300만 여명에 달한다. 네이버와 두나무는 기업결합 후 각 관련 시장에서 서로 다른 집단의 이용자들 간 거래나...",
       "pubDate": "2026-12-30T03:18:00+00:00",
       "category": "네이버페이",
-      "source": "busan"
+      "source": "부산일보"
     },
     {
       "title": "공정위, 네이버파이낸셜·두나무 결합 불허…초대형 금융플랫폼 제동",
@@ -61,7 +727,7 @@
       "description": "네이버페이 포인트 보유자는 2800만여명, 업비트 이용자는 1300만여명에 달한다. 업비트에서 거래할 때 네이버페이 포인트를 사용하거나 적립할 수 있도록 하면 두 플랫폼의 이용자를 서로 끌어들이는 효과가 발생할 수...",
       "pubDate": "2026-12-30T03:10:00+00:00",
       "category": "네이버페이",
-      "source": "newsprime"
+      "source": "프라임경제"
     },
     {
       "title": "\"플랫폼 독점 우려 차단\"…공정위, 네이버파이낸셜-두나무 기업결합 '불...",
@@ -556,7 +1222,7 @@
       "description": "현대차증권은 30일 카카오페이(377300)에 대해 견조한 결제 본업을 기반으로 에이전틱 커머스와 스테이블코인 시장 확대에 따른 수혜가 기대된다며 투자의견 '매수(Buy)'와 목표주가 4만3000원을 신규 제시했다....",
       "pubDate": "2026-12-29T23:58:00+00:00",
       "category": "카카오페이",
-      "source": "newsprime"
+      "source": "프라임경제"
     },
     {
       "title": "카카오페이, AI에이전틱 커머스 성장에 밸류에이션↑-현대차",
@@ -10132,7 +10798,7 @@
       "description": "간편결제 서비스 페이코(PAYCO)를 운영하는 NHN페이코에서 약 606만명 규모의 개인정보가 유출되는 보안 사고가 발생했다. 일부 회원의 주민등록번호와 신분증 사본까지 유출된 가운데 NHN페이코는 추가 피해 방지와 고객...",
       "pubDate": "2026-12-08T06:48:00+00:00",
       "category": "페이코",
-      "source": "newsprime"
+      "source": "프라임경제"
     },
     {
       "title": "NHN페이코, 클라우드 해킹 여파…개인회원 570만명 정보 유출",
@@ -10888,7 +11554,7 @@
       "description": "BNK부산은행이 토스플레이스와 손잡고 개인사업자 고객을 대상으로 최대 8만 원의 캐시백 혜택을 제공하는 이벤트를 진행한다. BNK부산은행은 오는 24일까지 토스플레이스와 ‘사장님을 위한 크리스마스 캐시백 이벤트’...",
       "pubDate": "2026-12-07T08:37:00+00:00",
       "category": "토스페이",
-      "source": "busan"
+      "source": "부산일보"
     },
     {
       "title": "인터넷은행 비이자이익 키워도 수수료로 버는 곳은 카카오뱅크뿐, 토스...",
@@ -10987,7 +11653,7 @@
       "description": "기술보증기금(이사장 권형택, 이하 ‘기보’)은 7일 경기도 성남시에 위치한 ‘네이버 1784’에서 ‘네이버페이(Npay) 스타트업과 함께하는 제19기 기보벤처캠프 통합 데모데이 및 수료식’을 개최한다고 밝혔다. 이번...",
       "pubDate": "2026-12-07T02:07:00+00:00",
       "category": "네이버페이",
-      "source": "busan"
+      "source": "부산일보"
     },
     {
       "title": "이롬넷, '코리아 핀테크 위크 2026'서 가맹점 맞춤형 결제 솔루션 공개",
@@ -13454,322 +14120,7 @@
       "pubDate": "2026-12-01T03:42:00+00:00",
       "category": "토스페이",
       "source": "파이낸셜투데이"
-    },
-    {
-      "title": "토스플레이스, 자체 '키오스크' 공개···오프라인 결제 영토 확장",
-      "link": "https://n.news.naver.com/mnews/article/014/0005612332?sid=101",
-      "originallink": "https://www.fnnews.com/news/202612010845263595",
-      "description": "토스플레이스가 첫 자체 브랜드 키오스크를 선보였다. 1일 토스에 따르면 토스플레이스는 이날 '토스 키오스크'를 출시했다. 이로써 토스플레이스는 결제 단말기 '토스 프론트', 포스(POS) 솔루션 '토스 포스'와 함께...",
-      "pubDate": "2026-12-01T03:04:00+00:00",
-      "category": "토스페이",
-      "source": "파이낸셜뉴스"
-    },
-    {
-      "title": "넷마블·카카오, 원화 스테이블코인 동맹…게임 결제 시장 공략",
-      "link": "https://www.fntimes.com/html/view.php?ud=2026120111115862037492587736_18",
-      "originallink": "https://www.fntimes.com/html/view.php?ud=2026120111115862037492587736_18",
-      "description": "카카오톡을 비롯한 생활 밀착형 플랫폼과 카카오뱅크의 은행 서비스, 카카오페이의 간편결제 인프라를 활용할 수 있다는 점이 카카오그룹의 경쟁력이다. 카카오그룹은 스테이블코인 발행뿐 아니라 소비자가 실제로...",
-      "pubDate": "2026-12-01T02:16:00+00:00",
-      "category": "간편결제",
-      "source": "한국금융신문"
-    },
-    {
-      "title": "연동 안 해주면 직접 한다 … 토스, 네이버와 '사장님 데이터' 새 전선",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150134.html",
-      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150134.html",
-      "description": "뉴데일리 홍지아 기자 = 네이버와 포스(POS·판매시점정보관리시스템) 연동을 놓고 갈등을 빚어온 토스플레이스가 자체 결제 데이터를 활용한 매장 분석 서비스를 선보였다. 앞서 네이버페이도 매출과 상권 흐름을...",
-      "pubDate": "2026-12-01T02:14:00+00:00",
-      "category": "토스페이",
-      "source": "뉴데일리경제"
-    },
-    {
-      "title": "[증권가 NOW!] 한화투자·KB증권 토큰증권 협력…토스·우리투자·대신·...",
-      "link": "http://www.kdfnews.com/news/articleView.html?idxno=191646",
-      "originallink": "http://www.kdfnews.com/news/articleView.html?idxno=191646",
-      "description": "토스증권 소비자보호팀 직원이 진행하는 금융사고 예방교육에서 서울런 청소년들이 퀴즈에 참여하고... 신한투자증권은 지난달 30일 조선팰리스 서울 강남에서 '신한 Premier 워크플레이스 WM 커넥트포럼 – Insight 2027'을...",
-      "pubDate": "2026-12-01T01:50:00+00:00",
-      "category": "토스페이",
-      "source": "한국면세뉴스"
-    },
-    {
-      "title": "\"지갑도 휴대전화도 필요 없다\"...토스, 얼굴로 결제하는 키오스크 출시",
-      "link": "https://www.ppss.kr/news/articleView.html?idxno=323980",
-      "originallink": "https://www.ppss.kr/news/articleView.html?idxno=323980",
-      "description": "토스플레이스가 1일 얼굴인식 결제 기능을 탑재한 첫 자체 브랜드 키오스크 '토스 키오스크'를 출시했다. 토스의 결제 단말기·포스(POS) 솔루션 자회사인 토스플레이스는 하드웨어 설계부터 소프트웨어까지 자체 개발했다....",
-      "pubDate": "2026-12-01T01:49:00+00:00",
-      "category": "토스페이",
-      "source": "ㅍㅍㅅㅅ PPSS"
-    },
-    {
-      "title": "토스플레이스, 자체 키오스크 출시…페이스페이까지 한 번에",
-      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888923",
-      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888923",
-      "description": "토스플레이스가 첫 자체 브랜드 키오스크인 '토스 키오스크'를 출시하며, 오프라인 결제 라인업을 확대했다. 토스 제공. | 서울=한스경제 유은주 기자 | 토스플레이스가 자체 브랜드 키오스크를 출시하며 오프라인 결제...",
-      "pubDate": "2026-12-01T01:26:00+00:00",
-      "category": "토스페이",
-      "source": "한스경제"
-    },
-    {
-      "title": "토스플레이스, 얼굴결제 내장한 첫 자체 키오스크 출시",
-      "link": "https://www.thepowernews.co.kr/view.php?ud=202612011023109354de3f0aa1be_7",
-      "originallink": "https://www.thepowernews.co.kr/view.php?ud=202612011023109354de3f0aa1be_7",
-      "description": "토스플레이스가 별도 카메라 설치 없이 얼굴인식 결제를 이용할 수 있는 일체형 키오스크를 출시했다. 카드와 간편결제는 물론 지갑이나 스마트폰 없이 얼굴만으로 결제하는 '페이스페이'까지 지원하며, 장애인과 고령자의...",
-      "pubDate": "2026-12-01T01:24:00+00:00",
-      "category": "토스페이",
-      "source": "더파워"
-    },
-    {
-      "title": "토스플레이스, 자체 키오스크 출시…페이스페이 기본 탑재로 무인결제...",
-      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328151",
-      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328151",
-      "description": "토스플레이스가 자체 브랜드 제품인 '토스 키오스크'를 출시했다. 사진=토스플레이스  토스플레이스가 자체 개발한 키오스크를 선보이며 오프라인 결제 플랫폼 경쟁력을 강화했다. 토스플레이스는 자체 브랜드 제품인...",
-      "pubDate": "2026-12-01T01:24:00+00:00",
-      "category": "토스페이",
-      "source": "포인트데일리"
-    },
-    {
-      "title": "토스플레이스 '토스 키오스크' 출시…오프라인 결제 라인업 확대",
-      "link": "https://n.news.naver.com/mnews/article/421/0009319278?sid=101",
-      "originallink": "https://www.news1.kr/finance/bank/6371513",
-      "description": "토스의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스는 첫 자체 브랜드 키오스크인 '토스 키오스크'를 출시했다고 1일 밝혔다. 이로써 토스플레이스는 결제 단말기 '토스 프론트', 포스 솔루션 '토스 포스'에...",
-      "pubDate": "2026-12-01T01:09:00+00:00",
-      "category": "토스페이",
-      "source": "뉴스1"
-    },
-    {
-      "title": "토스플레이스, ‘토스 키오스크’ 출시…“페이스페이 바로 사용”",
-      "link": "https://n.news.naver.com/mnews/article/020/0003766470?sid=101",
-      "originallink": "https://www.donga.com/news/Economy/article/all/20261201/135120376/1",
-      "description": "금융 플랫폼 토스(비바리퍼블리카) 자회사 토스플레이스가 ‘토스 키오스크’를 출시했다고 1일 밝혔다. 토스플레이스는 이번 출시로 얼굴 인식 결제 서비스인 ‘페이스페이’의 오프라인 매장 도입 문턱이 낮아질 것으로...",
-      "pubDate": "2026-12-01T01:06:00+00:00",
-      "category": "토스페이",
-      "source": "동아일보"
-    },
-    {
-      "title": "토스플레이스, 페이스페이 일체형 탑재 '토스 키오스크' 출시",
-      "link": "https://n.news.naver.com/mnews/article/277/0005850091?sid=101",
-      "originallink": "https://view.asiae.co.kr/article/2026120110030365662",
-      "description": "토스의 결제 단말기·포스(POS) 솔루션 자회사 토스플레이스는 첫 자체 브랜드 키오스크인 '토스 키오스크'를 출시했다고 1일 밝혔다. 토스플레이스가 하드웨어 설계부터 소프트웨어까지 자체 개발한 토스 키오스크는...",
-      "pubDate": "2026-12-01T01:03:00+00:00",
-      "category": "토스페이",
-      "source": "아시아경제"
-    },
-    {
-      "title": "토스플레이스, 자체 키오스크 출시…페이스페이까지 결제 인프라 확장",
-      "link": "https://www.viva100.com/article/20261201500384",
-      "originallink": "https://www.viva100.com/article/20261201500384",
-      "description": "토스플레이스가 자체 개발한 키오스크를 출시하며 오프라인 결제 인프라 확장에 나섰다. 결제 단말기와 포스(POS)에 이어 주문·결제까지 연결하는 하드웨어 라인업을 갖추면서 매장 내 결제 접점 전반을 확보하겠다는...",
-      "pubDate": "2026-12-01T00:48:00+00:00",
-      "category": "토스페이",
-      "source": "브릿지경제"
-    },
-    {
-      "title": "토스플레이스, '토스 키오스크' 출시…페이스페이 탑재",
-      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005973918",
-      "originallink": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005973918",
-      "description": "토스의 결제 단말기 및 포스(POS) 솔루션 공급 자회사 토스플레이스가 첫 자체 브랜드 키오스크인 '토스 키오스크'를 출시했다고 오늘(1일) 밝혔습니다. 이로써 토스플레이스는 결제 단말기 '토스 프론트', 포스 솔루션 '토스...",
-      "pubDate": "2026-12-01T00:46:00+00:00",
-      "category": "토스페이",
-      "source": "mbnmoney.mbn.co.kr"
-    },
-    {
-      "title": "토스플레이스, 자체 개발 키오스크 출시…오프라인 결제 사업 확대",
-      "link": "http://www.kdfnews.com/news/articleView.html?idxno=191636",
-      "originallink": "http://www.kdfnews.com/news/articleView.html?idxno=191636",
-      "description": "토스플레이스가 자체 개발한 키오스크를 출시하며 오프라인 결제 인프라 확대에 나선다. 기존 결제 단말기와 판매시점관리(POS) 솔루션에 이어 무인 주문·결제 영역까지 사업 범위를 넓혔다. 1일 토스의 결제 솔루션 공급...",
-      "pubDate": "2026-12-01T00:44:00+00:00",
-      "category": "토스페이",
-      "source": "한국면세뉴스"
-    },
-    {
-      "title": "토스플레이스, 키오스크 시장 진출…결제 생태계 확장",
-      "link": "https://www.ajunews.com/view/20261201093017102",
-      "originallink": "https://www.ajunews.com/view/20261201093017102",
-      "description": "하드웨어부터 소프트웨어까지 자체 개발 카드 및 간편결제, 페이스페이 이용 가능 아주경제=김윤섭 기자 angks678@ajunews.com [사진=토스플레이스] 토스의 결제 솔루션 자회사 토스플레이스가 자체 브랜드 키오스크를...",
-      "pubDate": "2026-12-01T00:42:00+00:00",
-      "category": "토스페이",
-      "source": "아주경제"
-    },
-    {
-      "title": "토스플레이스, 자체 개발 '토스 키오스크' 출시",
-      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=304159",
-      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=304159",
-      "description": "토스플레이스는 별도의 외장 장비나 추가 시스템 연동 없이 얼굴인식 결제가 가능한 첫 자체 브랜드 키오스크 '토스 키오스크'를 출시했다고 1일 밝혔다. 토스 키오스크는 하드웨어 설계부터 소프트웨어까지...",
-      "pubDate": "2026-12-01T00:06:00+00:00",
-      "category": "토스페이",
-      "source": "파이낸셜포스트"
-    },
-    {
-      "title": "별도 장비 없이 페이스페이까지···‘토스 키오스크’ 출시",
-      "link": "https://n.news.naver.com/mnews/article/018/0006417977?sid=105",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=02033606645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "description": "토스플레이스가 결제 단말기 ‘토스 프론트’, 포스 솔루션 ‘토스 포스’에 이어 키오스크까지 아우르는 오프라인 결제 라인업을 구축했다. 토스는 결제 단말기·포스(POS) 솔루션 공급 자회사 토스플레이스가 첫 자체...",
-      "pubDate": "2026-12-01T00:02:00+00:00",
-      "category": "토스페이",
-      "source": "이데일리"
-    },
-    {
-      "title": "토스플레이스, 얼굴결제 지원하는 '토스 키오스크' 출시",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719457",
-      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719457",
-      "description": "토스플레이스가 페이스페이까지 가능한 자체 토스 키오스크를 출시했다. [사진: 토스플레이스] 토스의 결제 단말기 및 포스 솔루션 자회사 토스플레이스가 별도 장비 없이 얼굴결제 서비스 '페이스페이'를 이용할 수 있는...",
-      "pubDate": "2026-11-30T23:56:00+00:00",
-      "category": "토스페이",
-      "source": "디지털투데이"
-    },
-    {
-      "title": "토스플레이스, 토스 키오스크 출시…페이스페이 일체형 탑재",
-      "link": "https://n.news.naver.com/mnews/article/001/0016472795?sid=101",
-      "originallink": "https://www.yna.co.kr/view/AKR20261201031100017?input=1195m",
-      "description": "토스의 결제 단말기·포스(POS) 설루션 자회사 토스플레이스는 첫 자체 브랜드 키오스크인 '토스 키오스크'를 출시했다고 1일 밝혔다. 토스플레이스가 하드웨어 설계부터 소프트웨어까지 자체 개발한 토스 키오스크는...",
-      "pubDate": "2026-11-30T23:55:00+00:00",
-      "category": "토스페이",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "토스플레이스, 카메라 내장 키오스크 출시…페이스페이 바로 사용",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=567711",
-      "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=567711",
-      "description": "|중앙이코노미뉴스 정재혁 기자|토스플레이스는 첫 자체 브랜드 키오스크 '토스 키오스크'를 출시했다고 1일 밝혔다. [사진=토스플레이스] 토스플레이스는 첫 자체 브랜드 키오스크 '토스 키오스크'를 출시했다고 1일...",
-      "pubDate": "2026-11-30T23:38:00+00:00",
-      "category": "토스페이",
-      "source": "중앙이코노미뉴스"
-    },
-    {
-      "title": "외장 장비 없이 '얼굴 결제' 한번에…토스플레이스, 첫 자체 키오스크 ...",
-      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96058",
-      "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96058",
-      "description": "오프라인 매장의 무인화 흐름 속에서 결제 단말기와 포스(POS) 솔루션 시장을 빠르게 파고든 토스플레이스가 하드웨어와 소프트웨어를 자체 기술로 결합한 첫 키오스크 제품을 선보이며 오프라인 매장 결제 인프라의...",
-      "pubDate": "2026-11-30T23:16:00+00:00",
-      "category": "토스페이",
-      "source": "더페어"
-    },
-    {
-      "title": "[애플페이 지각변동] 애플페이 2호…4년 걸린 '수수료 역학'",
-      "link": "https://news.dealsitetv.com/articles/179185",
-      "originallink": "https://news.dealsitetv.com/articles/179185",
-      "description": "애플페이 도입에 따른 삼성페이(현 삼성월렛)의 수수료 유료화 가능성과 소비자 및 가맹점 부담 전가를 금지한 금융당국의 방침이 맞물리면서 카드사들이 도입을 쉽사리 결정하기 어려웠다는 것이 업계의 전언이다. 국내...",
-      "pubDate": "2026-11-30T23:04:00+00:00",
-      "category": "애플페이",
-      "source": "DealSite경제TV"
-    },
-    {
-      "title": "[애플페이 지각변동] 현대카드 독점 건재?…신용과 체크 '교집합' 변수",
-      "link": "https://news.dealsitetv.com/articles/179312",
-      "originallink": "https://news.dealsitetv.com/articles/179312",
-      "description": "카드 간 ‘고객 대이동’ 가능...결국 '혜택 차이'로 승부 날 전망 카카오뱅크가 애플페이를 도입하면서 3년 8개월 간 이어진 현대카드의 단독 체제가 깨졌다. 하지만 현대카드는 차분한 분위기를 유지 중이다. 이미...",
-      "pubDate": "2026-11-30T23:04:00+00:00",
-      "category": "애플페이",
-      "source": "DealSite경제TV"
-    },
-    {
-      "title": "[핀테크핫이슈] 은행 중심 디지털자산법 윤곽...증안펀드 가동할까",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719230",
-      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719230",
-      "description": "시연했으며 네이버페이는 손바닥 정맥을 활용한 결제 기술 '핸드사인'을 처음 공개했다. 카카오페이는 AI... 헥토파이낸셜은 글로벌 결제 네트워크 기업 튠즈와 협력을 확대하며 140개국 지급망 연계를 추진하고 비자는...",
-      "pubDate": "2026-11-30T22:30:00+00:00",
-      "category": "간편결제",
-      "source": "디지털투데이"
-    },
-    {
-      "title": "토스플레이스 ‘토스포스 AI’로 매장 매출·상권 인기 메뉴 분석한다",
-      "link": "http://www.segyebiz.com/newsView/20261130516754?OutUrl=naver",
-      "originallink": "http://www.segyebiz.com/newsView/20261130516754?OutUrl=naver",
-      "description": "토스 제공 토스플레이스가 매장 매출 흐름과 주변 상권의 인기 메뉴를 확인할 수 있는 인공지능(AI) 서비스 ‘토스포스 AI’를 출시했다고 30일 밝혔다. 토스플레이스는 비바리퍼블리카(토스)의 결제 단말기...",
-      "pubDate": "2026-11-30T08:14:00+00:00",
-      "category": "토스페이",
-      "source": "토스플레이스, ‘토스 키오스크’로 페이스페이까지 한 번에"
-    },
-    {
-      "title": "[더밸류 브리핑] 오늘의 금융계 소식...NH농협금융지주·토스플레이스·...",
-      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=203834",
-      "originallink": "http://www.thevaluenews.co.kr/news/view.php?idx=203834",
-      "description": "토스플레이스가 소상공인의 AX를 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다. 또 NHN KCP가 창업 지원 플랫폼 '비벗'의 누적 앱 설치 12만 건을 돌파했다. ◆ NH농협금융지주, 전남광주 'NH금융허브' 출범…은행...",
-      "pubDate": "2026-11-30T08:10:00+00:00",
-      "category": "토스페이",
-      "source": "더밸류뉴스"
-    },
-    {
-      "title": "“우리 가게 매출, 동네에서 몇 등?” 토스플레이스, 무료 AI 분석 서비...",
-      "link": "https://n.news.naver.com/mnews/article/016/0002730532?sid=101",
-      "originallink": "https://biz.heraldcorp.com/article/10954291?ref=naver",
-      "description": "토스플레이스는 결제 데이터를 기반으로 소상공인의 매장 운영을 지원하며 AI 서비스 영역을 확대한다. 토스의 결제 단말기 및 판매시점관리시스템(POS) 공급 자회사 토스플레이스는 매장 데이터 분석 서비스 ‘토스포스...",
-      "pubDate": "2026-11-30T07:41:00+00:00",
-      "category": "토스페이",
-      "source": "헤럴드경제"
-    },
-    {
-      "title": "사장님 AX 돕는다…토스플레이스, ‘토스포스 AI’ 출시",
-      "link": "https://www.ekn.kr/web/view.php?key=20261130028326715",
-      "originallink": "https://www.ekn.kr/web/view.php?key=20261130028326715",
-      "description": "토스의 결제 단말기·포스(POS) 솔루션 공급 자회사 토스플레이스는 소상공인 인공지능(AI) 전환(AX)을 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다고 30일 밝혔다. 토스포스 AI는 두 달간의 시범 운영을 거쳐...",
-      "pubDate": "2026-11-30T07:22:00+00:00",
-      "category": "토스페이",
-      "source": "에너지경제"
-    },
-    {
-      "title": "토스플레이스, '토스포스 AI' 출시",
-      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888576",
-      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888576",
-      "description": "| 서울=한스경제 김종효 기자 | 비바리퍼블리카(토스)의 결제 단말기·포스(POS) 솔루션 공급 자회사 토스플레이스(대표 최재호)가 11월 30일 소상공인의 AI 전환(AX)을 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 정식...",
-      "pubDate": "2026-11-30T06:52:00+00:00",
-      "category": "토스페이",
-      "source": "한스경제"
-    },
-    {
-      "title": "[애플페이 지각변동] 롯데카드 외면한 카카오뱅크, 셈법은?",
-      "link": "https://news.dealsitetv.com/articles/179099",
-      "originallink": "https://news.dealsitetv.com/articles/179099",
-      "description": "애플페이 수수료 감수하고, 미래세대 '장기 포석' 국내 최대 인터넷 전문은행 카카오뱅크가 롯데카드 인수 대신 국내 2번째로 애플페이를 도입하는 강수를 뒀다. 당장의 수익성보다는 청소년과 대학생 등 젊은 고객층을...",
-      "pubDate": "2026-11-30T05:44:00+00:00",
-      "category": "애플페이",
-      "source": "DealSite경제TV"
-    },
-    {
-      "title": "[보험·카드24시] 토스플레이스, 소상공인 매장분석 AI 출시 外",
-      "link": "https://news.dealsitetv.com/articles/179385",
-      "originallink": "https://news.dealsitetv.com/articles/179385",
-      "description": "◆토스플레이스, 매장 분석 서비스 '토스포스 AI' 출시 비바리퍼블리카(토스)의 결제 단말기·포스(POS) 자회사 토스플레이스가 소상공인의 AI 전환(AX)을 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다고 30일...",
-      "pubDate": "2026-11-30T05:22:00+00:00",
-      "category": "토스페이",
-      "source": "DealSite경제TV"
-    },
-    {
-      "title": "토스플레이스, 소상공인 대상 AI 매장 분석 서비스 '토스포스 AI' 선봬",
-      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=273622",
-      "originallink": "https://www.asiaa.co.kr/news/articleView.html?idxno=273622",
-      "description": "토스플레이스는 30일 '토스포스 AI' 서비스를 공식 출시했다고 밝혔다. 이 서비스는 토스 포스 사용자라면 누구나 '토스비즈니스' 앱에서 무료로 이용 가능하며, 약 두 달간의 시범운영 기간 동안 방문한 가맹점주의 73%가...",
-      "pubDate": "2026-11-30T04:54:00+00:00",
-      "category": "토스페이",
-      "source": "아시아A"
-    },
-    {
-      "title": "계룡시 연말 기부 이벤트... \"답례품에 네이버페이 2만원까지\"",
-      "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418635",
-      "originallink": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418635",
-      "description": "세액공제와 답례품에 더해 네이버페이 2만 원 상당의 추가 혜택까지 제공하면서 지역 기부문화 확산에 나선다. 시는 오는 12월 1일부터 20일까지 '2026 연말, 계룡愛 기부할 계룡!' 이벤트를 진행한다고 밝혔다. 이번...",
-      "pubDate": "2026-11-30T04:04:00+00:00",
-      "category": "네이버페이",
-      "source": "충청뉴스"
-    },
-    {
-      "title": "11월 30일 카카오페이 퀴즈타임 정답…플레이스테이션 문항",
-      "link": "https://www.vegannews.co.kr/news/article.html?no=413832",
-      "originallink": "https://www.vegannews.co.kr/news/article.html?no=413832",
-      "description": "페이래플 상품명 빈칸에 들어갈 말 30일 카카오페이 퀴즈타임에 페이래플의 플레이스테이션 5 프로 상품명을 묻는 문제가 출제됐다. ◆ 페이래플 상품명 빈칸 문제는 플레이스테이션 5 프로 2TB 디지털형 상품명에서 빠진...",
-      "pubDate": "2026-11-30T04:04:00+00:00",
-      "category": "카카오페이",
-      "source": "vegannews"
-    },
-    {
-      "title": "토스플레이스, '토스포스 AI' 출시",
-      "link": "https://n.news.naver.com/mnews/article/030/0003491336?sid=101",
-      "originallink": "https://www.etnews.com/20261130000274",
-      "description": "토스플레이스가 소상공인의 AI 전환(AX)을 돕는 매장 데이터 분석 서비스 '토스포스 AI'를 출시했다. 토스포스 AI는 그동안 자영업자가 직접 발품을 팔거나 유료 서비스를 이용해야만 알 수 있던 지역별 인기 메뉴와 메뉴별...",
-      "pubDate": "2026-11-30T04:01:00+00:00",
-      "category": "토스페이",
-      "source": "전자신문"
     }
   ],
-  "lastFetch": "2026-12-30T03:29:45.827164+00:00"
+  "lastFetch": "2026-12-31T03:38:18.100779+00:00"
 }
